@@ -1,0 +1,6 @@
+{
+ "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/sertraline%20hydrochloride/property/SMILES,ConnectivitySMILES,InChIKey,MolecularFormula/JSON",
+ "status": 200,
+ "body": "{\n  \"PropertyTable\": {\n    \"Properties\": [\n      {\n        \"CID\": 63009,\n        \"MolecularFormula\": \"C17H18Cl3N\",\n        \"SMILES\": \"CN[C@H]1CC[C@H](C2=CC=CC=C12)C3=CC(=C(C=C3)Cl)Cl.Cl\",\n        \"ConnectivitySMILES\": \"CNC1CCC(C2=CC=CC=C12)C3=CC(=C(C=C3)Cl)Cl.Cl\",\n        \"InChIKey\": \"BLFQGGGGFNSJKA-XHXSRVRCSA-N\"\n      }\n    ]\n  }\n}\n",
+ "fetched_on": "2026-11-20"
+}

@@ -1,0 +1,6 @@
+{
+ "url": "https://rxnav.nlm.nih.gov/REST/rxcui/82122/properties.json",
+ "status": 200,
+ "body": "{\"properties\":{\"rxcui\":\"82122\",\"name\":\"levofloxacin\",\"synonym\":\"\",\"tty\":\"IN\",\"language\":\"ENG\",\"suppress\":\"N\",\"umlscui\":\"\"}}",
+ "fetched_on": "2026-11-19"
+}

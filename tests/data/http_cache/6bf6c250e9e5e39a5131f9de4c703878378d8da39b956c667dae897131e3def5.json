@@ -1,0 +1,6 @@
+{
+ "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/acetaminophen/property/SMILES,ConnectivitySMILES,InChIKey,MolecularFormula/JSON",
+ "status": 200,
+ "body": "{\n  \"PropertyTable\": {\n    \"Properties\": [\n      {\n        \"CID\": 1983,\n        \"MolecularFormula\": \"C8H9NO2\",\n        \"SMILES\": \"CC(=O)NC1=CC=C(C=C1)O\",\n        \"ConnectivitySMILES\": \"CC(=O)NC1=CC=C(C=C1)O\",\n        \"InChIKey\": \"RZVAJINKPMORJF-UHFFFAOYSA-N\"\n      }\n    ]\n  }\n}\n",
+ "fetched_on": "2026-11-19"
+}

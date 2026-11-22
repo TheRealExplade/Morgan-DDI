@@ -1,0 +1,6 @@
+{
+ "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/methadone/property/SMILES,ConnectivitySMILES,InChIKey,MolecularFormula/JSON",
+ "status": 200,
+ "body": "{\n  \"PropertyTable\": {\n    \"Properties\": [\n      {\n        \"CID\": 4095,\n        \"MolecularFormula\": \"C21H27NO\",\n        \"SMILES\": \"CCC(=O)C(CC(C)N(C)C)(C1=CC=CC=C1)C2=CC=CC=C2\",\n        \"ConnectivitySMILES\": \"CCC(=O)C(CC(C)N(C)C)(C1=CC=CC=C1)C2=CC=CC=C2\",\n        \"InChIKey\": \"USSIQXCVUWKGNF-UHFFFAOYSA-N\"\n      }\n    ]\n  }\n}\n",
+ "fetched_on": "2026-11-19"
+}

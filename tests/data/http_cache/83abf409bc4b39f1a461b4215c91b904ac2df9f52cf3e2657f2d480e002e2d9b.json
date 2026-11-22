@@ -1,0 +1,6 @@
+{
+ "url": "https://rxnav.nlm.nih.gov/REST/rxcui/25025/properties.json",
+ "status": 200,
+ "body": "{\"properties\":{\"rxcui\":\"25025\",\"name\":\"finasteride\",\"synonym\":\"\",\"tty\":\"IN\",\"language\":\"ENG\",\"suppress\":\"N\",\"umlscui\":\"\"}}",
+ "fetched_on": "2026-11-19"
+}

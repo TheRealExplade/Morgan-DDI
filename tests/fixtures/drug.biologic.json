@@ -1,0 +1,39 @@
+{
+  "drug_key": "dk_rx_327361",
+  "canonical_name": "adalimumab",
+  "rxcui": "327361",
+  "pubchem_cid": null,
+  "chembl_id": null,
+  "smiles_raw": null,
+  "smiles_std": null,
+  "inchikey": null,
+  "inchikey_skeleton": null,
+  "modality": "biologic",
+  "identity_status": "verified",
+  "structure_status": "not_applicable",
+  "ingredients": [],
+  "candidates": [],
+  "provenance": [
+    {
+      "kind": "retrieved",
+      "source": "RxNorm:rxcui:exact:name=adalimumab;rxcui=327361",
+      "confidence": null,
+      "as_of": "2026-11-19",
+      "model_version": null
+    },
+    {
+      "kind": "retrieved",
+      "source": "RxNorm:properties:rxcui=327361;tty=IN;name=adalimumab",
+      "confidence": null,
+      "as_of": "2026-11-19",
+      "model_version": null
+    },
+    {
+      "kind": "retrieved",
+      "source": "RxClass:structure:rxcui=327361;classes=Antibodies, Monoclonal|Monoclonal antibody-containing product",
+      "confidence": null,
+      "as_of": "2026-11-19",
+      "model_version": null
+    }
+  ]
+}

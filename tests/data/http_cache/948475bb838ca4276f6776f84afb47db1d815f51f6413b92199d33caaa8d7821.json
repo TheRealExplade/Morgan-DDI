@@ -1,0 +1,6 @@
+{
+ "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/warfarin/property/SMILES,ConnectivitySMILES,InChIKey,MolecularFormula/JSON",
+ "status": 200,
+ "body": "{\n  \"PropertyTable\": {\n    \"Properties\": [\n      {\n        \"CID\": 54678486,\n        \"MolecularFormula\": \"C19H16O4\",\n        \"SMILES\": \"CC(=O)CC(C1=CC=CC=C1)C2=C(C3=CC=CC=C3OC2=O)O\",\n        \"ConnectivitySMILES\": \"CC(=O)CC(C1=CC=CC=C1)C2=C(C3=CC=CC=C3OC2=O)O\",\n        \"InChIKey\": \"PJVWKTKQMONHTI-UHFFFAOYSA-N\"\n      }\n    ]\n  }\n}\n",
+ "fetched_on": "2026-11-19"
+}

@@ -1,0 +1,6 @@
+{
+ "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/rosuvastatin/property/InChIKey/JSON",
+ "status": 200,
+ "body": "{\n  \"PropertyTable\": {\n    \"Properties\": [\n      {\n        \"CID\": 446157,\n        \"InChIKey\": \"BPRHUIZQVSMCRT-VEUZHWNKSA-N\"\n      }\n    ]\n  }\n}\n",
+ "fetched_on": "2026-11-19"
+}

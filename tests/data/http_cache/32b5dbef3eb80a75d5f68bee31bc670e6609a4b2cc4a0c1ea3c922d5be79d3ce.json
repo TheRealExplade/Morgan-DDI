@@ -1,0 +1,6 @@
+{
+ "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/levocetirizine/property/InChIKey/JSON",
+ "status": 200,
+ "body": "{\n  \"PropertyTable\": {\n    \"Properties\": [\n      {\n        \"CID\": 1549000,\n        \"InChIKey\": \"ZKLPARSLTMPFCP-OAQYLSRUSA-N\"\n      }\n    ]\n  }\n}\n",
+ "fetched_on": "2026-11-19"
+}

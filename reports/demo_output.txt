@@ -1,0 +1,237 @@
+Research prototype — not for clinical use.
+
+DDI demo — eight drug pairs through `ddi check`
+================================================
+
+How to read each pair
+  Summary   one line saying which routes produced evidence. ★ marks a mechanism
+            DERIVED for a pair whose record line reads
+            "No interaction record found in the sources searched (...)":
+            the case the system is built for.
+  tier 1    a documented interaction record, retrieved verbatim from a source
+            (here DDInter 2.0), cited by record id.
+  tier 2    a mechanism derived by a rule from RETRIEVED drug properties. The line
+            reads: perpetrator → victim: each premise (drug: property = value
+            (grade)); the rule's conclusion [rule id, evidence class; Stockley
+            citation with page]  [every source behind the premises · as-of date].
+  tier 3    the same, resting on a PREDICTED property or a class-level rule.
+  tier 4    a statistical model signal with no mechanism. Not used in this demo.
+  Tiers are per route and never combined: agreement does not raise a tier.
+  exception lines are the rule's own caveats from the same citation.
+
+When no mechanism is derived, three different things can be true, and the
+output marks which one: (1) no rule matched any part of the drugs' properties;
+(2) a rule matched in part and was discarded as incomplete — never reported as
+weak evidence; (3) a rule matched fully but its weakest PREDICTED premise is
+below TAU_RULE. A drug with no property record is a data gap: uncharacterised,
+not shown to lack the property.
+
+Only four negative phrasings are ever used. The run fails if any other appears.
+
+
+------------------------------------------------------------------------------
+Pair 1 of 8: warfarin + fluconazole
+  Documented, and the mechanism is derived too: a record (tier 1) and R-007 on CYP2C9 (tier 2), side by side.
+------------------------------------------------------------------------------
+Research prototype — not for clinical use.
+
+Interaction sources searched: DDInter2 2.0 (as of 2026-11-20).
+Drug property sources (these document no pair): FDA:dd_index 2023-06-05 (as of 2023-06-05), FDA:examples 2026-05-29 (as of 2026-05-29).
+2 drugs, 1 unordered pair analysed. Each pair is assessed on its own; there is no combined score.
+
+Inputs
+  "warfarin" → warfarin  (small molecule; structure available)  [dk_PJVWKTKQMONHTI-UHFFFAOYSA-N]
+  "fluconazole" → fluconazole  (small molecule; structure available)  [dk_RFHAOTPXVQNOHP-UHFFFAOYSA-N]
+
+warfarin + fluconazole
+  Summary: RETRIEVED record (tier 1) and DERIVED mechanism R-007 (tier 2), reported side by side; neither raises the other's tier.
+  Documented interaction (DDInter2, Major)                       [tier 1]
+    source mechanism text (verbatim): DDInter actions: metabolism
+    record: DDInter2:DDInter1951-DDInter743:csv+json, as of 2026-11-20
+  Mechanism derived by the rule engine (R2): 1 finding           [tier 2]
+    [tier 2 — mechanistic (retrieved premises); confidence moderate]
+      fluconazole → warfarin: fluconazole: cyp_inhibitor = CYP2C9 (moderate); also recorded by FDA:examples; warfarin: cyp_substrate = CYP2C9 (moderate). exposure to warfarin may increase, with risk of toxicity [R-007, mechanism; Stockley's Drug Interactions, 9th ed. (2010), ch.1 pp.5, 7]  [FDA:dd_index:T2-2 · as of 2023-06-05; FDA:examples · as of 2026-05-29; rule:R-007]
+    exception (R-007): Onset is fast — two to three days — unlike induction, so toxicity can appear quickly.
+    exception (R-007): Significance depends on how far levels rise. If they stay inside the therapeutic range the interaction may not matter clinically.
+    exception (R-007): If the substrate is cleared by more than one isoenzyme, another route may take up the slack and blunt the effect.
+    exception (R-007): Knowing the isoenzyme is a good start but not a prediction: the text is explicit that in vitro findings do not always hold clinically, and gives a case where the observed direction was the opposite of the predicted one.
+    grades: Premise grades (within-field, not comparable to each other): cyp_inhibitor moderate, cyp_substrate moderate
+
+------------------------------------------------------------------------------
+Pair 2 of 8: darunavir + posaconazole
+  ★ THE CASE THE SYSTEM EXISTS FOR. No interaction record found in the sources searched (DDInter2), yet R-007 derives a CYP3A mechanism from the two drugs' retrieved properties.
+------------------------------------------------------------------------------
+Research prototype — not for clinical use.
+
+Interaction sources searched: DDInter2 2.0 (as of 2026-11-20).
+Drug property sources (these document no pair): FDA:dd_index 2023-06-05 (as of 2023-06-05), FDA:examples 2026-05-29 (as of 2026-05-29).
+2 drugs, 1 unordered pair analysed. Each pair is assessed on its own; there is no combined score.
+
+Inputs
+  "darunavir" → darunavir  (small molecule; structure available)  [dk_CJBJHOAVZSMMDJ-HEXNFIEUSA-N]
+  "posaconazole" → posaconazole  (small molecule; structure available)  [dk_RAGOYPUPXAKGKH-XAKZXMRKSA-N]
+
+darunavir + posaconazole
+  Summary: ★ DERIVED ONLY — mechanism R-007 (tier 2) from retrieved drug properties. No interaction record found in the sources searched (DDInter2).
+  No interaction record found in the sources searched (DDInter2).
+  Mechanism derived by the rule engine (R2): 1 finding           [tier 2]
+    [tier 2 — mechanistic (retrieved premises); confidence moderate]
+      posaconazole → darunavir: posaconazole: cyp_inhibitor = CYP3A (strong); darunavir: cyp_substrate = CYP3A (strong). exposure to darunavir may increase, with risk of toxicity [R-007, mechanism; Stockley's Drug Interactions, 9th ed. (2010), ch.1 pp.5, 7]  [FDA:examples · as of 2026-05-29; FDA:examples · as of 2026-05-29; rule:R-007]
+    exception (R-007): Onset is fast — two to three days — unlike induction, so toxicity can appear quickly.
+    exception (R-007): Significance depends on how far levels rise. If they stay inside the therapeutic range the interaction may not matter clinically.
+    exception (R-007): If the substrate is cleared by more than one isoenzyme, another route may take up the slack and blunt the effect.
+    exception (R-007): Knowing the isoenzyme is a good start but not a prediction: the text is explicit that in vitro findings do not always hold clinically, and gives a case where the observed direction was the opposite of the predicted one.
+    grades: Premise grades (within-field, not comparable to each other): cyp_inhibitor strong, cyp_substrate strong
+
+------------------------------------------------------------------------------
+Pair 3 of 8: posaconazole + sildenafil
+  ★ Derived only, R-007 on CYP3A: a pair flagged during the R2 reach review (DECISIONS.md, 2026-11-21) as a likely gap in the interaction source.
+------------------------------------------------------------------------------
+Research prototype — not for clinical use.
+
+Interaction sources searched: DDInter2 2.0 (as of 2026-11-20).
+Drug property sources (these document no pair): FDA:dd_index 2023-06-05 (as of 2023-06-05), FDA:examples 2026-05-29 (as of 2026-05-29).
+2 drugs, 1 unordered pair analysed. Each pair is assessed on its own; there is no combined score.
+
+Inputs
+  "posaconazole" → posaconazole  (small molecule; structure available)  [dk_RAGOYPUPXAKGKH-XAKZXMRKSA-N]
+  "sildenafil" → sildenafil  (small molecule; structure available)  [dk_BNRNXUUZRGQAQC-UHFFFAOYSA-N]
+
+posaconazole + sildenafil
+  Summary: ★ DERIVED ONLY — mechanism R-007 (tier 2) from retrieved drug properties. No interaction record found in the sources searched (DDInter2).
+  No interaction record found in the sources searched (DDInter2).
+  Mechanism derived by the rule engine (R2): 1 finding           [tier 2]
+    [tier 2 — mechanistic (retrieved premises); confidence moderate]
+      posaconazole → sildenafil: posaconazole: cyp_inhibitor = CYP3A (strong); sildenafil: cyp_substrate = CYP3A (strong). exposure to sildenafil may increase, with risk of toxicity [R-007, mechanism; Stockley's Drug Interactions, 9th ed. (2010), ch.1 pp.5, 7]  [FDA:examples · as of 2026-05-29; FDA:examples · as of 2026-05-29; rule:R-007]
+    exception (R-007): Onset is fast — two to three days — unlike induction, so toxicity can appear quickly.
+    exception (R-007): Significance depends on how far levels rise. If they stay inside the therapeutic range the interaction may not matter clinically.
+    exception (R-007): If the substrate is cleared by more than one isoenzyme, another route may take up the slack and blunt the effect.
+    exception (R-007): Knowing the isoenzyme is a good start but not a prediction: the text is explicit that in vitro findings do not always hold clinically, and gives a case where the observed direction was the opposite of the predicted one.
+    grades: Premise grades (within-field, not comparable to each other): cyp_inhibitor strong, cyp_substrate strong
+
+------------------------------------------------------------------------------
+Pair 4 of 8: clozapine + mexiletine
+  ★ Derived only, R-007 on CYP1A2: the route is not only CYP3A.
+------------------------------------------------------------------------------
+Research prototype — not for clinical use.
+
+Interaction sources searched: DDInter2 2.0 (as of 2026-11-20).
+Drug property sources (these document no pair): FDA:dd_index 2023-06-05 (as of 2023-06-05), FDA:examples 2026-05-29 (as of 2026-05-29).
+2 drugs, 1 unordered pair analysed. Each pair is assessed on its own; there is no combined score.
+
+Inputs
+  "clozapine" → clozapine  (small molecule; structure available)  [dk_QZUDBNBUXVUHMW-UHFFFAOYSA-N]
+  "mexiletine" → mexiletine  (small molecule; structure available)  [dk_VLPIATFUUWWMKC-UHFFFAOYSA-N]
+
+clozapine + mexiletine
+  Summary: ★ DERIVED ONLY — mechanism R-007 (tier 2) from retrieved drug properties. No interaction record found in the sources searched (DDInter2).
+  No interaction record found in the sources searched (DDInter2).
+  Mechanism derived by the rule engine (R2): 1 finding           [tier 2]
+    [tier 2 — mechanistic (retrieved premises); confidence moderate]
+      mexiletine → clozapine: mexiletine: cyp_inhibitor = CYP1A2 (moderate); clozapine: cyp_substrate = CYP1A2 (moderate). exposure to clozapine may increase, with risk of toxicity [R-007, mechanism; Stockley's Drug Interactions, 9th ed. (2010), ch.1 pp.5, 7]  [FDA:examples · as of 2026-05-29; FDA:examples · as of 2026-05-29; rule:R-007]
+    exception (R-007): Onset is fast — two to three days — unlike induction, so toxicity can appear quickly.
+    exception (R-007): Significance depends on how far levels rise. If they stay inside the therapeutic range the interaction may not matter clinically.
+    exception (R-007): If the substrate is cleared by more than one isoenzyme, another route may take up the slack and blunt the effect.
+    exception (R-007): Knowing the isoenzyme is a good start but not a prediction: the text is explicit that in vitro findings do not always hold clinically, and gives a case where the observed direction was the opposite of the predicted one.
+    grades: Premise grades (within-field, not comparable to each other): cyp_inhibitor moderate, cyp_substrate moderate
+
+------------------------------------------------------------------------------
+Pair 5 of 8: tacrolimus + zanubrutinib
+  ★ Derived only, R-008: induction, so exposure FALLS — the other direction.
+------------------------------------------------------------------------------
+Research prototype — not for clinical use.
+
+Interaction sources searched: DDInter2 2.0 (as of 2026-11-20).
+Drug property sources (these document no pair): FDA:dd_index 2023-06-05 (as of 2023-06-05), FDA:examples 2026-05-29 (as of 2026-05-29).
+2 drugs, 1 unordered pair analysed. Each pair is assessed on its own; there is no combined score.
+
+Inputs
+  "tacrolimus" → tacrolimus  (small molecule; structure available)  [dk_QJJXYPPXXYFBGM-LFZNUXCKSA-N]
+  "zanubrutinib" → zanubrutinib  (small molecule; structure available)  [dk_RNOAOAWBMHREKO-QFIPXVFZSA-N]
+
+tacrolimus + zanubrutinib
+  Summary: ★ DERIVED ONLY — mechanism R-008 (tier 2) from retrieved drug properties. No interaction record found in the sources searched (DDInter2).
+  No interaction record found in the sources searched (DDInter2).
+  Mechanism derived by the rule engine (R2): 1 finding           [tier 2]
+    [tier 2 — mechanistic (retrieved premises); confidence moderate]
+      zanubrutinib → tacrolimus: zanubrutinib: cyp_inducer = CYP3A (weak); tacrolimus: cyp_substrate = CYP3A (strong). exposure to tacrolimus may decrease, with loss of effect [R-008, mechanism; Stockley's Drug Interactions, 9th ed. (2010), ch.1 p.5]  [FDA:examples · as of 2026-05-29; FDA:examples · as of 2026-05-29; rule:R-008]
+    exception (R-008): Slow in both directions — days to two or three weeks to develop fully, and a similar time to wear off after the inducer stops.
+    exception (R-008): The dangerous moment is withdrawal: if the dose of the affected drug was raised to compensate and the inducer is then stopped without lowering it again, that dose becomes an overdose.
+    exception (R-008): Not confined to medicines — tobacco smoke and some environmental chemicals induce too.
+    exception (R-008): Phase II glucuronidation can also be induced, not only CYP oxidation.
+    grades: Premise grades (within-field, not comparable to each other): cyp_inducer weak, cyp_substrate strong
+
+------------------------------------------------------------------------------
+Pair 6 of 8: cobicistat + darunavir
+  A deliberate combination: the same CYP3A mechanism, framed as the INTENDED EFFECT, with the curated rationale in place of the risk conclusion.
+------------------------------------------------------------------------------
+Research prototype — not for clinical use.
+
+Interaction sources searched: DDInter2 2.0 (as of 2026-11-20).
+Drug property sources (these document no pair): FDA:dd_index 2023-06-05 (as of 2023-06-05), FDA:examples 2026-05-29 (as of 2026-05-29).
+2 drugs, 1 unordered pair analysed. Each pair is assessed on its own; there is no combined score.
+
+Inputs
+  "cobicistat" → cobicistat  (small molecule; structure available)  [dk_ZCIGNRJZKPOIKD-CQXVEOKZSA-N]
+  "darunavir" → darunavir  (small molecule; structure available)  [dk_CJBJHOAVZSMMDJ-HEXNFIEUSA-N]
+
+cobicistat + darunavir
+  Summary: ★ DERIVED ONLY — mechanism R-007 (tier 2, intended effect) from retrieved drug properties. No interaction record found in the sources searched (DDInter2).
+  No interaction record found in the sources searched (DDInter2).
+  Mechanism derived by the rule engine (R2): 1 finding           [tier 2]
+    [tier 2 — mechanistic (retrieved premises); confidence moderate; INTENDED EFFECT of a deliberate combination, not a risk]
+      cobicistat → darunavir: cobicistat: cyp_inhibitor = CYP3A (strong); darunavir: cyp_substrate = CYP3A (strong). INTENDED EFFECT of a deliberate combination: cobicistat is given to raise darunavir exposure through CYP3A inhibition (pharmacokinetic boosting). The rule's risk conclusion does not apply. [R-007, mechanism; Stockley's Drug Interactions, 9th ed. (2010), ch.1 pp.5, 7]  [FDA:examples · as of 2026-05-29; FDA:examples · as of 2026-05-29; rule:R-007; RxNorm:MIN:1598380 (cobicistat / darunavir) · as of 2026-11-21; FDA:EPC:Cytochrome P450 3A Inhibitor (RxClass FDASPL, rxcui 1306284) · as of 2026-11-21]
+    R-007: the rule's risk exceptions are not shown for an intended effect
+    grades: Premise grades (within-field, not comparable to each other): cyp_inhibitor strong, cyp_substrate strong
+
+------------------------------------------------------------------------------
+Pair 7 of 8: apixaban + fluconazole
+  LIMIT: a data gap. Documented, but apixaban has no property claims, so R-007 matches only fluconazole's half and is discarded.
+------------------------------------------------------------------------------
+Research prototype — not for clinical use.
+
+Interaction sources searched: DDInter2 2.0 (as of 2026-11-20).
+Drug property sources (these document no pair): FDA:dd_index 2023-06-05 (as of 2023-06-05), FDA:examples 2026-05-29 (as of 2026-05-29).
+2 drugs, 1 unordered pair analysed. Each pair is assessed on its own; there is no combined score.
+
+Inputs
+  "apixaban" → apixaban  (small molecule; structure available)  [dk_QNZCBYKSOIHPEH-UHFFFAOYSA-N]
+  "fluconazole" → fluconazole  (small molecule; structure available)  [dk_RFHAOTPXVQNOHP-UHFFFAOYSA-N]
+
+apixaban + fluconazole
+  Summary: RETRIEVED record only (tier 1); no mechanism derived — the reason is stated below.
+  Documented interaction (DDInter2, Moderate)                    [tier 1]
+    source mechanism text (verbatim): DDInter actions: metabolism
+    record: DDInter2:DDInter108-DDInter743:csv+json, as of 2026-11-20
+  No mechanistic route identified from the available properties. 1 rule(s) matched in part and were discarded as incomplete.
+    Data gap: apixaban has 0 property claims in the property sources (FDA:dd_index, FDA:examples). Its enzyme and transporter properties are uncharacterised here, not shown to be absent, so no rule can bind on its side.
+    Why no mechanism — the state that applies is marked [x]:
+      [ ] 1. no rule matched any part of these drugs' properties
+      [x] 2. matched in part, then discarded as incomplete: R-007
+      [ ] 3. matched fully, but the weakest predicted premise is below TAU_RULE (0.50) — cannot apply here: every property claim on this pair is retrieved, and TAU_RULE gates predicted premises only
+
+------------------------------------------------------------------------------
+Pair 8 of 8: warfarin + aspirin
+  LIMIT: documented, rules matched in part and discarded as incomplete. The record's action is pharmacodynamic ('synergy'); no active rule is.
+------------------------------------------------------------------------------
+Research prototype — not for clinical use.
+
+Interaction sources searched: DDInter2 2.0 (as of 2026-11-20).
+Drug property sources (these document no pair): FDA:dd_index 2023-06-05 (as of 2023-06-05), FDA:examples 2026-05-29 (as of 2026-05-29).
+2 drugs, 1 unordered pair analysed. Each pair is assessed on its own; there is no combined score.
+
+Inputs
+  "warfarin" → warfarin  (small molecule; structure available)  [dk_PJVWKTKQMONHTI-UHFFFAOYSA-N]
+  "aspirin" → aspirin  (small molecule; structure available)  [dk_BSYNRYMUTXBXSQ-UHFFFAOYSA-N]
+
+warfarin + aspirin
+  Summary: RETRIEVED record only (tier 1); no mechanism derived — the reason is stated below.
+  Documented interaction (DDInter2, Major)                       [tier 1]
+    source mechanism text (verbatim): DDInter actions: synergy
+    record: DDInter2:DDInter1951-DDInter20:csv+json, as of 2026-11-20
+  No mechanistic route identified from the available properties. 2 rule(s) matched in part and were discarded as incomplete.
+    Data gap: aspirin has 0 property claims in the property sources (FDA:dd_index, FDA:examples). Its enzyme and transporter properties are uncharacterised here, not shown to be absent, so no rule can bind on its side.
+    Why no mechanism — the state that applies is marked [x]:
+      [ ] 1. no rule matched any part of these drugs' properties
+      [x] 2. matched in part, then discarded as incomplete: R-007, R-008
+      [ ] 3. matched fully, but the weakest predicted premise is below TAU_RULE (0.50) — cannot apply here: every property claim on this pair is retrieved, and TAU_RULE gates predicted premises only

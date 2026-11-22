@@ -1,0 +1,6 @@
+{
+ "url": "https://rxnav.nlm.nih.gov/REST/rxcui/2556/properties.json",
+ "status": 200,
+ "body": "{\"properties\":{\"rxcui\":\"2556\",\"name\":\"citalopram\",\"synonym\":\"\",\"tty\":\"IN\",\"language\":\"ENG\",\"suppress\":\"N\",\"umlscui\":\"\"}}",
+ "fetched_on": "2026-11-19"
+}

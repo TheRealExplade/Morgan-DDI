@@ -1,0 +1,44 @@
+# ---------------------------------------------------------------- licensed text
+# Stockley's Drug Interactions is ALL RIGHTS RESERVED. The book, and any extract
+# of its text, never enters the repository. Derived rule triples with page
+# citations (rules/*.yaml) are facts, not the book's text, and ARE committed.
+*.pdf
+*.epub
+*.djvu
+**/stockley*.txt
+**/stockleys*.txt
+
+# ---------------------------------------------------------------- third-party data
+# The store: 166 MB, over GitHub's 100 MB per-file limit, and it holds
+# DDInter-derived records (CC BY-NC-SA; DECISIONS.md 2026-11-20: not
+# redistributed). Rebuilt by `make data` (then `make pd-flags` if wanted).
+data/ddi.sqlite
+data/ddi.sqlite-*
+# Raw third-party downloads (DDInter is CC BY-NC-SA: do not redistribute)
+data/raw/
+# Live HTTP cache for full ingests: raw source responses, including DDInter's.
+# (tests/data/http_cache, the small fixture cache, IS committed.)
+.cache/
+
+# models/ IS committed: the 12 P2 boosters + 12 calibrator/metadata pickles
+# (47 MB) are the exact models run 2, bootstrap-widths and the P2 x R2 overlap
+# reload. Retraining (`runner final`) would overwrite results/ and has not been
+# shown to reproduce them bit for bit.
+
+# ---------------------------------------------------------------- credentials / local config
+# None exist today; listed so one can never be committed by accident.
+.env
+.env.*
+*.pem
+*.key
+.netrc
+.claude/settings.local.json
+
+# ---------------------------------------------------------------- build / tool output
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/

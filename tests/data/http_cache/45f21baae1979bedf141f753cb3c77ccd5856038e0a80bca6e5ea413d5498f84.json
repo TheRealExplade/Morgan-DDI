@@ -1,0 +1,6 @@
+{
+ "url": "https://rxnav.nlm.nih.gov/REST/rxcui/66981/historystatus.json",
+ "status": 200,
+ "body": "{\"rxcuiStatusHistory\":{\"metaData\":{\"status\":\"Obsolete\",\"source\":\"RXNORM\",\"releaseStartDate\":\"042005\",\"releaseEndDate\":\"\",\"isCurrent\":\"NO\",\"activeStartDate\":\"042005\",\"activeEndDate\":\"092025\",\"remappedDate\":\"\"},\"attributes\":{\"rxcui\":\"66981\",\"name\":\"Zofran\",\"tty\":\"BN\",\"isMultipleIngredient\":\"NO\",\"isBranded\":\"YES\"},\"definitionalFeatures\":{},\"pack\":{},\"derivedConcepts\":{\"ingredientConcept\":[{\"ingredientRxcui\":\"26225\",\"ingredientName\":\"ondansetron\"}]}}}",
+ "fetched_on": "2026-11-19"
+}

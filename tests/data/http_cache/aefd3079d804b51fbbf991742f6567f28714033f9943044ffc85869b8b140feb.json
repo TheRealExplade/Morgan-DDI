@@ -1,0 +1,6 @@
+{
+ "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/quetiapine/property/SMILES,ConnectivitySMILES,InChIKey,MolecularFormula/JSON",
+ "status": 200,
+ "body": "{\n  \"PropertyTable\": {\n    \"Properties\": [\n      {\n        \"CID\": 5002,\n        \"MolecularFormula\": \"C21H25N3O2S\",\n        \"SMILES\": \"C1CN(CCN1CCOCCO)C2=NC3=CC=CC=C3SC4=CC=CC=C42\",\n        \"ConnectivitySMILES\": \"C1CN(CCN1CCOCCO)C2=NC3=CC=CC=C3SC4=CC=CC=C42\",\n        \"InChIKey\": \"URKOMYMAXPYINW-UHFFFAOYSA-N\"\n      }\n    ]\n  }\n}\n",
+ "fetched_on": "2026-11-19"
+}

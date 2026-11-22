@@ -1,0 +1,6 @@
+{
+ "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/trisulfapyrimidine/property/SMILES,ConnectivitySMILES,InChIKey,MolecularFormula/JSON",
+ "status": 200,
+ "body": "{\n  \"PropertyTable\": {\n    \"Properties\": [\n      {\n        \"CID\": 60896,\n        \"MolecularFormula\": \"C33H36N12O6S3\",\n        \"SMILES\": \"CC1=NC(=NC=C1)NS(=O)(=O)C2=CC=C(C=C2)N.CC1=CC(=NC(=N1)NS(=O)(=O)C2=CC=C(C=C2)N)C.C1=CN=C(N=C1)NS(=O)(=O)C2=CC=C(C=C2)N\",\n        \"ConnectivitySMILES\": \"CC1=NC(=NC=C1)NS(=O)(=O)C2=CC=C(C=C2)N.CC1=CC(=NC(=N1)NS(=O)(=O)C2=CC=C(C=C2)N)C.C1=CN=C(N=C1)NS(=O)(=O)C2=CC=C(C=C2)N\",\n        \"InChIKey\": \"CBQDCAAOUQVIJL-UHFFFAOYSA-N\"\n      }\n    ]\n  }\n}\n",
+ "fetched_on": "2026-11-19"
+}

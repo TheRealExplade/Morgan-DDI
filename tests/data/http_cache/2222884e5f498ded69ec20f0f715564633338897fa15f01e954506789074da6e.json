@@ -1,0 +1,6 @@
+{
+ "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/fluconazole/property/SMILES,ConnectivitySMILES,InChIKey,MolecularFormula/JSON",
+ "status": 200,
+ "body": "{\n  \"PropertyTable\": {\n    \"Properties\": [\n      {\n        \"CID\": 3365,\n        \"MolecularFormula\": \"C13H12F2N6O\",\n        \"SMILES\": \"C1=CC(=C(C=C1F)F)C(CN2C=NC=N2)(CN3C=NC=N3)O\",\n        \"ConnectivitySMILES\": \"C1=CC(=C(C=C1F)F)C(CN2C=NC=N2)(CN3C=NC=N3)O\",\n        \"InChIKey\": \"RFHAOTPXVQNOHP-UHFFFAOYSA-N\"\n      }\n    ]\n  }\n}\n",
+ "fetched_on": "2026-11-19"
+}

@@ -1,0 +1,6 @@
+{
+ "url": "https://rxnav.nlm.nih.gov/REST/rxclass/class/byRxcui.json?rxcui=236797",
+ "status": 200,
+ "body": "{\"rxclassDrugInfoList\":{\"rxclassDrugInfo\":[{\"minConcept\":{\"rxcui\":\"1428953\",\"name\":\"alpha hydroxy acids 60 MG/ML / urea 250 MG/ML Topical Cream\",\"tty\":\"SCD\"},\"rxclassMinConceptItem\":{\"classId\":\"D02AE\",\"className\":\"Carbamide products\",\"classType\":\"ATC1-4\"},\"rela\":\"\",\"relaSource\":\"ATCPROD\"},{\"minConcept\":{\"rxcui\":\"1428958\",\"name\":\"alpha hydroxy acids 60 MG/ML / urea 250 MG/ML Topical Cream [Hydrasyn25]\",\"tty\":\"SBD\"},\"rxclassMinConceptItem\":{\"classId\":\"D02AE\",\"className\":\"Carbamide products\",\"classType\":\"ATC1-4\"},\"rela\":\"\",\"relaSource\":\"ATCPROD\"}]}}",
+ "fetched_on": "2026-11-19"
+}

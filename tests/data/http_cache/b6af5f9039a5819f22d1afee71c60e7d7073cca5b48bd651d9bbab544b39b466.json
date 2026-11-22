@@ -1,0 +1,6 @@
+{
+ "url": "https://rxnav.nlm.nih.gov/REST/rxcui/151827/properties.json",
+ "status": 200,
+ "body": "{\"properties\":{\"rxcui\":\"151827\",\"name\":\"Glucophage\",\"synonym\":\"\",\"tty\":\"BN\",\"language\":\"ENG\",\"suppress\":\"N\",\"umlscui\":\"\"}}",
+ "fetched_on": "2026-11-19"
+}

@@ -1,0 +1,6 @@
+{
+ "url": "https://rxnav.nlm.nih.gov/REST/rxcui.json?name=insulin%20glargine&search=2",
+ "status": 200,
+ "body": "{\"idGroup\":{\"rxnormId\":[\"274783\"]}}",
+ "fetched_on": "2026-11-19"
+}

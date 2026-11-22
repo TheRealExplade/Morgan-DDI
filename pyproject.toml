@@ -1,0 +1,31 @@
+[project]
+name = "ddi"
+version = "0.0.0"
+requires-python = ">=3.11"
+dependencies = [
+    "pydantic>=2.6",
+    "httpx>=0.27",
+    "truststore>=0.9",   # OS trust store; needed behind TLS-inspecting proxies
+    "rdkit>=2024.3",     # ddi/data/chem/standardize.py (D1 + D4)
+    "sqlalchemy>=2.0",   # ddi/data/store.py
+    "typer>=0.12",       # ddi/cli.py
+    "beautifulsoup4>=4.12",   # ddi/data/sources/fda_table.py
+    "pyyaml>=6",              # config/property_rules.v1.yaml
+]
+
+[project.scripts]
+ddi = "ddi.cli:main"
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["ddi*"]

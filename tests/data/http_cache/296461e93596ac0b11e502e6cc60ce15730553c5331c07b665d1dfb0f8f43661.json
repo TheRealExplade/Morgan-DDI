@@ -1,0 +1,6 @@
+{
+ "url": "https://rxnav.nlm.nih.gov/REST/rxcui/42351/properties.json",
+ "status": 200,
+ "body": "{\"properties\":{\"rxcui\":\"42351\",\"name\":\"lithium carbonate\",\"synonym\":\"\",\"tty\":\"IN\",\"language\":\"ENG\",\"suppress\":\"N\",\"umlscui\":\"\"}}",
+ "fetched_on": "2026-11-20"
+}

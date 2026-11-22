@@ -1,0 +1,6 @@
+{
+ "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/sertraline/property/SMILES,ConnectivitySMILES,InChIKey,MolecularFormula/JSON",
+ "status": 200,
+ "body": "{\n  \"PropertyTable\": {\n    \"Properties\": [\n      {\n        \"CID\": 68617,\n        \"MolecularFormula\": \"C17H17Cl2N\",\n        \"SMILES\": \"CN[C@H]1CC[C@H](C2=CC=CC=C12)C3=CC(=C(C=C3)Cl)Cl\",\n        \"ConnectivitySMILES\": \"CNC1CCC(C2=CC=CC=C12)C3=CC(=C(C=C3)Cl)Cl\",\n        \"InChIKey\": \"VGKDLMBJGBXTGI-SJCJKPOMSA-N\"\n      }\n    ]\n  }\n}\n",
+ "fetched_on": "2026-11-19"
+}

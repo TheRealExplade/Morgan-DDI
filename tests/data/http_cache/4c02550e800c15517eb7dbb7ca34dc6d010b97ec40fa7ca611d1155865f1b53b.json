@@ -1,0 +1,6 @@
+{
+ "url": "https://rxnav.nlm.nih.gov/REST/rxcui.json?name=rivaroxaban&search=2",
+ "status": 200,
+ "body": "{\"idGroup\":{\"rxnormId\":[\"1114195\"]}}",
+ "fetched_on": "2026-11-19"
+}

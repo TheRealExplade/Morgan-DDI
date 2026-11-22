@@ -1,0 +1,6 @@
+{
+ "url": "https://rxnav.nlm.nih.gov/REST/rxcui/15996/properties.json",
+ "status": 200,
+ "body": "{\"properties\":{\"rxcui\":\"15996\",\"name\":\"mirtazapine\",\"synonym\":\"\",\"tty\":\"IN\",\"language\":\"ENG\",\"suppress\":\"N\",\"umlscui\":\"\"}}",
+ "fetched_on": "2026-11-19"
+}

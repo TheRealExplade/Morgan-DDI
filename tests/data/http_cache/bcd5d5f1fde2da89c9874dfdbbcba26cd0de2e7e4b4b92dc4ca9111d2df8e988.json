@@ -1,0 +1,6 @@
+{
+ "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/venlafaxine%20hydrochloride/property/SMILES,ConnectivitySMILES,InChIKey,MolecularFormula/JSON",
+ "status": 200,
+ "body": "{\n  \"PropertyTable\": {\n    \"Properties\": [\n      {\n        \"CID\": 62923,\n        \"MolecularFormula\": \"C17H28ClNO2\",\n        \"SMILES\": \"CN(C)CC(C1=CC=C(C=C1)OC)C2(CCCCC2)O.Cl\",\n        \"ConnectivitySMILES\": \"CN(C)CC(C1=CC=C(C=C1)OC)C2(CCCCC2)O.Cl\",\n        \"InChIKey\": \"QYRYFNHXARDNFZ-UHFFFAOYSA-N\"\n      }\n    ]\n  }\n}\n",
+ "fetched_on": "2026-11-20"
+}

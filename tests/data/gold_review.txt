@@ -1,0 +1,37 @@
+# Review flags from build_gold.py. A human must clear each one.
+[generic] lovastatin
+    - chembl-unavailable for 'lovastatin' (no cross-check)
+[generic] glimepiride
+    - PubChem/ChEMBL disagree for 'glimepiride': WIGIZIANZCJQQY-UHFFFAOYSA-N vs WIGIZIANZCJQQY-RUCARUNLSA-N (same skeleton: stereochemistry)
+[generic] lisinopril
+    - chembl-parent-unavailable for 'lisinopril' (no cross-check)
+[generic] tramadol
+    - PubChem/ChEMBL disagree for 'tramadol': TVYLLZQTGLZFBW-ZBFHGGJFSA-N vs TVYLLZQTGLZFBW-UHFFFAOYSA-N (same skeleton: stereochemistry)
+[generic] oxycodone
+    - chembl-unavailable for 'oxycodone' (no cross-check)
+[generic] doxycycline
+    - chembl-parent-unavailable for 'doxycycline' (no cross-check)
+[brand] Zestril
+    - chembl-parent-unavailable for 'lisinopril' (no cross-check)
+[brand] Zofran
+    - RxNav has no current concept for input 'Zofran'
+[salt] tramadol hydrochloride
+    - PubChem/ChEMBL disagree for 'tramadol': TVYLLZQTGLZFBW-ZBFHGGJFSA-N vs TVYLLZQTGLZFBW-UHFFFAOYSA-N (same skeleton: stereochemistry)
+[salt] doxycycline hyclate
+    - chembl-parent-unavailable for 'doxycycline' (no cross-check)
+[combo] Percocet
+    - chembl-unavailable for 'oxycodone' (no cross-check)
+[combo] Vicodin
+    - RxNav has no current concept for input 'Vicodin'
+[combo] Zestoretic
+    - chembl-parent-unavailable for 'lisinopril' (no cross-check)
+[combo] Lotrel
+    - chembl-unavailable for 'benazepril' (no cross-check)
+[combo] Sinemet
+    - chembl-parent-unavailable for 'carbidopa' (no cross-check)
+[combo] acetaminophen / oxycodone
+    - chembl-unavailable for 'oxycodone' (no cross-check)
+[stereo] levalbuterol
+    - chembl-no-record for 'levalbuterol' (no cross-check)
+[stereo] levofloxacin
+    - chembl-parent-unavailable for 'levofloxacin' (no cross-check)

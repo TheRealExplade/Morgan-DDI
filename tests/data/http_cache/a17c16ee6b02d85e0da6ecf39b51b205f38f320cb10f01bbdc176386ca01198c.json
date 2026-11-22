@@ -1,0 +1,6 @@
+{
+ "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/metoprolol%20tartrate/property/SMILES,ConnectivitySMILES,InChIKey,MolecularFormula/JSON",
+ "status": 200,
+ "body": "{\n  \"PropertyTable\": {\n    \"Properties\": [\n      {\n        \"CID\": 441308,\n        \"MolecularFormula\": \"C34H56N2O12\",\n        \"SMILES\": \"CC(C)NCC(COC1=CC=C(C=C1)CCOC)O.CC(C)NCC(COC1=CC=C(C=C1)CCOC)O.[C@@H]([C@H](C(=O)O)O)(C(=O)O)O\",\n        \"ConnectivitySMILES\": \"CC(C)NCC(COC1=CC=C(C=C1)CCOC)O.CC(C)NCC(COC1=CC=C(C=C1)CCOC)O.C(C(C(=O)O)O)(C(=O)O)O\",\n        \"InChIKey\": \"YGULWPYYGQCFMP-CEAXSRTFSA-N\"\n      }\n    ]\n  }\n}\n",
+ "fetched_on": "2026-11-20"
+}

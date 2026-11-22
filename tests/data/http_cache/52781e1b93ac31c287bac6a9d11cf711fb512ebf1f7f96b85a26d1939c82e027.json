@@ -1,0 +1,6 @@
+{
+ "url": "https://rxnav.nlm.nih.gov/REST/rxcui/218090/related.json?tty=MIN",
+ "status": 200,
+ "body": "{\"relatedGroup\":{\"rxcui\":null,\"conceptGroup\":[{\"tty\":\"MIN\",\"conceptProperties\":[{\"rxcui\":\"214223\",\"name\":\"amlodipine / benazepril\",\"synonym\":\"\",\"tty\":\"MIN\",\"language\":\"ENG\",\"suppress\":\"N\",\"umlscui\":\"\"}]}]}}",
+ "fetched_on": "2026-11-19"
+}

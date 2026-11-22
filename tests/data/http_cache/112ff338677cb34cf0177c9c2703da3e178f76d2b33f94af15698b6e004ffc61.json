@@ -1,0 +1,6 @@
+{
+ "url": "https://rxnav.nlm.nih.gov/REST/rxcui/42316/properties.json",
+ "status": 200,
+ "body": "{\"properties\":{\"rxcui\":\"42316\",\"name\":\"tacrolimus\",\"synonym\":\"\",\"tty\":\"IN\",\"language\":\"ENG\",\"suppress\":\"N\",\"umlscui\":\"\"}}",
+ "fetched_on": "2026-11-19"
+}

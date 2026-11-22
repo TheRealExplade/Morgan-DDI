@@ -1,0 +1,6 @@
+{
+ "url": "https://rxnav.nlm.nih.gov/REST/rxcui.json?name=lithium%20carbonate&search=2",
+ "status": 200,
+ "body": "{\"idGroup\":{\"rxnormId\":[\"42351\"]}}",
+ "fetched_on": "2026-11-20"
+}

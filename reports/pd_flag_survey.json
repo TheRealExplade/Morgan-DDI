@@ -1,0 +1,692 @@
+{
+  "map_version": "pd_flag_map.v1",
+  "featurisable_drugs": 1528,
+  "identified_drugs": 2094,
+  "metabolic_population_drugs": 228,
+  "with_epc": 1091,
+  "with_moa": 1441,
+  "flag_populations": {
+    "anticoagulant": {
+      "featurisable_epc": 6,
+      "featurisable_epc_or_moa": 10,
+      "identified_epc_or_moa": 19
+    },
+    "antiplatelet": {
+      "featurisable_epc": 9,
+      "featurisable_epc_or_moa": 9,
+      "identified_epc_or_moa": 9
+    },
+    "thrombolytic": {
+      "featurisable_epc": 0,
+      "featurisable_epc_or_moa": 0,
+      "identified_epc_or_moa": 1
+    },
+    "thrombolytic_medrt_moa": {
+      "featurisable_epc": 0,
+      "featurisable_epc_or_moa": 0,
+      "identified_epc_or_moa": 8
+    },
+    "nsaid": {
+      "featurisable_epc": 21,
+      "featurisable_epc_or_moa": 21,
+      "identified_epc_or_moa": 21
+    },
+    "ssri": {
+      "featurisable_epc": 8,
+      "featurisable_epc_or_moa": 8,
+      "identified_epc_or_moa": 8
+    }
+  },
+  "shared_flag_rules": {
+    "R-014": {
+      "flag": "qt_prolonging",
+      "featurisable_drugs": 0,
+      "identified_drugs": 0,
+      "identified": {
+        "pairs": 0,
+        "documented": 0,
+        "undocumented": 0,
+        "undocumented_ddinter_covers_both": 0,
+        "undocumented_ddinter_does_not_cover_both": 0,
+        "undocumented_pairs": []
+      },
+      "metabolic_population": {
+        "pairs": 0,
+        "documented": 0,
+        "undocumented": 0,
+        "undocumented_ddinter_covers_both": 0,
+        "undocumented_ddinter_does_not_cover_both": 0,
+        "undocumented_pairs": []
+      }
+    },
+    "R-015": {
+      "flag": "serotonergic",
+      "featurisable_drugs": 43,
+      "identified_drugs": 43,
+      "identified": {
+        "pairs": 903,
+        "documented": 866,
+        "undocumented": 37,
+        "undocumented_ddinter_covers_both": 37,
+        "undocumented_ddinter_does_not_cover_both": 0,
+        "undocumented_pairs": [
+          "amitriptyline + methamphetamine",
+          "amoxapine + methamphetamine",
+          "amphetamine + benzphetamine",
+          "amphetamine + dextroamphetamine",
+          "amphetamine + diethylpropion",
+          "amphetamine + methamphetamine",
+          "amphetamine + phendimetrazine",
+          "amphetamine + phentermine",
+          "amphetamine + trazodone",
+          "benzphetamine + dextroamphetamine",
+          "benzphetamine + nefazodone",
+          "benzphetamine + trazodone",
+          "clomipramine + methamphetamine",
+          "desipramine + methamphetamine",
+          "dextroamphetamine + diethylpropion",
+          "dextroamphetamine + methamphetamine",
+          "dextroamphetamine + nefazodone",
+          "dextroamphetamine + phendimetrazine",
+          "dextroamphetamine + phentermine",
+          "dextroamphetamine + trazodone",
+          "dextromethorphan + diethylpropion",
+          "dextromethorphan + phendimetrazine",
+          "diethylpropion + nefazodone",
+          "diethylpropion + trazodone",
+          "doxepin + methamphetamine",
+          "doxepin hydrochloride + methamphetamine",
+          "imipramine + methamphetamine",
+          "methamphetamine + nefazodone",
+          "methamphetamine + nortriptyline",
+          "methamphetamine + protriptyline",
+          "methamphetamine + trazodone",
+          "methamphetamine + trimipramine",
+          "nefazodone + phendimetrazine",
+          "phendimetrazine + trazodone",
+          "phentermine + trazodone",
+          "rasagiline + safinamide",
+          "safinamide + selegiline"
+        ]
+      },
+      "metabolic_population": {
+        "pairs": 91,
+        "documented": 91,
+        "undocumented": 0,
+        "undocumented_ddinter_covers_both": 0,
+        "undocumented_ddinter_does_not_cover_both": 0,
+        "undocumented_pairs": []
+      }
+    },
+    "R-016": {
+      "flag": "cns_depressant",
+      "featurisable_drugs": 33,
+      "identified_drugs": 33,
+      "identified": {
+        "pairs": 528,
+        "documented": 423,
+        "undocumented": 105,
+        "undocumented_ddinter_covers_both": 105,
+        "undocumented_ddinter_does_not_cover_both": 0,
+        "undocumented_pairs": [
+          "alprazolam + etomidate",
+          "alprazolam + piperazine",
+          "baclofen + nitrazepam",
+          "baclofen + piperazine",
+          "butalbital + desflurane",
+          "butalbital + etomidate",
+          "butalbital + isoflurane",
+          "butalbital + nitrazepam",
+          "butalbital + piperazine",
+          "butalbital + propofol",
+          "butalbital + sevoflurane",
+          "cenobamate + desflurane",
+          "cenobamate + etomidate",
+          "cenobamate + isoflurane",
+          "cenobamate + nitrazepam",
+          "cenobamate + piperazine",
+          "cenobamate + sevoflurane",
+          "chlordiazepoxide + etomidate",
+          "chlordiazepoxide + nitrazepam",
+          "chlordiazepoxide + piperazine",
+          "clobazam + etomidate",
+          "clobazam + nitrazepam",
+          "clobazam + piperazine",
+          "clonazepam + etomidate",
+          "clonazepam + piperazine",
+          "clorazepate + etomidate",
+          "clorazepate + nitrazepam",
+          "clorazepate + piperazine",
+          "desflurane + ethanol",
+          "desflurane + etomidate",
+          "desflurane + ganaxolone",
+          "desflurane + isoflurane",
+          "desflurane + ketamine",
+          "desflurane + methohexital",
+          "desflurane + nitrazepam",
+          "desflurane + piperazine",
+          "desflurane + stiripentol",
+          "desflurane + tiagabine",
+          "desflurane + zaleplon",
+          "desflurane + zolpidem",
+          "diazepam + piperazine",
+          "estazolam + etomidate",
+          "estazolam + piperazine",
+          "ethanol + isoflurane",
+          "ethanol + nitrazepam",
+          "ethanol + piperazine",
+          "ethanol + sevoflurane",
+          "etomidate + flurazepam",
+          "etomidate + ganaxolone",
+          "etomidate + ketamine",
+          "etomidate + methohexital",
+          "etomidate + nitrazepam",
+          "etomidate + oxazepam",
+          "etomidate + piperazine",
+          "etomidate + quazepam",
+          "etomidate + stiripentol",
+          "etomidate + tiagabine",
+          "etomidate + triazolam",
+          "etomidate + zaleplon",
+          "flurazepam + nitrazepam",
+          "flurazepam + piperazine",
+          "ganaxolone + isoflurane",
+          "ganaxolone + nitrazepam",
+          "ganaxolone + piperazine",
+          "ganaxolone + propofol",
+          "ganaxolone + sevoflurane",
+          "isoflurane + ketamine",
+          "isoflurane + methohexital",
+          "isoflurane + nitrazepam",
+          "isoflurane + piperazine",
+          "isoflurane + stiripentol",
+          "isoflurane + tiagabine",
+          "isoflurane + zaleplon",
+          "ketamine + methohexital",
+          "ketamine + nitrazepam",
+          "ketamine + piperazine",
+          "ketamine + sevoflurane",
+          "lorazepam + piperazine",
+          "methohexital + nitrazepam",
+          "methohexital + piperazine",
+          "methohexital + sevoflurane",
+          "midazolam + nitrazepam",
+          "midazolam + piperazine",
+          "nitrazepam + oxybate",
+          "nitrazepam + piperazine",
+          "nitrazepam + sevoflurane",
+          "nitrazepam + stiripentol",
+          "nitrazepam + tiagabine",
+          "nitrazepam + zaleplon",
+          "oxazepam + piperazine",
+          "oxybate + piperazine",
+          "piperazine + propofol",
+          "piperazine + quazepam",
+          "piperazine + sevoflurane",
+          "piperazine + stiripentol",
+          "piperazine + temazepam",
+          "piperazine + tiagabine",
+          "piperazine + triazolam",
+          "piperazine + zaleplon",
+          "piperazine + zolpidem",
+          "propofol + stiripentol",
+          "propofol + tiagabine",
+          "sevoflurane + stiripentol",
+          "sevoflurane + tiagabine",
+          "sevoflurane + zaleplon"
+        ]
+      },
+      "metabolic_population": {
+        "pairs": 15,
+        "documented": 15,
+        "undocumented": 0,
+        "undocumented_ddinter_covers_both": 0,
+        "undocumented_ddinter_does_not_cover_both": 0,
+        "undocumented_pairs": []
+      }
+    },
+    "R-017": {
+      "flag": "nephrotoxic",
+      "featurisable_drugs": 0,
+      "identified_drugs": 0,
+      "identified": {
+        "pairs": 0,
+        "documented": 0,
+        "undocumented": 0,
+        "undocumented_ddinter_covers_both": 0,
+        "undocumented_ddinter_does_not_cover_both": 0,
+        "undocumented_pairs": []
+      },
+      "metabolic_population": {
+        "pairs": 0,
+        "documented": 0,
+        "undocumented": 0,
+        "undocumented_ddinter_covers_both": 0,
+        "undocumented_ddinter_does_not_cover_both": 0,
+        "undocumented_pairs": []
+      }
+    },
+    "R-018": {
+      "flag": "hyperkalaemic",
+      "featurisable_drugs": 26,
+      "identified_drugs": 26,
+      "identified": {
+        "pairs": 325,
+        "documented": 271,
+        "undocumented": 54,
+        "undocumented_ddinter_covers_both": 54,
+        "undocumented_ddinter_does_not_cover_both": 0,
+        "undocumented_pairs": [
+          "azilsartan medoxomil + candesartan",
+          "azilsartan medoxomil + eprosartan",
+          "azilsartan medoxomil + irbesartan",
+          "azilsartan medoxomil + losartan",
+          "azilsartan medoxomil + olmesartan",
+          "azilsartan medoxomil + telmisartan",
+          "azilsartan medoxomil + valsartan",
+          "benazepril + captopril",
+          "benazepril + enalaprilat",
+          "benazepril + fosinopril",
+          "benazepril + moexipril",
+          "benazepril + perindopril",
+          "benazepril + trandolapril",
+          "candesartan + eprosartan",
+          "candesartan + irbesartan",
+          "candesartan + losartan",
+          "candesartan + olmesartan",
+          "candesartan + telmisartan",
+          "candesartan + valsartan",
+          "captopril + enalaprilat",
+          "captopril + moexipril",
+          "captopril + perindopril",
+          "captopril + trandolapril",
+          "enalapril + enalaprilat",
+          "enalapril + perindopril",
+          "enalapril + trandolapril",
+          "enalaprilat + fosinopril",
+          "enalaprilat + lisinopril",
+          "enalaprilat + moexipril",
+          "enalaprilat + perindopril",
+          "enalaprilat + quinapril",
+          "enalaprilat + ramipril",
+          "enalaprilat + trandolapril",
+          "eprosartan + irbesartan",
+          "eprosartan + losartan",
+          "eprosartan + olmesartan",
+          "eprosartan + telmisartan",
+          "eprosartan + valsartan",
+          "fosinopril + moexipril",
+          "fosinopril + perindopril",
+          "fosinopril + quinapril",
+          "fosinopril + trandolapril",
+          "irbesartan + olmesartan",
+          "lisinopril + trandolapril",
+          "losartan + olmesartan",
+          "moexipril + perindopril",
+          "moexipril + quinapril",
+          "moexipril + trandolapril",
+          "olmesartan + telmisartan",
+          "olmesartan + valsartan",
+          "perindopril + quinapril",
+          "perindopril + trandolapril",
+          "quinapril + trandolapril",
+          "ramipril + trandolapril"
+        ]
+      },
+      "metabolic_population": {
+        "pairs": 0,
+        "documented": 0,
+        "undocumented": 0,
+        "undocumented_ddinter_covers_both": 0,
+        "undocumented_ddinter_does_not_cover_both": 0,
+        "undocumented_pairs": []
+      }
+    }
+  },
+  "cross_flag_rules": {
+    "R-020": {
+      "citation": "ch.12 p.407",
+      "needs": [
+        [
+          "anticoagulant"
+        ],
+        [
+          "antiplatelet"
+        ]
+      ],
+      "identified_drugs_carrying": 28,
+      "identified": {
+        "pairs": 171,
+        "documented": 169,
+        "undocumented": 2,
+        "undocumented_ddinter_covers_both": 2,
+        "undocumented_ddinter_does_not_cover_both": 0,
+        "undocumented_pairs": [
+          "aspirin + bivalirudin",
+          "bivalirudin + cangrelor"
+        ]
+      },
+      "featurisable_only": {
+        "pairs": 90,
+        "documented": 90,
+        "undocumented": 0,
+        "undocumented_ddinter_covers_both": 0,
+        "undocumented_ddinter_does_not_cover_both": 0,
+        "undocumented_pairs": []
+      },
+      "metabolic_population_only": {
+        "pairs": 12,
+        "documented": 12,
+        "undocumented": 0,
+        "undocumented_ddinter_covers_both": 0,
+        "undocumented_ddinter_does_not_cover_both": 0,
+        "undocumented_pairs": []
+      }
+    },
+    "R-021": {
+      "citation": "ch.19 p.813",
+      "needs": [
+        [
+          "antiplatelet",
+          "thrombolytic"
+        ],
+        [
+          "antiplatelet",
+          "thrombolytic"
+        ]
+      ],
+      "identified_drugs_carrying": 10,
+      "identified": {
+        "pairs": 45,
+        "documented": 42,
+        "undocumented": 3,
+        "undocumented_ddinter_covers_both": 3,
+        "undocumented_ddinter_does_not_cover_both": 0,
+        "undocumented_pairs": [
+          "aspirin + cangrelor",
+          "cangrelor + ticagrelor",
+          "dipyridamole + ticlopidine"
+        ]
+      },
+      "featurisable_only": {
+        "pairs": 36,
+        "documented": 33,
+        "undocumented": 3,
+        "undocumented_ddinter_covers_both": 3,
+        "undocumented_ddinter_does_not_cover_both": 0,
+        "undocumented_pairs": [
+          "aspirin + cangrelor",
+          "cangrelor + ticagrelor",
+          "dipyridamole + ticlopidine"
+        ]
+      },
+      "metabolic_population_only": {
+        "pairs": 3,
+        "documented": 3,
+        "undocumented": 0,
+        "undocumented_ddinter_covers_both": 0,
+        "undocumented_ddinter_does_not_cover_both": 0,
+        "undocumented_pairs": []
+      },
+      "identified_broad_thrombolytic": {
+        "pairs": 136,
+        "documented": 118,
+        "undocumented": 18,
+        "undocumented_ddinter_covers_both": 18,
+        "undocumented_ddinter_does_not_cover_both": 0,
+        "undocumented_pairs": [
+          "alteplase + anistreplase",
+          "alteplase + reteplase",
+          "alteplase + streptokinase",
+          "alteplase + tenecteplase",
+          "alteplase + urokinase",
+          "anistreplase + reteplase",
+          "anistreplase + streptokinase",
+          "anistreplase + tenecteplase",
+          "anistreplase + urokinase",
+          "aspirin + cangrelor",
+          "cangrelor + ticagrelor",
+          "dipyridamole + ticlopidine",
+          "reteplase + streptokinase",
+          "reteplase + tenecteplase",
+          "reteplase + urokinase",
+          "streptokinase + tenecteplase",
+          "streptokinase + urokinase",
+          "tenecteplase + urokinase"
+        ]
+      }
+    },
+    "R-022": {
+      "citation": "ch.19 p.813",
+      "needs": [
+        [
+          "antiplatelet",
+          "thrombolytic"
+        ],
+        [
+          "nsaid"
+        ]
+      ],
+      "identified_drugs_carrying": 30,
+      "identified": {
+        "pairs": 209,
+        "documented": 205,
+        "undocumented": 4,
+        "undocumented_ddinter_covers_both": 4,
+        "undocumented_ddinter_does_not_cover_both": 0,
+        "undocumented_pairs": [
+          "aspirin + cangrelor",
+          "bromfenac + eptifibatide",
+          "bromfenac + tirofiban",
+          "mefenamate + tirofiban"
+        ]
+      },
+      "featurisable_only": {
+        "pairs": 188,
+        "documented": 184,
+        "undocumented": 4,
+        "undocumented_ddinter_covers_both": 4,
+        "undocumented_ddinter_does_not_cover_both": 0,
+        "undocumented_pairs": [
+          "aspirin + cangrelor",
+          "bromfenac + eptifibatide",
+          "bromfenac + tirofiban",
+          "mefenamate + tirofiban"
+        ]
+      },
+      "metabolic_population_only": {
+        "pairs": 3,
+        "documented": 3,
+        "undocumented": 0,
+        "undocumented_ddinter_covers_both": 0,
+        "undocumented_ddinter_does_not_cover_both": 0,
+        "undocumented_pairs": []
+      },
+      "identified_broad_thrombolytic": {
+        "pairs": 356,
+        "documented": 349,
+        "undocumented": 7,
+        "undocumented_ddinter_covers_both": 7,
+        "undocumented_ddinter_does_not_cover_both": 0,
+        "undocumented_pairs": [
+          "anistreplase + bromfenac",
+          "aspirin + cangrelor",
+          "bromfenac + eptifibatide",
+          "bromfenac + tirofiban",
+          "celecoxib + plasminogen",
+          "mefenamate + tirofiban",
+          "nepafenac + plasminogen"
+        ]
+      }
+    },
+    "R-023": {
+      "citation": "ch.19 p.813",
+      "needs": [
+        [
+          "antiplatelet",
+          "thrombolytic"
+        ],
+        [
+          "ssri"
+        ]
+      ],
+      "identified_drugs_carrying": 18,
+      "identified": {
+        "pairs": 80,
+        "documented": 67,
+        "undocumented": 13,
+        "undocumented_ddinter_covers_both": 13,
+        "undocumented_ddinter_does_not_cover_both": 0,
+        "undocumented_pairs": [
+          "cangrelor + nefazodone",
+          "cangrelor + trazodone",
+          "dipyridamole + nefazodone",
+          "eptifibatide + nefazodone",
+          "eptifibatide + trazodone",
+          "nefazodone + prasugrel",
+          "nefazodone + ticlopidine",
+          "nefazodone + tirofiban",
+          "nefazodone + urokinase",
+          "prasugrel + trazodone",
+          "ticagrelor + trazodone",
+          "tirofiban + trazodone",
+          "trazodone + urokinase"
+        ]
+      },
+      "featurisable_only": {
+        "pairs": 72,
+        "documented": 61,
+        "undocumented": 11,
+        "undocumented_ddinter_covers_both": 11,
+        "undocumented_ddinter_does_not_cover_both": 0,
+        "undocumented_pairs": [
+          "cangrelor + nefazodone",
+          "cangrelor + trazodone",
+          "dipyridamole + nefazodone",
+          "eptifibatide + nefazodone",
+          "eptifibatide + trazodone",
+          "nefazodone + prasugrel",
+          "nefazodone + ticlopidine",
+          "nefazodone + tirofiban",
+          "prasugrel + trazodone",
+          "ticagrelor + trazodone",
+          "tirofiban + trazodone"
+        ]
+      },
+      "metabolic_population_only": {
+        "pairs": 18,
+        "documented": 17,
+        "undocumented": 1,
+        "undocumented_ddinter_covers_both": 1,
+        "undocumented_ddinter_does_not_cover_both": 0,
+        "undocumented_pairs": [
+          "nefazodone + ticlopidine"
+        ]
+      },
+      "identified_broad_thrombolytic": {
+        "pairs": 136,
+        "documented": 109,
+        "undocumented": 27,
+        "undocumented_ddinter_covers_both": 27,
+        "undocumented_ddinter_does_not_cover_both": 0,
+        "undocumented_pairs": [
+          "alteplase + nefazodone",
+          "alteplase + trazodone",
+          "anistreplase + nefazodone",
+          "anistreplase + trazodone",
+          "cangrelor + nefazodone",
+          "cangrelor + trazodone",
+          "defibrotide + nefazodone",
+          "defibrotide + trazodone",
+          "dipyridamole + nefazodone",
+          "eptifibatide + nefazodone",
+          "eptifibatide + trazodone",
+          "nefazodone + plasminogen",
+          "nefazodone + prasugrel",
+          "nefazodone + reteplase",
+          "nefazodone + streptokinase",
+          "nefazodone + tenecteplase",
+          "nefazodone + ticlopidine",
+          "nefazodone + tirofiban",
+          "nefazodone + urokinase",
+          "plasminogen + trazodone",
+          "prasugrel + trazodone",
+          "reteplase + trazodone",
+          "streptokinase + trazodone",
+          "tenecteplase + trazodone",
+          "ticagrelor + trazodone",
+          "tirofiban + trazodone",
+          "trazodone + urokinase"
+        ]
+      },
+      "attribution": {
+        "pairs_only_via_trazodone_or_nefazodone": {
+          "pairs": 20,
+          "documented": 7,
+          "undocumented": 13,
+          "undocumented_ddinter_covers_both": 13,
+          "undocumented_ddinter_does_not_cover_both": 0,
+          "undocumented_pairs": [
+            "cangrelor + nefazodone",
+            "cangrelor + trazodone",
+            "dipyridamole + nefazodone",
+            "eptifibatide + nefazodone",
+            "eptifibatide + trazodone",
+            "nefazodone + prasugrel",
+            "nefazodone + ticlopidine",
+            "nefazodone + tirofiban",
+            "nefazodone + urokinase",
+            "prasugrel + trazodone",
+            "ticagrelor + trazodone",
+            "tirofiban + trazodone",
+            "trazodone + urokinase"
+          ]
+        },
+        "pairs_via_an_ssri": {
+          "pairs": 60,
+          "documented": 60,
+          "undocumented": 0,
+          "undocumented_ddinter_covers_both": 0,
+          "undocumented_ddinter_does_not_cover_both": 0,
+          "undocumented_pairs": []
+        }
+      }
+    }
+  },
+  "cross_flag_any": {
+    "pairs": 496,
+    "documented": 475,
+    "undocumented": 21,
+    "undocumented_ddinter_covers_both": 21,
+    "undocumented_ddinter_does_not_cover_both": 0,
+    "undocumented_pairs": [
+      "aspirin + bivalirudin",
+      "aspirin + cangrelor",
+      "bivalirudin + cangrelor",
+      "bromfenac + eptifibatide",
+      "bromfenac + tirofiban",
+      "cangrelor + nefazodone",
+      "cangrelor + ticagrelor",
+      "cangrelor + trazodone",
+      "dipyridamole + nefazodone",
+      "dipyridamole + ticlopidine",
+      "eptifibatide + nefazodone",
+      "eptifibatide + trazodone",
+      "mefenamate + tirofiban",
+      "nefazodone + prasugrel",
+      "nefazodone + ticlopidine",
+      "nefazodone + tirofiban",
+      "nefazodone + urokinase",
+      "prasugrel + trazodone",
+      "ticagrelor + trazodone",
+      "tirofiban + trazodone",
+      "trazodone + urokinase"
+    ]
+  },
+  "measurement_only_flags": [
+    "nsaid",
+    "ssri",
+    "thrombolytic",
+    "thrombolytic_medrt_moa"
+  ]
+}

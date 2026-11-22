@@ -1,0 +1,6 @@
+{
+ "url": "https://rxnav.nlm.nih.gov/REST/rxcui.json?name=nortriptyline&search=2",
+ "status": 200,
+ "body": "{\"idGroup\":{\"rxnormId\":[\"7531\"]}}",
+ "fetched_on": "2026-11-19"
+}

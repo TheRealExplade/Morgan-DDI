@@ -1,0 +1,56 @@
+{
+  "drug_key": "dk_rx_214183",
+  "canonical_name": "acetaminophen / oxycodone",
+  "rxcui": "214183",
+  "pubchem_cid": null,
+  "chembl_id": null,
+  "smiles_raw": null,
+  "smiles_std": null,
+  "inchikey": null,
+  "inchikey_skeleton": null,
+  "modality": "mixture",
+  "identity_status": "verified",
+  "structure_status": "not_applicable",
+  "ingredients": [
+    "dk_RZVAJINKPMORJF-UHFFFAOYSA-N",
+    "dk_BRUQQQPBMZOVGD-XFKAJCMBSA-N"
+  ],
+  "candidates": [],
+  "provenance": [
+    {
+      "kind": "retrieved",
+      "source": "RxNorm:rxcui:exact:name=percocet;rxcui=42844",
+      "confidence": null,
+      "as_of": "2026-11-19",
+      "model_version": null
+    },
+    {
+      "kind": "retrieved",
+      "source": "RxNorm:properties:rxcui=42844;tty=BN;name=Percocet",
+      "confidence": null,
+      "as_of": "2026-11-19",
+      "model_version": null
+    },
+    {
+      "kind": "retrieved",
+      "source": "RxNorm:related:rxcui=42844;IN=161,7804",
+      "confidence": null,
+      "as_of": "2026-11-19",
+      "model_version": null
+    },
+    {
+      "kind": "retrieved",
+      "source": "RxNorm:related:rxcui=42844;MIN=214183",
+      "confidence": null,
+      "as_of": "2026-11-19",
+      "model_version": null
+    },
+    {
+      "kind": "retrieved",
+      "source": "RxNorm:related:rxcui=214183;IN=161,7804",
+      "confidence": null,
+      "as_of": "2026-11-19",
+      "model_version": null
+    }
+  ]
+}

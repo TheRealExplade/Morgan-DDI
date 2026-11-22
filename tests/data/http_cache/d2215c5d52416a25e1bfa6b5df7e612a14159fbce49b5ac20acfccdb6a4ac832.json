@@ -1,0 +1,6 @@
+{
+ "url": "https://rxnav.nlm.nih.gov/REST/approximateTerm.json?term=predni&maxEntries=20",
+ "status": 200,
+ "body": "{\"approximateGroup\":{\"inputTerm\":null,\"candidate\":[{\"rxcui\":\"8638\",\"rxaui\":\"13080586\",\"score\":\"0.9874431955231245\",\"rank\":\"1\",\"name\":\"Predniso(lo)ne\",\"source\":\"DRUGBANK\"}]}}",
+ "fetched_on": "2026-11-19"
+}

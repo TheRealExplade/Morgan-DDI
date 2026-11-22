@@ -1,0 +1,6 @@
+{
+ "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/carbamide%20peroxide/property/SMILES,ConnectivitySMILES,InChIKey,MolecularFormula/JSON",
+ "status": 200,
+ "body": "{\n  \"PropertyTable\": {\n    \"Properties\": [\n      {\n        \"CID\": 31294,\n        \"MolecularFormula\": \"CH6N2O3\",\n        \"SMILES\": \"C(=O)(N)N.OO\",\n        \"ConnectivitySMILES\": \"C(=O)(N)N.OO\",\n        \"InChIKey\": \"AQLJVWUFPCUVLO-UHFFFAOYSA-N\"\n      }\n    ]\n  }\n}\n",
+ "fetched_on": "2026-11-19"
+}

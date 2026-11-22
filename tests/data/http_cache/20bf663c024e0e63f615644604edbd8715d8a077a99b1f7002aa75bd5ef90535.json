@@ -1,0 +1,6 @@
+{
+ "url": "https://rxnav.nlm.nih.gov/REST/rxcui/584486/historystatus.json",
+ "status": 200,
+ "body": "{\"rxcuiStatusHistory\":{\"metaData\":{\"status\":\"Obsolete\",\"source\":\"RXNORM\",\"releaseStartDate\":\"112005\",\"releaseEndDate\":\"\",\"isCurrent\":\"NO\",\"activeStartDate\":\"112005\",\"activeEndDate\":\"042013\",\"remappedDate\":\"\"},\"attributes\":{\"rxcui\":\"584486\",\"name\":\"Myci Chlorped Pediatric\",\"tty\":\"BN\",\"isMultipleIngredient\":\"NO\",\"isBranded\":\"YES\"},\"definitionalFeatures\":{},\"pack\":{},\"derivedConcepts\":{\"ingredientConcept\":[{\"ingredientRxcui\":\"2400\",\"ingredientName\":\"chlorpheniramine\"}]}}}",
+ "fetched_on": "2026-11-19"
+}

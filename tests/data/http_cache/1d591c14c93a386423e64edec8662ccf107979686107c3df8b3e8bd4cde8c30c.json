@@ -1,0 +1,6 @@
+{
+ "url": "https://rxnav.nlm.nih.gov/REST/rxcui.json?name=carvedilol&search=2",
+ "status": 200,
+ "body": "{\"idGroup\":{\"rxnormId\":[\"20352\"]}}",
+ "fetched_on": "2026-11-19"
+}

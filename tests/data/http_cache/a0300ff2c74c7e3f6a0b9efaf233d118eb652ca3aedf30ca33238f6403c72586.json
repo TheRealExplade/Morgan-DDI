@@ -1,0 +1,6 @@
+{
+ "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/chlorpheniramine/property/SMILES,ConnectivitySMILES,InChIKey,MolecularFormula/JSON",
+ "status": 200,
+ "body": "{\n  \"PropertyTable\": {\n    \"Properties\": [\n      {\n        \"CID\": 2725,\n        \"MolecularFormula\": \"C16H19ClN2\",\n        \"SMILES\": \"CN(C)CCC(C1=CC=C(C=C1)Cl)C2=CC=CC=N2\",\n        \"ConnectivitySMILES\": \"CN(C)CCC(C1=CC=C(C=C1)Cl)C2=CC=CC=N2\",\n        \"InChIKey\": \"SOYKEARSMXGVTM-UHFFFAOYSA-N\"\n      }\n    ]\n  }\n}\n",
+ "fetched_on": "2026-11-19"
+}

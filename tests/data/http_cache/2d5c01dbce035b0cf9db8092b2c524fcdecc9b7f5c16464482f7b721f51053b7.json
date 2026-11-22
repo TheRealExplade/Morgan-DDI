@@ -1,0 +1,6 @@
+{
+ "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/duloxetine%20hydrochloride/property/SMILES,ConnectivitySMILES,InChIKey,MolecularFormula/JSON",
+ "status": 200,
+ "body": "{\n  \"PropertyTable\": {\n    \"Properties\": [\n      {\n        \"CID\": 60834,\n        \"MolecularFormula\": \"C18H20ClNOS\",\n        \"SMILES\": \"CNCC[C@@H](C1=CC=CS1)OC2=CC=CC3=CC=CC=C32.Cl\",\n        \"ConnectivitySMILES\": \"CNCCC(C1=CC=CS1)OC2=CC=CC3=CC=CC=C32.Cl\",\n        \"InChIKey\": \"BFFSMCNJSOPUAY-LMOVPXPDSA-N\"\n      }\n    ]\n  }\n}\n",
+ "fetched_on": "2026-11-20"
+}

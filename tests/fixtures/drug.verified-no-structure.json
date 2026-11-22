@@ -1,0 +1,46 @@
+{
+  "drug_key": "dk_rx_1314416",
+  "canonical_name": "levo-methamphetamine",
+  "rxcui": "1314416",
+  "pubchem_cid": null,
+  "chembl_id": null,
+  "smiles_raw": null,
+  "smiles_std": null,
+  "inchikey": null,
+  "inchikey_skeleton": null,
+  "modality": "unknown",
+  "identity_status": "verified",
+  "structure_status": "unavailable",
+  "ingredients": [],
+  "candidates": [],
+  "provenance": [
+    {
+      "kind": "retrieved",
+      "source": "RxNorm:rxcui:exact:name=levo-methamphetamine;rxcui=1314416",
+      "confidence": null,
+      "as_of": "2026-11-19",
+      "model_version": null
+    },
+    {
+      "kind": "retrieved",
+      "source": "RxNorm:properties:rxcui=1314416;tty=IN;name=levo-methamphetamine",
+      "confidence": null,
+      "as_of": "2026-11-19",
+      "model_version": null
+    },
+    {
+      "kind": "retrieved",
+      "source": "RxClass:structure:rxcui=1314416;classes=none",
+      "confidence": null,
+      "as_of": "2026-11-19",
+      "model_version": null
+    },
+    {
+      "kind": "retrieved",
+      "source": "PubChem:compound/name:name=levo-methamphetamine;cid=none;inchikey=none",
+      "confidence": null,
+      "as_of": "2026-11-19",
+      "model_version": null
+    }
+  ]
+}

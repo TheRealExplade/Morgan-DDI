@@ -1,0 +1,6 @@
+{
+ "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/sulfamethoxazole/property/SMILES,ConnectivitySMILES,InChIKey,MolecularFormula/JSON",
+ "status": 200,
+ "body": "{\n  \"PropertyTable\": {\n    \"Properties\": [\n      {\n        \"CID\": 5329,\n        \"MolecularFormula\": \"C10H11N3O3S\",\n        \"SMILES\": \"CC1=CC(=NO1)NS(=O)(=O)C2=CC=C(C=C2)N\",\n        \"ConnectivitySMILES\": \"CC1=CC(=NO1)NS(=O)(=O)C2=CC=C(C=C2)N\",\n        \"InChIKey\": \"JLKIGFTWXXRPMT-UHFFFAOYSA-N\"\n      }\n    ]\n  }\n}\n",
+ "fetched_on": "2026-11-19"
+}

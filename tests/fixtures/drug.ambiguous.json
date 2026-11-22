@@ -1,0 +1,106 @@
+{
+  "drug_key": "dk_unresolved_levo",
+  "canonical_name": "levo",
+  "rxcui": null,
+  "pubchem_cid": null,
+  "chembl_id": null,
+  "smiles_raw": null,
+  "smiles_std": null,
+  "inchikey": null,
+  "inchikey_skeleton": null,
+  "modality": "unknown",
+  "identity_status": "ambiguous",
+  "structure_status": "unavailable",
+  "ingredients": [],
+  "candidates": [
+    "dk_XUIIKFGFIJCVMT-LBPRGKRZSA-N",
+    "dk_AHLPHDHHMVZTML-BYPYZUCNSA-N",
+    "dk_rx_1314416"
+  ],
+  "provenance": [
+    {
+      "kind": "retrieved",
+      "source": "RxNorm:approximateTerm:term=levo;rxcui=217996;rank=1;raw_score=11.573;similarity=80.0",
+      "confidence": null,
+      "as_of": "2026-11-19",
+      "model_version": null
+    },
+    {
+      "kind": "retrieved",
+      "source": "RxNorm:approximateTerm:term=levo;rxcui=1314416;rank=1;raw_score=11.573;similarity=33.3",
+      "confidence": null,
+      "as_of": "2026-11-19",
+      "model_version": null
+    },
+    {
+      "kind": "retrieved",
+      "source": "RxNorm:approximateTerm:term=levo;rxcui=314709;rank=1;raw_score=11.573;similarity=44.4",
+      "confidence": null,
+      "as_of": "2026-11-19",
+      "model_version": null
+    },
+    {
+      "kind": "retrieved",
+      "source": "RxNorm:approximateTerm:term=levo;rxcui=1167946;rank=6;raw_score=11.183;similarity=53.3",
+      "confidence": null,
+      "as_of": "2026-11-19",
+      "model_version": null
+    },
+    {
+      "kind": "retrieved",
+      "source": "RxNorm:properties:rxcui=217996;tty=BN;name=Levo-T",
+      "confidence": null,
+      "as_of": "2026-11-19",
+      "model_version": null
+    },
+    {
+      "kind": "retrieved",
+      "source": "RxNorm:related:rxcui=217996;IN=10582",
+      "confidence": null,
+      "as_of": "2026-11-19",
+      "model_version": null
+    },
+    {
+      "kind": "retrieved",
+      "source": "RxNorm:related:rxcui=217996;PIN=40144",
+      "confidence": null,
+      "as_of": "2026-11-20",
+      "model_version": null
+    },
+    {
+      "kind": "inferred",
+      "source": "D1:pin-vs-in:levothyroxine sodium=XUIIKFGFIJCVMT-LBPRGKRZSA-N;levothyroxine=XUIIKFGFIJCVMT-LBPRGKRZSA-N;same=True",
+      "confidence": null,
+      "as_of": null,
+      "model_version": null
+    },
+    {
+      "kind": "retrieved",
+      "source": "RxNorm:properties:rxcui=314709;tty=IN;name=ornithine, (L)-isomer",
+      "confidence": null,
+      "as_of": "2026-11-19",
+      "model_version": null
+    },
+    {
+      "kind": "retrieved",
+      "source": "RxNorm:properties:rxcui=1314416;tty=IN;name=levo-methamphetamine",
+      "confidence": null,
+      "as_of": "2026-11-19",
+      "model_version": null
+    },
+    {
+      "kind": "inferred",
+      "source": "D1:decision:approximate candidates rxcui=217996 (80.0) and rxcui=314709 (44.4) are tied in RxNav rank and differ",
+      "confidence": null,
+      "as_of": null,
+      "model_version": null
+    },
+    {
+      "kind": "inferred",
+      "source": "D1:decision:approximate candidates rxcui=217996 (80.0) and rxcui=1314416 (33.3) are tied in RxNav rank and differ",
+      "confidence": null,
+      "as_of": null,
+      "model_version": null
+    }
+  ]
+}

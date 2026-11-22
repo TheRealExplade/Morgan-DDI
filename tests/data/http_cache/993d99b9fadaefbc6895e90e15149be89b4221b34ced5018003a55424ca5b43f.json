@@ -1,0 +1,6 @@
+{
+ "url": "https://rxnav.nlm.nih.gov/REST/rxcui/317202/historystatus.json",
+ "status": 200,
+ "body": "{\"rxcuiStatusHistory\":{\"metaData\":{\"status\":\"NotCurrent\",\"source\":\"VANDF\",\"releaseStartDate\":\"042005\",\"releaseEndDate\":\"\",\"isCurrent\":\"NO\",\"activeStartDate\":\"\",\"activeEndDate\":\"\",\"remappedDate\":\"\"},\"attributes\":{\"rxcui\":\"317202\",\"name\":\"ANTIHEMOPHILIC FACTOR,HUMAN,METHOD M,MONOCLONAL\",\"tty\":\"\",\"isMultipleIngredient\":\"\",\"isBranded\":\"\"},\"definitionalFeatures\":{},\"pack\":{},\"derivedConcepts\":{}}}",
+ "fetched_on": "2026-11-19"
+}

@@ -1,0 +1,6 @@
+{
+ "url": "https://www.ebi.ac.uk/chembl/api/data/molecule.json?pref_name__iexact=LEVALBUTEROL&format=json",
+ "status": 200,
+ "body": "{\"molecules\": [], \"page_meta\": {\"limit\": 20, \"next\": null, \"offset\": 0, \"previous\": null, \"total_count\": 0}}",
+ "fetched_on": "2026-11-19"
+}

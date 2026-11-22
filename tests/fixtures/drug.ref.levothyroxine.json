@@ -1,0 +1,53 @@
+{
+  "drug_key": "dk_XUIIKFGFIJCVMT-LBPRGKRZSA-N",
+  "canonical_name": "levothyroxine",
+  "rxcui": "10582",
+  "pubchem_cid": 5819,
+  "chembl_id": null,
+  "smiles_raw": "C1=C(C=C(C(=C1I)OC2=CC(=C(C(=C2)I)O)I)I)C[C@@H](C(=O)O)N",
+  "smiles_std": "N[C@@H](Cc1cc(I)c(Oc2cc(I)c(O)c(I)c2)c(I)c1)C(=O)O",
+  "inchikey": "XUIIKFGFIJCVMT-LBPRGKRZSA-N",
+  "inchikey_skeleton": "XUIIKFGFIJCVMT",
+  "modality": "small_molecule",
+  "identity_status": "verified",
+  "structure_status": "available",
+  "ingredients": [],
+  "candidates": [],
+  "provenance": [
+    {
+      "kind": "retrieved",
+      "source": "RxNorm:rxcui:exact:name=levothyroxine;rxcui=10582",
+      "confidence": null,
+      "as_of": "2026-11-19",
+      "model_version": null
+    },
+    {
+      "kind": "retrieved",
+      "source": "RxNorm:properties:rxcui=10582;tty=IN;name=levothyroxine",
+      "confidence": null,
+      "as_of": "2026-11-19",
+      "model_version": null
+    },
+    {
+      "kind": "retrieved",
+      "source": "RxClass:structure:rxcui=10582;classes=Phenol structure-containing product|Thyroxine",
+      "confidence": null,
+      "as_of": "2026-11-19",
+      "model_version": null
+    },
+    {
+      "kind": "retrieved",
+      "source": "PubChem:compound/name:name=levothyroxine;cid=5819;inchikey=XUIIKFGFIJCVMT-LBPRGKRZSA-N",
+      "confidence": null,
+      "as_of": "2026-11-19",
+      "model_version": null
+    },
+    {
+      "kind": "inferred",
+      "source": "D1:standardize:std-v2/rdkit-2026.09.2;cid=5819;raw_inchikey=XUIIKFGFIJCVMT-LBPRGKRZSA-N;std_inchikey=XUIIKFGFIJCVMT-LBPRGKRZSA-N",
+      "confidence": null,
+      "as_of": null,
+      "model_version": null
+    }
+  ]
+}

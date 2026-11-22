@@ -1,0 +1,873 @@
+{
+  "sources": [
+    {
+      "source": "DDInter2",
+      "version": "2.0",
+      "as_of": "2026-11-20",
+      "url": "https://ddinter2.scbdd.com",
+      "license": "CC BY-NC-SA 4.0 (non-commercial)",
+      "kind": "interactions"
+    },
+    {
+      "source": "FDA:dd_index",
+      "version": "2023-06-05",
+      "as_of": "2023-06-05",
+      "url": "https://www.fda.gov/drugs/drug-interactions-labeling/drug-development-and-drug-interactions-table-substrates-inhibitors-and-inducers",
+      "license": "Public domain (US federal government work)",
+      "kind": "properties"
+    },
+    {
+      "source": "FDA:examples",
+      "version": "2026-05-29",
+      "as_of": "2026-05-29",
+      "url": "https://www.fda.gov/drugs/drug-interactions-labeling/healthcare-professionals-fdas-examples-drugs-interact-cyp-enzymes-and-transporter-systems",
+      "license": "Public domain (US federal government work)",
+      "kind": "properties"
+    }
+  ],
+  "drugs": {
+    "total": 2292,
+    "by_identity_status": {
+      "verified": 2101,
+      "ambiguous": 121,
+      "unresolved": 70
+    },
+    "verified_by_modality_structure": {
+      "small_molecule/available": 1552,
+      "biologic/not_applicable": 249,
+      "unknown/unavailable": 188,
+      "small_molecule/unavailable": 105,
+      "mixture/not_applicable": 7
+    },
+    "featurisable": 1552,
+    "with_representation": 1528,
+    "covered_by_source": {
+      "DDInter2": 1984,
+      "FDA:examples": 228,
+      "FDA:dd_index": 25
+    }
+  },
+  "pairs": {
+    "documented": 258946,
+    "by_endpoints": {
+      "both featurisable": 203414,
+      "one featurisable": 47609,
+      "neither featurisable": 7923
+    },
+    "severity_verbatim": {
+      "Major": 44937,
+      "Moderate": 160600,
+      "Minor": 10825,
+      "Unknown": 42386,
+      "multiple values (each cited)": 198
+    },
+    "action_label_support": {
+      "synergy": 118534,
+      "metabolism": 52866,
+      "unknown": 42417,
+      "antagonism": 18180,
+      "others": 16802,
+      "absorption": 9278,
+      "excretion": 3120,
+      "distribution": 1258
+    },
+    "without_action_label": 0
+  },
+  "primary_label": "label_major",
+  "labels": {
+    "label_all": {
+      "all_drugs": {
+        "universe_definition": "every drug appearing in at least one documented record, any modality (the recorded interaction graph)",
+        "denominator_formula": "positives / (C(drugs, 2) - excluded_recorded_not_positive)",
+        "drugs": 1977,
+        "positives": 258946,
+        "excluded_recorded_not_positive": 0,
+        "excluded_pairs_go": "neither positive nor negative: removed from the denominator and never sampled as a negative (E2)",
+        "possible_pairs": 1953276,
+        "eligible_pairs": 1953276,
+        "base_rate": 0.13257,
+        "drugs_with_zero_degree": 0,
+        "degree": {
+          "drugs": 1977,
+          "min": 1,
+          "median": 219,
+          "mean": 261.96,
+          "p90": 582,
+          "p99": 831,
+          "max": 964
+        },
+        "degree_hist": [
+          [
+            "1",
+            67
+          ],
+          [
+            "2-3",
+            45
+          ],
+          [
+            "4-7",
+            36
+          ],
+          [
+            "8-15",
+            48
+          ],
+          [
+            "16-31",
+            108
+          ],
+          [
+            "32-63",
+            154
+          ],
+          [
+            "64-127",
+            230
+          ],
+          [
+            "128-255",
+            426
+          ],
+          [
+            "256-511",
+            568
+          ],
+          [
+            "512-1023",
+            295
+          ]
+        ],
+        "top_degree": [
+          [
+            "dexamethasone",
+            964
+          ],
+          [
+            "citalopram",
+            947
+          ],
+          [
+            "carbamazepine",
+            937
+          ],
+          [
+            "clozapine",
+            928
+          ],
+          [
+            "phenytoin",
+            925
+          ],
+          [
+            "tacrolimus",
+            913
+          ],
+          [
+            "warfarin",
+            888
+          ],
+          [
+            "ciprofloxacin",
+            886
+          ],
+          [
+            "sertraline",
+            884
+          ],
+          [
+            "cyclosporine",
+            882
+          ]
+        ]
+      },
+      "featurisable_graph": {
+        "universe_definition": "every FEATURISABLE drug appearing in at least one documented record whose other endpoint is also featurisable (the subgraph the structure-based models can see)",
+        "denominator_formula": "positives / (C(drugs, 2) - excluded_recorded_not_positive)",
+        "drugs": 1510,
+        "positives": 203414,
+        "excluded_recorded_not_positive": 0,
+        "excluded_pairs_go": "neither positive nor negative: removed from the denominator and never sampled as a negative (E2)",
+        "possible_pairs": 1139295,
+        "eligible_pairs": 1139295,
+        "base_rate": 0.178544,
+        "drugs_with_zero_degree": 6,
+        "degree": {
+          "drugs": 1504,
+          "min": 1,
+          "median": 242.0,
+          "mean": 270.5,
+          "p90": 567,
+          "p99": 780,
+          "max": 873
+        },
+        "degree_hist": [
+          [
+            "1",
+            35
+          ],
+          [
+            "2-3",
+            23
+          ],
+          [
+            "4-7",
+            26
+          ],
+          [
+            "8-15",
+            27
+          ],
+          [
+            "16-31",
+            84
+          ],
+          [
+            "32-63",
+            117
+          ],
+          [
+            "64-127",
+            157
+          ],
+          [
+            "128-255",
+            312
+          ],
+          [
+            "256-511",
+            497
+          ],
+          [
+            "512-1023",
+            226
+          ]
+        ],
+        "top_degree": [
+          [
+            "citalopram",
+            873
+          ],
+          [
+            "carbamazepine",
+            862
+          ],
+          [
+            "phenytoin",
+            833
+          ],
+          [
+            "dexamethasone",
+            821
+          ],
+          [
+            "venlafaxine",
+            810
+          ],
+          [
+            "sertraline",
+            807
+          ],
+          [
+            "clozapine",
+            806
+          ],
+          [
+            "quetiapine",
+            800
+          ],
+          [
+            "diltiazem",
+            800
+          ],
+          [
+            "fentanyl",
+            794
+          ]
+        ],
+        "base_rate_wider_denominator": {
+          "universe_definition": "every structured drug in the store, including drugs appearing in no documented record",
+          "drugs": 1552,
+          "possible_pairs": 1203576,
+          "eligible_pairs": 1203576,
+          "base_rate": 0.169008
+        }
+      }
+    },
+    "label_major": {
+      "all_drugs": {
+        "universe_definition": "every drug appearing in at least one documented record, any modality (the recorded interaction graph)",
+        "denominator_formula": "positives / (C(drugs, 2) - excluded_recorded_not_positive)",
+        "drugs": 1977,
+        "positives": 205735,
+        "excluded_recorded_not_positive": 53211,
+        "excluded_pairs_go": "neither positive nor negative: removed from the denominator and never sampled as a negative (E2)",
+        "possible_pairs": 1953276,
+        "eligible_pairs": 1900065,
+        "base_rate": 0.108278,
+        "drugs_with_zero_degree": 67,
+        "degree": {
+          "drugs": 1910,
+          "min": 1,
+          "median": 175.0,
+          "mean": 215.43,
+          "p90": 473,
+          "p99": 670,
+          "max": 848
+        },
+        "degree_hist": [
+          [
+            "1",
+            71
+          ],
+          [
+            "2-3",
+            54
+          ],
+          [
+            "4-7",
+            43
+          ],
+          [
+            "8-15",
+            48
+          ],
+          [
+            "16-31",
+            124
+          ],
+          [
+            "32-63",
+            160
+          ],
+          [
+            "64-127",
+            254
+          ],
+          [
+            "128-255",
+            444
+          ],
+          [
+            "256-511",
+            568
+          ],
+          [
+            "512-1023",
+            144
+          ]
+        ],
+        "top_degree": [
+          [
+            "clozapine",
+            848
+          ],
+          [
+            "ozanimod",
+            770
+          ],
+          [
+            "ketoconazole",
+            740
+          ],
+          [
+            "phenytoin",
+            736
+          ],
+          [
+            "idelalisib",
+            729
+          ],
+          [
+            "voclosporin",
+            722
+          ],
+          [
+            "tacrolimus",
+            721
+          ],
+          [
+            "efavirenz",
+            715
+          ],
+          [
+            "clomipramine",
+            714
+          ],
+          [
+            "phenobarbital",
+            707
+          ]
+        ]
+      },
+      "featurisable_graph": {
+        "universe_definition": "every FEATURISABLE drug appearing in at least one documented record whose other endpoint is also featurisable (the subgraph the structure-based models can see)",
+        "denominator_formula": "positives / (C(drugs, 2) - excluded_recorded_not_positive)",
+        "drugs": 1510,
+        "positives": 156765,
+        "excluded_recorded_not_positive": 46649,
+        "excluded_pairs_go": "neither positive nor negative: removed from the denominator and never sampled as a negative (E2)",
+        "possible_pairs": 1139295,
+        "eligible_pairs": 1092646,
+        "base_rate": 0.143473,
+        "drugs_with_zero_degree": 66,
+        "degree": {
+          "drugs": 1444,
+          "min": 1,
+          "median": 195.0,
+          "mean": 217.13,
+          "p90": 454,
+          "p99": 616,
+          "max": 732
+        },
+        "degree_hist": [
+          [
+            "1",
+            36
+          ],
+          [
+            "2-3",
+            28
+          ],
+          [
+            "4-7",
+            29
+          ],
+          [
+            "8-15",
+            28
+          ],
+          [
+            "16-31",
+            105
+          ],
+          [
+            "32-63",
+            125
+          ],
+          [
+            "64-127",
+            199
+          ],
+          [
+            "128-255",
+            322
+          ],
+          [
+            "256-511",
+            468
+          ],
+          [
+            "512-1023",
+            104
+          ]
+        ],
+        "top_degree": [
+          [
+            "clozapine",
+            732
+          ],
+          [
+            "ketoconazole",
+            665
+          ],
+          [
+            "phenobarbital",
+            664
+          ],
+          [
+            "phenytoin",
+            659
+          ],
+          [
+            "clomipramine",
+            658
+          ],
+          [
+            "nefazodone",
+            653
+          ],
+          [
+            "efavirenz",
+            649
+          ],
+          [
+            "aripiprazole",
+            647
+          ],
+          [
+            "carbamazepine",
+            641
+          ],
+          [
+            "fluphenazine",
+            637
+          ]
+        ],
+        "base_rate_wider_denominator": {
+          "universe_definition": "every structured drug in the store, including drugs appearing in no documented record",
+          "drugs": 1552,
+          "possible_pairs": 1203576,
+          "eligible_pairs": 1156927,
+          "base_rate": 0.135501
+        }
+      }
+    }
+  },
+  "properties": {
+    "claims": 425,
+    "claims_by_field": {
+      "cyp_inhibitor": 121,
+      "cyp_substrate": 120,
+      "transporter_inhibitor": 73,
+      "cyp_inducer": 61,
+      "transporter_substrate": 50
+    },
+    "claims_by_source": {
+      "FDA:examples": 394,
+      "FDA:dd_index": 31
+    },
+    "drugs_with_any_claim": 228,
+    "coverage_by_family": {
+      "cyp_substrate": {
+        "partial": 106,
+        "none": 122
+      },
+      "cyp_inhibitor": {
+        "none": 144,
+        "partial": 84
+      },
+      "cyp_inducer": {
+        "none": 195,
+        "partial": 33
+      },
+      "transporter_substrate": {
+        "none": 196,
+        "partial": 32
+      },
+      "transporter_inhibitor": {
+        "none": 187,
+        "partial": 41
+      },
+      "pd_flag": {
+        "none": 228
+      },
+      "target": {
+        "none": 228
+      },
+      "moa": {
+        "none": 228
+      }
+    },
+    "reach": {
+      "graph_drugs": 1977,
+      "graph_drugs_with_properties": 214,
+      "graph_drugs_featurisable_with_properties": 213,
+      "documented_pairs": 258946,
+      "pairs_both_endpoints": 13208,
+      "pairs_one_endpoint": 83196,
+      "pairs_neither_endpoint": 162542
+    },
+    "label_support": {
+      "cyp": {
+        "CYP1A2": {
+          "by_field": {
+            "cyp_substrate": {
+              "strong": 8,
+              "moderate": 3
+            },
+            "cyp_inhibitor": {
+              "strong": 1,
+              "moderate": 5,
+              "weak": 4
+            },
+            "cyp_inducer": {
+              "moderate": 3
+            }
+          },
+          "total_drugs": {
+            "cyp_substrate": 11,
+            "cyp_inhibitor": 10,
+            "cyp_inducer": 3
+          }
+        },
+        "CYP2B6": {
+          "by_field": {
+            "cyp_substrate": {
+              "strong": 1,
+              "moderate": 1
+            },
+            "cyp_inhibitor": {
+              "weak": 4
+            },
+            "cyp_inducer": {
+              "strong": 1,
+              "moderate": 2,
+              "weak": 5
+            }
+          },
+          "total_drugs": {
+            "cyp_substrate": 2,
+            "cyp_inhibitor": 4,
+            "cyp_inducer": 8
+          }
+        },
+        "CYP2C8": {
+          "by_field": {
+            "cyp_substrate": {
+              "strong": 2,
+              "moderate": 7
+            },
+            "cyp_inhibitor": {
+              "strong": 1,
+              "moderate": 5,
+              "weak": 4
+            },
+            "cyp_inducer": {
+              "moderate": 1
+            }
+          },
+          "total_drugs": {
+            "cyp_substrate": 9,
+            "cyp_inhibitor": 10,
+            "cyp_inducer": 1
+          }
+        },
+        "CYP2C9": {
+          "by_field": {
+            "cyp_substrate": {
+              "strong": 1,
+              "moderate": 4
+            },
+            "cyp_inhibitor": {
+              "moderate": 3,
+              "weak": 6
+            },
+            "cyp_inducer": {
+              "moderate": 2,
+              "weak": 6
+            }
+          },
+          "total_drugs": {
+            "cyp_substrate": 5,
+            "cyp_inhibitor": 9,
+            "cyp_inducer": 8
+          }
+        },
+        "CYP2C19": {
+          "by_field": {
+            "cyp_substrate": {
+              "strong": 2,
+              "moderate": 4
+            },
+            "cyp_inhibitor": {
+              "strong": 4,
+              "moderate": 3,
+              "weak": 2
+            },
+            "cyp_inducer": {
+              "strong": 1,
+              "moderate": 4,
+              "weak": 2
+            }
+          },
+          "total_drugs": {
+            "cyp_substrate": 6,
+            "cyp_inhibitor": 9,
+            "cyp_inducer": 7
+          }
+        },
+        "CYP2D6": {
+          "by_field": {
+            "cyp_substrate": {
+              "strong": 8,
+              "moderate": 8
+            },
+            "cyp_inhibitor": {
+              "strong": 5,
+              "moderate": 6,
+              "weak": 10
+            }
+          },
+          "total_drugs": {
+            "cyp_substrate": 16,
+            "cyp_inhibitor": 21
+          }
+        },
+        "CYP3A": {
+          "by_field": {
+            "cyp_substrate": {
+              "strong": 40,
+              "moderate": 20
+            },
+            "cyp_inhibitor": {
+              "strong": 14,
+              "moderate": 11,
+              "weak": 20
+            },
+            "cyp_inducer": {
+              "strong": 8,
+              "moderate": 11,
+              "weak": 8
+            }
+          },
+          "total_drugs": {
+            "cyp_substrate": 60,
+            "cyp_inhibitor": 45,
+            "cyp_inducer": 27
+          }
+        }
+      },
+      "transporter": {
+        "P-gp": {
+          "by_field": {
+            "transporter_substrate": {
+              "unknown": 5
+            },
+            "transporter_inhibitor": {
+              "unknown": 20
+            }
+          },
+          "total_drugs": {
+            "transporter_substrate": 5,
+            "transporter_inhibitor": 20
+          }
+        },
+        "BCRP": {
+          "by_field": {
+            "transporter_substrate": {
+              "unknown": 2
+            },
+            "transporter_inhibitor": {
+              "unknown": 19
+            }
+          },
+          "total_drugs": {
+            "transporter_substrate": 2,
+            "transporter_inhibitor": 19
+          }
+        },
+        "OATP1B1": {
+          "by_field": {
+            "transporter_substrate": {
+              "unknown": 13
+            },
+            "transporter_inhibitor": {
+              "unknown": 6
+            }
+          },
+          "total_drugs": {
+            "transporter_substrate": 13,
+            "transporter_inhibitor": 6
+          }
+        },
+        "OATP1B3": {
+          "by_field": {
+            "transporter_substrate": {
+              "unknown": 12
+            },
+            "transporter_inhibitor": {
+              "unknown": 5
+            }
+          },
+          "total_drugs": {
+            "transporter_substrate": 12,
+            "transporter_inhibitor": 5
+          }
+        },
+        "OATP1B": {
+          "by_field": {
+            "transporter_substrate": {
+              "unknown": 1
+            },
+            "transporter_inhibitor": {
+              "unknown": 2
+            }
+          },
+          "total_drugs": {
+            "transporter_substrate": 1,
+            "transporter_inhibitor": 2
+          }
+        },
+        "OAT1": {
+          "by_field": {
+            "transporter_substrate": {
+              "unknown": 4
+            },
+            "transporter_inhibitor": {
+              "unknown": 1
+            }
+          },
+          "total_drugs": {
+            "transporter_substrate": 4,
+            "transporter_inhibitor": 1
+          }
+        },
+        "OAT3": {
+          "by_field": {
+            "transporter_substrate": {
+              "unknown": 10
+            },
+            "transporter_inhibitor": {
+              "unknown": 4
+            }
+          },
+          "total_drugs": {
+            "transporter_substrate": 10,
+            "transporter_inhibitor": 4
+          }
+        },
+        "OCT2": {
+          "by_field": {
+            "transporter_substrate": {
+              "unknown": 1
+            },
+            "transporter_inhibitor": {
+              "unknown": 4
+            }
+          },
+          "total_drugs": {
+            "transporter_substrate": 1,
+            "transporter_inhibitor": 4
+          }
+        },
+        "MATE1": {
+          "by_field": {
+            "transporter_substrate": {
+              "unknown": 1
+            },
+            "transporter_inhibitor": {
+              "unknown": 6
+            }
+          },
+          "total_drugs": {
+            "transporter_substrate": 1,
+            "transporter_inhibitor": 6
+          }
+        },
+        "MATE2-K": {
+          "by_field": {
+            "transporter_substrate": {
+              "unknown": 1
+            },
+            "transporter_inhibitor": {
+              "unknown": 6
+            }
+          },
+          "total_drugs": {
+            "transporter_substrate": 1,
+            "transporter_inhibitor": 6
+          }
+        }
+      }
+    },
+    "known_gaps": [
+      {
+        "drug": "apixaban",
+        "in_store": true,
+        "claims_now": 0,
+        "reason": "Not in the FDA DDI tables. Its CYP3A / P-gp substrate status is stated in the Eliquis label, and extracting properties from label prose is a different problem from parsing the FDA tables; label parsing is out of scope. Accepted gap (2026-11-21)."
+      }
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "drug_key": "dk_RZVAJINKPMORJF-UHFFFAOYSA-N",
+  "canonical_name": "acetaminophen",
+  "rxcui": "161",
+  "pubchem_cid": 1983,
+  "chembl_id": null,
+  "smiles_raw": "CC(=O)NC1=CC=C(C=C1)O",
+  "smiles_std": "CC(=O)Nc1ccc(O)cc1",
+  "inchikey": "RZVAJINKPMORJF-UHFFFAOYSA-N",
+  "inchikey_skeleton": "RZVAJINKPMORJF",
+  "modality": "small_molecule",
+  "identity_status": "verified",
+  "structure_status": "available",
+  "ingredients": [],
+  "candidates": [],
+  "provenance": [
+    {
+      "kind": "retrieved",
+      "source": "RxNorm:rxcui:exact:name=acetaminophen;rxcui=161",
+      "confidence": null,
+      "as_of": "2026-11-19",
+      "model_version": null
+    },
+    {
+      "kind": "retrieved",
+      "source": "RxNorm:properties:rxcui=161;tty=IN;name=acetaminophen",
+      "confidence": null,
+      "as_of": "2026-11-19",
+      "model_version": null
+    },
+    {
+      "kind": "retrieved",
+      "source": "RxClass:structure:rxcui=161;classes=Morphinan opioid-containing product|Nitrogen and/or nitrogen compound-containing product|Phenol structure-containing product",
+      "confidence": null,
+      "as_of": "2026-11-19",
+      "model_version": null
+    },
+    {
+      "kind": "retrieved",
+      "source": "PubChem:compound/name:name=acetaminophen;cid=1983;inchikey=RZVAJINKPMORJF-UHFFFAOYSA-N",
+      "confidence": null,
+      "as_of": "2026-11-19",
+      "model_version": null
+    },
+    {
+      "kind": "inferred",
+      "source": "D1:standardize:std-v2/rdkit-2026.09.2;cid=1983;raw_inchikey=RZVAJINKPMORJF-UHFFFAOYSA-N;std_inchikey=RZVAJINKPMORJF-UHFFFAOYSA-N",
+      "confidence": null,
+      "as_of": null,
+      "model_version": null
+    }
+  ]
+}

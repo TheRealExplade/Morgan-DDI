@@ -1,0 +1,6 @@
+{
+ "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/ornithine%2C%20%28L%29-isomer/property/SMILES,ConnectivitySMILES,InChIKey,MolecularFormula/JSON",
+ "status": 200,
+ "body": "{\n  \"PropertyTable\": {\n    \"Properties\": [\n      {\n        \"CID\": 6262,\n        \"MolecularFormula\": \"C5H12N2O2\",\n        \"SMILES\": \"C(C[C@@H](C(=O)O)N)CN\",\n        \"ConnectivitySMILES\": \"C(CC(C(=O)O)N)CN\",\n        \"InChIKey\": \"AHLPHDHHMVZTML-BYPYZUCNSA-N\"\n      }\n    ]\n  }\n}\n",
+ "fetched_on": "2026-11-19"
+}

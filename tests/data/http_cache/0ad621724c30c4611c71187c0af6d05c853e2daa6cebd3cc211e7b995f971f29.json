@@ -1,0 +1,6 @@
+{
+ "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/metformin%20hydrochloride/property/SMILES,ConnectivitySMILES,InChIKey,MolecularFormula/JSON",
+ "status": 200,
+ "body": "{\n  \"PropertyTable\": {\n    \"Properties\": [\n      {\n        \"CID\": 14219,\n        \"MolecularFormula\": \"C4H12ClN5\",\n        \"SMILES\": \"CN(C)C(=N)N=C(N)N.Cl\",\n        \"ConnectivitySMILES\": \"CN(C)C(=N)N=C(N)N.Cl\",\n        \"InChIKey\": \"OETHQSJEHLVLGH-UHFFFAOYSA-N\"\n      }\n    ]\n  }\n}\n",
+ "fetched_on": "2026-11-20"
+}

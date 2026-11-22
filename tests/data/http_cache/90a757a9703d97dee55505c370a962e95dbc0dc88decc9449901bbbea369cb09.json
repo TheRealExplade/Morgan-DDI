@@ -1,0 +1,6 @@
+{
+ "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/venlafaxine/property/SMILES,ConnectivitySMILES,InChIKey,MolecularFormula/JSON",
+ "status": 200,
+ "body": "{\n  \"PropertyTable\": {\n    \"Properties\": [\n      {\n        \"CID\": 5656,\n        \"MolecularFormula\": \"C17H27NO2\",\n        \"SMILES\": \"CN(C)CC(C1=CC=C(C=C1)OC)C2(CCCCC2)O\",\n        \"ConnectivitySMILES\": \"CN(C)CC(C1=CC=C(C=C1)OC)C2(CCCCC2)O\",\n        \"InChIKey\": \"PNVNVHUZROJLTJ-UHFFFAOYSA-N\"\n      }\n    ]\n  }\n}\n",
+ "fetched_on": "2026-11-19"
+}

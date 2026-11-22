@@ -1,0 +1,611 @@
+{
+  "splits_version": "v1",
+  "seed": 20261120,
+  "representation_version": "std-v2/rdkit-2026.09.2+feat-v2",
+  "universe": {
+    "definition": "Universe: every featurisable drug (verified small molecule with a stored",
+    "drugs": 1510,
+    "documented_pairs": 203414
+  },
+  "labels": {
+    "primary": "label_major",
+    "note": "the drug-level split is label-independent; both labels share it"
+  },
+  "fractions": {
+    "train": 0.7,
+    "val": 0.15,
+    "test": 0.15
+  },
+  "deciles": 10,
+  "butina_cutoff": 0.5,
+  "cluster_report": {
+    "fpident": {
+      "drugs": 1510,
+      "groups": 1506,
+      "largest": 2,
+      "largest_fraction": 0.0013,
+      "top10": [
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "singletons": 1502,
+      "singleton_fraction": 0.9947,
+      "median_size": 1.0
+    },
+    "butina": {
+      "0.4": {
+        "drugs": 1510,
+        "groups": 883,
+        "largest": 27,
+        "largest_fraction": 0.0179,
+        "top10": [
+          27,
+          18,
+          17,
+          14,
+          13,
+          11,
+          11,
+          10,
+          10,
+          10
+        ],
+        "singletons": 660,
+        "singleton_fraction": 0.4371,
+        "median_size": 1
+      },
+      "0.5": {
+        "drugs": 1510,
+        "groups": 1060,
+        "largest": 20,
+        "largest_fraction": 0.0132,
+        "top10": [
+          20,
+          15,
+          13,
+          12,
+          8,
+          7,
+          7,
+          7,
+          7,
+          6
+        ],
+        "singletons": 853,
+        "singleton_fraction": 0.5649,
+        "median_size": 1.0
+      },
+      "0.6": {
+        "drugs": 1510,
+        "groups": 1206,
+        "largest": 12,
+        "largest_fraction": 0.0079,
+        "top10": [
+          12,
+          8,
+          7,
+          6,
+          6,
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        "singletons": 1027,
+        "singleton_fraction": 0.6801,
+        "median_size": 1.0
+      },
+      "0.7": {
+        "drugs": 1510,
+        "groups": 1358,
+        "largest": 9,
+        "largest_fraction": 0.006,
+        "top10": [
+          9,
+          5,
+          4,
+          4,
+          4,
+          4,
+          4,
+          3,
+          3,
+          3
+        ],
+        "singletons": 1250,
+        "singleton_fraction": 0.8278,
+        "median_size": 1.0
+      },
+      "0.8": {
+        "drugs": 1510,
+        "groups": 1466,
+        "largest": 5,
+        "largest_fraction": 0.0033,
+        "top10": [
+          5,
+          3,
+          3,
+          3,
+          3,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "singletons": 1429,
+        "singleton_fraction": 0.9464,
+        "median_size": 1.0
+      }
+    },
+    "max_cluster_fraction": 0.2,
+    "preferred_cutoff": 0.5,
+    "chosen_cutoff": 0.5,
+    "cutoff_rationale": "specified cutoff 0.5; largest cluster 1.32% of drugs, under the 20% degeneracy limit"
+  },
+  "groupings": {
+    "butina": {
+      "groups": 1060,
+      "groups_spanning_a_split": 0,
+      "drugs_per_fold": {
+        "train": 1054,
+        "val": 234,
+        "test": 222
+      },
+      "degree_by_fold": {
+        "train": {
+          "drugs": 1054,
+          "min": 0,
+          "median": 251.0,
+          "mean": 274.9,
+          "max": 873
+        },
+        "val": {
+          "drugs": 234,
+          "min": 1,
+          "median": 241.0,
+          "mean": 267.1,
+          "max": 800
+        },
+        "test": {
+          "drugs": 222,
+          "min": 1,
+          "median": 196.5,
+          "mean": 245.9,
+          "max": 821
+        }
+      },
+      "decile_by_fold": {
+        "train": {
+          "0": 103,
+          "1": 103,
+          "2": 106,
+          "3": 94,
+          "4": 106,
+          "5": 101,
+          "6": 117,
+          "7": 106,
+          "8": 110,
+          "9": 108
+        },
+        "val": {
+          "0": 25,
+          "1": 21,
+          "2": 24,
+          "3": 24,
+          "4": 24,
+          "5": 32,
+          "6": 19,
+          "7": 21,
+          "8": 17,
+          "9": 27
+        },
+        "test": {
+          "0": 23,
+          "1": 27,
+          "2": 21,
+          "3": 33,
+          "4": 21,
+          "5": 18,
+          "6": 15,
+          "7": 24,
+          "8": 24,
+          "9": 16
+        }
+      },
+      "per_label_degree_by_fold": {
+        "label_all": {
+          "train": {
+            "drugs": 1054,
+            "min": 0,
+            "median": 251.0,
+            "mean": 274.9,
+            "max": 873
+          },
+          "val": {
+            "drugs": 234,
+            "min": 1,
+            "median": 241.0,
+            "mean": 267.1,
+            "max": 800
+          },
+          "test": {
+            "drugs": 222,
+            "min": 1,
+            "median": 196.5,
+            "mean": 245.9,
+            "max": 821
+          }
+        },
+        "label_major": {
+          "train": {
+            "drugs": 1054,
+            "min": 0,
+            "median": 196.0,
+            "mean": 215.9,
+            "max": 732
+          },
+          "val": {
+            "drugs": 234,
+            "min": 0,
+            "median": 153.5,
+            "mean": 195.9,
+            "max": 665
+          },
+          "test": {
+            "drugs": 222,
+            "min": 0,
+            "median": 140.5,
+            "mean": 180.9,
+            "max": 637
+          }
+        }
+      },
+      "s0_rule": "fold = bucket(sha256('<seed>:s0:<min group>:<max group>')[:8] / 2**64) with val < 0.15, test < 0.3, else train",
+      "s0_audit_group_pairs": 63283,
+      "s0_audit_folds": {
+        "train": 44325,
+        "test": 9478,
+        "val": 9480
+      },
+      "s0_audit_fingerprint": "b25de66b061bd92e40d4397a78f7833b1fdc12550961e5f0e175f0c1623a2639",
+      "settings": {
+        "S0": {
+          "pairs_in_setting": {
+            "train": 71983,
+            "test": 15466,
+            "val": 15526
+          },
+          "positives": {
+            "label_all": {
+              "train": 71983,
+              "test": 15466,
+              "val": 15526
+            },
+            "label_major": {
+              "train": 57460,
+              "test": 12289,
+              "val": 12487
+            }
+          },
+          "distinct_endpoints": {
+            "train": 1033,
+            "val": 990,
+            "test": 981
+          },
+          "held_out_drugs_appearing_in_a_train_pair": {
+            "val": 0,
+            "test": 0
+          },
+          "held_out_drugs_leaked_examples": {
+            "val": [],
+            "test": []
+          },
+          "group_pairs_spanning_folds": 0
+        },
+        "S1": {
+          "pairs_in_setting": {
+            "val": 44351,
+            "test": 38868,
+            "train": 103256
+          },
+          "positives": {
+            "label_all": {
+              "val": 44351,
+              "test": 38868,
+              "train": 103256
+            },
+            "label_major": {
+              "val": 33334,
+              "test": 29230,
+              "train": 82484
+            }
+          },
+          "distinct_endpoints": {
+            "train": 1043,
+            "val": 1244,
+            "test": 1197
+          },
+          "held_out_drugs_appearing_in_a_train_pair": {
+            "val": 0,
+            "test": 0
+          },
+          "held_out_drugs_leaked_examples": {
+            "val": [],
+            "test": []
+          },
+          "group_pairs_spanning_folds": 0
+        },
+        "S2": {
+          "pairs_in_setting": {
+            "train": 103256,
+            "val": 4896,
+            "test": 3679
+          },
+          "positives": {
+            "label_all": {
+              "train": 103256,
+              "val": 4896,
+              "test": 3679
+            },
+            "label_major": {
+              "train": 82484,
+              "val": 3378,
+              "test": 2583
+            }
+          },
+          "distinct_endpoints": {
+            "train": 1043,
+            "val": 222,
+            "test": 203
+          },
+          "held_out_drugs_appearing_in_a_train_pair": {
+            "val": 0,
+            "test": 0
+          },
+          "held_out_drugs_leaked_examples": {
+            "val": [],
+            "test": []
+          },
+          "group_pairs_spanning_folds": 0
+        }
+      }
+    },
+    "fpident": {
+      "groups": 1506,
+      "groups_spanning_a_split": 0,
+      "drugs_per_fold": {
+        "train": 1057,
+        "val": 225,
+        "test": 228
+      },
+      "degree_by_fold": {
+        "train": {
+          "drugs": 1057,
+          "min": 0,
+          "median": 241,
+          "mean": 269.9,
+          "max": 873
+        },
+        "val": {
+          "drugs": 225,
+          "min": 1,
+          "median": 245,
+          "mean": 269.5,
+          "max": 794
+        },
+        "test": {
+          "drugs": 228,
+          "min": 0,
+          "median": 241.0,
+          "mean": 267.2,
+          "max": 800
+        }
+      },
+      "decile_by_fold": {
+        "train": {
+          "0": 106,
+          "1": 106,
+          "2": 105,
+          "3": 106,
+          "4": 105,
+          "5": 105,
+          "6": 107,
+          "7": 105,
+          "8": 106,
+          "9": 106
+        },
+        "val": {
+          "0": 22,
+          "1": 23,
+          "2": 23,
+          "3": 22,
+          "4": 22,
+          "5": 22,
+          "6": 22,
+          "7": 23,
+          "8": 23,
+          "9": 23
+        },
+        "test": {
+          "0": 23,
+          "1": 22,
+          "2": 23,
+          "3": 23,
+          "4": 24,
+          "5": 24,
+          "6": 22,
+          "7": 23,
+          "8": 22,
+          "9": 22
+        }
+      },
+      "per_label_degree_by_fold": {
+        "label_all": {
+          "train": {
+            "drugs": 1057,
+            "min": 0,
+            "median": 241,
+            "mean": 269.9,
+            "max": 873
+          },
+          "val": {
+            "drugs": 225,
+            "min": 1,
+            "median": 245,
+            "mean": 269.5,
+            "max": 794
+          },
+          "test": {
+            "drugs": 228,
+            "min": 0,
+            "median": 241.0,
+            "mean": 267.2,
+            "max": 800
+          }
+        },
+        "label_major": {
+          "train": {
+            "drugs": 1057,
+            "min": 0,
+            "median": 181,
+            "mean": 208.4,
+            "max": 732
+          },
+          "val": {
+            "drugs": 225,
+            "min": 0,
+            "median": 164,
+            "mean": 205.9,
+            "max": 606
+          },
+          "test": {
+            "drugs": 228,
+            "min": 0,
+            "median": 172.5,
+            "mean": 205.9,
+            "max": 658
+          }
+        }
+      },
+      "s0_rule": "fold = bucket(sha256('<seed>:s0:<min group>:<max group>')[:8] / 2**64) with val < 0.15, test < 0.3, else train",
+      "s0_audit_group_pairs": 99705,
+      "s0_audit_folds": {
+        "train": 69454,
+        "test": 15182,
+        "val": 15069
+      },
+      "s0_audit_fingerprint": "9252a3bfe4092a7be8662680279eaf377a79ae1549a65e2bb9696973d3a5cfa6",
+      "settings": {
+        "S0": {
+          "pairs_in_setting": {
+            "train": 69632,
+            "val": 15107,
+            "test": 15210
+          },
+          "positives": {
+            "label_all": {
+              "train": 69632,
+              "val": 15107,
+              "test": 15210
+            },
+            "label_major": {
+              "train": 53719,
+              "val": 11800,
+              "test": 11796
+            }
+          },
+          "distinct_endpoints": {
+            "train": 1041,
+            "val": 997,
+            "test": 1006
+          },
+          "held_out_drugs_appearing_in_a_train_pair": {
+            "val": 0,
+            "test": 0
+          },
+          "held_out_drugs_leaked_examples": {
+            "val": [],
+            "test": []
+          },
+          "group_pairs_spanning_folds": 0
+        },
+        "S1": {
+          "pairs_in_setting": {
+            "train": 99950,
+            "val": 42569,
+            "test": 42800
+          },
+          "positives": {
+            "label_all": {
+              "train": 99950,
+              "val": 42569,
+              "test": 42800
+            },
+            "label_major": {
+              "train": 77316,
+              "val": 32577,
+              "test": 33047
+            }
+          },
+          "distinct_endpoints": {
+            "train": 1046,
+            "val": 1236,
+            "test": 1240
+          },
+          "held_out_drugs_appearing_in_a_train_pair": {
+            "val": 0,
+            "test": 0
+          },
+          "held_out_drugs_leaked_examples": {
+            "val": [],
+            "test": []
+          },
+          "group_pairs_spanning_folds": 0
+        },
+        "S2": {
+          "pairs_in_setting": {
+            "train": 99950,
+            "test": 4551,
+            "val": 4523
+          },
+          "positives": {
+            "label_all": {
+              "train": 99950,
+              "test": 4551,
+              "val": 4523
+            },
+            "label_major": {
+              "train": 77316,
+              "test": 3499,
+              "val": 3426
+            }
+          },
+          "distinct_endpoints": {
+            "train": 1046,
+            "val": 213,
+            "test": 217
+          },
+          "held_out_drugs_appearing_in_a_train_pair": {
+            "val": 0,
+            "test": 0
+          },
+          "held_out_drugs_leaked_examples": {
+            "val": [],
+            "test": []
+          },
+          "group_pairs_spanning_folds": 0
+        }
+      }
+    }
+  }
+}

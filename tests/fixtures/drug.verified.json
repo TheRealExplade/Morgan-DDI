@@ -1,0 +1,53 @@
+{
+  "drug_key": "dk_XUKUURHRXDUEBC-KAYWLYCHSA-N",
+  "canonical_name": "atorvastatin",
+  "rxcui": "83367",
+  "pubchem_cid": 60823,
+  "chembl_id": null,
+  "smiles_raw": "CC(C)C1=C(C(=C(N1CC[C@H](C[C@H](CC(=O)O)O)O)C2=CC=C(C=C2)F)C3=CC=CC=C3)C(=O)NC4=CC=CC=C4",
+  "smiles_std": "CC(C)c1c(C(=O)Nc2ccccc2)c(-c2ccccc2)c(-c2ccc(F)cc2)n1CC[C@@H](O)C[C@@H](O)CC(=O)O",
+  "inchikey": "XUKUURHRXDUEBC-KAYWLYCHSA-N",
+  "inchikey_skeleton": "XUKUURHRXDUEBC",
+  "modality": "small_molecule",
+  "identity_status": "verified",
+  "structure_status": "available",
+  "ingredients": [],
+  "candidates": [],
+  "provenance": [
+    {
+      "kind": "retrieved",
+      "source": "RxNorm:rxcui:exact:name=atorvastatin;rxcui=83367",
+      "confidence": null,
+      "as_of": "2026-11-19",
+      "model_version": null
+    },
+    {
+      "kind": "retrieved",
+      "source": "RxNorm:properties:rxcui=83367;tty=IN;name=atorvastatin",
+      "confidence": null,
+      "as_of": "2026-11-19",
+      "model_version": null
+    },
+    {
+      "kind": "retrieved",
+      "source": "RxClass:structure:rxcui=83367;classes=Azole-containing product",
+      "confidence": null,
+      "as_of": "2026-11-19",
+      "model_version": null
+    },
+    {
+      "kind": "retrieved",
+      "source": "PubChem:compound/name:name=atorvastatin;cid=60823;inchikey=XUKUURHRXDUEBC-KAYWLYCHSA-N",
+      "confidence": null,
+      "as_of": "2026-11-19",
+      "model_version": null
+    },
+    {
+      "kind": "inferred",
+      "source": "D1:standardize:std-v2/rdkit-2026.09.2;cid=60823;raw_inchikey=XUKUURHRXDUEBC-KAYWLYCHSA-N;std_inchikey=XUKUURHRXDUEBC-KAYWLYCHSA-N",
+      "confidence": null,
+      "as_of": null,
+      "model_version": null
+    }
+  ]
+}

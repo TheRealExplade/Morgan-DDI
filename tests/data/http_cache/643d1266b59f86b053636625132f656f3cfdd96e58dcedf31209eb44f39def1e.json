@@ -1,0 +1,6 @@
+{
+ "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/fluvoxamine/property/SMILES,ConnectivitySMILES,InChIKey,MolecularFormula/JSON",
+ "status": 200,
+ "body": "{\n  \"PropertyTable\": {\n    \"Properties\": [\n      {\n        \"CID\": 5324346,\n        \"MolecularFormula\": \"C15H21F3N2O2\",\n        \"SMILES\": \"COCCCC/C(=N\\\\OCCN)/C1=CC=C(C=C1)C(F)(F)F\",\n        \"ConnectivitySMILES\": \"COCCCCC(=NOCCN)C1=CC=C(C=C1)C(F)(F)F\",\n        \"InChIKey\": \"CJOFXWAVKWHTFT-XSFVSMFZSA-N\"\n      }\n    ]\n  }\n}\n",
+ "fetched_on": "2026-11-19"
+}

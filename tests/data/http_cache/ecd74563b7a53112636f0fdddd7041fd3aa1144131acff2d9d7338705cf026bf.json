@@ -1,0 +1,6 @@
+{
+ "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/calcium%20carbonate/property/SMILES,ConnectivitySMILES,InChIKey,MolecularFormula/JSON",
+ "status": 200,
+ "body": "{\n  \"PropertyTable\": {\n    \"Properties\": [\n      {\n        \"CID\": 10112,\n        \"MolecularFormula\": \"CCaO3\",\n        \"SMILES\": \"C(=O)([O-])[O-].[Ca+2]\",\n        \"ConnectivitySMILES\": \"C(=O)([O-])[O-].[Ca+2]\",\n        \"InChIKey\": \"VTYYLEPIZMXCLO-UHFFFAOYSA-L\"\n      }\n    ]\n  }\n}\n",
+ "fetched_on": "2026-11-20"
+}

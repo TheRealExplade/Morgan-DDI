@@ -1,0 +1,6 @@
+{
+ "url": "https://rxnav.nlm.nih.gov/REST/rxcui.json?name=atorvastatin%20calcium&search=2",
+ "status": 200,
+ "body": "{\"idGroup\":{\"rxnormId\":[\"83366\"]}}",
+ "fetched_on": "2026-11-19"
+}

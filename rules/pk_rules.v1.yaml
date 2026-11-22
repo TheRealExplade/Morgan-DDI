@@ -1,0 +1,670 @@
+# R1 — rule templates, version 1.
+#
+# SOURCE: derived from Stockley's Drug Interactions, 9th ed. (2010), chapter 1
+# "General considerations and an outline survey of some basic interaction
+# mechanisms", printed pages 1–11 (printed = PDF − 9, checked against three
+# page headers). Supplied by a human with the book; derived triples, page
+# citations and PARAPHRASED exceptions only — no verbatim text (licence).
+#
+# VERIFY BEFORE RELYING ON IT: a pharmacologist should check each
+# mechanism/exception pairing; the page references should be spot-checked
+# against the book. Until then an active rule here is "cited", not "settled".
+#
+# TRANSCRIPTION — four mechanical changes from the supplied file, nothing else:
+#   * `const_value:` is written `const:` (the schema's key).
+#   * `conclusion:` is written `direction:` (the schema's key; same text).
+#   * `strength_policy: min_premise` is written `within_field_weakest`. A
+#     minimum ACROSS premises would compare an inhibitor's potency with a
+#     substrate's sensitivity, which config/property_rules.v1.yaml forbids
+#     (strength.comparable_across_fields: false); the loader refuses
+#     `min_premise`. The engine has only ever done the within-field version.
+#   * `perpetrator: A, victim: B` made explicit (the supplied file's
+#     convention throughout).
+# Rule constants pass through D3's vocabulary on load, so R-009's CYP3A4 is
+# canonicalised to CYP3A exactly as ingested claims are (cyp_aliases).
+#
+# ---------------------------------------------------------------- the shape
+#
+# A premise binds on ANY PropertyClaim field:
+#
+#   - {field: cyp_inhibitor, var_drug: A, var_value: E}   # binds E
+#   - {field: cyp_substrate, var_drug: B, var_value: E}   # same E
+#   - {field: cyp_substrate, var_drug: B, const: CYP3A}    # one literal value
+#   - {field: renally_cleared, var_drug: B}                # existence: any claim
+#                                                          # in the field
+#
+# var_drug   A or B. Same letter = same drug; different letters = different.
+# var_value  the same name in two premises must bind to the same claim value.
+# const      require one literal value (canonicalised through D3's vocabulary).
+# neither    an existence premise. Absence never satisfies it (invariant 2).
+#
+# A premise set matches completely or is discarded in silence.
+#
+# ------------------------------------------------------------------- fields
+#
+# rule_id          R-NNN, unique, never reused after retirement.
+# mechanism        a MechanismCode from the contract.
+# evidence_class   mechanism | group (group is capped at tier 3 by X1).
+# perpetrator/victim  var_drug letters; findings are directional.
+# direction        the source's conclusion; {A}, {B}, var_values interpolate.
+# strength_policy  within_field_weakest (the only one implemented).
+# citation         printed page / table reference. Required for active.
+# exceptions       rendered with every finding, never silently applied.
+# status           draft | active | closed. Only active rules fire.
+# draft_reason     required for draft: why it cannot fire yet (pending work).
+# closed_reason    required for closed: why it will not be activated. A closed
+#                  rule is kept so its shape stays on record and under test.
+#
+# The old schema-example templates R-001..R-003 were never active and never
+# fired, so no rule ID was retired by replacing them.
+
+version: pk_rules.v1
+
+templates:
+
+# =============================================================================
+# ABSORPTION  (printed p.3)
+# =============================================================================
+
+  - rule_id: R-001
+    mechanism: absorption
+    evidence_class: mechanism
+    status: draft
+    draft_reason: "Fields chelating_agent and chelation_susceptible are not
+      PropertyClaim fields and no ingested source populates them."
+    premises:
+      - {field: chelating_agent, var_drug: A}
+      - {field: chelation_susceptible, var_drug: B}
+    perpetrator: A
+    victim: B
+    direction: "absorption of {B} may be reduced, with loss of effect"
+    strength_policy: within_field_weakest
+    citation: "Stockley's Drug Interactions, 9th ed. (2010), ch.1 p.3"
+    exceptions:
+      - "Separating the two doses by two to three hours goes some way towards
+         reducing the effect."
+      - "Adsorption often acts alongside chelation, so the mechanism is rarely
+         clean; the text treats them together."
+      - "Applies to the extent absorbed, not only the rate — for a drug taken
+         long-term in multiple doses, a change in rate alone is usually
+         unimportant."
+
+  - rule_id: R-002
+    mechanism: absorption
+    evidence_class: mechanism
+    status: draft
+    draft_reason: "Fields gastric_ph_raising and ph_dependent_absorption are not
+      PropertyClaim fields and no ingested source populates them."
+    premises:
+      - {field: gastric_ph_raising, var_drug: A}
+      - {field: ph_dependent_absorption, var_drug: B}
+    perpetrator: A
+    victim: B
+    direction: "absorption of {B} may be reduced"
+    strength_policy: within_field_weakest
+    citation: "Stockley's Drug Interactions, 9th ed. (2010), ch.1 p.3"
+    exceptions:
+      - "The outcome is often uncertain, because chelation, adsorption and
+         motility changes may act at the same time and pull in different
+         directions."
+      - "Where it does matter it can matter a lot — the text gives ketoconazole
+         absorption falling markedly with proton pump inhibitors or H2-receptor
+         antagonists."
+
+  - rule_id: R-003
+    mechanism: absorption
+    evidence_class: mechanism
+    status: draft
+    draft_reason: "Fields motility_altering and absorption_rate_sensitive are not
+      PropertyClaim fields and no ingested source populates them."
+    premises:
+      - {field: motility_altering, var_drug: A}
+      - {field: absorption_rate_sensitive, var_drug: B}
+    perpetrator: A
+    victim: B
+    direction: "the rate at which {B} is absorbed may change"
+    strength_policy: within_field_weakest
+    citation: "Stockley's Drug Interactions, 9th ed. (2010), ch.1 p.3"
+    exceptions:
+      - "The total amount absorbed usually stays the same — only the rate
+         changes. That matters for a single dose meant to act quickly, and
+         usually not for a drug taken long-term."
+      - "The direction is unpredictable: the same class can raise absorption of
+         one drug and lower it for another where more than one mechanism is in
+         play."
+
+  - rule_id: R-004
+    mechanism: transporter_inhibition
+    evidence_class: mechanism
+    status: active
+    premises:
+      - {field: transporter_inhibitor, var_drug: A, var_value: T}
+      - {field: transporter_substrate, var_drug: B, var_value: T}
+    perpetrator: A
+    victim: B
+    direction: "exposure to {B} may increase"
+    strength_policy: within_field_weakest
+    citation: "Stockley's Drug Interactions, 9th ed. (2010), ch.1 pp.3, 8"
+    exceptions:
+      - "P-glycoprotein shares a large part of its substrate, inhibitor and
+         inducer lists with CYP3A4, so an effect attributed to one may really
+         involve both."
+      - "P-glycoprotein acts at absorption, distribution and elimination, so the
+         site of the effect determines whether exposure rises or CNS penetration
+         does."
+
+  - rule_id: R-005
+    mechanism: transporter_inhibition
+    evidence_class: mechanism
+    status: draft
+    draft_reason: "Field transporter_inducer is not a PropertyClaim field (the FDA
+      transporter columns grade inhibitors and substrates only). ALSO BEFORE
+      ACTIVATION: the supplied mechanism is transporter_inhibition for an
+      induction rule because MechanismCode has no transporter_induction; X1's
+      opposing-mechanism check therefore cannot see R-004 and R-005 as opposite
+      directions. DECIDED 2026-11-21: transporter_induction is NOT added — one
+      draft rule with no data source behind it does not justify changing the
+      contract every module reads. Revisit only if the Stockley's Tables 1.2-1.6
+      ingest produces transporter induction data."
+    premises:
+      - {field: transporter_inducer, var_drug: A, var_value: T}
+      - {field: transporter_substrate, var_drug: B, var_value: T}
+    perpetrator: A
+    victim: B
+    direction: "exposure to {B} may decrease"
+    strength_policy: within_field_weakest
+    citation: "Stockley's Drug Interactions, 9th ed. (2010), ch.1 pp.3, 8"
+    exceptions:
+      - "Induction of gut-wall P-glycoprotein lowers oral bioavailability
+         specifically; a parenteral route may be unaffected."
+
+# =============================================================================
+# DISTRIBUTION  (printed p.4)
+# =============================================================================
+
+  - rule_id: R-006
+    mechanism: protein_binding
+    evidence_class: mechanism
+    status: draft
+    draft_reason: "Field highly_protein_bound is not a PropertyClaim field and no
+      ingested source populates it. Before activating, weigh the first exception:
+      the source says displacement alone is almost never clinically important,
+      and with both premises being one common property this rule would fire on a
+      large share of all pairs."
+    premises:
+      - {field: highly_protein_bound, var_drug: A}
+      - {field: highly_protein_bound, var_drug: B}
+    perpetrator: A
+    victim: B
+    direction: "free concentration of the displaced drug may rise transiently"
+    strength_policy: within_field_weakest
+    citation: "Stockley's Drug Interactions, 9th ed. (2010), ch.1 p.4"
+    exceptions:
+      - "MOST IMPORTANT: the body buffers this so effectively that it is almost
+         never clinically important on its own. The text says the importance of
+         this mechanism has been greatly over-stated and that a clear example
+         caused by displacement alone is hard to find."
+      - "Only plausible for a drug given intravenously with a high extraction
+         ratio, a short half-life and a narrow therapeutic index."
+      - "Several interactions once attributed to displacement were later shown
+         to be metabolic inhibition instead."
+      - "Where it does matter is in interpreting assays: total drug levels fall
+         while free active drug is unchanged, so a dose increase can look
+         justified when it is not."
+
+# =============================================================================
+# METABOLISM  (printed pp.5, 7)
+# =============================================================================
+
+  - rule_id: R-007
+    mechanism: cyp_inhibition
+    evidence_class: mechanism
+    status: active
+    premises:
+      - {field: cyp_inhibitor, var_drug: A, var_value: E}
+      - {field: cyp_substrate, var_drug: B, var_value: E}
+    perpetrator: A
+    victim: B
+    direction: "exposure to {B} may increase, with risk of toxicity"
+    strength_policy: within_field_weakest
+    citation: "Stockley's Drug Interactions, 9th ed. (2010), ch.1 pp.5, 7"
+    exceptions:
+      - "Onset is fast — two to three days — unlike induction, so toxicity can
+         appear quickly."
+      - "Significance depends on how far levels rise. If they stay inside the
+         therapeutic range the interaction may not matter clinically."
+      - "If the substrate is cleared by more than one isoenzyme, another route
+         may take up the slack and blunt the effect."
+      - "Knowing the isoenzyme is a good start but not a prediction: the text is
+         explicit that in vitro findings do not always hold clinically, and gives
+         a case where the observed direction was the opposite of the predicted
+         one."
+
+  - rule_id: R-008
+    mechanism: cyp_induction
+    evidence_class: mechanism
+    status: active
+    premises:
+      - {field: cyp_inducer, var_drug: A, var_value: E}
+      - {field: cyp_substrate, var_drug: B, var_value: E}
+    perpetrator: A
+    victim: B
+    direction: "exposure to {B} may decrease, with loss of effect"
+    strength_policy: within_field_weakest
+    citation: "Stockley's Drug Interactions, 9th ed. (2010), ch.1 p.5"
+    exceptions:
+      - "Slow in both directions — days to two or three weeks to develop fully,
+         and a similar time to wear off after the inducer stops."
+      - "The dangerous moment is withdrawal: if the dose of the affected drug was
+         raised to compensate and the inducer is then stopped without lowering it
+         again, that dose becomes an overdose."
+      - "Not confined to medicines — tobacco smoke and some environmental
+         chemicals induce too."
+      - "Phase II glucuronidation can also be induced, not only CYP oxidation."
+
+  - rule_id: R-009
+    mechanism: cyp_inhibition
+    evidence_class: mechanism
+    status: draft
+    draft_reason: "Field gut_wall_cyp3a4_inhibitor is not a PropertyClaim field and
+      no ingested source populates it. (The supplied const CYP3A4 loads as CYP3A,
+      D3's canonical value for CYP3A4/5.)"
+    premises:
+      - {field: gut_wall_cyp3a4_inhibitor, var_drug: A}
+      - {field: cyp_substrate, var_drug: B, const: CYP3A4}
+    perpetrator: A
+    victim: B
+    direction: "first-pass metabolism of oral {B} may be reduced, raising exposure"
+    strength_policy: within_field_weakest
+    citation: "Stockley's Drug Interactions, 9th ed. (2010), ch.1 p.5"
+    exceptions:
+      - "Acts mainly in the gut wall, so it affects the oral route and not the
+         parenteral one."
+      - "Although it changes the amount absorbed, it is conventionally classed as
+         a metabolic interaction rather than an absorption one."
+
+# =============================================================================
+# EXCRETION  (printed p.8)
+# =============================================================================
+
+  - rule_id: R-010
+    mechanism: renal_excretion
+    evidence_class: mechanism
+    status: draft
+    draft_reason: "Premise 3, renally_cleared, is not a PropertyClaim field and no
+      ingested source populates it. The two transporter premises ARE populated,
+      so today this rule matches in part and is discarded — it cannot fire until
+      renal clearance is a sourced property."
+    premises:
+      - {field: transporter_inhibitor, var_drug: A, var_value: T}
+      - {field: transporter_substrate, var_drug: B, var_value: T}
+      - {field: renally_cleared, var_drug: B}
+    perpetrator: A
+    victim: B
+    direction: "renal clearance of {B} may fall, raising serum levels"
+    strength_policy: within_field_weakest
+    citation: "Stockley's Drug Interactions, 9th ed. (2010), ch.1 p.8 (Table 1.5)"
+    exceptions:
+      - "Only relevant for a drug substantially cleared unchanged by the kidney."
+      - "Organic anion transporters are the best-characterised route; others are
+         less well understood and their contribution is often unclear."
+
+  - rule_id: R-011
+    mechanism: renal_excretion
+    evidence_class: mechanism
+    status: draft
+    draft_reason: "Fields urinary_ph_altering and ph_sensitive_renal_clearance are
+      not PropertyClaim fields and no ingested source populates them."
+    premises:
+      - {field: urinary_ph_altering, var_drug: A}
+      - {field: ph_sensitive_renal_clearance, var_drug: B}
+    perpetrator: A
+    victim: B
+    direction: "renal clearance of {B} may change"
+    strength_policy: within_field_weakest
+    citation: "Stockley's Drug Interactions, 9th ed. (2010), ch.1 p.8"
+    exceptions:
+      - "MOST IMPORTANT: clinically small in practice. Nearly all drugs are
+         metabolised by the liver and few leave unchanged in urine, so only a
+         handful are affected at all."
+      - "Direction depends on whether the drug is a weak acid or a weak base, so
+         the same pH change moves two drugs opposite ways."
+
+  - rule_id: R-012
+    mechanism: renal_excretion
+    evidence_class: mechanism
+    status: draft
+    draft_reason: "Fields prostaglandin_synthesis_inhibitor and renally_cleared are
+      not PropertyClaim fields and no ingested source populates them."
+    premises:
+      - {field: prostaglandin_synthesis_inhibitor, var_drug: A}
+      - {field: renally_cleared, var_drug: B}
+    perpetrator: A
+    victim: B
+    direction: "renal clearance of {B} may fall"
+    strength_policy: within_field_weakest
+    citation: "Stockley's Drug Interactions, 9th ed. (2010), ch.1 p.8"
+    exceptions:
+      - "Mediated through reduced renal vasodilatory prostaglandins, so it
+         matters most where renal perfusion is already marginal."
+
+# =============================================================================
+# PHARMACODYNAMIC  (printed pp.9–10)  — all evidence_class: group
+# =============================================================================
+
+  - rule_id: R-013
+    mechanism: pd_additive
+    evidence_class: group
+    status: draft
+    draft_reason: "pd_flag is a contract field but has no rows:
+      data/curated/pd_flags.csv is header-only, awaiting curation. Note for
+      activation: R-013 binds any shared flag, so it also fires on every pair
+      R-014..R-018 fire on, giving two findings for one effect."
+    premises:
+      - {field: pd_flag, var_drug: A, var_value: F}
+      - {field: pd_flag, var_drug: B, var_value: F}
+    perpetrator: A
+    victim: B
+    direction: "effects of {A} and {B} on {F} may be additive"
+    strength_policy: within_field_weakest
+    citation: "Stockley's Drug Interactions, 9th ed. (2010), ch.1 p.9 (Table 1.7)"
+    exceptions:
+      - "Strictly these are often not interactions at all but two drugs doing the
+         same thing; the text includes them for clinical convenience."
+      - "The extent is usually unknown — whether the combined effect exceeds the
+         sum of the parts is hard to establish, so 'additive', 'synergistic' and
+         'potentiation' get used loosely."
+      - "Additive effects can arise from the intended effect of one drug and the
+         side effect of the other, not only from two matched main effects."
+
+  - rule_id: R-014
+    mechanism: pd_additive
+    evidence_class: group
+    status: draft
+    draft_reason: "pd_flag has no rows: data/curated/pd_flags.csv is header-only,
+      awaiting curation."
+    premises:
+      - {field: pd_flag, var_drug: A, const: qt_prolonging}
+      - {field: pd_flag, var_drug: B, const: qt_prolonging}
+    perpetrator: A
+    victim: B
+    direction: "additive QT prolongation, with increased risk of torsade de pointes"
+    strength_policy: within_field_weakest
+    citation: "Stockley's Drug Interactions, 9th ed. (2010), ch.1 p.9 (Table 1.7)"
+    exceptions:
+      - "Listed explicitly as a purely toxic additive effect, alongside additive
+         ototoxicity, nephrotoxicity and bone marrow depression."
+
+  - rule_id: R-015
+    mechanism: pd_additive
+    evidence_class: group
+    status: draft
+    draft_reason: "pd_flag has no rows: data/curated/pd_flags.csv is header-only,
+      awaiting curation."
+    premises:
+      - {field: pd_flag, var_drug: A, const: serotonergic}
+      - {field: pd_flag, var_drug: B, const: serotonergic}
+    perpetrator: A
+    victim: B
+    direction: "risk of serotonin syndrome"
+    strength_policy: within_field_weakest
+    citation: "Stockley's Drug Interactions, 9th ed. (2010), ch.1 p.9"
+    exceptions:
+      - "Can also occur when one serotonergic drug replaces another without a
+         long enough washout, not only when the two are taken together."
+      - "Most people tolerate two or more serotonergic drugs without trouble and
+         it is not known why a few do not, so this is more than simple addition."
+      - "Usually settles within about a day once both drugs stop and supportive
+         care is given; a few cases have been fatal."
+
+  - rule_id: R-016
+    mechanism: pd_additive
+    evidence_class: group
+    status: draft
+    draft_reason: "pd_flag has no rows: data/curated/pd_flags.csv is header-only,
+      awaiting curation."
+    premises:
+      - {field: pd_flag, var_drug: A, const: cns_depressant}
+      - {field: pd_flag, var_drug: B, const: cns_depressant}
+    perpetrator: A
+    victim: B
+    direction: "additive CNS depression"
+    strength_policy: within_field_weakest
+    citation: "Stockley's Drug Interactions, 9th ed. (2010), ch.1 p.9 (Table 1.7)"
+    exceptions:
+      - "Severity runs a wide range — from impaired psychomotor skills and
+         drowsiness through to respiratory depression and death."
+
+  - rule_id: R-017
+    mechanism: pd_additive
+    evidence_class: group
+    status: draft
+    draft_reason: "pd_flag has no rows: data/curated/pd_flags.csv is header-only,
+      awaiting curation."
+    premises:
+      - {field: pd_flag, var_drug: A, const: nephrotoxic}
+      - {field: pd_flag, var_drug: B, const: nephrotoxic}
+    perpetrator: A
+    victim: B
+    direction: "increased nephrotoxicity"
+    strength_policy: within_field_weakest
+    citation: "Stockley's Drug Interactions, 9th ed. (2010), ch.1 p.9 (Table 1.7)"
+    exceptions:
+      - "A purely toxic additive effect with no therapeutic upside."
+
+  - rule_id: R-018
+    mechanism: pd_additive
+    evidence_class: group
+    status: draft
+    draft_reason: "pd_flag has no rows: data/curated/pd_flags.csv is header-only,
+      awaiting curation."
+    premises:
+      - {field: pd_flag, var_drug: A, const: hyperkalaemic}
+      - {field: pd_flag, var_drug: B, const: hyperkalaemic}
+    perpetrator: A
+    victim: B
+    direction: "hyperkalaemia"
+    strength_policy: within_field_weakest
+    citation: "Stockley's Drug Interactions, 9th ed. (2010), ch.1 p.9 (Table 1.7)"
+    exceptions:
+      - "Table 1.7 names potassium supplements with potassium-sparing drugs,
+         including ACE inhibitors and angiotensin II receptor antagonists."
+
+# =============================================================================
+# GROUP-LEVEL SHAPE (schema example, uncited) — CLOSED 2026-11-22
+# =============================================================================
+
+  - rule_id: R-900
+    mechanism: pd_additive
+    evidence_class: group
+    status: closed
+    closed_reason: "The ATC group route is a closed negative result: true ATC
+      class-pairs carry no interaction signal beyond class-level prescribing
+      popularity (reports/atc_ceiling.md, make atc-ceiling), and ATC ingest was
+      declined, so atc_group will not become a PropertyClaim field. Uncited.
+      Kept only so the class-level rule shape stays on record and the matcher
+      stays tested against it; not pending work."
+    premises:
+      - {field: atc_group, var_drug: A, var_value: G}
+      - {field: atc_group, var_drug: B, var_value: G}
+    perpetrator: A
+    victim: B
+    direction: null
+    statement: "{A} and {B} both belong to {G}."
+    exceptions:
+      - "Shared class membership does not imply a shared route; members of one
+         class can differ in the property that matters."
+    citation: null
+
+# =============================================================================
+# BLOCKED — cited, but not expressible in the current schema. Kept verbatim
+# (as supplied) rather than loosened until it loads. Not loaded by R2.
+# =============================================================================
+
+blocked:
+  - rule_id: R-019
+    blocked_reason: "Premises qualify a target by direction of action
+      (const_direction: agonist / antagonist). PropertyClaim(field=target)
+      carries a value but no direction, and the matcher cannot express the
+      qualifier. Dropping it would fire on ANY two drugs sharing a target,
+      which is not what p.10 says."
+    mechanism: pd_antagonism
+    evidence_class: group
+    premises:
+      - {field: target, var_drug: A, var_value: G, const_direction: agonist}
+      - {field: target, var_drug: B, var_value: G, const_direction: antagonist}
+    conclusion: "the effect of one drug at {G} may be opposed by the other"
+    strength_policy: min_premise
+    citation: "Stockley's Drug Interactions, 9th ed. (2010), ch.1 p.10 (Table 1.8)"
+    exceptions:
+      - "Opposition is not always unwanted; some combinations are deliberate."
+      - "Table 1.8 lists NSAIDs opposing ACE inhibitors and loop diuretics,
+         vitamin K opposing anticoagulants, glucocorticoids opposing
+         antidiabetics, and dopamine-antagonist antipsychotics opposing
+         levodopa."
+
+# =============================================================================
+# BLOCKED — cross-flag bleeding rules from Stockley's ch.12 / ch.19, supplied
+# 2026-11-22 (r2_rules_bleeding.yaml). Kept as supplied, with a blocked_reason
+# added; the supplied `status: active` has no effect under `blocked:`.
+# Derived statements and printed-page citations only; no text reproduced.
+# VERIFY BEFORE USE: a pharmacologist should confirm each mechanism/exception
+# pairing and spot-check the page references against the book.
+# =============================================================================
+
+  - rule_id: R-020
+    blocked_reason: "ADDITIVE, so it has no perpetrator and no victim, and the contract cannot
+      express that: RuleFinding requires both, and the engine matches each ordered
+      (A, B) direction separately. As the supplied file instructs, no direction is
+      invented to make it load; it needs a symmetric-finding contract change first.
+      Also not loadable as written: mechanism 'pharmacodynamic' is not a
+      MechanismCode (pd_additive is), and the keys effect, additive and exists are
+      not in the schema. Both flags (anticoagulant, antiplatelet) ARE in the pd_flag
+      vocabulary and RxClass populates them (reports/pd_flag_survey.md)."
+    mechanism: pharmacodynamic
+    effect: additive_bleeding
+    evidence_class: group
+    status: active
+    additive: true
+    premises:
+      - {field: pd_flag, const: anticoagulant, var_drug: A, exists: true}
+      - {field: pd_flag, const: antiplatelet, var_drug: B, exists: true}
+    direction: "risk of bleeding may be increased"
+    strength_policy: within_field_weakest
+    citation: "Stockley's Drug Interactions, 9th ed. (2010), ch.12 p.407"
+    exceptions:
+      - "The combination is deliberately prescribed in some settings, notably
+         acute coronary syndrome, so firing is not by itself a reason to avoid
+         it — the text treats it as a risk to monitor, not a contraindication."
+      - "Chapter 12 attributes the effect to impairment of coagulation by a
+         second, different mechanism; it is not a pharmacokinetic interaction
+         and no exposure change is implied."
+      - "Aspirin dose matters. Where this pairing is used intentionally the
+         recommended aspirin ceiling is lower than for aspirin alone."
+
+  - rule_id: R-021
+    blocked_reason: "ADDITIVE, so it has no perpetrator and no victim, and the contract cannot
+      express that: RuleFinding requires both, and the engine matches each ordered
+      (A, B) direction separately. As the supplied file instructs, no direction is
+      invented to make it load; it needs a symmetric-finding contract change first.
+      Also not loadable as written: mechanism 'pharmacodynamic' is not a
+      MechanismCode (pd_additive is), and the keys effect, additive and exists are
+      not in the schema. Its constant antiplatelet_or_thrombolytic is a disjunction
+      the matcher cannot express, and thrombolytic is not in the pd_flag vocabulary."
+    mechanism: pharmacodynamic
+    effect: additive_bleeding
+    evidence_class: group
+    status: active
+    additive: true
+    premises:
+      - {field: pd_flag, const: antiplatelet_or_thrombolytic, var_drug: A, exists: true}
+      - {field: pd_flag, const: antiplatelet_or_thrombolytic, var_drug: B, exists: true}
+    direction: "risk of bleeding may be increased"
+    strength_policy: within_field_weakest
+    citation: "Stockley's Drug Interactions, 9th ed. (2010), ch.19 p.813"
+    exceptions:
+      - "Antiplatelet drugs act by several distinct mechanisms — thromboxane
+         synthesis, ADP-mediated activation, adenosine reuptake, glycoprotein
+         IIb/IIIa binding — and the text notes that drugs acting by different
+         mechanisms can have beneficial additive effects as well as additive
+         bleeding."
+      - "Several drugs outside the antiplatelet class also carry antiplatelet
+         activity, so a flag-based rule will under-report rather than
+         over-report."
+      - "This rule overlaps R-013 where both drugs carry the same flag; dedupe
+         on the pair, not on the rule."
+
+  - rule_id: R-022
+    blocked_reason: "ADDITIVE, so it has no perpetrator and no victim, and the contract cannot
+      express that: RuleFinding requires both, and the engine matches each ordered
+      (A, B) direction separately. As the supplied file instructs, no direction is
+      invented to make it load; it needs a symmetric-finding contract change first.
+      Also not loadable as written: mechanism 'pharmacodynamic' is not a
+      MechanismCode (pd_additive is), and the keys effect, additive and exists are
+      not in the schema. antiplatelet_or_thrombolytic is a disjunction the matcher
+      cannot express; thrombolytic and nsaid are not in the pd_flag vocabulary."
+    mechanism: pharmacodynamic
+    effect: additive_bleeding
+    evidence_class: group
+    status: active
+    additive: true
+    premises:
+      - {field: pd_flag, const: antiplatelet_or_thrombolytic, var_drug: A, exists: true}
+      - {field: pd_flag, const: nsaid, var_drug: B, exists: true}
+    direction: "risk of bleeding may be increased"
+    strength_policy: within_field_weakest
+    citation: "Stockley's Drug Interactions, 9th ed. (2010), ch.19 p.813; see also ch.6 p.158"
+    exceptions:
+      - "Chapter 19 states that high-dose aspirin's interactions are covered
+         under analgesics rather than here, so aspirin may satisfy either flag
+         depending on dose — which the flag cannot represent."
+      - "The cross-reference at p.158 is to a fuller NSAID discussion that has
+         not been read; the premise pairing here rests on the p.813 statement
+         alone."
+
+  - rule_id: R-023
+    blocked_reason: "ADDITIVE, so it has no perpetrator and no victim, and the contract cannot
+      express that: RuleFinding requires both, and the engine matches each ordered
+      (A, B) direction separately. As the supplied file instructs, no direction is
+      invented to make it load; it needs a symmetric-finding contract change first.
+      Also not loadable as written: mechanism 'pharmacodynamic' is not a
+      MechanismCode (pd_additive is), and the keys effect, additive and exists are
+      not in the schema. antiplatelet_or_thrombolytic is a disjunction the matcher
+      cannot express; thrombolytic and ssri are not in the pd_flag vocabulary.
+      RxClass's EPC Serotonin Reuptake Inhibitor also holds trazodone and
+      nefazodone, so it is not a clean 'ssri' flag (config/pd_flag_map.v1.yaml)."
+    mechanism: pharmacodynamic
+    effect: additive_bleeding
+    evidence_class: group
+    status: active
+    additive: true
+    premises:
+      - {field: pd_flag, const: antiplatelet_or_thrombolytic, var_drug: A, exists: true}
+      - {field: pd_flag, const: ssri, var_drug: B, exists: true}
+    direction: "risk of bleeding may be increased"
+    strength_policy: within_field_weakest
+    citation: "Stockley's Drug Interactions, 9th ed. (2010), ch.19 p.813; see also p.817"
+    exceptions:
+      - "The cross-reference at p.817 is to a fuller SSRI discussion that has
+         not been read; this premise pairing rests on the p.813 statement alone."
+      - "Chapter 19 names SSRIs as an example of drugs that may cause bleeding,
+         not as an established additive interaction — treat the evidence tier
+         accordingly and do not raise it above the group level."
+
+# =============================================================================
+# NOT COVERED BY CHAPTER 1 — no citation invented (from the supplied file)
+# =============================================================================
+#
+# Prodrug activation blocked by CYP inhibition (direction reverses; codeine +
+#   CYP2D6). Needs the relevant monograph's citation, not chapter 1.
+# Additive bleeding risk (anticoagulant + antiplatelet). Table 1.7 does not
+#   list bleeding; needs a citation from the anticoagulants chapter. R-013
+#   does NOT cover it: R-013 binds one SHARED flag, and an anticoagulant +
+#   antiplatelet pair has two different flags.
+# Drug-caused malabsorption (neomycin), p.3 — too few examples to template.
+#
+# ALSO IN CHAPTER 1 — a separate D3 ingest task: Table 1.2 (p.4, CYP1A2),
+# Table 1.3 (p.6, CYP2B6/2C8/2C9/2C19/2D6/2E1), Table 1.4 (p.6, CYP3A4),
+# Table 1.5 (p.8, renal transport), Table 1.6 (p.8, P-gp). Tag each claim
+# Stockley2010:T1.x and cross-check against FDA. Caveat from p.7: the
+# substrate / inhibitor / inducer lists are not mutually exclusive.

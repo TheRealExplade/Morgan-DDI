@@ -1,0 +1,6 @@
+{
+ "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/topiramate/property/SMILES,ConnectivitySMILES,InChIKey,MolecularFormula/JSON",
+ "status": 200,
+ "body": "{\n  \"PropertyTable\": {\n    \"Properties\": [\n      {\n        \"CID\": 5284627,\n        \"MolecularFormula\": \"C12H21NO8S\",\n        \"SMILES\": \"CC1(O[C@@H]2CO[C@@]3([C@H]([C@@H]2O1)OC(O3)(C)C)COS(=O)(=O)N)C\",\n        \"ConnectivitySMILES\": \"CC1(OC2COC3(C(C2O1)OC(O3)(C)C)COS(=O)(=O)N)C\",\n        \"InChIKey\": \"KJADKKWYZYXHBB-XBWDGYHZSA-N\"\n      }\n    ]\n  }\n}\n",
+ "fetched_on": "2026-11-19"
+}

@@ -1,0 +1,10 @@
+{
+  "peak_rss_mb": 551.4,
+  "device": "cuda",
+  "config": {
+    "radius": 2,
+    "max_depth": 6,
+    "learning_rate": 0.1,
+    "mean_val_auprc": 0.387788
+  }
+}

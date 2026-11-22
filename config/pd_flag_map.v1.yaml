@@ -1,0 +1,159 @@
+# PD flags from RxClass — which pharmacologic classes carry which pd_flag.
+#
+# A flag is assigned to a drug only when RxClass relates the drug to one of the
+# classes listed under that flag (FDA SPL has_epc / has_moa, MED-RT has_moa).
+# Every claim records the exact class as its provenance source
+# (RxClass:<relaSource>:<EPC|MOA>:<classId>), kind "retrieved". Nothing is
+# inferred from a drug's name, indication, structure or adverse-effect profile.
+#
+# RULE FOR THIS FILE: a class is listed only when the class itself IS the flag,
+# by name or by the mechanism the class names. A class that merely tends to
+# include drugs with the effect is NOT listed. Flags EPC/MoA cannot express
+# stay empty, with the reason recorded under `needs_curation`. Never add a
+# class here to make a rule fire.
+#
+# Classes are matched by ID; the names are for the reader and are checked
+# against RxClass's own name on ingest, so a renamed class fails loudly.
+
+version: pd_flag_map.v1
+
+flags:
+
+  anticoagulant:
+    rationale: "Classes that name inhibition of the coagulation cascade."
+    classes:
+      - {type: EPC, id: N0000175476, name: Vitamin K Antagonist}
+      - {type: EPC, id: N0000175637, name: Factor Xa Inhibitor}
+      - {type: EPC, id: N0000175518, name: Direct Thrombin Inhibitor}
+      - {type: MOA, id: N0000000164, name: Vitamin K Epoxide Reductase Inhibitors}
+      - {type: MOA, id: N0000175964, name: Vitamin K Inhibitors}
+      - {type: MOA, id: N0000175635, name: Factor Xa Inhibitors}
+      - {type: MOA, id: N0000009963, name: Thrombin Inhibitors}
+      - {type: MOA, id: N0000000107, name: Antithrombins}
+      - {type: EPC, id: N0000175586, name: Low Molecular Weight Heparin}
+      - {type: EPC, id: N0000175474, name: Unfractionated Heparin}
+      - {type: MOA, id: N0000009960, name: Antithrombin Activators}
+
+  antiplatelet:
+    rationale: "Classes that name inhibition of platelet aggregation or its receptors."
+    classes:
+      - {type: EPC, id: N0000175578, name: Platelet Aggregation Inhibitor}
+      - {type: EPC, id: N0000182142, name: P2Y12 Platelet Inhibitor}
+      - {type: MOA, id: N0000182143, name: P2Y12 Receptor Antagonists}
+      - {type: MOA, id: N0000009962, name: Platelet Glycoprotein IIb/IIIA Inhibitors}
+
+  serotonergic:
+    rationale: "Classes that name raising synaptic serotonin: reuptake inhibition or
+      monoamine oxidase(-A) inhibition, the mechanisms behind serotonin syndrome."
+    classes:
+      - {type: EPC, id: N0000175696, name: Serotonin Reuptake Inhibitor}
+      - {type: EPC, id: N0000175749, name: Serotonin and Norepinephrine Reuptake Inhibitor}
+      - {type: EPC, id: N0000175744, name: Monoamine Oxidase Inhibitor}
+      - {type: MOA, id: N0000000109, name: Serotonin Uptake Inhibitors}
+      - {type: MOA, id: N0000000184, name: Monoamine Oxidase Inhibitors}
+      - {type: MOA, id: N0000175760, name: Monoamine Oxidase-A Inhibitors}
+
+  cns_depressant:
+    rationale: "Classes that name CNS depression, or a GABA-A agonist / positive
+      modulator mechanism. Opioid classes are NOT listed: see needs_curation."
+    classes:
+      - {type: EPC, id: N0000175758, name: Central Nervous System Depressant}
+      - {type: EPC, id: N0000175694, name: Benzodiazepine}
+      - {type: EPC, id: N0000175693, name: Barbiturate}
+      - {type: EPC, id: N0000175681, name: General Anesthetic}
+      - {type: MOA, id: N0000000196, name: GABA A Agonists}
+      - {type: MOA, id: N0000193997, name: GABA A Receptor Positive Modulators}
+
+  hyperkalaemic:
+    rationale: "R-018's own citation (Table 1.7) names potassium-sparing drugs
+      including ACE inhibitors and angiotensin II receptor antagonists; these are
+      those classes, plus aldosterone / mineralocorticoid-receptor antagonism, the
+      potassium-sparing mechanism itself."
+    classes:
+      - {type: EPC, id: N0000175418, name: Potassium-sparing Diuretic}
+      - {type: EPC, id: N0000175557, name: Aldosterone Antagonist}
+      - {type: EPC, id: N0000193970, name: Nonsteroidal Mineralocorticoid-Receptor Antagonist}
+      - {type: EPC, id: N0000175562, name: Angiotensin Converting Enzyme Inhibitor}
+      - {type: EPC, id: N0000175561, name: Angiotensin 2 Receptor Blocker}
+      - {type: MOA, id: N0000011310, name: Aldosterone Antagonists}
+      - {type: MOA, id: N0000000139, name: Mineralocorticoid Receptor Antagonists}
+      - {type: MOA, id: N0000000181, name: Angiotensin-converting Enzyme Inhibitors}
+      - {type: MOA, id: N0000000070, name: Angiotensin 2 Receptor Antagonists}
+      - {type: MOA, id: N0000180999, name: Angiotensin 2 Type 1 Receptor Antagonists}
+
+# Flags the R-020..R-023 templates (rules/pk_rules.v1.yaml, blocked) would need
+# that are NOT in the contract's pd_flag vocabulary (config/property_rules.v1.yaml).
+# MEASURED ONLY: scripts/pd_flag_survey.py counts them; the ingest refuses any
+# flag outside the vocabulary, so none of these is ever written to the store
+# until the vocabulary (a contract change) is extended.
+measurement_only:
+
+  thrombolytic:
+    rationale: "The FDA EPC Thrombolytic Agent only (in this store: urokinase)."
+    classes:
+      - {type: EPC, id: N0000175526, name: Thrombolytic Agent}
+
+  thrombolytic_medrt_moa:
+    rationale: "SENSITIVITY ONLY, NOT CLEAN. The MED-RT MoA classes that carry the
+      other thrombolytics (alteplase, reteplase, tenecteplase, anistreplase,
+      streptokinase) also give plasminogen 'Plasminogen Activators' (it is the
+      substrate, given as replacement) and defibrotide 'Tissue Plasminogen
+      Activators'. Reported beside the strict flag so the difference is visible."
+    classes:
+      - {type: MOA, id: N0000000089, name: Plasminogen Activators}
+      - {type: MOA, id: N0000000241, name: Tissue Plasminogen Activators}
+
+  nsaid:
+    rationale: "The FDA EPC itself. Not the broader Cyclooxygenase Inhibitors MoA."
+    classes:
+      - {type: EPC, id: N0000175722, name: Nonsteroidal Anti-inflammatory Drug}
+
+  ssri:
+    rationale: "FDA's EPC Serotonin Reuptake Inhibitor. CAVEAT: in this store it
+      holds the six SSRIs (citalopram, escitalopram, fluoxetine, fluvoxamine,
+      paroxetine, sertraline) AND trazodone and nefazodone, which are not
+      selective; vilazodone and vortioxetine are absent from it. The class names
+      the mechanism, not selectivity, so as an 'SSRI' flag it is not clean; the
+      survey attributes every reach pair to the member that carries it."
+    classes:
+      - {type: EPC, id: N0000175696, name: Serotonin Reuptake Inhibitor}
+
+# Flags (or parts of flags) EPC and MoA cannot express. Left unpopulated.
+needs_curation:
+  qt_prolonging: "QT prolongation is an adverse electrophysiological effect, not a
+    pharmacologic class or mechanism. The nearest MoA, Potassium Channel
+    Antagonists, also holds sulfonylureas (K-ATP) and dalfampridine, while most
+    QT-prolonging drugs (macrolides, antipsychotics, ondansetron, methadone) sit in
+    unrelated classes. Needs a curated list with label or PMID citations."
+  nephrotoxic: "Nephrotoxicity is an adverse effect. Classes known to include
+    nephrotoxic drugs (aminoglycosides, calcineurin inhibitors, NSAIDs) do not
+    name it, and assigning it from class membership would be an inference. Needs a
+    curated list."
+  serotonergic_partial: "Serotonin receptor AGONISTS (5-HT1B/1D triptans; MED-RT
+    Serotonin Agonists) and MAO-B-selective inhibitors are not mapped: whether they
+    belong in the serotonin-syndrome flag is a pharmacology judgement, not a class
+    name. Serotonergic opioids (tramadol, fentanyl, methadone) are flagged only
+    where RxClass gives them a reuptake-inhibition MoA. Coverage is therefore
+    partial."
+  cns_depressant_opioids: "Opioid agonist classes (EPC Opioid Agonist,
+    mu-Opioid Receptor Agonist; MoA Full Opioid Agonists, Opioid mu-Receptor
+    Agonists, Opioid Agonists) are NOT mapped, although most members are CNS
+    depressants. The class does not name central action: loperamide is a mu-opioid
+    agonist that P-glycoprotein keeps out of the CNS at therapeutic doses, and in
+    the v1 draft of this map it alone produced every PD reach pair. Mapping it
+    would be an inference from class to effect. Needs a curated list."
+  cns_depressant_partial: "Sedating H1 antihistamines (the H1-antagonist classes
+    mix sedating and non-sedating drugs), partial and mixed opioid agonists,
+    gabapentinoids, and the broad MED-RT 'GABA A Modulators' class (direction not
+    stated) are not mapped. Coverage is partial."
+  hyperkalaemic_partial: "Potassium supplements, trimethoprim, heparin, renin
+    inhibitors and calcineurin inhibitors also raise potassium, but are either not
+    named by R-018's citation or not expressed by their class. Not mapped."
+  anticoagulant_epc_anti_coagulant: "The FDA EPC 'Anti-coagulant' (N0000175980,
+    hyphenated) is NOT mapped: besides argatroban, bivalirudin, dalteparin,
+    desirudin and heparin it holds citric acid and edetic acid (in-vitro
+    anticoagulants for blood collection) and protein C. Those clinical
+    anticoagulants are flagged through their specific classes instead."
+  anticoagulant_antiplatelet_note: "Mapped as retrieved facts, but no active rule
+    binds them (see R-013). Additive bleeding across anticoagulant and antiplatelet
+    mechanisms has no chapter-1 citation, so no rule is built on them."

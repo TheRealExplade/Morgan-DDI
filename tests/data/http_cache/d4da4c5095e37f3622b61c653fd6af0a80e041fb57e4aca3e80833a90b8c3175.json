@@ -1,0 +1,6 @@
+{
+ "url": "https://rxnav.nlm.nih.gov/REST/rxcui/486270/historystatus.json",
+ "status": 200,
+ "body": "{\"rxcuiStatusHistory\":{\"metaData\":{\"status\":\"NotCurrent\",\"source\":\"VANDF\",\"releaseStartDate\":\"062005\",\"releaseEndDate\":\"\",\"isCurrent\":\"NO\",\"activeStartDate\":\"\",\"activeEndDate\":\"\",\"remappedDate\":\"\"},\"attributes\":{\"rxcui\":\"486270\",\"name\":\"HYDROXY TEA\",\"tty\":\"\",\"isMultipleIngredient\":\"\",\"isBranded\":\"\"},\"definitionalFeatures\":{},\"pack\":{},\"derivedConcepts\":{}}}",
+ "fetched_on": "2026-11-19"
+}

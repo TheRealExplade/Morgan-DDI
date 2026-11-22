@@ -1,0 +1,1405 @@
+{
+  "rows": [
+    {
+      "route": "B2",
+      "grouping": "butina",
+      "setting": "S0",
+      "stratum": "controlled",
+      "n_pairs": 48743,
+      "prevalence": 0.08274,
+      "auroc": 0.558665,
+      "auroc_lo": 0.544936,
+      "auroc_hi": 0.573334,
+      "n_drugs": 812,
+      "b1": 0.795464,
+      "clsdeg": 0.663451,
+      "setbit": 0.537676,
+      "d_B1": [
+        -0.236799,
+        -0.262609,
+        -0.211285
+      ],
+      "d_CLSDEG": [
+        -0.104786,
+        -0.135181,
+        -0.071823
+      ]
+    },
+    {
+      "route": "ATC-L1",
+      "grouping": "butina",
+      "setting": "S0",
+      "stratum": "controlled",
+      "n_pairs": 48743,
+      "prevalence": 0.08274,
+      "auroc": 0.638791,
+      "auroc_lo": 0.60968,
+      "auroc_hi": 0.669176,
+      "n_drugs": 812,
+      "b1": 0.795464,
+      "clsdeg": 0.663451,
+      "setbit": 0.537676,
+      "d_B1": [
+        -0.156674,
+        -0.193417,
+        -0.122362
+      ],
+      "d_CLSDEG": [
+        -0.02466,
+        -0.056036,
+        0.008086
+      ]
+    },
+    {
+      "route": "ATC-L2",
+      "grouping": "butina",
+      "setting": "S0",
+      "stratum": "controlled",
+      "n_pairs": 48743,
+      "prevalence": 0.08274,
+      "auroc": 0.722962,
+      "auroc_lo": 0.697694,
+      "auroc_hi": 0.748328,
+      "n_drugs": 812,
+      "b1": 0.795464,
+      "clsdeg": 0.663451,
+      "setbit": 0.537676,
+      "d_B1": [
+        -0.072502,
+        -0.106474,
+        -0.035864
+      ],
+      "d_CLSDEG": [
+        0.059511,
+        0.025329,
+        0.09316
+      ]
+    },
+    {
+      "route": "B2",
+      "grouping": "butina",
+      "setting": "S0",
+      "stratum": "full",
+      "n_pairs": 76461,
+      "prevalence": 0.157126,
+      "auroc": 0.565289,
+      "auroc_lo": 0.552675,
+      "auroc_hi": 0.577676,
+      "n_drugs": 1030,
+      "b1": 0.846147,
+      "clsdeg": 0.7172,
+      "setbit": 0.533774,
+      "d_B1": [
+        -0.280858,
+        -0.298014,
+        -0.26285
+      ],
+      "d_CLSDEG": [
+        -0.15191,
+        -0.177224,
+        -0.126409
+      ]
+    },
+    {
+      "route": "ATC-L1",
+      "grouping": "butina",
+      "setting": "S0",
+      "stratum": "full",
+      "n_pairs": 76461,
+      "prevalence": 0.157126,
+      "auroc": 0.634666,
+      "auroc_lo": 0.61252,
+      "auroc_hi": 0.656278,
+      "n_drugs": 1030,
+      "b1": 0.846147,
+      "clsdeg": 0.7172,
+      "setbit": 0.533774,
+      "d_B1": [
+        -0.211481,
+        -0.237693,
+        -0.183904
+      ],
+      "d_CLSDEG": [
+        -0.082533,
+        -0.108387,
+        -0.055214
+      ]
+    },
+    {
+      "route": "ATC-L2",
+      "grouping": "butina",
+      "setting": "S0",
+      "stratum": "full",
+      "n_pairs": 76461,
+      "prevalence": 0.157126,
+      "auroc": 0.71172,
+      "auroc_lo": 0.692151,
+      "auroc_hi": 0.731624,
+      "n_drugs": 1030,
+      "b1": 0.846147,
+      "clsdeg": 0.7172,
+      "setbit": 0.533774,
+      "d_B1": [
+        -0.134427,
+        -0.159362,
+        -0.109432
+      ],
+      "d_CLSDEG": [
+        -0.005479,
+        -0.028489,
+        0.020005
+      ]
+    },
+    {
+      "route": "B2",
+      "grouping": "butina",
+      "setting": "S1",
+      "stratum": "controlled",
+      "n_pairs": 145954,
+      "prevalence": 0.068248,
+      "auroc": 0.69845,
+      "auroc_lo": 0.660571,
+      "auroc_hi": 0.735005,
+      "n_drugs": 994,
+      "b1": 0.733586,
+      "clsdeg": 0.64446,
+      "setbit": 0.512563,
+      "d_B1": [
+        -0.035136,
+        -0.078484,
+        0.014047
+      ],
+      "d_CLSDEG": [
+        0.05399,
+        0.007985,
+        0.101616
+      ]
+    },
+    {
+      "route": "ATC-L1",
+      "grouping": "butina",
+      "setting": "S1",
+      "stratum": "controlled",
+      "n_pairs": 145954,
+      "prevalence": 0.068248,
+      "auroc": 0.606632,
+      "auroc_lo": 0.575621,
+      "auroc_hi": 0.636458,
+      "n_drugs": 994,
+      "b1": 0.733586,
+      "clsdeg": 0.64446,
+      "setbit": 0.512563,
+      "d_B1": [
+        -0.126954,
+        -0.165561,
+        -0.090172
+      ],
+      "d_CLSDEG": [
+        -0.037828,
+        -0.080133,
+        0.00223
+      ]
+    },
+    {
+      "route": "ATC-L2",
+      "grouping": "butina",
+      "setting": "S1",
+      "stratum": "controlled",
+      "n_pairs": 145954,
+      "prevalence": 0.068248,
+      "auroc": 0.692935,
+      "auroc_lo": 0.660008,
+      "auroc_hi": 0.72384,
+      "n_drugs": 994,
+      "b1": 0.733586,
+      "clsdeg": 0.64446,
+      "setbit": 0.512563,
+      "d_B1": [
+        -0.040651,
+        -0.079189,
+        -0.002041
+      ],
+      "d_CLSDEG": [
+        0.048475,
+        0.006742,
+        0.089163
+      ]
+    },
+    {
+      "route": "B2",
+      "grouping": "butina",
+      "setting": "S1",
+      "stratum": "full",
+      "n_pairs": 219073,
+      "prevalence": 0.131641,
+      "auroc": 0.736538,
+      "auroc_lo": 0.705941,
+      "auroc_hi": 0.768719,
+      "n_drugs": 1252,
+      "b1": 0.756345,
+      "clsdeg": 0.681494,
+      "setbit": 0.505336,
+      "d_B1": [
+        -0.019807,
+        -0.052215,
+        0.014838
+      ],
+      "d_CLSDEG": [
+        0.055044,
+        0.018475,
+        0.094351
+      ]
+    },
+    {
+      "route": "ATC-L1",
+      "grouping": "butina",
+      "setting": "S1",
+      "stratum": "full",
+      "n_pairs": 219073,
+      "prevalence": 0.131641,
+      "auroc": 0.603307,
+      "auroc_lo": 0.58003,
+      "auroc_hi": 0.626071,
+      "n_drugs": 1252,
+      "b1": 0.756345,
+      "clsdeg": 0.681494,
+      "setbit": 0.505336,
+      "d_B1": [
+        -0.153038,
+        -0.181494,
+        -0.124971
+      ],
+      "d_CLSDEG": [
+        -0.078187,
+        -0.108377,
+        -0.045656
+      ]
+    },
+    {
+      "route": "ATC-L2",
+      "grouping": "butina",
+      "setting": "S1",
+      "stratum": "full",
+      "n_pairs": 219073,
+      "prevalence": 0.131641,
+      "auroc": 0.679591,
+      "auroc_lo": 0.655812,
+      "auroc_hi": 0.703409,
+      "n_drugs": 1252,
+      "b1": 0.756345,
+      "clsdeg": 0.681494,
+      "setbit": 0.505336,
+      "d_B1": [
+        -0.076754,
+        -0.10466,
+        -0.046262
+      ],
+      "d_CLSDEG": [
+        -0.001903,
+        -0.031126,
+        0.029761
+      ]
+    },
+    {
+      "route": "B2",
+      "grouping": "butina",
+      "setting": "S2",
+      "stratum": "controlled",
+      "n_pairs": 16248,
+      "prevalence": 0.055022,
+      "auroc": 0.590526,
+      "auroc_lo": 0.548857,
+      "auroc_hi": 0.644116,
+      "n_drugs": 182,
+      "b1": 0.5,
+      "clsdeg": 0.647575,
+      "setbit": 0.482154,
+      "d_B1": null,
+      "d_CLSDEG": [
+        -0.057049,
+        -0.13095,
+        0.023012
+      ]
+    },
+    {
+      "route": "ATC-L1",
+      "grouping": "butina",
+      "setting": "S2",
+      "stratum": "controlled",
+      "n_pairs": 16248,
+      "prevalence": 0.055022,
+      "auroc": 0.556803,
+      "auroc_lo": 0.506597,
+      "auroc_hi": 0.613463,
+      "n_drugs": 182,
+      "b1": 0.5,
+      "clsdeg": 0.647575,
+      "setbit": 0.482154,
+      "d_B1": null,
+      "d_CLSDEG": [
+        -0.090772,
+        -0.172902,
+        -0.014313
+      ]
+    },
+    {
+      "route": "ATC-L2",
+      "grouping": "butina",
+      "setting": "S2",
+      "stratum": "controlled",
+      "n_pairs": 16248,
+      "prevalence": 0.055022,
+      "auroc": 0.644217,
+      "auroc_lo": 0.587607,
+      "auroc_hi": 0.70389,
+      "n_drugs": 182,
+      "b1": 0.5,
+      "clsdeg": 0.647575,
+      "setbit": 0.482154,
+      "d_B1": null,
+      "d_CLSDEG": [
+        -0.003358,
+        -0.082472,
+        0.08048
+      ]
+    },
+    {
+      "route": "B2",
+      "grouping": "butina",
+      "setting": "S2",
+      "stratum": "full",
+      "n_pairs": 23435,
+      "prevalence": 0.11022,
+      "auroc": 0.618262,
+      "auroc_lo": 0.576967,
+      "auroc_hi": 0.665,
+      "n_drugs": 222,
+      "b1": 0.5,
+      "clsdeg": 0.661451,
+      "setbit": 0.458799,
+      "d_B1": null,
+      "d_CLSDEG": [
+        -0.043189,
+        -0.094749,
+        0.016881
+      ]
+    },
+    {
+      "route": "ATC-L1",
+      "grouping": "butina",
+      "setting": "S2",
+      "stratum": "full",
+      "n_pairs": 23435,
+      "prevalence": 0.11022,
+      "auroc": 0.558586,
+      "auroc_lo": 0.517053,
+      "auroc_hi": 0.602233,
+      "n_drugs": 222,
+      "b1": 0.5,
+      "clsdeg": 0.661451,
+      "setbit": 0.458799,
+      "d_B1": null,
+      "d_CLSDEG": [
+        -0.102865,
+        -0.160132,
+        -0.041218
+      ]
+    },
+    {
+      "route": "ATC-L2",
+      "grouping": "butina",
+      "setting": "S2",
+      "stratum": "full",
+      "n_pairs": 23435,
+      "prevalence": 0.11022,
+      "auroc": 0.640397,
+      "auroc_lo": 0.596125,
+      "auroc_hi": 0.682445,
+      "n_drugs": 222,
+      "b1": 0.5,
+      "clsdeg": 0.661451,
+      "setbit": 0.458799,
+      "d_B1": null,
+      "d_CLSDEG": [
+        -0.021054,
+        -0.081222,
+        0.03577
+      ]
+    },
+    {
+      "route": "B2",
+      "grouping": "fpident",
+      "setting": "S0",
+      "stratum": "controlled",
+      "n_pairs": 51232,
+      "prevalence": 0.079618,
+      "auroc": 0.701668,
+      "auroc_lo": 0.683632,
+      "auroc_hi": 0.720866,
+      "n_drugs": 830,
+      "b1": 0.807179,
+      "clsdeg": 0.666406,
+      "setbit": 0.539633,
+      "d_B1": [
+        -0.105511,
+        -0.130396,
+        -0.076732
+      ],
+      "d_CLSDEG": [
+        0.035262,
+        0.003232,
+        0.064831
+      ]
+    },
+    {
+      "route": "ATC-L1",
+      "grouping": "fpident",
+      "setting": "S0",
+      "stratum": "controlled",
+      "n_pairs": 51232,
+      "prevalence": 0.079618,
+      "auroc": 0.618322,
+      "auroc_lo": 0.590159,
+      "auroc_hi": 0.646589,
+      "n_drugs": 830,
+      "b1": 0.807179,
+      "clsdeg": 0.666406,
+      "setbit": 0.539633,
+      "d_B1": [
+        -0.188857,
+        -0.225711,
+        -0.152351
+      ],
+      "d_CLSDEG": [
+        -0.048084,
+        -0.084361,
+        -0.012424
+      ]
+    },
+    {
+      "route": "ATC-L2",
+      "grouping": "fpident",
+      "setting": "S0",
+      "stratum": "controlled",
+      "n_pairs": 51232,
+      "prevalence": 0.079618,
+      "auroc": 0.706767,
+      "auroc_lo": 0.679048,
+      "auroc_hi": 0.732424,
+      "n_drugs": 830,
+      "b1": 0.807179,
+      "clsdeg": 0.666406,
+      "setbit": 0.539633,
+      "d_B1": [
+        -0.100413,
+        -0.135878,
+        -0.066069
+      ],
+      "d_CLSDEG": [
+        0.040361,
+        0.00833,
+        0.072294
+      ]
+    },
+    {
+      "route": "B2",
+      "grouping": "fpident",
+      "setting": "S0",
+      "stratum": "full",
+      "n_pairs": 78264,
+      "prevalence": 0.149353,
+      "auroc": 0.713793,
+      "auroc_lo": 0.701266,
+      "auroc_hi": 0.726995,
+      "n_drugs": 1042,
+      "b1": 0.847263,
+      "clsdeg": 0.712595,
+      "setbit": 0.530992,
+      "d_B1": [
+        -0.13347,
+        -0.150888,
+        -0.11682
+      ],
+      "d_CLSDEG": [
+        0.001198,
+        -0.020574,
+        0.025168
+      ]
+    },
+    {
+      "route": "ATC-L1",
+      "grouping": "fpident",
+      "setting": "S0",
+      "stratum": "full",
+      "n_pairs": 78264,
+      "prevalence": 0.149353,
+      "auroc": 0.611961,
+      "auroc_lo": 0.593049,
+      "auroc_hi": 0.633024,
+      "n_drugs": 1042,
+      "b1": 0.847263,
+      "clsdeg": 0.712595,
+      "setbit": 0.530992,
+      "d_B1": [
+        -0.235301,
+        -0.258759,
+        -0.210066
+      ],
+      "d_CLSDEG": [
+        -0.100634,
+        -0.125926,
+        -0.07222
+      ]
+    },
+    {
+      "route": "ATC-L2",
+      "grouping": "fpident",
+      "setting": "S0",
+      "stratum": "full",
+      "n_pairs": 78264,
+      "prevalence": 0.149353,
+      "auroc": 0.69636,
+      "auroc_lo": 0.677759,
+      "auroc_hi": 0.717549,
+      "n_drugs": 1042,
+      "b1": 0.847263,
+      "clsdeg": 0.712595,
+      "setbit": 0.530992,
+      "d_B1": [
+        -0.150903,
+        -0.17445,
+        -0.126445
+      ],
+      "d_CLSDEG": [
+        -0.016235,
+        -0.040667,
+        0.009534
+      ]
+    },
+    {
+      "route": "B2",
+      "grouping": "fpident",
+      "setting": "S1",
+      "stratum": "controlled",
+      "n_pairs": 145914,
+      "prevalence": 0.074016,
+      "auroc": 0.740658,
+      "auroc_lo": 0.70699,
+      "auroc_hi": 0.775756,
+      "n_drugs": 1008,
+      "b1": 0.7494,
+      "clsdeg": 0.676462,
+      "setbit": 0.534449,
+      "d_B1": [
+        -0.008742,
+        -0.046598,
+        0.031254
+      ],
+      "d_CLSDEG": [
+        0.064196,
+        0.018863,
+        0.109601
+      ]
+    },
+    {
+      "route": "ATC-L1",
+      "grouping": "fpident",
+      "setting": "S1",
+      "stratum": "controlled",
+      "n_pairs": 145914,
+      "prevalence": 0.074016,
+      "auroc": 0.627017,
+      "auroc_lo": 0.601975,
+      "auroc_hi": 0.655287,
+      "n_drugs": 1008,
+      "b1": 0.7494,
+      "clsdeg": 0.676462,
+      "setbit": 0.534449,
+      "d_B1": [
+        -0.122383,
+        -0.151798,
+        -0.08809
+      ],
+      "d_CLSDEG": [
+        -0.049444,
+        -0.080899,
+        -0.016559
+      ]
+    },
+    {
+      "route": "ATC-L2",
+      "grouping": "fpident",
+      "setting": "S1",
+      "stratum": "controlled",
+      "n_pairs": 145914,
+      "prevalence": 0.074016,
+      "auroc": 0.696736,
+      "auroc_lo": 0.671215,
+      "auroc_hi": 0.723296,
+      "n_drugs": 1008,
+      "b1": 0.7494,
+      "clsdeg": 0.676462,
+      "setbit": 0.534449,
+      "d_B1": [
+        -0.052664,
+        -0.084457,
+        -0.019746
+      ],
+      "d_CLSDEG": [
+        0.020275,
+        -0.013622,
+        0.050818
+      ]
+    },
+    {
+      "route": "B2",
+      "grouping": "fpident",
+      "setting": "S1",
+      "stratum": "full",
+      "n_pairs": 221639,
+      "prevalence": 0.145029,
+      "auroc": 0.776227,
+      "auroc_lo": 0.742939,
+      "auroc_hi": 0.805857,
+      "n_drugs": 1264,
+      "b1": 0.768737,
+      "clsdeg": 0.714059,
+      "setbit": 0.537297,
+      "d_B1": [
+        0.00749,
+        -0.026186,
+        0.037855
+      ],
+      "d_CLSDEG": [
+        0.062167,
+        0.025605,
+        0.098426
+      ]
+    },
+    {
+      "route": "ATC-L1",
+      "grouping": "fpident",
+      "setting": "S1",
+      "stratum": "full",
+      "n_pairs": 221639,
+      "prevalence": 0.145029,
+      "auroc": 0.625863,
+      "auroc_lo": 0.605317,
+      "auroc_hi": 0.646471,
+      "n_drugs": 1264,
+      "b1": 0.768737,
+      "clsdeg": 0.714059,
+      "setbit": 0.537297,
+      "d_B1": [
+        -0.142874,
+        -0.167703,
+        -0.115451
+      ],
+      "d_CLSDEG": [
+        -0.088196,
+        -0.115249,
+        -0.061114
+      ]
+    },
+    {
+      "route": "ATC-L2",
+      "grouping": "fpident",
+      "setting": "S1",
+      "stratum": "full",
+      "n_pairs": 221639,
+      "prevalence": 0.145029,
+      "auroc": 0.697379,
+      "auroc_lo": 0.676307,
+      "auroc_hi": 0.720364,
+      "n_drugs": 1264,
+      "b1": 0.768737,
+      "clsdeg": 0.714059,
+      "setbit": 0.537297,
+      "d_B1": [
+        -0.071358,
+        -0.096278,
+        -0.04293
+      ],
+      "d_CLSDEG": [
+        -0.01668,
+        -0.041584,
+        0.00998
+      ]
+    },
+    {
+      "route": "B2",
+      "grouping": "fpident",
+      "setting": "S2",
+      "stratum": "controlled",
+      "n_pairs": 15545,
+      "prevalence": 0.070441,
+      "auroc": 0.622821,
+      "auroc_lo": 0.570513,
+      "auroc_hi": 0.674353,
+      "n_drugs": 178,
+      "b1": 0.5,
+      "clsdeg": 0.677977,
+      "setbit": 0.538892,
+      "d_B1": null,
+      "d_CLSDEG": [
+        -0.055156,
+        -0.127967,
+        0.009535
+      ]
+    },
+    {
+      "route": "ATC-L1",
+      "grouping": "fpident",
+      "setting": "S2",
+      "stratum": "controlled",
+      "n_pairs": 15545,
+      "prevalence": 0.070441,
+      "auroc": 0.661055,
+      "auroc_lo": 0.597139,
+      "auroc_hi": 0.72022,
+      "n_drugs": 178,
+      "b1": 0.5,
+      "clsdeg": 0.677977,
+      "setbit": 0.538892,
+      "d_B1": null,
+      "d_CLSDEG": [
+        -0.016922,
+        -0.082539,
+        0.044391
+      ]
+    },
+    {
+      "route": "ATC-L2",
+      "grouping": "fpident",
+      "setting": "S2",
+      "stratum": "controlled",
+      "n_pairs": 15545,
+      "prevalence": 0.070441,
+      "auroc": 0.712223,
+      "auroc_lo": 0.654818,
+      "auroc_hi": 0.768545,
+      "n_drugs": 178,
+      "b1": 0.5,
+      "clsdeg": 0.677977,
+      "setbit": 0.538892,
+      "d_B1": null,
+      "d_CLSDEG": [
+        0.034245,
+        -0.0239,
+        0.088586
+      ]
+    },
+    {
+      "route": "B2",
+      "grouping": "fpident",
+      "setting": "S2",
+      "stratum": "full",
+      "n_pairs": 23484,
+      "prevalence": 0.141969,
+      "auroc": 0.661836,
+      "auroc_lo": 0.619444,
+      "auroc_hi": 0.702037,
+      "n_drugs": 222,
+      "b1": 0.5,
+      "clsdeg": 0.71322,
+      "setbit": 0.552539,
+      "d_B1": null,
+      "d_CLSDEG": [
+        -0.051384,
+        -0.10201,
+        -0.000439
+      ]
+    },
+    {
+      "route": "ATC-L1",
+      "grouping": "fpident",
+      "setting": "S2",
+      "stratum": "full",
+      "n_pairs": 23484,
+      "prevalence": 0.141969,
+      "auroc": 0.648798,
+      "auroc_lo": 0.60362,
+      "auroc_hi": 0.694589,
+      "n_drugs": 222,
+      "b1": 0.5,
+      "clsdeg": 0.71322,
+      "setbit": 0.552539,
+      "d_B1": null,
+      "d_CLSDEG": [
+        -0.064421,
+        -0.115696,
+        -0.010868
+      ]
+    },
+    {
+      "route": "ATC-L2",
+      "grouping": "fpident",
+      "setting": "S2",
+      "stratum": "full",
+      "n_pairs": 23484,
+      "prevalence": 0.141969,
+      "auroc": 0.70293,
+      "auroc_lo": 0.660593,
+      "auroc_hi": 0.748796,
+      "n_drugs": 222,
+      "b1": 0.5,
+      "clsdeg": 0.71322,
+      "setbit": 0.552539,
+      "d_B1": null,
+      "d_CLSDEG": [
+        -0.01029,
+        -0.054519,
+        0.037714
+      ]
+    }
+  ],
+  "r2": [
+    {
+      "grouping": "butina",
+      "setting": "S0",
+      "stratum": "controlled",
+      "n_pairs": 48743,
+      "both_characterised": 200,
+      "fired": 27,
+      "stratified_by": "B1 deciles",
+      "prev_both": 0.325,
+      "prev_fired": 0.888889,
+      "prev_not_fired": 0.236994,
+      "b1": 0.795464,
+      "clsdeg": 0.663451,
+      "setbit": 0.537676,
+      "mh_or": 13.8681,
+      "mh_or_lo": 1.9055,
+      "mh_or_hi": 99.3824,
+      "n_drugs": 53,
+      "b1_auroc_on_both": 0.770199,
+      "clsdeg_auroc_on_both": 0.533618,
+      "setbit_auroc_on_both": 0.730826
+    },
+    {
+      "grouping": "butina",
+      "setting": "S0",
+      "stratum": "full",
+      "n_pairs": 76461,
+      "both_characterised": 1294,
+      "fired": 324,
+      "stratified_by": "B1 deciles",
+      "prev_both": 0.5966,
+      "prev_fired": 0.888889,
+      "prev_not_fired": 0.498969,
+      "b1": 0.846147,
+      "clsdeg": 0.7172,
+      "setbit": 0.533774,
+      "mh_or": 4.9424,
+      "mh_or_lo": 2.3833,
+      "mh_or_hi": 12.3943,
+      "n_drugs": 141,
+      "b1_auroc_on_both": 0.81456,
+      "clsdeg_auroc_on_both": 0.6007,
+      "setbit_auroc_on_both": 0.632585
+    },
+    {
+      "grouping": "butina",
+      "setting": "S1",
+      "stratum": "controlled",
+      "n_pairs": 145954,
+      "both_characterised": 994,
+      "fired": 131,
+      "stratified_by": "B1 deciles",
+      "prev_both": 0.217304,
+      "prev_fired": 0.709924,
+      "prev_not_fired": 0.142526,
+      "b1": 0.733586,
+      "clsdeg": 0.64446,
+      "setbit": 0.512563,
+      "mh_or": 11.1073,
+      "mh_or_lo": 3.9428,
+      "mh_or_hi": 85.1628,
+      "n_drugs": 72,
+      "b1_auroc_on_both": 0.717182,
+      "clsdeg_auroc_on_both": 0.593206,
+      "setbit_auroc_on_both": 0.635426
+    },
+    {
+      "grouping": "butina",
+      "setting": "S1",
+      "stratum": "full",
+      "n_pairs": 219073,
+      "both_characterised": 3655,
+      "fired": 716,
+      "stratified_by": "B1 deciles",
+      "prev_both": 0.410397,
+      "prev_fired": 0.797486,
+      "prev_not_fired": 0.316094,
+      "b1": 0.756345,
+      "clsdeg": 0.681494,
+      "setbit": 0.505336,
+      "mh_or": 7.5078,
+      "mh_or_lo": 3.5362,
+      "mh_or_hi": 19.3235,
+      "n_drugs": 170,
+      "b1_auroc_on_both": 0.682699,
+      "clsdeg_auroc_on_both": 0.606152,
+      "setbit_auroc_on_both": 0.559142
+    },
+    {
+      "grouping": "butina",
+      "setting": "S2",
+      "stratum": "controlled",
+      "n_pairs": 16248,
+      "both_characterised": 169,
+      "fired": 17,
+      "stratified_by": "CLSDEG deciles",
+      "prev_both": 0.112426,
+      "prev_fired": 0.470588,
+      "prev_not_fired": 0.072368,
+      "b1": 0.5,
+      "clsdeg": 0.647575,
+      "setbit": 0.482154,
+      "mh_or": 18.0614,
+      "mh_or_lo": 0.0,
+      "mh_or_hi": 78.5647,
+      "n_drugs": 19,
+      "b1_auroc_on_both": 0.5,
+      "clsdeg_auroc_on_both": 0.672456,
+      "setbit_auroc_on_both": 0.620526
+    },
+    {
+      "grouping": "butina",
+      "setting": "S2",
+      "stratum": "full",
+      "n_pairs": 23435,
+      "both_characterised": 371,
+      "fired": 53,
+      "stratified_by": "CLSDEG deciles",
+      "prev_both": 0.25876,
+      "prev_fired": 0.660377,
+      "prev_not_fired": 0.191824,
+      "b1": 0.5,
+      "clsdeg": 0.661451,
+      "setbit": 0.458799,
+      "mh_or": 9.0518,
+      "mh_or_lo": 1.9803,
+      "mh_or_hi": 85.7823,
+      "n_drugs": 29,
+      "b1_auroc_on_both": 0.5,
+      "clsdeg_auroc_on_both": 0.6125,
+      "setbit_auroc_on_both": 0.475076
+    },
+    {
+      "grouping": "fpident",
+      "setting": "S0",
+      "stratum": "controlled",
+      "n_pairs": 51232,
+      "both_characterised": 265,
+      "fired": 51,
+      "stratified_by": "B1 deciles",
+      "prev_both": 0.316981,
+      "prev_fired": 0.843137,
+      "prev_not_fired": 0.191589,
+      "b1": 0.807179,
+      "clsdeg": 0.666406,
+      "setbit": 0.539633,
+      "mh_or": 13.0739,
+      "mh_or_lo": 1.9487,
+      "mh_or_hi": 140.116,
+      "n_drugs": 61,
+      "b1_auroc_on_both": 0.830702,
+      "clsdeg_auroc_on_both": 0.538444,
+      "setbit_auroc_on_both": 0.706722
+    },
+    {
+      "grouping": "fpident",
+      "setting": "S0",
+      "stratum": "full",
+      "n_pairs": 78264,
+      "both_characterised": 1421,
+      "fired": 354,
+      "stratified_by": "B1 deciles",
+      "prev_both": 0.548909,
+      "prev_fired": 0.892655,
+      "prev_not_fired": 0.434864,
+      "b1": 0.847263,
+      "clsdeg": 0.712595,
+      "setbit": 0.530992,
+      "mh_or": 9.511,
+      "mh_or_lo": 5.138,
+      "mh_or_hi": 23.0014,
+      "n_drugs": 148,
+      "b1_auroc_on_both": 0.821807,
+      "clsdeg_auroc_on_both": 0.583867,
+      "setbit_auroc_on_both": 0.581642
+    },
+    {
+      "grouping": "fpident",
+      "setting": "S1",
+      "stratum": "controlled",
+      "n_pairs": 145914,
+      "both_characterised": 713,
+      "fired": 100,
+      "stratified_by": "B1 deciles",
+      "prev_both": 0.207574,
+      "prev_fired": 0.66,
+      "prev_not_fired": 0.133768,
+      "b1": 0.7494,
+      "clsdeg": 0.676462,
+      "setbit": 0.534449,
+      "mh_or": 10.955,
+      "mh_or_lo": 3.2422,
+      "mh_or_hi": 174.3809,
+      "n_drugs": 73,
+      "b1_auroc_on_both": 0.692209,
+      "clsdeg_auroc_on_both": 0.522148,
+      "setbit_auroc_on_both": 0.620097
+    },
+    {
+      "grouping": "fpident",
+      "setting": "S1",
+      "stratum": "full",
+      "n_pairs": 221639,
+      "both_characterised": 4172,
+      "fired": 880,
+      "stratified_by": "B1 deciles",
+      "prev_both": 0.506232,
+      "prev_fired": 0.861364,
+      "prev_not_fired": 0.4113,
+      "b1": 0.768737,
+      "clsdeg": 0.714059,
+      "setbit": 0.537297,
+      "mh_or": 7.9577,
+      "mh_or_lo": 4.0536,
+      "mh_or_hi": 20.6972,
+      "n_drugs": 181,
+      "b1_auroc_on_both": 0.703649,
+      "clsdeg_auroc_on_both": 0.567472,
+      "setbit_auroc_on_both": 0.602425
+    },
+    {
+      "grouping": "fpident",
+      "setting": "S2",
+      "stratum": "controlled",
+      "n_pairs": 15545,
+      "both_characterised": 64,
+      "fired": 6,
+      "stratified_by": "CLSDEG deciles",
+      "prev_both": 0.109375,
+      "prev_fired": 0.333333,
+      "prev_not_fired": 0.086207,
+      "b1": 0.5,
+      "clsdeg": 0.677977,
+      "setbit": 0.538892,
+      "mh_or": 9.4286,
+      "mh_or_lo": NaN,
+      "mh_or_hi": NaN,
+      "n_drugs": 12,
+      "b1_auroc_on_both": 0.5,
+      "clsdeg_auroc_on_both": 0.629073,
+      "setbit_auroc_on_both": 0.531328
+    },
+    {
+      "grouping": "fpident",
+      "setting": "S2",
+      "stratum": "full",
+      "n_pairs": 23484,
+      "both_characterised": 428,
+      "fired": 67,
+      "stratified_by": "CLSDEG deciles",
+      "prev_both": 0.439252,
+      "prev_fired": 0.761194,
+      "prev_not_fired": 0.379501,
+      "b1": 0.5,
+      "clsdeg": 0.71322,
+      "setbit": 0.552539,
+      "mh_or": 5.9489,
+      "mh_or_lo": 1.5642,
+      "mh_or_hi": 58.0021,
+      "n_drugs": 33,
+      "b1_auroc_on_both": 0.5,
+      "clsdeg_auroc_on_both": 0.586181,
+      "setbit_auroc_on_both": 0.637201
+    }
+  ],
+  "reach": {
+    "as_of": "2026-11-21",
+    "active_rules": [
+      "R-004",
+      "R-007",
+      "R-008"
+    ],
+    "intended_entries": 8,
+    "characterised_drugs": 228,
+    "characterised_drugs_in_ddinter_graph": 214,
+    "path_a_documented": {
+      "pairs": 13208,
+      "pairs_with_any_finding": 4078,
+      "pairs_with_risk_finding": 4077,
+      "pairs_with_intended_effect_finding": 1,
+      "risk_pairs_by_rule": {
+        "R-004": 195,
+        "R-007": 2568,
+        "R-008": 1367
+      },
+      "intended_pairs_by_rule": {
+        "R-007": 1
+      },
+      "risk_findings_by_rule": {
+        "R-004": 265,
+        "R-007": 2610,
+        "R-008": 1371
+      },
+      "intended_findings_by_rule": {
+        "R-007": 1
+      },
+      "intended_effect_pairs": [
+        "dextromethorphan + quinidine"
+      ],
+      "risk_findings_by_rule_and_value": {
+        "R-007:CYP3A": 2072,
+        "R-008:CYP3A": 1255,
+        "R-007:CYP2D6": 318,
+        "R-004:P-gp": 83,
+        "R-007:CYP1A2": 80,
+        "R-004:OATP1B1": 75,
+        "R-004:OATP1B3": 57,
+        "R-007:CYP2C8": 57,
+        "R-007:CYP2C19": 44,
+        "R-008:CYP2C9": 39,
+        "R-007:CYP2C9": 35,
+        "R-008:CYP2C19": 33,
+        "R-008:CYP1A2": 25,
+        "R-004:OAT3": 19,
+        "R-004:BCRP": 18,
+        "R-008:CYP2B6": 13,
+        "R-008:CYP2C8": 6,
+        "R-004:MATE1": 4,
+        "R-004:MATE2-K": 4,
+        "R-007:CYP2B6": 4,
+        "R-004:OCT2": 3,
+        "R-004:OAT1": 2
+      }
+    },
+    "path_b_undocumented_ddinter_covers_both": {
+      "pairs": 9583,
+      "pairs_with_any_finding": 587,
+      "pairs_with_risk_finding": 586,
+      "pairs_with_intended_effect_finding": 1,
+      "risk_pairs_by_rule": {
+        "R-004": 32,
+        "R-007": 342,
+        "R-008": 213
+      },
+      "intended_pairs_by_rule": {
+        "R-007": 1
+      },
+      "risk_findings_by_rule": {
+        "R-004": 36,
+        "R-007": 342,
+        "R-008": 215
+      },
+      "intended_findings_by_rule": {
+        "R-007": 1
+      },
+      "intended_effect_pairs": [
+        "cobicistat + darunavir"
+      ],
+      "risk_findings_by_rule_and_value": {
+        "R-007:CYP3A": 271,
+        "R-008:CYP3A": 198,
+        "R-007:CYP1A2": 20,
+        "R-007:CYP2D6": 17,
+        "R-007:CYP2C8": 14,
+        "R-004:P-gp": 12,
+        "R-007:CYP2C9": 10,
+        "R-008:CYP2C19": 9,
+        "R-007:CYP2C19": 8,
+        "R-004:BCRP": 8,
+        "R-004:OAT3": 8,
+        "R-008:CYP1A2": 5,
+        "R-004:OATP1B1": 3,
+        "R-004:OATP1B3": 3,
+        "R-007:CYP2B6": 2,
+        "R-008:CYP2C8": 2,
+        "R-008:CYP2C9": 1,
+        "R-004:MATE1": 1,
+        "R-004:MATE2-K": 1
+      }
+    },
+    "path_b_undocumented_ddinter_does_not_cover_both": {
+      "pairs": 3087,
+      "pairs_with_any_finding": 540,
+      "pairs_with_risk_finding": 540,
+      "pairs_with_intended_effect_finding": 0,
+      "risk_pairs_by_rule": {
+        "R-004": 34,
+        "R-007": 357,
+        "R-008": 165
+      },
+      "intended_pairs_by_rule": {},
+      "risk_findings_by_rule": {
+        "R-004": 36,
+        "R-007": 375,
+        "R-008": 169
+      },
+      "intended_findings_by_rule": {},
+      "intended_effect_pairs": [],
+      "risk_findings_by_rule_and_value": {
+        "R-007:CYP3A": 346,
+        "R-008:CYP3A": 163,
+        "R-007:CYP2C8": 17,
+        "R-004:OAT3": 13,
+        "R-004:BCRP": 12,
+        "R-007:CYP1A2": 10,
+        "R-004:P-gp": 5,
+        "R-008:CYP1A2": 3,
+        "R-004:OAT1": 2,
+        "R-008:CYP2B6": 2,
+        "R-007:CYP2B6": 2,
+        "R-004:MATE1": 1,
+        "R-004:MATE2-K": 1,
+        "R-004:OCT2": 1,
+        "R-008:CYP2C8": 1,
+        "R-004:OATP1B": 1
+      }
+    },
+    "documented_ddinter_actions_where_risk_rule_fires": {
+      "R-004": {
+        "pairs": 195,
+        "actions": {
+          "metabolism": {
+            "n": 66,
+            "share": 0.338,
+            "base_share": 0.554
+          },
+          "absorption": {
+            "n": 58,
+            "share": 0.297,
+            "base_share": 0.039
+          },
+          "excretion": {
+            "n": 36,
+            "share": 0.185,
+            "base_share": 0.013
+          },
+          "synergy": {
+            "n": 18,
+            "share": 0.092,
+            "base_share": 0.205
+          },
+          "unknown": {
+            "n": 12,
+            "share": 0.062,
+            "base_share": 0.184
+          },
+          "others": {
+            "n": 11,
+            "share": 0.056,
+            "base_share": 0.019
+          },
+          "distribution": {
+            "n": 6,
+            "share": 0.031,
+            "base_share": 0.004
+          }
+        }
+      },
+      "R-007": {
+        "pairs": 2568,
+        "actions": {
+          "metabolism": {
+            "n": 2183,
+            "share": 0.85,
+            "base_share": 0.554
+          },
+          "synergy": {
+            "n": 303,
+            "share": 0.118,
+            "base_share": 0.205
+          },
+          "absorption": {
+            "n": 87,
+            "share": 0.034,
+            "base_share": 0.039
+          },
+          "unknown": {
+            "n": 67,
+            "share": 0.026,
+            "base_share": 0.184
+          },
+          "others": {
+            "n": 17,
+            "share": 0.007,
+            "base_share": 0.019
+          },
+          "excretion": {
+            "n": 12,
+            "share": 0.005,
+            "base_share": 0.013
+          },
+          "antagonism": {
+            "n": 2,
+            "share": 0.001,
+            "base_share": 0.013
+          }
+        }
+      },
+      "R-008": {
+        "pairs": 1367,
+        "actions": {
+          "metabolism": {
+            "n": 1215,
+            "share": 0.889,
+            "base_share": 0.554
+          },
+          "synergy": {
+            "n": 108,
+            "share": 0.079,
+            "base_share": 0.205
+          },
+          "absorption": {
+            "n": 43,
+            "share": 0.031,
+            "base_share": 0.039
+          },
+          "unknown": {
+            "n": 29,
+            "share": 0.021,
+            "base_share": 0.184
+          },
+          "distribution": {
+            "n": 14,
+            "share": 0.01,
+            "base_share": 0.004
+          },
+          "others": {
+            "n": 9,
+            "share": 0.007,
+            "base_share": 0.019
+          },
+          "antagonism": {
+            "n": 2,
+            "share": 0.001,
+            "base_share": 0.013
+          },
+          "excretion": {
+            "n": 1,
+            "share": 0.001,
+            "base_share": 0.013
+          }
+        }
+      }
+    },
+    "documented_ddinter_action_base_rate": {
+      "metabolism": 0.554,
+      "synergy": 0.205,
+      "unknown": 0.184,
+      "absorption": 0.039,
+      "others": 0.019,
+      "antagonism": 0.013,
+      "excretion": 0.013,
+      "distribution": 0.004
+    },
+    "documented_pairs_in_set": 13208
+  },
+  "n_boot": 1000,
+  "label": "label_major"
+}

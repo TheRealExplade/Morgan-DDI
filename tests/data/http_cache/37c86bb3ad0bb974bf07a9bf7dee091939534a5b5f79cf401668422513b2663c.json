@@ -1,0 +1,6 @@
+{
+ "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/gabapentin/property/SMILES,ConnectivitySMILES,InChIKey,MolecularFormula/JSON",
+ "status": 200,
+ "body": "{\n  \"PropertyTable\": {\n    \"Properties\": [\n      {\n        \"CID\": 3446,\n        \"MolecularFormula\": \"C9H17NO2\",\n        \"SMILES\": \"C1CCC(CC1)(CC(=O)O)CN\",\n        \"ConnectivitySMILES\": \"C1CCC(CC1)(CC(=O)O)CN\",\n        \"InChIKey\": \"UGJMXCAKCUNAIE-UHFFFAOYSA-N\"\n      }\n    ]\n  }\n}\n",
+ "fetched_on": "2026-11-19"
+}

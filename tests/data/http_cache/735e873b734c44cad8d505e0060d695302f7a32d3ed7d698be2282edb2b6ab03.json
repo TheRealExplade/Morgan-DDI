@@ -1,0 +1,6 @@
+{
+ "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/bupropion%20hydrochloride/property/SMILES,ConnectivitySMILES,InChIKey,MolecularFormula/JSON",
+ "status": 200,
+ "body": "{\n  \"PropertyTable\": {\n    \"Properties\": [\n      {\n        \"CID\": 62884,\n        \"MolecularFormula\": \"C13H19Cl2NO\",\n        \"SMILES\": \"CC(C(=O)C1=CC(=CC=C1)Cl)NC(C)(C)C.Cl\",\n        \"ConnectivitySMILES\": \"CC(C(=O)C1=CC(=CC=C1)Cl)NC(C)(C)C.Cl\",\n        \"InChIKey\": \"HEYVINCGKDONRU-UHFFFAOYSA-N\"\n      }\n    ]\n  }\n}\n",
+ "fetched_on": "2026-11-20"
+}

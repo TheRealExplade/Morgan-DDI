@@ -1,0 +1,6 @@
+{
+ "url": "https://rxnav.nlm.nih.gov/REST/rxcui/153165/related.json?tty=PIN",
+ "status": 200,
+ "body": "{\"relatedGroup\":{\"rxcui\":null,\"conceptGroup\":[{\"tty\":\"PIN\",\"conceptProperties\":[{\"rxcui\":\"1297766\",\"name\":\"atorvastatin calcium trihydrate\",\"synonym\":\"\",\"tty\":\"PIN\",\"language\":\"ENG\",\"suppress\":\"N\",\"umlscui\":\"\"},{\"rxcui\":\"83366\",\"name\":\"atorvastatin calcium\",\"synonym\":\"\",\"tty\":\"PIN\",\"language\":\"ENG\",\"suppress\":\"N\",\"umlscui\":\"\"}]}]}}",
+ "fetched_on": "2026-11-20"
+}

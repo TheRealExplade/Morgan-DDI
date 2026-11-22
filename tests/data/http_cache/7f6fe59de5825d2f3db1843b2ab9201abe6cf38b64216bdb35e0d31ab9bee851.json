@@ -1,0 +1,6 @@
+{
+ "url": "https://rxnav.nlm.nih.gov/REST/rxcui/114477/properties.json",
+ "status": 200,
+ "body": "{\"properties\":{\"rxcui\":\"114477\",\"name\":\"levetiracetam\",\"synonym\":\"\",\"tty\":\"IN\",\"language\":\"ENG\",\"suppress\":\"N\",\"umlscui\":\"\"}}",
+ "fetched_on": "2026-11-19"
+}

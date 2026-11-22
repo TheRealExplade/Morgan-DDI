@@ -1,0 +1,6 @@
+{
+ "url": "https://rxnav.nlm.nih.gov/REST/rxcui/1541733/properties.json",
+ "status": 200,
+ "body": "{\"properties\":{\"rxcui\":\"1541733\",\"name\":\"4-hydroxy acetophenone\",\"synonym\":\"hydroxyacetophenone\",\"tty\":\"IN\",\"language\":\"ENG\",\"suppress\":\"N\",\"umlscui\":\"\"}}",
+ "fetched_on": "2026-11-19"
+}

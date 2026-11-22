@@ -1,0 +1,6 @@
+{
+ "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/guaifenesin/property/SMILES,ConnectivitySMILES,InChIKey,MolecularFormula/JSON",
+ "status": 200,
+ "body": "{\n  \"PropertyTable\": {\n    \"Properties\": [\n      {\n        \"CID\": 3516,\n        \"MolecularFormula\": \"C10H14O4\",\n        \"SMILES\": \"COC1=CC=CC=C1OCC(CO)O\",\n        \"ConnectivitySMILES\": \"COC1=CC=CC=C1OCC(CO)O\",\n        \"InChIKey\": \"HSRJKNPTNIJEKV-UHFFFAOYSA-N\"\n      }\n    ]\n  }\n}\n",
+ "fetched_on": "2026-11-19"
+}

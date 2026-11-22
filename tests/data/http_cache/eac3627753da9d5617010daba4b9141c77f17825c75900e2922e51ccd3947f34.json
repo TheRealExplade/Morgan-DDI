@@ -1,0 +1,6 @@
+{
+ "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/carbamazepine/property/SMILES,ConnectivitySMILES,InChIKey,MolecularFormula/JSON",
+ "status": 200,
+ "body": "{\n  \"PropertyTable\": {\n    \"Properties\": [\n      {\n        \"CID\": 2554,\n        \"MolecularFormula\": \"C15H12N2O\",\n        \"SMILES\": \"C1=CC=C2C(=C1)C=CC3=CC=CC=C3N2C(=O)N\",\n        \"ConnectivitySMILES\": \"C1=CC=C2C(=C1)C=CC3=CC=CC=C3N2C(=O)N\",\n        \"InChIKey\": \"FFGPTBGBLSHEPO-UHFFFAOYSA-N\"\n      }\n    ]\n  }\n}\n",
+ "fetched_on": "2026-11-19"
+}

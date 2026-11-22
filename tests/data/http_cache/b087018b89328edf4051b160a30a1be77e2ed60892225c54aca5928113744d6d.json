@@ -1,0 +1,6 @@
+{
+ "url": "https://rxnav.nlm.nih.gov/REST/rxcui/261624/related.json?tty=IN",
+ "status": 200,
+ "body": "{\"relatedGroup\":{\"rxcui\":null,\"conceptGroup\":[{\"tty\":\"IN\",\"conceptProperties\":[{\"rxcui\":\"40790\",\"name\":\"pantoprazole\",\"synonym\":\"\",\"tty\":\"IN\",\"language\":\"ENG\",\"suppress\":\"N\",\"umlscui\":\"\"}]}]}}",
+ "fetched_on": "2026-11-19"
+}

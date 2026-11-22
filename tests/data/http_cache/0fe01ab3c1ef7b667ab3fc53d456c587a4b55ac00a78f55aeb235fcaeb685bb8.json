@@ -1,0 +1,6 @@
+{
+ "url": "https://rxnav.nlm.nih.gov/REST/rxcui/540043/historystatus.json",
+ "status": 200,
+ "body": "{\"rxcuiStatusHistory\":{\"metaData\":{\"status\":\"Obsolete\",\"source\":\"RXNORM\",\"releaseStartDate\":\"092005\",\"releaseEndDate\":\"\",\"isCurrent\":\"NO\",\"activeStartDate\":\"092005\",\"activeEndDate\":\"092016\",\"remappedDate\":\"\"},\"attributes\":{\"rxcui\":\"540043\",\"name\":\"Carba XP\",\"tty\":\"BN\",\"isMultipleIngredient\":\"YES\",\"isBranded\":\"YES\"},\"definitionalFeatures\":{},\"pack\":{},\"derivedConcepts\":{\"ingredientConcept\":[{\"ingredientRxcui\":\"20217\",\"ingredientName\":\"carbetapentane\"},{\"ingredientRxcui\":\"5032\",\"ingredientName\":\"guaifenesin\"}]}}}",
+ "fetched_on": "2026-11-19"
+}

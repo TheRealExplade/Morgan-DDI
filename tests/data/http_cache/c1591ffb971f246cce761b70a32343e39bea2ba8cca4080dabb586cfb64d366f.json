@@ -1,0 +1,6 @@
+{
+ "url": "https://rxnav.nlm.nih.gov/REST/rxcui/2593055/historystatus.json",
+ "status": 200,
+ "body": "{\"rxcuiStatusHistory\":{\"metaData\":{\"status\":\"NotCurrent\",\"source\":\"MTHSPL\",\"releaseStartDate\":\"032022\",\"releaseEndDate\":\"\",\"isCurrent\":\"NO\",\"activeStartDate\":\"\",\"activeEndDate\":\"\",\"remappedDate\":\"\"},\"attributes\":{\"rxcui\":\"2593055\",\"name\":\"Zinc Oxide 6 g in 100 mL TOPICAL LOTION [Method Men Face with Zinc Oxide Sunscreen]\",\"tty\":\"\",\"isMultipleIngredient\":\"\",\"isBranded\":\"\"},\"definitionalFeatures\":{},\"pack\":{},\"derivedConcepts\":{}}}",
+ "fetched_on": "2026-11-19"
+}

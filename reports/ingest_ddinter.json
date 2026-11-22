@@ -1,0 +1,33 @@
+{
+  "as_of": "2026-11-20",
+  "collapsed_pairs": 1177,
+  "csv_only_pairs": 0,
+  "csv_pairs": 160235,
+  "dropped_pairs": {
+    "both_names_resolve_to_one_drug": 2,
+    "route_or_form_variant_of_plain_entry": 7017,
+    "unresolved_or_ambiguous_drug": 28023
+  },
+  "json_only_pairs": 134930,
+  "json_pairs": 295165,
+  "level_conflicts": 198,
+  "names": 2276,
+  "resolution": {
+    "ambiguous": 123,
+    "unresolved": 70,
+    "verified": 2083
+  },
+  "resolution_detail": {
+    "ambiguous": 123,
+    "unresolved": 70,
+    "verified:biologic:not_applicable": 210,
+    "verified:mixture:not_applicable": 1,
+    "verified:small_molecule": 1608,
+    "verified:small_molecule:unavailable": 98,
+    "verified:unknown:unavailable": 166
+  },
+  "route_variant_names": 86,
+  "source_pairs": 295165,
+  "source_rows": 812712,
+  "stored_pairs": 258946
+}

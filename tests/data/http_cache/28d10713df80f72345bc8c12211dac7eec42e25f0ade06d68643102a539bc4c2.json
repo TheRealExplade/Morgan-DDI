@@ -1,0 +1,6 @@
+{
+ "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/levetiracetam/property/SMILES,ConnectivitySMILES,InChIKey,MolecularFormula/JSON",
+ "status": 200,
+ "body": "{\n  \"PropertyTable\": {\n    \"Properties\": [\n      {\n        \"CID\": 5284583,\n        \"MolecularFormula\": \"C8H14N2O2\",\n        \"SMILES\": \"CC[C@@H](C(=O)N)N1CCCC1=O\",\n        \"ConnectivitySMILES\": \"CCC(C(=O)N)N1CCCC1=O\",\n        \"InChIKey\": \"HPHUVLMMVZITSG-LURJTMIESA-N\"\n      }\n    ]\n  }\n}\n",
+ "fetched_on": "2026-11-19"
+}

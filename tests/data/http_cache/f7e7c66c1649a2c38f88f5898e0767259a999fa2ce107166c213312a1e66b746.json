@@ -1,0 +1,6 @@
+{
+ "url": "https://rxnav.nlm.nih.gov/REST/approximateTerm.json?term=notadrugxyz&maxEntries=20",
+ "status": 200,
+ "body": "{\"approximateGroup\":{\"inputTerm\":null}}",
+ "fetched_on": "2026-11-19"
+}

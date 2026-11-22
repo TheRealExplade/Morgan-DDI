@@ -1,0 +1,6 @@
+{
+ "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/carbidopa/property/SMILES,ConnectivitySMILES,InChIKey,MolecularFormula/JSON",
+ "status": 200,
+ "body": "{\n  \"PropertyTable\": {\n    \"Properties\": [\n      {\n        \"CID\": 34359,\n        \"MolecularFormula\": \"C10H14N2O4\",\n        \"SMILES\": \"C[C@](CC1=CC(=C(C=C1)O)O)(C(=O)O)NN\",\n        \"ConnectivitySMILES\": \"CC(CC1=CC(=C(C=C1)O)O)(C(=O)O)NN\",\n        \"InChIKey\": \"TZFNLOMSOLWIDK-JTQLQIEISA-N\"\n      }\n    ]\n  }\n}\n",
+ "fetched_on": "2026-11-19"
+}

@@ -1,0 +1,721 @@
+{
+  "seed": 20261120,
+  "splits_version": "v1",
+  "recorded_pairs": 203414,
+  "recorded_fingerprint": "cdbee9b274c86a9ebd6a600172c203ebbd67e68f7ac5a6618e0d52257af382d4",
+  "policy": {
+    "evaluation": "exhaustive; every candidate pair scored, no sampling",
+    "negative_pool": "every recorded pair excluded, whatever its label",
+    "training": "degree-matched sampling, resampleable by seed"
+  },
+  "groupings": {
+    "butina": {
+      "settings": {
+        "S0": {
+          "train": {
+            "label_all": {
+              "n_positives": 71983,
+              "n_negatives": 315739,
+              "excluded_recorded_not_positive": 0,
+              "candidates": 387722,
+              "realised_prevalence": 0.185656,
+              "negatives_fingerprint": "b4ac6d6f782fc3cb62279bcf7aa7bd4d49e2134ae19f347d7a92269e0a73b811"
+            },
+            "label_major": {
+              "n_positives": 57460,
+              "n_negatives": 315739,
+              "excluded_recorded_not_positive": 14523,
+              "candidates": 387722,
+              "realised_prevalence": 0.153966,
+              "negatives_fingerprint": "b4ac6d6f782fc3cb62279bcf7aa7bd4d49e2134ae19f347d7a92269e0a73b811"
+            }
+          },
+          "val": {
+            "label_all": {
+              "n_positives": 15526,
+              "n_negatives": 67989,
+              "excluded_recorded_not_positive": 0,
+              "candidates": 83515,
+              "realised_prevalence": 0.185907,
+              "negatives_fingerprint": "46bbe1936582ea0108c1ae9667eaa9e3e8952aa044d28897d84f884855f8c582"
+            },
+            "label_major": {
+              "n_positives": 12487,
+              "n_negatives": 67989,
+              "excluded_recorded_not_positive": 3039,
+              "candidates": 83515,
+              "realised_prevalence": 0.155164,
+              "negatives_fingerprint": "46bbe1936582ea0108c1ae9667eaa9e3e8952aa044d28897d84f884855f8c582"
+            }
+          },
+          "test": {
+            "label_all": {
+              "n_positives": 15466,
+              "n_negatives": 67507,
+              "excluded_recorded_not_positive": 0,
+              "candidates": 82973,
+              "realised_prevalence": 0.186398,
+              "negatives_fingerprint": "2b617c29792824a4abf2f6c3e4979ef4bd8d5c3620699a3a02f6978923e421e6"
+            },
+            "label_major": {
+              "n_positives": 12289,
+              "n_negatives": 67507,
+              "excluded_recorded_not_positive": 3177,
+              "candidates": 82973,
+              "realised_prevalence": 0.154005,
+              "negatives_fingerprint": "2b617c29792824a4abf2f6c3e4979ef4bd8d5c3620699a3a02f6978923e421e6"
+            }
+          }
+        },
+        "S1": {
+          "train": {
+            "label_all": {
+              "n_positives": 103256,
+              "n_negatives": 451675,
+              "excluded_recorded_not_positive": 0,
+              "candidates": 554931,
+              "realised_prevalence": 0.18607,
+              "negatives_fingerprint": "84d30e41c6996f32c6f3f0fa5123735d5f84337e655d493cb6a70013e1d68673"
+            },
+            "label_major": {
+              "n_positives": 82484,
+              "n_negatives": 451675,
+              "excluded_recorded_not_positive": 20772,
+              "candidates": 554931,
+              "realised_prevalence": 0.154418,
+              "negatives_fingerprint": "84d30e41c6996f32c6f3f0fa5123735d5f84337e655d493cb6a70013e1d68673"
+            }
+          },
+          "val": {
+            "label_all": {
+              "n_positives": 44351,
+              "n_negatives": 202285,
+              "excluded_recorded_not_positive": 0,
+              "candidates": 246636,
+              "realised_prevalence": 0.179824,
+              "negatives_fingerprint": "f3d364edf779a940b733e11a7073be4f226e13e5eeb8b526be1b1d60ba572957"
+            },
+            "label_major": {
+              "n_positives": 33334,
+              "n_negatives": 202285,
+              "excluded_recorded_not_positive": 11017,
+              "candidates": 246636,
+              "realised_prevalence": 0.141474,
+              "negatives_fingerprint": "f3d364edf779a940b733e11a7073be4f226e13e5eeb8b526be1b1d60ba572957"
+            }
+          },
+          "test": {
+            "label_all": {
+              "n_positives": 38868,
+              "n_negatives": 195120,
+              "excluded_recorded_not_positive": 0,
+              "candidates": 233988,
+              "realised_prevalence": 0.166111,
+              "negatives_fingerprint": "459327da0ef0d8a2647e717869f83dd8a8ee0817ffa559931a052f42d48f0021"
+            },
+            "label_major": {
+              "n_positives": 29230,
+              "n_negatives": 195120,
+              "excluded_recorded_not_positive": 9638,
+              "candidates": 233988,
+              "realised_prevalence": 0.130287,
+              "negatives_fingerprint": "459327da0ef0d8a2647e717869f83dd8a8ee0817ffa559931a052f42d48f0021"
+            }
+          }
+        },
+        "S2": {
+          "train": {
+            "label_all": {
+              "n_positives": 103256,
+              "n_negatives": 451675,
+              "excluded_recorded_not_positive": 0,
+              "candidates": 554931,
+              "realised_prevalence": 0.18607,
+              "negatives_fingerprint": "84d30e41c6996f32c6f3f0fa5123735d5f84337e655d493cb6a70013e1d68673"
+            },
+            "label_major": {
+              "n_positives": 82484,
+              "n_negatives": 451675,
+              "excluded_recorded_not_positive": 20772,
+              "candidates": 554931,
+              "realised_prevalence": 0.154418,
+              "negatives_fingerprint": "84d30e41c6996f32c6f3f0fa5123735d5f84337e655d493cb6a70013e1d68673"
+            }
+          },
+          "val": {
+            "label_all": {
+              "n_positives": 4896,
+              "n_negatives": 22365,
+              "excluded_recorded_not_positive": 0,
+              "candidates": 27261,
+              "realised_prevalence": 0.179597,
+              "negatives_fingerprint": "a0485255251bd5df280f98cb0ec76dfda1650392303c7a29d1680273f6ad03c3"
+            },
+            "label_major": {
+              "n_positives": 3378,
+              "n_negatives": 22365,
+              "excluded_recorded_not_positive": 1518,
+              "candidates": 27261,
+              "realised_prevalence": 0.13122,
+              "negatives_fingerprint": "a0485255251bd5df280f98cb0ec76dfda1650392303c7a29d1680273f6ad03c3"
+            }
+          },
+          "test": {
+            "label_all": {
+              "n_positives": 3679,
+              "n_negatives": 20852,
+              "excluded_recorded_not_positive": 0,
+              "candidates": 24531,
+              "realised_prevalence": 0.149974,
+              "negatives_fingerprint": "b8151476d32ccace0a3c2970093339ef82b88e55dc1d9b59b95955eda0ece7c2"
+            },
+            "label_major": {
+              "n_positives": 2583,
+              "n_negatives": 20852,
+              "excluded_recorded_not_positive": 1096,
+              "candidates": 24531,
+              "realised_prevalence": 0.11022,
+              "negatives_fingerprint": "b8151476d32ccace0a3c2970093339ef82b88e55dc1d9b59b95955eda0ece7c2"
+            }
+          }
+        }
+      },
+      "degree_skew": {
+        "val": {
+          "ks_vs_train": 0.0652,
+          "median_degree_train": 251.0,
+          "median_degree_val": 241.0
+        },
+        "test": {
+          "ks_vs_train": 0.0975,
+          "median_degree_train": 251.0,
+          "median_degree_test": 196.5
+        }
+      },
+      "train_sampler_primary_label": {
+        "n_positives": 82484,
+        "n_negatives": 82484,
+        "label": "label_major",
+        "setting": "S1",
+        "seed": 20261120,
+        "acceptable_relative_tolerance": 0.2,
+        "rank_window_used": {
+          "24": 59415,
+          "48": 2750,
+          "96": 3908,
+          "192": 7761,
+          "384": 8017,
+          "768": 633
+        },
+        "positives_matched_outside_tolerance": 17884,
+        "positives_matched_outside_tolerance_fraction": 0.216818,
+        "positives_with_no_negative_at_all": 0,
+        "positives_with_no_negative_at_all_fraction": 0.0,
+        "failures_by_top_decile": {},
+        "degree_match": {
+          "per_decile": {
+            "0": {
+              "endpoints": 110,
+              "ks": 0.1909,
+              "positive_median_degree": 4.0,
+              "negative_median_degree": 3.0
+            },
+            "1": {
+              "endpoints": 1871,
+              "ks": 0.0775,
+              "positive_median_degree": 29,
+              "negative_median_degree": 29
+            },
+            "2": {
+              "endpoints": 4664,
+              "ks": 0.0791,
+              "positive_median_degree": 64.0,
+              "negative_median_degree": 63.0
+            },
+            "3": {
+              "endpoints": 8133,
+              "ks": 0.0714,
+              "positive_median_degree": 108,
+              "negative_median_degree": 108
+            },
+            "4": {
+              "endpoints": 12300,
+              "ks": 0.0598,
+              "positive_median_degree": 163.0,
+              "negative_median_degree": 162.0
+            },
+            "5": {
+              "endpoints": 17401,
+              "ks": 0.0728,
+              "positive_median_degree": 228,
+              "negative_median_degree": 226
+            },
+            "6": {
+              "endpoints": 21410,
+              "ks": 0.1342,
+              "positive_median_degree": 282.0,
+              "negative_median_degree": 278.0
+            },
+            "7": {
+              "endpoints": 26130,
+              "ks": 0.2371,
+              "positive_median_degree": 340.0,
+              "negative_median_degree": 330.0
+            },
+            "8": {
+              "endpoints": 31262,
+              "ks": 0.3144,
+              "positive_median_degree": 412.0,
+              "negative_median_degree": 388.0
+            },
+            "9": {
+              "endpoints": 41687,
+              "ks": 0.4685,
+              "positive_median_degree": 551,
+              "negative_median_degree": 470
+            }
+          },
+          "global_ks": 0.1254,
+          "global_positive_median_degree": 345.0,
+          "global_negative_median_degree": 312.0
+        }
+      },
+      "pool_availability_primary_label": {
+        "0": {
+          "drugs": 106,
+          "within_decile_pairs": 5565,
+          "unrecorded_within_decile_pairs": 5523,
+          "unrecorded_fraction": 0.9925,
+          "positive_endpoint_slots_demanded": 110,
+          "pool_covers_demand": true
+        },
+        "1": {
+          "drugs": 105,
+          "within_decile_pairs": 5460,
+          "unrecorded_within_decile_pairs": 5389,
+          "unrecorded_fraction": 0.987,
+          "positive_endpoint_slots_demanded": 1871,
+          "pool_covers_demand": true
+        },
+        "2": {
+          "drugs": 106,
+          "within_decile_pairs": 5565,
+          "unrecorded_within_decile_pairs": 5272,
+          "unrecorded_fraction": 0.9473,
+          "positive_endpoint_slots_demanded": 4664,
+          "pool_covers_demand": true
+        },
+        "3": {
+          "drugs": 105,
+          "within_decile_pairs": 5460,
+          "unrecorded_within_decile_pairs": 4907,
+          "unrecorded_fraction": 0.8987,
+          "positive_endpoint_slots_demanded": 8133,
+          "pool_covers_demand": true
+        },
+        "4": {
+          "drugs": 105,
+          "within_decile_pairs": 5460,
+          "unrecorded_within_decile_pairs": 4607,
+          "unrecorded_fraction": 0.8438,
+          "positive_endpoint_slots_demanded": 12300,
+          "pool_covers_demand": false
+        },
+        "5": {
+          "drugs": 106,
+          "within_decile_pairs": 5565,
+          "unrecorded_within_decile_pairs": 4541,
+          "unrecorded_fraction": 0.816,
+          "positive_endpoint_slots_demanded": 17401,
+          "pool_covers_demand": false
+        },
+        "6": {
+          "drugs": 105,
+          "within_decile_pairs": 5460,
+          "unrecorded_within_decile_pairs": 3667,
+          "unrecorded_fraction": 0.6716,
+          "positive_endpoint_slots_demanded": 21410,
+          "pool_covers_demand": false
+        },
+        "7": {
+          "drugs": 106,
+          "within_decile_pairs": 5565,
+          "unrecorded_within_decile_pairs": 3127,
+          "unrecorded_fraction": 0.5619,
+          "positive_endpoint_slots_demanded": 26130,
+          "pool_covers_demand": false
+        },
+        "8": {
+          "drugs": 105,
+          "within_decile_pairs": 5460,
+          "unrecorded_within_decile_pairs": 2120,
+          "unrecorded_fraction": 0.3883,
+          "positive_endpoint_slots_demanded": 31262,
+          "pool_covers_demand": false
+        },
+        "9": {
+          "drugs": 105,
+          "within_decile_pairs": 5460,
+          "unrecorded_within_decile_pairs": 415,
+          "unrecorded_fraction": 0.076,
+          "positive_endpoint_slots_demanded": 41687,
+          "pool_covers_demand": false
+        }
+      }
+    },
+    "fpident": {
+      "settings": {
+        "S0": {
+          "train": {
+            "label_all": {
+              "n_positives": 69632,
+              "n_negatives": 320531,
+              "excluded_recorded_not_positive": 0,
+              "candidates": 390163,
+              "realised_prevalence": 0.178469,
+              "negatives_fingerprint": "f95f130f5a68722151cb8ec9720c28381891339026a6c877f712f272b18f687b"
+            },
+            "label_major": {
+              "n_positives": 53719,
+              "n_negatives": 320531,
+              "excluded_recorded_not_positive": 15913,
+              "candidates": 390163,
+              "realised_prevalence": 0.143538,
+              "negatives_fingerprint": "f95f130f5a68722151cb8ec9720c28381891339026a6c877f712f272b18f687b"
+            }
+          },
+          "val": {
+            "label_all": {
+              "n_positives": 15107,
+              "n_negatives": 68813,
+              "excluded_recorded_not_positive": 0,
+              "candidates": 83920,
+              "realised_prevalence": 0.180017,
+              "negatives_fingerprint": "9d37a175f53556f1a2eaa1431e464026a2b95911ae3cad28d147707d5c996a05"
+            },
+            "label_major": {
+              "n_positives": 11800,
+              "n_negatives": 68813,
+              "excluded_recorded_not_positive": 3307,
+              "candidates": 83920,
+              "realised_prevalence": 0.146378,
+              "negatives_fingerprint": "9d37a175f53556f1a2eaa1431e464026a2b95911ae3cad28d147707d5c996a05"
+            }
+          },
+          "test": {
+            "label_all": {
+              "n_positives": 15210,
+              "n_negatives": 68801,
+              "excluded_recorded_not_positive": 0,
+              "candidates": 84011,
+              "realised_prevalence": 0.181048,
+              "negatives_fingerprint": "d85d6aa03afc357aa4c53d7329a428872bb418623d696307b094c6cb02c46199"
+            },
+            "label_major": {
+              "n_positives": 11796,
+              "n_negatives": 68801,
+              "excluded_recorded_not_positive": 3414,
+              "candidates": 84011,
+              "realised_prevalence": 0.146358,
+              "negatives_fingerprint": "d85d6aa03afc357aa4c53d7329a428872bb418623d696307b094c6cb02c46199"
+            }
+          }
+        },
+        "S1": {
+          "train": {
+            "label_all": {
+              "n_positives": 99950,
+              "n_negatives": 458146,
+              "excluded_recorded_not_positive": 0,
+              "candidates": 558096,
+              "realised_prevalence": 0.179091,
+              "negatives_fingerprint": "6abd1ace13e737888812826dde933a5c2d47a08da3e89926d2163c9aa8502329"
+            },
+            "label_major": {
+              "n_positives": 77316,
+              "n_negatives": 458146,
+              "excluded_recorded_not_positive": 22634,
+              "candidates": 558096,
+              "realised_prevalence": 0.144391,
+              "negatives_fingerprint": "6abd1ace13e737888812826dde933a5c2d47a08da3e89926d2163c9aa8502329"
+            }
+          },
+          "val": {
+            "label_all": {
+              "n_positives": 42569,
+              "n_negatives": 195256,
+              "excluded_recorded_not_positive": 0,
+              "candidates": 237825,
+              "realised_prevalence": 0.178993,
+              "negatives_fingerprint": "0851fa19024d541e143420fcf2722a8f42ccf283b253438b0ce179cd3b04f6af"
+            },
+            "label_major": {
+              "n_positives": 32577,
+              "n_negatives": 195256,
+              "excluded_recorded_not_positive": 9992,
+              "candidates": 237825,
+              "realised_prevalence": 0.142986,
+              "negatives_fingerprint": "0851fa19024d541e143420fcf2722a8f42ccf283b253438b0ce179cd3b04f6af"
+            }
+          },
+          "test": {
+            "label_all": {
+              "n_positives": 42800,
+              "n_negatives": 198196,
+              "excluded_recorded_not_positive": 0,
+              "candidates": 240996,
+              "realised_prevalence": 0.177596,
+              "negatives_fingerprint": "4976c942283f7a3072d7d06e6d4c5417ed25e881f037c2b2ef50cac99958b28b"
+            },
+            "label_major": {
+              "n_positives": 33047,
+              "n_negatives": 198196,
+              "excluded_recorded_not_positive": 9753,
+              "candidates": 240996,
+              "realised_prevalence": 0.14291,
+              "negatives_fingerprint": "4976c942283f7a3072d7d06e6d4c5417ed25e881f037c2b2ef50cac99958b28b"
+            }
+          }
+        },
+        "S2": {
+          "train": {
+            "label_all": {
+              "n_positives": 99950,
+              "n_negatives": 458146,
+              "excluded_recorded_not_positive": 0,
+              "candidates": 558096,
+              "realised_prevalence": 0.179091,
+              "negatives_fingerprint": "6abd1ace13e737888812826dde933a5c2d47a08da3e89926d2163c9aa8502329"
+            },
+            "label_major": {
+              "n_positives": 77316,
+              "n_negatives": 458146,
+              "excluded_recorded_not_positive": 22634,
+              "candidates": 558096,
+              "realised_prevalence": 0.144391,
+              "negatives_fingerprint": "6abd1ace13e737888812826dde933a5c2d47a08da3e89926d2163c9aa8502329"
+            }
+          },
+          "val": {
+            "label_all": {
+              "n_positives": 4523,
+              "n_negatives": 20677,
+              "excluded_recorded_not_positive": 0,
+              "candidates": 25200,
+              "realised_prevalence": 0.179484,
+              "negatives_fingerprint": "0a0c0105bc532a383dd6122975749a4a06468782ebd37f619cda486de3522dde"
+            },
+            "label_major": {
+              "n_positives": 3426,
+              "n_negatives": 20677,
+              "excluded_recorded_not_positive": 1097,
+              "candidates": 25200,
+              "realised_prevalence": 0.14214,
+              "negatives_fingerprint": "0a0c0105bc532a383dd6122975749a4a06468782ebd37f619cda486de3522dde"
+            }
+          },
+          "test": {
+            "label_all": {
+              "n_positives": 4551,
+              "n_negatives": 21327,
+              "excluded_recorded_not_positive": 0,
+              "candidates": 25878,
+              "realised_prevalence": 0.175864,
+              "negatives_fingerprint": "2c7e419e9aa9faf52b04878537b1636cd252ea58239e4664e334d6bbee11facf"
+            },
+            "label_major": {
+              "n_positives": 3499,
+              "n_negatives": 21327,
+              "excluded_recorded_not_positive": 1052,
+              "candidates": 25878,
+              "realised_prevalence": 0.140941,
+              "negatives_fingerprint": "2c7e419e9aa9faf52b04878537b1636cd252ea58239e4664e334d6bbee11facf"
+            }
+          }
+        }
+      },
+      "degree_skew": {
+        "val": {
+          "ks_vs_train": 0.0289,
+          "median_degree_train": 241,
+          "median_degree_val": 245
+        },
+        "test": {
+          "ks_vs_train": 0.0324,
+          "median_degree_train": 241,
+          "median_degree_test": 241.0
+        }
+      },
+      "train_sampler_primary_label": {
+        "n_positives": 77316,
+        "n_negatives": 77316,
+        "label": "label_major",
+        "setting": "S1",
+        "seed": 20261120,
+        "acceptable_relative_tolerance": 0.2,
+        "rank_window_used": {
+          "24": 57697,
+          "48": 2474,
+          "96": 3633,
+          "192": 6888,
+          "384": 6292,
+          "768": 332
+        },
+        "positives_matched_outside_tolerance": 15329,
+        "positives_matched_outside_tolerance_fraction": 0.198264,
+        "positives_with_no_negative_at_all": 0,
+        "positives_with_no_negative_at_all_fraction": 0.0,
+        "failures_by_top_decile": {},
+        "degree_match": {
+          "per_decile": {
+            "0": {
+              "endpoints": 127,
+              "ks": 0.1969,
+              "positive_median_degree": 5,
+              "negative_median_degree": 4
+            },
+            "1": {
+              "endpoints": 1753,
+              "ks": 0.0787,
+              "positive_median_degree": 27,
+              "negative_median_degree": 26
+            },
+            "2": {
+              "endpoints": 4251,
+              "ks": 0.075,
+              "positive_median_degree": 59,
+              "negative_median_degree": 58
+            },
+            "3": {
+              "endpoints": 7466,
+              "ks": 0.0707,
+              "positive_median_degree": 101.0,
+              "negative_median_degree": 101.0
+            },
+            "4": {
+              "endpoints": 11462,
+              "ks": 0.0498,
+              "positive_median_degree": 155.0,
+              "negative_median_degree": 155.0
+            },
+            "5": {
+              "endpoints": 15883,
+              "ks": 0.0536,
+              "positive_median_degree": 214,
+              "negative_median_degree": 212
+            },
+            "6": {
+              "endpoints": 19688,
+              "ks": 0.1115,
+              "positive_median_degree": 271.0,
+              "negative_median_degree": 268.0
+            },
+            "7": {
+              "endpoints": 24106,
+              "ks": 0.1845,
+              "positive_median_degree": 326.0,
+              "negative_median_degree": 322.0
+            },
+            "8": {
+              "endpoints": 29582,
+              "ks": 0.2888,
+              "positive_median_degree": 403.0,
+              "negative_median_degree": 376.0
+            },
+            "9": {
+              "endpoints": 40314,
+              "ks": 0.4357,
+              "positive_median_degree": 549.0,
+              "negative_median_degree": 466.0
+            }
+          },
+          "global_ks": 0.1154,
+          "global_positive_median_degree": 339.0,
+          "global_negative_median_degree": 306.0
+        }
+      },
+      "pool_availability_primary_label": {
+        "0": {
+          "drugs": 106,
+          "within_decile_pairs": 5565,
+          "unrecorded_within_decile_pairs": 5523,
+          "unrecorded_fraction": 0.9925,
+          "positive_endpoint_slots_demanded": 127,
+          "pool_covers_demand": true
+        },
+        "1": {
+          "drugs": 106,
+          "within_decile_pairs": 5565,
+          "unrecorded_within_decile_pairs": 5454,
+          "unrecorded_fraction": 0.9801,
+          "positive_endpoint_slots_demanded": 1753,
+          "pool_covers_demand": true
+        },
+        "2": {
+          "drugs": 106,
+          "within_decile_pairs": 5565,
+          "unrecorded_within_decile_pairs": 5329,
+          "unrecorded_fraction": 0.9576,
+          "positive_endpoint_slots_demanded": 4251,
+          "pool_covers_demand": true
+        },
+        "3": {
+          "drugs": 105,
+          "within_decile_pairs": 5460,
+          "unrecorded_within_decile_pairs": 4920,
+          "unrecorded_fraction": 0.9011,
+          "positive_endpoint_slots_demanded": 7466,
+          "pool_covers_demand": true
+        },
+        "4": {
+          "drugs": 106,
+          "within_decile_pairs": 5565,
+          "unrecorded_within_decile_pairs": 4782,
+          "unrecorded_fraction": 0.8593,
+          "positive_endpoint_slots_demanded": 11462,
+          "pool_covers_demand": false
+        },
+        "5": {
+          "drugs": 106,
+          "within_decile_pairs": 5565,
+          "unrecorded_within_decile_pairs": 4675,
+          "unrecorded_fraction": 0.8401,
+          "positive_endpoint_slots_demanded": 15883,
+          "pool_covers_demand": false
+        },
+        "6": {
+          "drugs": 105,
+          "within_decile_pairs": 5460,
+          "unrecorded_within_decile_pairs": 3739,
+          "unrecorded_fraction": 0.6848,
+          "positive_endpoint_slots_demanded": 19688,
+          "pool_covers_demand": false
+        },
+        "7": {
+          "drugs": 106,
+          "within_decile_pairs": 5565,
+          "unrecorded_within_decile_pairs": 3032,
+          "unrecorded_fraction": 0.5448,
+          "positive_endpoint_slots_demanded": 24106,
+          "pool_covers_demand": false
+        },
+        "8": {
+          "drugs": 106,
+          "within_decile_pairs": 5565,
+          "unrecorded_within_decile_pairs": 2389,
+          "unrecorded_fraction": 0.4293,
+          "positive_endpoint_slots_demanded": 29582,
+          "pool_covers_demand": false
+        },
+        "9": {
+          "drugs": 105,
+          "within_decile_pairs": 5460,
+          "unrecorded_within_decile_pairs": 521,
+          "unrecorded_fraction": 0.0954,
+          "positive_endpoint_slots_demanded": 40314,
+          "pool_covers_demand": false
+        }
+      }
+    }
+  }
+}

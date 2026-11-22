@@ -1,0 +1,6 @@
+{
+ "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/fluoroestradiol%20F-18/property/SMILES,ConnectivitySMILES,InChIKey,MolecularFormula/JSON",
+ "status": 200,
+ "body": "{\n  \"PropertyTable\": {\n    \"Properties\": [\n      {\n        \"CID\": 10869981,\n        \"MolecularFormula\": \"C18H23FO2\",\n        \"SMILES\": \"C[C@]12CC[C@H]3[C@H]([C@@H]1C[C@H]([C@@H]2O)[18F])CCC4=C3C=CC(=C4)O\",\n        \"ConnectivitySMILES\": \"CC12CCC3C(C1CC(C2O)F)CCC4=C3C=CC(=C4)O\",\n        \"InChIKey\": \"KDLLNMRYZGUVMA-ZYMZXAKXSA-N\"\n      }\n    ]\n  }\n}\n",
+ "fetched_on": "2026-11-20"
+}

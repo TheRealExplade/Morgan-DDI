@@ -1,0 +1,6 @@
+{
+ "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/levalbuterol/property/SMILES,ConnectivitySMILES,InChIKey,MolecularFormula/JSON",
+ "status": 200,
+ "body": "{\n  \"PropertyTable\": {\n    \"Properties\": [\n      {\n        \"CID\": 123600,\n        \"MolecularFormula\": \"C13H21NO3\",\n        \"SMILES\": \"CC(C)(C)NC[C@@H](C1=CC(=C(C=C1)O)CO)O\",\n        \"ConnectivitySMILES\": \"CC(C)(C)NCC(C1=CC(=C(C=C1)O)CO)O\",\n        \"InChIKey\": \"NDAUXUAQIAJITI-LBPRGKRZSA-N\"\n      }\n    ]\n  }\n}\n",
+ "fetched_on": "2026-11-19"
+}

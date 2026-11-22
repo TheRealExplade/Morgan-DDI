@@ -1,0 +1,6 @@
+{
+ "url": "https://rxnav.nlm.nih.gov/REST/rxcui/128793/historystatus.json",
+ "status": 200,
+ "body": "{\"rxcuiStatusHistory\":{\"metaData\":{\"status\":\"Obsolete\",\"source\":\"RXNORM\",\"releaseStartDate\":\"042005\",\"releaseEndDate\":\"\",\"isCurrent\":\"NO\",\"activeStartDate\":\"042005\",\"activeEndDate\":\"102022\",\"remappedDate\":\"\"},\"attributes\":{\"rxcui\":\"128793\",\"name\":\"Vicodin\",\"tty\":\"BN\",\"isMultipleIngredient\":\"YES\",\"isBranded\":\"YES\"},\"definitionalFeatures\":{},\"pack\":{},\"derivedConcepts\":{\"ingredientConcept\":[{\"ingredientRxcui\":\"161\",\"ingredientName\":\"acetaminophen\"},{\"ingredientRxcui\":\"5489\",\"ingredientName\":\"hydrocodone\"}]}}}",
+ "fetched_on": "2026-11-19"
+}

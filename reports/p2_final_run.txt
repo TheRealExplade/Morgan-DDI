@@ -1,0 +1,31 @@
+butina seed0 S0: trained 111703 pairs in 57s (best_iter 990)
+butina seed0 S1: trained 160298 pairs in 78s (best_iter 402)
+  butina seed0 S0: scored 76461 pairs, abstained 0.0000
+  butina seed0 S1: scored 219073 pairs, abstained 0.3437
+  butina seed0 S2: scored 23435 pairs, abstained 0.5731
+butina seed1 S0: trained 111721 pairs in 47s (best_iter 998)
+butina seed1 S1: trained 160328 pairs in 85s (best_iter 705)
+  butina seed1 S0: scored 76461 pairs, abstained 0.0000
+  butina seed1 S1: scored 219073 pairs, abstained 0.3437
+  butina seed1 S2: scored 23435 pairs, abstained 0.5731
+butina seed2 S0: trained 111695 pairs in 49s (best_iter 998)
+butina seed2 S1: trained 160271 pairs in 87s (best_iter 631)
+  butina seed2 S0: scored 76461 pairs, abstained 0.0000
+  butina seed2 S1: scored 219073 pairs, abstained 0.3437
+  butina seed2 S2: scored 23435 pairs, abstained 0.5731
+fpident seed0 S0: trained 106324 pairs in 51s (best_iter 999)
+fpident seed0 S1: trained 153017 pairs in 104s (best_iter 979)
+  fpident seed0 S0: scored 78264 pairs, abstained 0.0000
+  fpident seed0 S1: scored 221639 pairs, abstained 0.2701
+  fpident seed0 S2: scored 23484 pairs, abstained 0.4689
+fpident seed1 S0: trained 106342 pairs in 49s (best_iter 994)
+fpident seed1 S1: trained 153051 pairs in 100s (best_iter 975)
+  fpident seed1 S0: scored 78264 pairs, abstained 0.0000
+  fpident seed1 S1: scored 221639 pairs, abstained 0.2701
+  fpident seed1 S2: scored 23484 pairs, abstained 0.4689
+fpident seed2 S0: trained 106355 pairs in 57s (best_iter 999)
+fpident seed2 S1: trained 153017 pairs in 127s (best_iter 992)
+  fpident seed2 S0: scored 78264 pairs, abstained 0.0000
+  fpident seed2 S1: scored 221639 pairs, abstained 0.2701
+  fpident seed2 S2: scored 23484 pairs, abstained 0.4689
+peak RSS 551 MB

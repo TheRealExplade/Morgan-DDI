@@ -1,0 +1,6 @@
+{
+ "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/mirtazapine/property/SMILES,ConnectivitySMILES,InChIKey,MolecularFormula/JSON",
+ "status": 200,
+ "body": "{\n  \"PropertyTable\": {\n    \"Properties\": [\n      {\n        \"CID\": 4205,\n        \"MolecularFormula\": \"C17H19N3\",\n        \"SMILES\": \"CN1CCN2C(C1)C3=CC=CC=C3CC4=C2N=CC=C4\",\n        \"ConnectivitySMILES\": \"CN1CCN2C(C1)C3=CC=CC=C3CC4=C2N=CC=C4\",\n        \"InChIKey\": \"RONZAEMNMFQXRA-UHFFFAOYSA-N\"\n      }\n    ]\n  }\n}\n",
+ "fetched_on": "2026-11-19"
+}

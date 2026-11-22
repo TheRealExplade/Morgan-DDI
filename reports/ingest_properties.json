@@ -1,0 +1,393 @@
+{
+  "as_of": {
+    "FDA:dd_index": "2023-06-05",
+    "FDA:examples": "2026-05-29"
+  },
+  "claims_by_field": {
+    "cyp_inducer": 61,
+    "cyp_inhibitor": 121,
+    "cyp_substrate": 120,
+    "transporter_inhibitor": 73,
+    "transporter_substrate": 50
+  },
+  "claims_stored": 425,
+  "coverage_by_family": {
+    "cyp_inducer": 33,
+    "cyp_inhibitor": 84,
+    "cyp_substrate": 106,
+    "transporter_inhibitor": 41,
+    "transporter_substrate": 32
+  },
+  "curated": {
+    "pd_flags_csv": "data\\curated\\pd_flags.csv",
+    "rows": 0,
+    "status": "awaiting_curation"
+  },
+  "cyp_labels": {
+    "CYP1A2": {
+      "by_field": {
+        "cyp_inducer": {
+          "moderate": 3
+        },
+        "cyp_inhibitor": {
+          "moderate": 5,
+          "strong": 1,
+          "weak": 4
+        },
+        "cyp_substrate": {
+          "moderate": 3,
+          "strong": 8
+        }
+      },
+      "total_drugs": {
+        "cyp_inducer": 3,
+        "cyp_inhibitor": 10,
+        "cyp_substrate": 11
+      }
+    },
+    "CYP2B6": {
+      "by_field": {
+        "cyp_inducer": {
+          "moderate": 2,
+          "strong": 1,
+          "weak": 5
+        },
+        "cyp_inhibitor": {
+          "weak": 4
+        },
+        "cyp_substrate": {
+          "moderate": 1,
+          "strong": 1
+        }
+      },
+      "total_drugs": {
+        "cyp_inducer": 8,
+        "cyp_inhibitor": 4,
+        "cyp_substrate": 2
+      }
+    },
+    "CYP2C19": {
+      "by_field": {
+        "cyp_inducer": {
+          "moderate": 4,
+          "strong": 1,
+          "weak": 2
+        },
+        "cyp_inhibitor": {
+          "moderate": 3,
+          "strong": 4,
+          "weak": 2
+        },
+        "cyp_substrate": {
+          "moderate": 4,
+          "strong": 2
+        }
+      },
+      "total_drugs": {
+        "cyp_inducer": 7,
+        "cyp_inhibitor": 9,
+        "cyp_substrate": 6
+      }
+    },
+    "CYP2C8": {
+      "by_field": {
+        "cyp_inducer": {
+          "moderate": 1
+        },
+        "cyp_inhibitor": {
+          "moderate": 5,
+          "strong": 1,
+          "weak": 4
+        },
+        "cyp_substrate": {
+          "moderate": 7,
+          "strong": 2
+        }
+      },
+      "total_drugs": {
+        "cyp_inducer": 1,
+        "cyp_inhibitor": 10,
+        "cyp_substrate": 9
+      }
+    },
+    "CYP2C9": {
+      "by_field": {
+        "cyp_inducer": {
+          "moderate": 2,
+          "weak": 6
+        },
+        "cyp_inhibitor": {
+          "moderate": 3,
+          "weak": 6
+        },
+        "cyp_substrate": {
+          "moderate": 4,
+          "strong": 1
+        }
+      },
+      "total_drugs": {
+        "cyp_inducer": 8,
+        "cyp_inhibitor": 9,
+        "cyp_substrate": 5
+      }
+    },
+    "CYP2D6": {
+      "by_field": {
+        "cyp_inhibitor": {
+          "moderate": 6,
+          "strong": 5,
+          "weak": 10
+        },
+        "cyp_substrate": {
+          "moderate": 8,
+          "strong": 8
+        }
+      },
+      "total_drugs": {
+        "cyp_inhibitor": 21,
+        "cyp_substrate": 16
+      }
+    },
+    "CYP3A": {
+      "by_field": {
+        "cyp_inducer": {
+          "moderate": 11,
+          "strong": 8,
+          "weak": 8
+        },
+        "cyp_inhibitor": {
+          "moderate": 11,
+          "strong": 14,
+          "weak": 20
+        },
+        "cyp_substrate": {
+          "moderate": 20,
+          "strong": 40
+        }
+      },
+      "total_drugs": {
+        "cyp_inducer": 27,
+        "cyp_inhibitor": 45,
+        "cyp_substrate": 60
+      }
+    }
+  },
+  "drugs_with_claims": 228,
+  "names": {
+    "FDA:dd_index": 26,
+    "FDA:examples": 244
+  },
+  "resolution": {
+    "ambiguous": 1,
+    "unresolved": 1,
+    "verified": 230
+  },
+  "skipped_examples": {
+    "combination_regimen": [
+      "atazanavir and ritonavir",
+      "elvitegravir and ritonavir",
+      "indinavir and ritonavir",
+      "lopinavir and ritonavir",
+      "lumacaftor and ivacaftor",
+      "paritaprevir and ritonavir and (ombitasvir and/or dasabuvir)",
+      "saquinavir and ritonavir",
+      "Sofosbuvir and Velpatasvir and Voxilaprevir"
+    ],
+    "drug_class": [
+      "oral contraceptives"
+    ],
+    "out_of_scope": [
+      "curcumin",
+      "grapefruit juice",
+      "piperine",
+      "tobacco (smoking)"
+    ]
+  },
+  "skipped_names": {
+    "combination_regimen": 9,
+    "drug_class": 1,
+    "out_of_scope": 4
+  },
+  "source_rows": {
+    "FDA:dd_index": 32,
+    "FDA:examples": 419
+  },
+  "strength_conflicts": [
+    {
+      "cells": [
+        "2D6 moderate sensitive substrate",
+        "2D6 sensitive substrate"
+      ],
+      "drug_key": "dk_PNVNVHUZROJLTJ-UHFFFAOYSA-N",
+      "field": "cyp_substrate",
+      "grades": [
+        "moderate",
+        "strong"
+      ],
+      "kept": "strong",
+      "source": "FDA:examples",
+      "value": "CYP2D6"
+    }
+  ],
+  "transporter_labels": {
+    "BCRP": {
+      "by_field": {
+        "transporter_inhibitor": {
+          "unknown": 19
+        },
+        "transporter_substrate": {
+          "unknown": 2
+        }
+      },
+      "total_drugs": {
+        "transporter_inhibitor": 19,
+        "transporter_substrate": 2
+      }
+    },
+    "MATE1": {
+      "by_field": {
+        "transporter_inhibitor": {
+          "unknown": 6
+        },
+        "transporter_substrate": {
+          "unknown": 1
+        }
+      },
+      "total_drugs": {
+        "transporter_inhibitor": 6,
+        "transporter_substrate": 1
+      }
+    },
+    "MATE2-K": {
+      "by_field": {
+        "transporter_inhibitor": {
+          "unknown": 6
+        },
+        "transporter_substrate": {
+          "unknown": 1
+        }
+      },
+      "total_drugs": {
+        "transporter_inhibitor": 6,
+        "transporter_substrate": 1
+      }
+    },
+    "OAT1": {
+      "by_field": {
+        "transporter_inhibitor": {
+          "unknown": 1
+        },
+        "transporter_substrate": {
+          "unknown": 4
+        }
+      },
+      "total_drugs": {
+        "transporter_inhibitor": 1,
+        "transporter_substrate": 4
+      }
+    },
+    "OAT3": {
+      "by_field": {
+        "transporter_inhibitor": {
+          "unknown": 4
+        },
+        "transporter_substrate": {
+          "unknown": 10
+        }
+      },
+      "total_drugs": {
+        "transporter_inhibitor": 4,
+        "transporter_substrate": 10
+      }
+    },
+    "OATP1B": {
+      "by_field": {
+        "transporter_inhibitor": {
+          "unknown": 2
+        },
+        "transporter_substrate": {
+          "unknown": 1
+        }
+      },
+      "total_drugs": {
+        "transporter_inhibitor": 2,
+        "transporter_substrate": 1
+      }
+    },
+    "OATP1B1": {
+      "by_field": {
+        "transporter_inhibitor": {
+          "unknown": 6
+        },
+        "transporter_substrate": {
+          "unknown": 13
+        }
+      },
+      "total_drugs": {
+        "transporter_inhibitor": 6,
+        "transporter_substrate": 13
+      }
+    },
+    "OATP1B3": {
+      "by_field": {
+        "transporter_inhibitor": {
+          "unknown": 5
+        },
+        "transporter_substrate": {
+          "unknown": 12
+        }
+      },
+      "total_drugs": {
+        "transporter_inhibitor": 5,
+        "transporter_substrate": 12
+      }
+    },
+    "OCT2": {
+      "by_field": {
+        "transporter_inhibitor": {
+          "unknown": 4
+        },
+        "transporter_substrate": {
+          "unknown": 1
+        }
+      },
+      "total_drugs": {
+        "transporter_inhibitor": 4,
+        "transporter_substrate": 1
+      }
+    },
+    "P-gp": {
+      "by_field": {
+        "transporter_inhibitor": {
+          "unknown": 20
+        },
+        "transporter_substrate": {
+          "unknown": 5
+        }
+      },
+      "total_drugs": {
+        "transporter_inhibitor": 20,
+        "transporter_substrate": 5
+      }
+    }
+  },
+  "unresolved_names": [
+    {
+      "drug_key": "dk_unresolved_s-warfarin",
+      "name": "S-warfarin",
+      "status": "unresolved"
+    },
+    {
+      "drug_key": "dk_unresolved_peginterferon-alpha-2a",
+      "name": "peginterferon alpha-2a",
+      "status": "ambiguous"
+    }
+  ],
+  "validation": {
+    "gold_only": [],
+    "gold_statements": 31,
+    "grade_agrees": 31,
+    "grade_differs": [],
+    "in_both_pages": 31
+  }
+}

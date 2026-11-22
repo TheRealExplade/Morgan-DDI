@@ -1,0 +1,6 @@
+{
+ "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/hydrocodone/property/SMILES,ConnectivitySMILES,InChIKey,MolecularFormula/JSON",
+ "status": 200,
+ "body": "{\n  \"PropertyTable\": {\n    \"Properties\": [\n      {\n        \"CID\": 5284569,\n        \"MolecularFormula\": \"C18H21NO3\",\n        \"SMILES\": \"CN1CC[C@]23[C@@H]4[C@H]1CC5=C2C(=C(C=C5)OC)O[C@H]3C(=O)CC4\",\n        \"ConnectivitySMILES\": \"CN1CCC23C4C1CC5=C2C(=C(C=C5)OC)OC3C(=O)CC4\",\n        \"InChIKey\": \"LLPOLZWFYMWNKH-CMKMFDCUSA-N\"\n      }\n    ]\n  }\n}\n",
+ "fetched_on": "2026-11-19"
+}

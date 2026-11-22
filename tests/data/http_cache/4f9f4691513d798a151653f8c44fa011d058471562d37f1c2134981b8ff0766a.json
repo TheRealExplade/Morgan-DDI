@@ -1,0 +1,6 @@
+{
+ "url": "https://rxnav.nlm.nih.gov/REST/rxcui/283548/historystatus.json",
+ "status": 200,
+ "body": "{\"rxcuiStatusHistory\":{\"metaData\":{\"status\":\"NotCurrent\",\"source\":\"DRUGBANK\",\"releaseStartDate\":\"042005\",\"releaseEndDate\":\"\",\"isCurrent\":\"NO\",\"activeStartDate\":\"\",\"activeEndDate\":\"\",\"remappedDate\":\"\"},\"attributes\":{\"rxcui\":\"283548\",\"name\":\"Carbo vegetabilis\",\"tty\":\"IN\",\"isMultipleIngredient\":\"\",\"isBranded\":\"\"},\"definitionalFeatures\":{},\"pack\":{},\"derivedConcepts\":{}}}",
+ "fetched_on": "2026-11-19"
+}

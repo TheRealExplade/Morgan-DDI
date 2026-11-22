@@ -1,0 +1,6 @@
+{
+ "url": "https://rxnav.nlm.nih.gov/REST/rxcui.json?name=predni&search=2",
+ "status": 200,
+ "body": "{\"idGroup\":{}}",
+ "fetched_on": "2026-11-19"
+}

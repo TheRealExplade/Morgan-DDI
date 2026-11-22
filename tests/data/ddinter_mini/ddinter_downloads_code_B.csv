@@ -1,0 +1,27 @@
+DDInterID_A,Drug_A,DDInterID_B,Drug_B,Level
+DDInter1841,Tramadol,DDInter413,Clopidogrel,Moderate
+DDInter1951,Warfarin,DDInter83,Amoxicillin,Moderate
+DDInter20,Acetylsalicylic acid,DDInter108,Apixaban,Major
+DDInter413,Clopidogrel,DDInter108,Apixaban,Major
+DDInter743,Fluconazole,DDInter108,Apixaban,Moderate
+DDInter1662,Sertraline,DDInter108,Apixaban,Moderate
+DDInter1951,Warfarin,DDInter108,Apixaban,Major
+DDInter413,Clopidogrel,DDInter20,Acetylsalicylic acid,Moderate
+DDInter676,Esomeprazole,DDInter20,Acetylsalicylic acid,Minor
+DDInter1340,Omeprazole,DDInter20,Acetylsalicylic acid,Minor
+DDInter1951,Warfarin,DDInter20,Acetylsalicylic acid,Major
+DDInter1340,Omeprazole,DDInter413,Clopidogrel,Major
+DDInter20,Acetylsalicylic acid,DDInter1662,Sertraline,Moderate
+DDInter676,Esomeprazole,DDInter413,Clopidogrel,Major
+DDInter743,Fluconazole,DDInter413,Clopidogrel,Major
+DDInter413,Clopidogrel,DDInter1662,Sertraline,Moderate
+DDInter1951,Warfarin,DDInter413,Clopidogrel,Major
+DDInter1340,Omeprazole,DDInter1951,Warfarin,Moderate
+DDInter1841,Tramadol,DDInter1951,Warfarin,Moderate
+DDInter1951,Warfarin,DDInter676,Esomeprazole,Moderate
+DDInter743,Fluconazole,DDInter1951,Warfarin,Major
+DDInter1951,Warfarin,DDInter1662,Sertraline,Moderate
+DDInter1841,Tramadol,DDInter20,Acetylsalicylic acid,Unknown
+DDInter743,Fluconazole,DDInter20,Acetylsalicylic acid,Unknown
+DDInter413,Clopidogrel,DDInter83,Amoxicillin,Unknown
+DDInter20,Acetylsalicylic acid,DDInter83,Amoxicillin,Unknown

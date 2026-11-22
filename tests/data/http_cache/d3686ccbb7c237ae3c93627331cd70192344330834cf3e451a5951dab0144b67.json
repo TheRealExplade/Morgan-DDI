@@ -1,0 +1,6 @@
+{
+ "url": "https://rxnav.nlm.nih.gov/REST/rxcui/605496/properties.json",
+ "status": 200,
+ "body": "{\"properties\":{\"rxcui\":\"605496\",\"name\":\"carbetapentane / guaifenesin\",\"synonym\":\"\",\"tty\":\"MIN\",\"language\":\"ENG\",\"suppress\":\"N\",\"umlscui\":\"\"}}",
+ "fetched_on": "2026-11-19"
+}

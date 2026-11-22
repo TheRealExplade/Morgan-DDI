@@ -1,0 +1,6 @@
+{
+ "url": "https://rxnav.nlm.nih.gov/REST/rxclass/class/byRxcui.json?rxcui=10178",
+ "status": 200,
+ "body": "{\"rxclassDrugInfoList\":{\"rxclassDrugInfo\":[{\"minConcept\":{\"rxcui\":\"10178\",\"name\":\"sulfamethazine\",\"tty\":\"IN\"},\"rxclassMinConceptItem\":{\"classId\":\"763875007\",\"className\":\"Sulfonamide-containing product\",\"classType\":\"STRUCT\",\"classUrl\":\"http://snomed.info/id/763875007\"},\"rela\":\"isa_structure\",\"relaSource\":\"SNOMEDCT\"},{\"minConcept\":{\"rxcui\":\"10178\",\"name\":\"sulfamethazine\",\"tty\":\"IN\"},\"rxclassMinConceptItem\":{\"classId\":\"D013418\",\"className\":\"Sulfamethazine\",\"classType\":\"CHEM\"},\"rela\":\"has_ingredient\",\"relaSource\":\"MEDRT\"},{\"minConcept\":{\"rxcui\":\"10178\",\"name\":\"sulfamethazine\",\"tty\":\"IN\"},\"rxclassMinConceptItem\":{\"classId\":\"J01EB\",\"className\":\"Short-acting sulfonamides\",\"classType\":\"ATC1-4\"},\"rela\":\"\",\"relaSource\":\"ATC\"}]}}",
+ "fetched_on": "2026-11-19"
+}

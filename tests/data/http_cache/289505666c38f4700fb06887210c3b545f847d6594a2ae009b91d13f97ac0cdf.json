@@ -1,0 +1,6 @@
+{
+ "url": "https://rxnav.nlm.nih.gov/REST/rxcui/1172536/historystatus.json",
+ "status": 200,
+ "body": "{\"rxcuiStatusHistory\":{\"metaData\":{\"status\":\"Obsolete\",\"source\":\"RXNORM\",\"releaseStartDate\":\"102011\",\"releaseEndDate\":\"\",\"isCurrent\":\"NO\",\"activeStartDate\":\"102011\",\"activeEndDate\":\"042013\",\"remappedDate\":\"\"},\"attributes\":{\"rxcui\":\"1172536\",\"name\":\"Ed ChlorPed Oral Liquid Product\",\"tty\":\"SBDG\",\"isMultipleIngredient\":\"NO\",\"isBranded\":\"YES\"},\"definitionalFeatures\":{\"doseFormGroupConcept\":[{\"doseFormGroupRxcui\":\"1151137\",\"doseFormGroupName\":\"Oral Liquid Product\"}]},\"pack\":{},\"derivedConcepts\":{\"ingredientConcept\":[{\"ingredientRxcui\":\"2400\",\"ingredientName\":\"chlorpheniramine\"}]}}}",
+ "fetched_on": "2026-11-19"
+}

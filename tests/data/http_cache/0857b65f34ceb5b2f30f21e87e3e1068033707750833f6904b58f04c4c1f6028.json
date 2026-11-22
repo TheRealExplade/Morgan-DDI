@@ -1,0 +1,6 @@
+{
+ "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/chlorpheniramine%20maleate/property/SMILES,ConnectivitySMILES,InChIKey,MolecularFormula/JSON",
+ "status": 200,
+ "body": "{\n  \"PropertyTable\": {\n    \"Properties\": [\n      {\n        \"CID\": 5281068,\n        \"MolecularFormula\": \"C20H23ClN2O4\",\n        \"SMILES\": \"CN(C)CCC(C1=CC=C(C=C1)Cl)C2=CC=CC=N2.C(=C\\\\C(=O)O)\\\\C(=O)O\",\n        \"ConnectivitySMILES\": \"CN(C)CCC(C1=CC=C(C=C1)Cl)C2=CC=CC=N2.C(=CC(=O)O)C(=O)O\",\n        \"InChIKey\": \"DBAKFASWICGISY-BTJKTKAUSA-N\"\n      }\n    ]\n  }\n}\n",
+ "fetched_on": "2026-11-20"
+}

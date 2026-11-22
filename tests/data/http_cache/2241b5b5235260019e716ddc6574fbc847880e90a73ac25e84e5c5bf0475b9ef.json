@@ -1,0 +1,6 @@
+{
+ "url": "https://rxnav.nlm.nih.gov/REST/rxcui.json?name=doxycycline%20hyclate&search=2",
+ "status": 200,
+ "body": "{\"idGroup\":{\"rxnormId\":[\"23663\"]}}",
+ "fetched_on": "2026-11-19"
+}

@@ -1,0 +1,6 @@
+{
+ "url": "https://rxnav.nlm.nih.gov/REST/rxclass/class/byRxcui.json?rxcui=314709",
+ "status": 200,
+ "body": "{\"rxclassDrugInfoList\":{\"rxclassDrugInfo\":[{\"minConcept\":{\"rxcui\":\"314709\",\"name\":\"ornithine, (L)-isomer\",\"tty\":\"IN\"},\"rxclassMinConceptItem\":{\"classId\":\"D009952\",\"className\":\"Ornithine\",\"classType\":\"CHEM\"},\"rela\":\"has_ingredient\",\"relaSource\":\"MEDRT\"}]}}",
+ "fetched_on": "2026-11-19"
+}

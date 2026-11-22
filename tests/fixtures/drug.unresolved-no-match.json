@@ -1,0 +1,32 @@
+{
+  "drug_key": "dk_unresolved_notadrugxyz",
+  "canonical_name": "notadrugxyz",
+  "rxcui": null,
+  "pubchem_cid": null,
+  "chembl_id": null,
+  "smiles_raw": null,
+  "smiles_std": null,
+  "inchikey": null,
+  "inchikey_skeleton": null,
+  "modality": "unknown",
+  "identity_status": "unresolved",
+  "structure_status": "unavailable",
+  "ingredients": [],
+  "candidates": [],
+  "provenance": [
+    {
+      "kind": "retrieved",
+      "source": "RxNorm:approximateTerm:term=notadrugxyz;candidates=0",
+      "confidence": null,
+      "as_of": "2026-11-19",
+      "model_version": null
+    },
+    {
+      "kind": "inferred",
+      "source": "D1:decision:no exact or approximate match",
+      "confidence": null,
+      "as_of": null,
+      "model_version": null
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+ "url": "https://rxnav.nlm.nih.gov/REST/rxcui/1161461/properties.json",
+ "status": 200,
+ "body": "{\"properties\":{\"rxcui\":\"1161461\",\"name\":\"fluvoxamine Pill\",\"synonym\":\"\",\"tty\":\"SCDG\",\"language\":\"ENG\",\"suppress\":\"N\",\"umlscui\":\"\"}}",
+ "fetched_on": "2026-11-19"
+}

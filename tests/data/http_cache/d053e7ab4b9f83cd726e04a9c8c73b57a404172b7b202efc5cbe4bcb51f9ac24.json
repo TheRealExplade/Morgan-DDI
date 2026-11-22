@@ -1,0 +1,6 @@
+{
+ "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/valproic%20acid/property/SMILES,ConnectivitySMILES,InChIKey,MolecularFormula/JSON",
+ "status": 200,
+ "body": "{\n  \"PropertyTable\": {\n    \"Properties\": [\n      {\n        \"CID\": 3121,\n        \"MolecularFormula\": \"C8H16O2\",\n        \"SMILES\": \"CCCC(CCC)C(=O)O\",\n        \"ConnectivitySMILES\": \"CCCC(CCC)C(=O)O\",\n        \"InChIKey\": \"NIJJYAXOARWZEE-UHFFFAOYSA-N\"\n      }\n    ]\n  }\n}\n",
+ "fetched_on": "2026-11-20"
+}

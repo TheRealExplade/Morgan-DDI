@@ -1,0 +1,39 @@
+# DRY RUN — RxClass pd_flag ingest into a COPY of data/ddi.sqlite (2026-11-22). The live store was not written.
+# Produced by a scratch verification script: ingest via ddi.data.pd_classes.ingest, then ddi.reasoning.reach.compute and ddi.data.card.build_card,
+# compared with the current reports/r2_reach.json and reports/dataset_card.json. Card lines for degree_hist/top_degree are tuple-vs-list artifacts and are omitted.
+INGEST (copy): {"by_flag": {"anticoagulant": 19, "antiplatelet": 9, "cns_depressant": 33, "hyperkalaemic": 26, "serotonergic": 43}, "claims": 245, "drugs_flagged": 130, "drugs_queried": 2094}
+reach: metabolic keys compared 10 differing []
+populations: {
+ "metabolic": {
+  "drugs": 228,
+  "drugs_in_ddinter_graph": 214,
+  "pairs": 25878,
+  "documented": 13208,
+  "undocumented_ddinter_covers_both": 9583,
+  "undocumented_ddinter_does_not_cover_both": 3087
+ },
+ "pharmacodynamic": {
+  "drugs": 130,
+  "drugs_in_ddinter_graph": 130,
+  "pairs": 8385,
+  "documented": 4798,
+  "undocumented_ddinter_covers_both": 3587,
+  "undocumented_ddinter_does_not_cover_both": 0
+ },
+ "intersection": {
+  "drugs": 28,
+  "drugs_in_ddinter_graph": 28,
+  "pairs": 378,
+  "documented": 307,
+  "undocumented_ddinter_covers_both": 71,
+  "undocumented_ddinter_does_not_cover_both": 0
+ }
+}
+pd reach: {'active_rules': []}
+card: keys compared 255 changed 13
+    properties.claims 425 -> 670
+    properties.coverage_by_family.pd_flag.none 228 -> 200
+    properties.drugs_with_any_claim 228 -> 330
+    properties.known_gaps [{'drug': 'apixaban', 'in_store': True, 'claims_now': 0, 'reason': 'Not in the F -> [{'drug': 'apixaban', 'in_store': True, 'claims_now': 0, 'other_family_claims_no
+    sources [{'source': 'DDInter2', 'version': '2.0', 'as_of': '2026-11-20', 'url': 'https:/ -> [{'source': 'DDInter2', 'version': '2.0', 'as_of': '2026-11-20', 'url': 'https:/
+card: new keys: drugs.covered_by_source.RxClass, properties.claims_by_field.pd_flag, properties.claims_by_source.RxClass, properties.coverage_by_family.pd_flag.partial, properties.drugs_characterised_metabolic, properties.drugs_characterised_pharmacodynamic

@@ -1,0 +1,6 @@
+{
+ "url": "https://rxnav.nlm.nih.gov/REST/rxcui/202479/properties.json",
+ "status": 200,
+ "body": "{\"properties\":{\"rxcui\":\"202479\",\"name\":\"Ativan\",\"synonym\":\"\",\"tty\":\"BN\",\"language\":\"ENG\",\"suppress\":\"N\",\"umlscui\":\"\"}}",
+ "fetched_on": "2026-11-19"
+}

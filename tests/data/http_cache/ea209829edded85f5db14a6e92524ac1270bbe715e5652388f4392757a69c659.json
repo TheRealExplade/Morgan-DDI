@@ -1,0 +1,6 @@
+{
+ "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/allopurinol/property/SMILES,ConnectivitySMILES,InChIKey,MolecularFormula/JSON",
+ "status": 200,
+ "body": "{\n  \"PropertyTable\": {\n    \"Properties\": [\n      {\n        \"CID\": 135401907,\n        \"MolecularFormula\": \"C5H4N4O\",\n        \"SMILES\": \"C1=NNC2=C1C(=O)NC=N2\",\n        \"ConnectivitySMILES\": \"C1=NNC2=C1C(=O)NC=N2\",\n        \"InChIKey\": \"OFCNXPDARWKPPY-UHFFFAOYSA-N\"\n      }\n    ]\n  }\n}\n",
+ "fetched_on": "2026-11-19"
+}

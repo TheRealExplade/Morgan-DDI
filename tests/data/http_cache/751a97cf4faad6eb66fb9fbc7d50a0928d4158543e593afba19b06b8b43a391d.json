@@ -1,0 +1,6 @@
+{
+ "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/fluoxetine%20hydrochloride/property/SMILES,ConnectivitySMILES,InChIKey,MolecularFormula/JSON",
+ "status": 200,
+ "body": "{\n  \"PropertyTable\": {\n    \"Properties\": [\n      {\n        \"CID\": 62857,\n        \"MolecularFormula\": \"C17H19ClF3NO\",\n        \"SMILES\": \"CNCCC(C1=CC=CC=C1)OC2=CC=C(C=C2)C(F)(F)F.Cl\",\n        \"ConnectivitySMILES\": \"CNCCC(C1=CC=CC=C1)OC2=CC=C(C=C2)C(F)(F)F.Cl\",\n        \"InChIKey\": \"GIYXAJPCNFJEHY-UHFFFAOYSA-N\"\n      }\n    ]\n  }\n}\n",
+ "fetched_on": "2026-11-20"
+}

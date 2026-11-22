@@ -1,0 +1,6 @@
+{
+ "url": "https://rxnav.nlm.nih.gov/REST/rxcui.json?name=Lamictal&search=2",
+ "status": 200,
+ "body": "{\"idGroup\":{\"rxnormId\":[\"196502\"]}}",
+ "fetched_on": "2026-11-19"
+}

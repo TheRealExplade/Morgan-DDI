@@ -1,0 +1,6 @@
+{
+ "url": "https://rxnav.nlm.nih.gov/REST/rxcui.json?name=topiramate&search=2",
+ "status": 200,
+ "body": "{\"idGroup\":{\"rxnormId\":[\"38404\"]}}",
+ "fetched_on": "2026-11-19"
+}

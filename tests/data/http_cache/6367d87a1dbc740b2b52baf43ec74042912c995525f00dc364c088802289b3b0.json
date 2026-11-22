@@ -1,0 +1,6 @@
+{
+ "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/amitriptyline/property/SMILES,ConnectivitySMILES,InChIKey,MolecularFormula/JSON",
+ "status": 200,
+ "body": "{\n  \"PropertyTable\": {\n    \"Properties\": [\n      {\n        \"CID\": 2160,\n        \"MolecularFormula\": \"C20H23N\",\n        \"SMILES\": \"CN(C)CCC=C1C2=CC=CC=C2CCC3=CC=CC=C31\",\n        \"ConnectivitySMILES\": \"CN(C)CCC=C1C2=CC=CC=C2CCC3=CC=CC=C31\",\n        \"InChIKey\": \"KRMDCWKBEZIMAB-UHFFFAOYSA-N\"\n      }\n    ]\n  }\n}\n",
+ "fetched_on": "2026-11-19"
+}

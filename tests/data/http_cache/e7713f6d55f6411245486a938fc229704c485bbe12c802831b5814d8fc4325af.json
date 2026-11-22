@@ -1,0 +1,6 @@
+{
+ "url": "https://rxnav.nlm.nih.gov/REST/rxcui/21216/properties.json",
+ "status": 200,
+ "body": "{\"properties\":{\"rxcui\":\"21216\",\"name\":\"clavulanic acid\",\"synonym\":\"\",\"tty\":\"PIN\",\"language\":\"ENG\",\"suppress\":\"N\",\"umlscui\":\"\"}}",
+ "fetched_on": "2026-11-20"
+}

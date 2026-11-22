@@ -1,0 +1,6 @@
+{
+ "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/montelukast%20sodium/property/SMILES,ConnectivitySMILES,InChIKey,MolecularFormula/JSON",
+ "status": 200,
+ "body": "{\n  \"PropertyTable\": {\n    \"Properties\": [\n      {\n        \"CID\": 23663996,\n        \"MolecularFormula\": \"C35H35ClNNaO3S\",\n        \"SMILES\": \"CC(C)(C1=CC=CC=C1CC[C@H](C2=CC=CC(=C2)/C=C/C3=NC4=C(C=CC(=C4)Cl)C=C3)SCC5(CC5)CC(=O)[O-])O.[Na+]\",\n        \"ConnectivitySMILES\": \"CC(C)(C1=CC=CC=C1CCC(C2=CC=CC(=C2)C=CC3=NC4=C(C=CC(=C4)Cl)C=C3)SCC5(CC5)CC(=O)[O-])O.[Na+]\",\n        \"InChIKey\": \"LBFBRXGCXUHRJY-HKHDRNBDSA-M\"\n      }\n    ]\n  }\n}\n",
+ "fetched_on": "2026-11-20"
+}

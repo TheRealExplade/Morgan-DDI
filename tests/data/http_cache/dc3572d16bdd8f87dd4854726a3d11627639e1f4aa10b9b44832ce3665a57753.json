@@ -1,0 +1,6 @@
+{
+ "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/sulfamethazine/property/SMILES,ConnectivitySMILES,InChIKey,MolecularFormula/JSON",
+ "status": 200,
+ "body": "{\n  \"PropertyTable\": {\n    \"Properties\": [\n      {\n        \"CID\": 5327,\n        \"MolecularFormula\": \"C12H14N4O2S\",\n        \"SMILES\": \"CC1=CC(=NC(=N1)NS(=O)(=O)C2=CC=C(C=C2)N)C\",\n        \"ConnectivitySMILES\": \"CC1=CC(=NC(=N1)NS(=O)(=O)C2=CC=C(C=C2)N)C\",\n        \"InChIKey\": \"ASWVTGNCAZCNNR-UHFFFAOYSA-N\"\n      }\n    ]\n  }\n}\n",
+ "fetched_on": "2026-11-19"
+}

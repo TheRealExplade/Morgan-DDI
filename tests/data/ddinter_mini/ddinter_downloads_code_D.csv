@@ -1,0 +1,10 @@
+DDInterID_A,Drug_A,DDInterID_B,Drug_B,Level
+DDInter1841,Tramadol,DDInter743,Fluconazole,Moderate
+DDInter743,Fluconazole,DDInter108,Apixaban,Moderate
+DDInter743,Fluconazole,DDInter1340,Omeprazole,Moderate
+DDInter743,Fluconazole,DDInter413,Clopidogrel,Major
+DDInter743,Fluconazole,DDInter676,Esomeprazole,Moderate
+DDInter743,Fluconazole,DDInter1951,Warfarin,Major
+DDInter743,Fluconazole,DDInter1662,Sertraline,Moderate
+DDInter743,Fluconazole,DDInter20,Acetylsalicylic acid,Unknown
+DDInter743,Fluconazole,DDInter83,Amoxicillin,Unknown

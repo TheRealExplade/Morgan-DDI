@@ -1,0 +1,6 @@
+{
+ "url": "https://rxnav.nlm.nih.gov/REST/rxcui.json?name=carbetapentane%20%2F%20guaifenesin&search=2",
+ "status": 200,
+ "body": "{\"idGroup\":{\"rxnormId\":[\"605496\"]}}",
+ "fetched_on": "2026-11-19"
+}

@@ -1,0 +1,6 @@
+{
+ "url": "https://rxnav.nlm.nih.gov/REST/rxcui/372256/properties.json",
+ "status": 200,
+ "body": "{\"properties\":{\"rxcui\":\"372256\",\"name\":\"fluvoxamine Oral Tablet\",\"synonym\":\"\",\"tty\":\"SCDF\",\"language\":\"ENG\",\"suppress\":\"N\",\"umlscui\":\"\"}}",
+ "fetched_on": "2026-11-19"
+}

@@ -1,0 +1,6 @@
+{
+ "url": "https://rxnav.nlm.nih.gov/REST/rxcui.json?name=amitriptyline&search=2",
+ "status": 200,
+ "body": "{\"idGroup\":{\"rxnormId\":[\"704\"]}}",
+ "fetched_on": "2026-11-19"
+}

@@ -1,0 +1,90 @@
+# D3 property rules, version 1.
+#
+# Loaded and validated by ddi.data.properties.load_rules(); an unknown key is
+# an error. Not edited in place once P1 has trained against it: a change is a
+# new file (property_rules.v2.yaml) plus a DECISIONS.md entry.
+
+version: property_rules.v1
+
+# ---------------------------------------------------------------- vocabulary
+# Canonical claim values. Every source's spelling maps onto these.
+vocabulary:
+  cyp: [CYP1A2, CYP2B6, CYP2C8, CYP2C9, CYP2C19, CYP2D6, CYP3A]
+  # Isoform -> family, one direction only: "CYP3A" never becomes "CYP3A4".
+  cyp_aliases: {CYP3A4: CYP3A, CYP3A5: CYP3A}
+  transporters: [P-gp, BCRP, OATP1B1, OATP1B3, OATP1B, OAT1, OAT3, OCT2, MATE1, MATE2-K]
+  # A family value is kept as stated, never expanded into its members.
+  transporter_families: {OATP1B: [OATP1B1, OATP1B3]}
+  pd_flags: [anticoagulant, antiplatelet, qt_prolonging, serotonergic, cns_depressant,
+             hyperkalaemic, nephrotoxic]
+
+# ------------------------------------------------------------------ strength
+# PropertyClaim.strength is strong | moderate | weak | unknown.
+#
+# THE SCALE IS WITHIN-FIELD. The same four words name different quantities
+# per field: on cyp_inhibitor "strong" is inhibition potency (AUC fold-rise
+# it causes), on cyp_substrate it is sensitivity (AUC fold-rise it suffers),
+# on a transporter claim nothing at all. They are not one ordered scale.
+# So R2's strength_policy compares grades only among premises of the SAME
+# field, and a rule combining an inhibitor premise with a substrate premise
+# reports both grades side by side, each naming its field, instead of taking
+# a minimum across them. ddi.data.properties.weakest_strength() enforces it.
+strength:
+  comparable_across_fields: false
+  inhibitor_inducer: {strong: strong, moderate: moderate, weak: weak}
+  # Substrate sensitivity onto the same scale. R1 reads a substrate's
+  # "strong" as the source's "sensitive".
+  substrate: {sensitive: strong, moderately_sensitive: moderate}
+  transporter: unknown        # the source grades no transporter claim
+  in_vitro: unknown           # an in vitro measure is not a clinical grade
+  same_source_conflict: keep_strongest
+
+# ------------------------------------------------------------------ coverage
+# Per field family: "partial" with at least one retrieved claim, else "none".
+# "none" means NO RECORD FOUND, never "does not" (invariant 2). "complete"
+# requires a source asserting exhaustive profiling of that family for that
+# drug; no ingested source does, so it is never assigned.
+coverage:
+  families: [cyp_substrate, cyp_inhibitor, cyp_inducer, transporter_substrate,
+             transporter_inhibitor, pd_flag, target, moa]
+  complete_requires_exhaustive_source: true
+
+# ------------------------------------------------------------------- sources
+sources:
+  "FDA:examples":
+    role: training_labels
+    status: ingested
+  "FDA:dd_index":
+    role: gold_validation     # clinical index tables 2-1, 2-2, 2-3 only
+    status: ingested
+  ChEMBL:
+    role: training_labels
+    status: not_ingested      # API unavailable 2026-11-20
+  Stockley2010:
+    role: rule_premises
+    status: awaiting_curation # data/curated/stockley_triples.csv, human-supplied
+  curated_pd_flags:
+    role: rule_premises
+    status: awaiting_curation # data/curated/pd_flags.csv, human-supplied
+
+# Rows that are not one drug: never resolved, never a claim. Food and herb
+# interactions are out of scope (CLAUDE.md); a drug class is not a drug.
+excluded_substances:
+  out_of_scope: ["grapefruit juice", "st. john's wort", "tobacco (smoking)",
+                 "curcumin", "piperine"]
+  drug_class: ["oral contraceptives"]
+# A row naming a combination states the combination's behaviour, so it is
+# never attributed to one ingredient.
+combination_separator: " and "
+
+# ------------------------------------------------------------ ChEMBL (unused)
+# Filters for turning ChEMBL bioactivity into labels when the API is back.
+# Targets resolve to ChEMBL ids at ingest from UniProt accessions, never
+# hard-coded.
+chembl:
+  organism: Homo sapiens
+  min_confidence_score: 9
+  assay_types: [B]
+  standard_types: [IC50, Ki]
+  standard_relation: "="
+  active_min_pchembl: 5.0

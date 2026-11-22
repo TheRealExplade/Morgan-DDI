@@ -1,0 +1,53 @@
+{
+  "drug_key": "dk_SUBDBMMJDZJVOS-UHFFFAOYSA-N",
+  "canonical_name": "omeprazole",
+  "rxcui": "7646",
+  "pubchem_cid": 4594,
+  "chembl_id": null,
+  "smiles_raw": "CC1=CN=C(C(=C1OC)C)CS(=O)C2=NC3=C(N2)C=C(C=C3)OC",
+  "smiles_std": "COc1ccc2nc([S+]([O-])Cc3ncc(C)c(OC)c3C)[nH]c2c1",
+  "inchikey": "SUBDBMMJDZJVOS-UHFFFAOYSA-N",
+  "inchikey_skeleton": "SUBDBMMJDZJVOS",
+  "modality": "small_molecule",
+  "identity_status": "verified",
+  "structure_status": "available",
+  "ingredients": [],
+  "candidates": [],
+  "provenance": [
+    {
+      "kind": "retrieved",
+      "source": "RxNorm:rxcui:exact:name=omeprazole;rxcui=7646",
+      "confidence": null,
+      "as_of": "2026-11-19",
+      "model_version": null
+    },
+    {
+      "kind": "retrieved",
+      "source": "RxNorm:properties:rxcui=7646;tty=IN;name=omeprazole",
+      "confidence": null,
+      "as_of": "2026-11-19",
+      "model_version": null
+    },
+    {
+      "kind": "retrieved",
+      "source": "RxClass:structure:rxcui=7646;classes=Benzimidazole-containing product",
+      "confidence": null,
+      "as_of": "2026-11-19",
+      "model_version": null
+    },
+    {
+      "kind": "retrieved",
+      "source": "PubChem:compound/name:name=omeprazole;cid=4594;inchikey=SUBDBMMJDZJVOS-UHFFFAOYSA-N",
+      "confidence": null,
+      "as_of": "2026-11-19",
+      "model_version": null
+    },
+    {
+      "kind": "inferred",
+      "source": "D1:standardize:std-v2/rdkit-2026.09.2;cid=4594;raw_inchikey=SUBDBMMJDZJVOS-UHFFFAOYSA-N;std_inchikey=SUBDBMMJDZJVOS-UHFFFAOYSA-N",
+      "confidence": null,
+      "as_of": null,
+      "model_version": null
+    }
+  ]
+}

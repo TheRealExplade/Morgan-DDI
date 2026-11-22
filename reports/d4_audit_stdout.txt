@@ -1,0 +1,163 @@
+{
+  "representation_version": "std-v2/rdkit-2026.09.2+feat-v2",
+  "coverage": {
+    "featurisable": 1538,
+    "represented": 1538,
+    "failures": [],
+    "seconds": 152.1
+  },
+  "none": {
+    "returned_none_by_kind": {
+      "verified/unknown/unavailable": 188,
+      "verified/biologic/not_applicable": 249,
+      "verified/mixture/not_applicable": 7,
+      "verified/small_molecule/unavailable": 105,
+      "ambiguous/unknown/unavailable": 120,
+      "unresolved/unknown/unavailable": 69
+    },
+    "non_none_for_unfeaturisable": [],
+    "raised": 0
+  },
+  "determinism": {
+    "process_seed_1": "7da14611244f1778377a4e55f3a23b736aa9e47582e3c74596a4551c58d30a5e",
+    "process_seed_12345": "7da14611244f1778377a4e55f3a23b736aa9e47582e3c74596a4551c58d30a5e",
+    "stored": "7da14611244f1778377a4e55f3a23b736aa9e47582e3c74596a4551c58d30a5e",
+    "identical": true
+  },
+  "salt_parent": {
+    "groups": 6,
+    "drugs": 12,
+    "groups_not_identical": [
+      [
+        "magnesium oxide",
+        "magnesium cation"
+      ],
+      [
+        "gallium nitrate",
+        "silver nitrate"
+      ]
+    ]
+  },
+  "stereo": {
+    "pairs": 38,
+    "identical_fingerprints": [],
+    "examples": [
+      [
+        "doxorubicin",
+        "epirubicin"
+      ],
+      [
+        "amphotericin B liposomal",
+        "amphotericin B"
+      ],
+      [
+        "formoterol",
+        "arformoterol"
+      ],
+      [
+        "fenfluramine",
+        "dexfenfluramine"
+      ],
+      [
+        "dexmethylphenidate",
+        "methylphenidate"
+      ],
+      [
+        "sorbitol",
+        "mannitol"
+      ],
+      [
+        "eszopiclone",
+        "zopiclone"
+      ],
+      [
+        "levomilnacipran",
+        "milnacipran"
+      ],
+      [
+        "levofloxacin",
+        "ofloxacin"
+      ],
+      [
+        "levamlodipine",
+        "amlodipine"
+      ],
+      [
+        "pseudoephedrine",
+        "ephedrine"
+      ],
+      [
+        "dextroamphetamine",
+        "amphetamine"
+      ],
+      [
+        "levobupivacaine",
+        "bupivacaine"
+      ],
+      [
+        "quinidine",
+        "quinine"
+      ],
+      [
+        "dexlansoprazole",
+        "lansoprazole"
+      ],
+      [
+        "levalbuterol",
+        "albuterol"
+      ],
+      [
+        "levobetaxolol",
+        "betaxolol"
+      ],
+      [
+        "iobenguane I-123",
+        "iobenguane I-131"
+      ],
+      [
+        "iodine I-131",
+        "iodine"
+      ],
+      [
+        "chenodeoxycholate",
+        "ursodeoxycholate"
+      ]
+    ]
+  },
+  "fingerprint_identical_groups": {
+    "groups": 5,
+    "drugs": 10,
+    "by_class": {
+      "same_salt_parent": {
+        "groups": 4,
+        "examples": [
+          [
+            "aminophylline",
+            "theophylline"
+          ],
+          [
+            "dimenhydrinate",
+            "diphenhydramine"
+          ],
+          [
+            "iobenguane I-123",
+            "iobenguane sulfate I-123"
+          ],
+          [
+            "sulfadiazine",
+            "silver sulfadiazine"
+          ]
+        ]
+      },
+      "different_structures_same_bits": {
+        "groups": 1,
+        "examples": [
+          [
+            "trihexyphenidyl",
+            "procyclidine"
+          ]
+        ]
+      }
+    }
+  }
+}

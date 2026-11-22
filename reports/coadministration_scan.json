@@ -1,0 +1,1713 @@
+{
+  "as_of": "2026-11-21",
+  "populations": {
+    "path_a_documented": {
+      "pairs_with_any_finding": 4078,
+      "by_category": {
+        "A": 1,
+        "B": 4,
+        "C": 2,
+        "D": 120,
+        "E": 9
+      },
+      "plausibly_in_class": 5,
+      "candidates": [
+        {
+          "pair": "dextromethorphan + quinidine",
+          "category": "A",
+          "reasons": [
+            "RxNorm fixed-dose concept(s): dextromethorphan / quinidine (1040053)",
+            "quinidine's FDA EPC 'Cytochrome P450 2D6 Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": true
+        },
+        {
+          "pair": "indinavir + ritonavir",
+          "category": "B",
+          "reasons": [
+            "ritonavir's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on",
+            "shared FDA class: Protease Inhibitor"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "propafenone + quinidine",
+          "category": "B",
+          "reasons": [
+            "quinidine's FDA EPC 'Cytochrome P450 2D6 Inhibitor' is the inhibition R-007 fired on",
+            "shared FDA class: Antiarrhythmic"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "ritonavir + saquinavir",
+          "category": "B",
+          "reasons": [
+            "ritonavir's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on",
+            "shared FDA class: Protease Inhibitor"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "ritonavir + tipranavir",
+          "category": "B",
+          "reasons": [
+            "ritonavir's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on",
+            "shared FDA class: Protease Inhibitor"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "bupropion + dextromethorphan",
+          "category": "C",
+          "reasons": [
+            "RxNorm fixed-dose concept(s): bupropion / dextromethorphan (2611256)"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "celecoxib + tramadol",
+          "category": "C",
+          "reasons": [
+            "RxNorm fixed-dose concept(s): celecoxib / tramadol (2588474)"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "alfentanil + cobicistat",
+          "category": "D",
+          "reasons": [
+            "cobicistat's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "alfentanil + ritonavir",
+          "category": "D",
+          "reasons": [
+            "ritonavir's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "alprazolam + cobicistat",
+          "category": "D",
+          "reasons": [
+            "cobicistat's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "alprazolam + ritonavir",
+          "category": "D",
+          "reasons": [
+            "ritonavir's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "aprepitant + cobicistat",
+          "category": "D",
+          "reasons": [
+            "cobicistat's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "aprepitant + ritonavir",
+          "category": "D",
+          "reasons": [
+            "ritonavir's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "atomoxetine + quinidine",
+          "category": "D",
+          "reasons": [
+            "quinidine's FDA EPC 'Cytochrome P450 2D6 Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "atorvastatin + cobicistat",
+          "category": "D",
+          "reasons": [
+            "cobicistat's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "atorvastatin + ritonavir",
+          "category": "D",
+          "reasons": [
+            "ritonavir's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "avanafil + cobicistat",
+          "category": "D",
+          "reasons": [
+            "cobicistat's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "avanafil + ritonavir",
+          "category": "D",
+          "reasons": [
+            "ritonavir's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "brigatinib + cobicistat",
+          "category": "D",
+          "reasons": [
+            "cobicistat's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "brigatinib + ritonavir",
+          "category": "D",
+          "reasons": [
+            "ritonavir's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "budesonide + cobicistat",
+          "category": "D",
+          "reasons": [
+            "cobicistat's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "budesonide + ritonavir",
+          "category": "D",
+          "reasons": [
+            "ritonavir's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "buspirone + cobicistat",
+          "category": "D",
+          "reasons": [
+            "cobicistat's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "buspirone + ritonavir",
+          "category": "D",
+          "reasons": [
+            "ritonavir's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "cobicistat + colchicine",
+          "category": "D",
+          "reasons": [
+            "cobicistat's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "cobicistat + conivaptan",
+          "category": "D",
+          "reasons": [
+            "cobicistat's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "cobicistat + darifenacin",
+          "category": "D",
+          "reasons": [
+            "cobicistat's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "cobicistat + dasatinib",
+          "category": "D",
+          "reasons": [
+            "cobicistat's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "cobicistat + dronedarone",
+          "category": "D",
+          "reasons": [
+            "cobicistat's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "cobicistat + eletriptan",
+          "category": "D",
+          "reasons": [
+            "cobicistat's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "cobicistat + eliglustat",
+          "category": "D",
+          "reasons": [
+            "cobicistat's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "cobicistat + entrectinib",
+          "category": "D",
+          "reasons": [
+            "cobicistat's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "cobicistat + eplerenone",
+          "category": "D",
+          "reasons": [
+            "cobicistat's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "cobicistat + everolimus",
+          "category": "D",
+          "reasons": [
+            "cobicistat's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "cobicistat + felodipine",
+          "category": "D",
+          "reasons": [
+            "cobicistat's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "cobicistat + fostamatinib",
+          "category": "D",
+          "reasons": [
+            "cobicistat's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "cobicistat + ibrutinib",
+          "category": "D",
+          "reasons": [
+            "cobicistat's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "cobicistat + indinavir",
+          "category": "D",
+          "reasons": [
+            "cobicistat's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "cobicistat + ivabradine",
+          "category": "D",
+          "reasons": [
+            "cobicistat's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "cobicistat + larotrectinib",
+          "category": "D",
+          "reasons": [
+            "cobicistat's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "cobicistat + lemborexant",
+          "category": "D",
+          "reasons": [
+            "cobicistat's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "cobicistat + leniolisib",
+          "category": "D",
+          "reasons": [
+            "cobicistat's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "cobicistat + lomitapide",
+          "category": "D",
+          "reasons": [
+            "cobicistat's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "cobicistat + loperamide",
+          "category": "D",
+          "reasons": [
+            "cobicistat's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-004",
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "cobicistat + lovastatin",
+          "category": "D",
+          "reasons": [
+            "cobicistat's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "cobicistat + lurasidone",
+          "category": "D",
+          "reasons": [
+            "cobicistat's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "cobicistat + maraviroc",
+          "category": "D",
+          "reasons": [
+            "cobicistat's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "cobicistat + midazolam",
+          "category": "D",
+          "reasons": [
+            "cobicistat's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "cobicistat + mobocertinib",
+          "category": "D",
+          "reasons": [
+            "cobicistat's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "cobicistat + naloxegol",
+          "category": "D",
+          "reasons": [
+            "cobicistat's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "cobicistat + nisoldipine",
+          "category": "D",
+          "reasons": [
+            "cobicistat's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "cobicistat + pimozide",
+          "category": "D",
+          "reasons": [
+            "cobicistat's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "cobicistat + pralsetinib",
+          "category": "D",
+          "reasons": [
+            "cobicistat's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "cobicistat + quetiapine",
+          "category": "D",
+          "reasons": [
+            "cobicistat's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "cobicistat + rilpivirine",
+          "category": "D",
+          "reasons": [
+            "cobicistat's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "cobicistat + rivaroxaban",
+          "category": "D",
+          "reasons": [
+            "cobicistat's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "cobicistat + saquinavir",
+          "category": "D",
+          "reasons": [
+            "cobicistat's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "cobicistat + selpercatinib",
+          "category": "D",
+          "reasons": [
+            "cobicistat's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "cobicistat + sildenafil",
+          "category": "D",
+          "reasons": [
+            "cobicistat's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "cobicistat + simvastatin",
+          "category": "D",
+          "reasons": [
+            "cobicistat's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "cobicistat + sirolimus",
+          "category": "D",
+          "reasons": [
+            "cobicistat's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "cobicistat + tacrolimus",
+          "category": "D",
+          "reasons": [
+            "cobicistat's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "cobicistat + tadalafil",
+          "category": "D",
+          "reasons": [
+            "cobicistat's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "cobicistat + tazemetostat",
+          "category": "D",
+          "reasons": [
+            "cobicistat's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "cobicistat + ticagrelor",
+          "category": "D",
+          "reasons": [
+            "cobicistat's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "cobicistat + tipranavir",
+          "category": "D",
+          "reasons": [
+            "cobicistat's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "cobicistat + tolvaptan",
+          "category": "D",
+          "reasons": [
+            "cobicistat's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "cobicistat + triazolam",
+          "category": "D",
+          "reasons": [
+            "cobicistat's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "cobicistat + vardenafil",
+          "category": "D",
+          "reasons": [
+            "cobicistat's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "cobicistat + venetoclax",
+          "category": "D",
+          "reasons": [
+            "cobicistat's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "cobicistat + zanubrutinib",
+          "category": "D",
+          "reasons": [
+            "cobicistat's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "colchicine + ritonavir",
+          "category": "D",
+          "reasons": [
+            "ritonavir's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "conivaptan + ritonavir",
+          "category": "D",
+          "reasons": [
+            "ritonavir's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "darifenacin + ritonavir",
+          "category": "D",
+          "reasons": [
+            "ritonavir's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "dasatinib + ritonavir",
+          "category": "D",
+          "reasons": [
+            "ritonavir's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "desipramine + quinidine",
+          "category": "D",
+          "reasons": [
+            "quinidine's FDA EPC 'Cytochrome P450 2D6 Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "dronedarone + ritonavir",
+          "category": "D",
+          "reasons": [
+            "ritonavir's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "eletriptan + ritonavir",
+          "category": "D",
+          "reasons": [
+            "ritonavir's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "eliglustat + quinidine",
+          "category": "D",
+          "reasons": [
+            "quinidine's FDA EPC 'Cytochrome P450 2D6 Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "eliglustat + ritonavir",
+          "category": "D",
+          "reasons": [
+            "ritonavir's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "entrectinib + ritonavir",
+          "category": "D",
+          "reasons": [
+            "ritonavir's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "eplerenone + ritonavir",
+          "category": "D",
+          "reasons": [
+            "ritonavir's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "everolimus + ritonavir",
+          "category": "D",
+          "reasons": [
+            "ritonavir's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "felodipine + ritonavir",
+          "category": "D",
+          "reasons": [
+            "ritonavir's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "fostamatinib + ritonavir",
+          "category": "D",
+          "reasons": [
+            "ritonavir's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "ibrutinib + ritonavir",
+          "category": "D",
+          "reasons": [
+            "ritonavir's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "imipramine + quinidine",
+          "category": "D",
+          "reasons": [
+            "quinidine's FDA EPC 'Cytochrome P450 2D6 Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "ivabradine + ritonavir",
+          "category": "D",
+          "reasons": [
+            "ritonavir's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "larotrectinib + ritonavir",
+          "category": "D",
+          "reasons": [
+            "ritonavir's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "lemborexant + ritonavir",
+          "category": "D",
+          "reasons": [
+            "ritonavir's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "leniolisib + ritonavir",
+          "category": "D",
+          "reasons": [
+            "ritonavir's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "lomitapide + ritonavir",
+          "category": "D",
+          "reasons": [
+            "ritonavir's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "loperamide + ritonavir",
+          "category": "D",
+          "reasons": [
+            "ritonavir's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "lovastatin + ritonavir",
+          "category": "D",
+          "reasons": [
+            "ritonavir's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "lurasidone + ritonavir",
+          "category": "D",
+          "reasons": [
+            "ritonavir's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "maraviroc + ritonavir",
+          "category": "D",
+          "reasons": [
+            "ritonavir's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "metoprolol + quinidine",
+          "category": "D",
+          "reasons": [
+            "quinidine's FDA EPC 'Cytochrome P450 2D6 Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "midazolam + ritonavir",
+          "category": "D",
+          "reasons": [
+            "ritonavir's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "mobocertinib + ritonavir",
+          "category": "D",
+          "reasons": [
+            "ritonavir's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "naloxegol + ritonavir",
+          "category": "D",
+          "reasons": [
+            "ritonavir's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "nebivolol + quinidine",
+          "category": "D",
+          "reasons": [
+            "quinidine's FDA EPC 'Cytochrome P450 2D6 Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "nisoldipine + ritonavir",
+          "category": "D",
+          "reasons": [
+            "ritonavir's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "nortriptyline + quinidine",
+          "category": "D",
+          "reasons": [
+            "quinidine's FDA EPC 'Cytochrome P450 2D6 Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "perphenazine + quinidine",
+          "category": "D",
+          "reasons": [
+            "quinidine's FDA EPC 'Cytochrome P450 2D6 Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "pimozide + quinidine",
+          "category": "D",
+          "reasons": [
+            "quinidine's FDA EPC 'Cytochrome P450 2D6 Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "pimozide + ritonavir",
+          "category": "D",
+          "reasons": [
+            "ritonavir's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "pralsetinib + ritonavir",
+          "category": "D",
+          "reasons": [
+            "ritonavir's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "propranolol + quinidine",
+          "category": "D",
+          "reasons": [
+            "quinidine's FDA EPC 'Cytochrome P450 2D6 Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "quetiapine + ritonavir",
+          "category": "D",
+          "reasons": [
+            "ritonavir's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "quinidine + tolterodine",
+          "category": "D",
+          "reasons": [
+            "quinidine's FDA EPC 'Cytochrome P450 2D6 Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "quinidine + tramadol",
+          "category": "D",
+          "reasons": [
+            "quinidine's FDA EPC 'Cytochrome P450 2D6 Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "quinidine + trimipramine",
+          "category": "D",
+          "reasons": [
+            "quinidine's FDA EPC 'Cytochrome P450 2D6 Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "quinidine + venlafaxine",
+          "category": "D",
+          "reasons": [
+            "quinidine's FDA EPC 'Cytochrome P450 2D6 Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "ritonavir + rivaroxaban",
+          "category": "D",
+          "reasons": [
+            "ritonavir's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "ritonavir + selpercatinib",
+          "category": "D",
+          "reasons": [
+            "ritonavir's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "ritonavir + sildenafil",
+          "category": "D",
+          "reasons": [
+            "ritonavir's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "ritonavir + simvastatin",
+          "category": "D",
+          "reasons": [
+            "ritonavir's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "ritonavir + sirolimus",
+          "category": "D",
+          "reasons": [
+            "ritonavir's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "ritonavir + tacrolimus",
+          "category": "D",
+          "reasons": [
+            "ritonavir's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "ritonavir + tadalafil",
+          "category": "D",
+          "reasons": [
+            "ritonavir's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "ritonavir + tazemetostat",
+          "category": "D",
+          "reasons": [
+            "ritonavir's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "ritonavir + ticagrelor",
+          "category": "D",
+          "reasons": [
+            "ritonavir's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "ritonavir + tolvaptan",
+          "category": "D",
+          "reasons": [
+            "ritonavir's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "ritonavir + triazolam",
+          "category": "D",
+          "reasons": [
+            "ritonavir's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "ritonavir + vardenafil",
+          "category": "D",
+          "reasons": [
+            "ritonavir's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "ritonavir + venetoclax",
+          "category": "D",
+          "reasons": [
+            "ritonavir's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "ritonavir + zanubrutinib",
+          "category": "D",
+          "reasons": [
+            "ritonavir's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "baricitinib + probenecid",
+          "category": "E",
+          "reasons": [
+            "perpetrator probenecid is named in the brief as a class member; no FDA EPC or fixed-dose record to cite"
+          ],
+          "rules": [
+            "R-004"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "bumetanide + probenecid",
+          "category": "E",
+          "reasons": [
+            "perpetrator probenecid is named in the brief as a class member; no FDA EPC or fixed-dose record to cite"
+          ],
+          "rules": [
+            "R-004"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "cefaclor + probenecid",
+          "category": "E",
+          "reasons": [
+            "perpetrator probenecid is named in the brief as a class member; no FDA EPC or fixed-dose record to cite"
+          ],
+          "rules": [
+            "R-004"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "ceftizoxime + probenecid",
+          "category": "E",
+          "reasons": [
+            "perpetrator probenecid is named in the brief as a class member; no FDA EPC or fixed-dose record to cite"
+          ],
+          "rules": [
+            "R-004"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "ciprofloxacin + probenecid",
+          "category": "E",
+          "reasons": [
+            "perpetrator probenecid is named in the brief as a class member; no FDA EPC or fixed-dose record to cite"
+          ],
+          "rules": [
+            "R-004"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "famotidine + probenecid",
+          "category": "E",
+          "reasons": [
+            "perpetrator probenecid is named in the brief as a class member; no FDA EPC or fixed-dose record to cite"
+          ],
+          "rules": [
+            "R-004"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "furosemide + probenecid",
+          "category": "E",
+          "reasons": [
+            "perpetrator probenecid is named in the brief as a class member; no FDA EPC or fixed-dose record to cite"
+          ],
+          "rules": [
+            "R-004"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "methotrexate + probenecid",
+          "category": "E",
+          "reasons": [
+            "perpetrator probenecid is named in the brief as a class member; no FDA EPC or fixed-dose record to cite"
+          ],
+          "rules": [
+            "R-004"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "penicillin G + probenecid",
+          "category": "E",
+          "reasons": [
+            "perpetrator probenecid is named in the brief as a class member; no FDA EPC or fixed-dose record to cite"
+          ],
+          "rules": [
+            "R-004"
+          ],
+          "curated_intended": false
+        }
+      ]
+    },
+    "path_b_undocumented_ddinter_covers_both": {
+      "pairs_with_any_finding": 587,
+      "by_category": {
+        "A": 1,
+        "B": 1,
+        "C": 0,
+        "D": 1,
+        "E": 0
+      },
+      "plausibly_in_class": 2,
+      "candidates": [
+        {
+          "pair": "cobicistat + darunavir",
+          "category": "A",
+          "reasons": [
+            "RxNorm fixed-dose concept(s): cobicistat / darunavir (1598380); cobicistat / darunavir / emtricitabine / tenofovir alafenamide (1996260)",
+            "cobicistat's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": true
+        },
+        {
+          "pair": "darunavir + ritonavir",
+          "category": "B",
+          "reasons": [
+            "ritonavir's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on",
+            "shared FDA class: Protease Inhibitor"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "rilpivirine + ritonavir",
+          "category": "D",
+          "reasons": [
+            "ritonavir's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        }
+      ]
+    },
+    "path_b_undocumented_ddinter_does_not_cover_both": {
+      "pairs_with_any_finding": 540,
+      "by_category": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 8,
+        "E": 3
+      },
+      "plausibly_in_class": 0,
+      "candidates": [
+        {
+          "pair": "cobicistat + isavuconazole",
+          "category": "D",
+          "reasons": [
+            "cobicistat's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "cobicistat + repotrectinib",
+          "category": "D",
+          "reasons": [
+            "cobicistat's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "cobicistat + sevabertinib",
+          "category": "D",
+          "reasons": [
+            "cobicistat's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "cobicistat + taletrectinib",
+          "category": "D",
+          "reasons": [
+            "cobicistat's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "isavuconazole + ritonavir",
+          "category": "D",
+          "reasons": [
+            "ritonavir's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "repotrectinib + ritonavir",
+          "category": "D",
+          "reasons": [
+            "ritonavir's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "ritonavir + sevabertinib",
+          "category": "D",
+          "reasons": [
+            "ritonavir's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "ritonavir + taletrectinib",
+          "category": "D",
+          "reasons": [
+            "ritonavir's FDA EPC 'Cytochrome P450 3A Inhibitor' is the inhibition R-007 fired on"
+          ],
+          "rules": [
+            "R-007"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "adefovir + probenecid",
+          "category": "E",
+          "reasons": [
+            "perpetrator probenecid is named in the brief as a class member; no FDA EPC or fixed-dose record to cite"
+          ],
+          "rules": [
+            "R-004"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "oseltamivir carboxylate + probenecid",
+          "category": "E",
+          "reasons": [
+            "perpetrator probenecid is named in the brief as a class member; no FDA EPC or fixed-dose record to cite"
+          ],
+          "rules": [
+            "R-004"
+          ],
+          "curated_intended": false
+        },
+        {
+          "pair": "probenecid + tenofovir",
+          "category": "E",
+          "reasons": [
+            "perpetrator probenecid is named in the brief as a class member; no FDA EPC or fixed-dose record to cite"
+          ],
+          "rules": [
+            "R-004"
+          ],
+          "curated_intended": false
+        }
+      ]
+    }
+  },
+  "named_presence": {
+    "cobicistat": "in firings",
+    "ritonavir": "in firings",
+    "carbidopa": "not characterised by D3",
+    "levodopa": "not characterised by D3",
+    "cilastatin": "not characterised by D3",
+    "imipenem": "not characterised by D3",
+    "probenecid": "in firings",
+    "clavulanate": "not characterised by D3",
+    "amoxicillin": "not characterised by D3"
+  }
+}

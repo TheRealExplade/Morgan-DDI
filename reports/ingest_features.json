@@ -1,0 +1,183 @@
+{
+  "coverage": {
+    "failures": [],
+    "featurisable": 1538,
+    "represented": 1538,
+    "seconds": 0.6
+  },
+  "determinism": {
+    "identical": true,
+    "process_seed_1": "7da14611244f1778377a4e55f3a23b736aa9e47582e3c74596a4551c58d30a5e",
+    "process_seed_12345": "7da14611244f1778377a4e55f3a23b736aa9e47582e3c74596a4551c58d30a5e",
+    "stored": "7da14611244f1778377a4e55f3a23b736aa9e47582e3c74596a4551c58d30a5e"
+  },
+  "fingerprint_identical_groups": {
+    "by_class": {
+      "different_structures_same_bits": {
+        "examples": [
+          [
+            "trihexyphenidyl",
+            "procyclidine"
+          ]
+        ],
+        "groups": 1
+      },
+      "same_salt_parent": {
+        "examples": [
+          [
+            "aminophylline",
+            "theophylline"
+          ],
+          [
+            "dimenhydrinate",
+            "diphenhydramine"
+          ],
+          [
+            "iobenguane I-123",
+            "iobenguane sulfate I-123"
+          ],
+          [
+            "sulfadiazine",
+            "silver sulfadiazine"
+          ]
+        ],
+        "groups": 4
+      }
+    },
+    "drugs": 10,
+    "groups": 5
+  },
+  "none": {
+    "non_none_for_unfeaturisable": [],
+    "raised": 0,
+    "returned_none_by_kind": {
+      "ambiguous/unknown/unavailable": 120,
+      "unresolved/unknown/unavailable": 69,
+      "verified/biologic/not_applicable": 249,
+      "verified/mixture/not_applicable": 7,
+      "verified/small_molecule/unavailable": 105,
+      "verified/unknown/unavailable": 188
+    }
+  },
+  "representation_version": "std-v2/rdkit-2026.09.2+feat-v2",
+  "salt_parent": {
+    "drugs": 8,
+    "examples": [
+      [
+        "aminophylline",
+        "theophylline"
+      ],
+      [
+        "dimenhydrinate",
+        "diphenhydramine"
+      ],
+      [
+        "iobenguane I-123",
+        "iobenguane sulfate I-123"
+      ],
+      [
+        "sulfadiazine",
+        "silver sulfadiazine"
+      ]
+    ],
+    "groups": 4,
+    "groups_not_identical": [],
+    "inorganic_kept_distinct": [
+      [
+        "magnesium oxide",
+        "magnesium cation"
+      ],
+      [
+        "gallium nitrate",
+        "silver nitrate"
+      ]
+    ],
+    "inorganic_wrongly_merged": []
+  },
+  "stereo": {
+    "examples": [
+      [
+        "doxorubicin",
+        "epirubicin"
+      ],
+      [
+        "amphotericin B liposomal",
+        "amphotericin B"
+      ],
+      [
+        "formoterol",
+        "arformoterol"
+      ],
+      [
+        "fenfluramine",
+        "dexfenfluramine"
+      ],
+      [
+        "dexmethylphenidate",
+        "methylphenidate"
+      ],
+      [
+        "sorbitol",
+        "mannitol"
+      ],
+      [
+        "eszopiclone",
+        "zopiclone"
+      ],
+      [
+        "levomilnacipran",
+        "milnacipran"
+      ],
+      [
+        "levofloxacin",
+        "ofloxacin"
+      ],
+      [
+        "levamlodipine",
+        "amlodipine"
+      ],
+      [
+        "pseudoephedrine",
+        "ephedrine"
+      ],
+      [
+        "dextroamphetamine",
+        "amphetamine"
+      ],
+      [
+        "levobupivacaine",
+        "bupivacaine"
+      ],
+      [
+        "quinidine",
+        "quinine"
+      ],
+      [
+        "dexlansoprazole",
+        "lansoprazole"
+      ],
+      [
+        "levalbuterol",
+        "albuterol"
+      ],
+      [
+        "levobetaxolol",
+        "betaxolol"
+      ],
+      [
+        "iobenguane I-123",
+        "iobenguane I-131"
+      ],
+      [
+        "iodine I-131",
+        "iodine"
+      ],
+      [
+        "chenodeoxycholate",
+        "ursodeoxycholate"
+      ]
+    ],
+    "identical_fingerprints": [],
+    "pairs": 38
+  }
+}

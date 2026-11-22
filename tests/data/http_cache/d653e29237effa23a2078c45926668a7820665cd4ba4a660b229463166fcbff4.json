@@ -1,0 +1,6 @@
+{
+ "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/clavulanate/property/SMILES,ConnectivitySMILES,InChIKey,MolecularFormula/JSON",
+ "status": 200,
+ "body": "{\n  \"PropertyTable\": {\n    \"Properties\": [\n      {\n        \"CID\": 16204478,\n        \"MolecularFormula\": \"C8H8NO5-\",\n        \"SMILES\": \"C1[C@@H]2N(C1=O)[C@H](/C(=C/CO)/O2)C(=O)[O-]\",\n        \"ConnectivitySMILES\": \"C1C2N(C1=O)C(C(=CCO)O2)C(=O)[O-]\",\n        \"InChIKey\": \"HZZVJAQRINQKSD-PBFISZAISA-M\"\n      }\n    ]\n  }\n}\n",
+ "fetched_on": "2026-11-19"
+}

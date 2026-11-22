@@ -1,0 +1,6 @@
+{
+ "url": "https://rxnav.nlm.nih.gov/REST/rxcui/1174399/historystatus.json",
+ "status": 200,
+ "body": "{\"rxcuiStatusHistory\":{\"metaData\":{\"status\":\"Obsolete\",\"source\":\"RXNORM\",\"releaseStartDate\":\"102011\",\"releaseEndDate\":\"\",\"isCurrent\":\"NO\",\"activeStartDate\":\"\",\"activeEndDate\":\"\",\"remappedDate\":\"\"},\"attributes\":{\"rxcui\":\"1174399\",\"name\":\"Carbo-Dome Topical Product\",\"tty\":\"SBDG\",\"isMultipleIngredient\":\"NO\",\"isBranded\":\"YES\"},\"definitionalFeatures\":{\"doseFormGroupConcept\":[{\"doseFormGroupRxcui\":\"1151122\",\"doseFormGroupName\":\"Topical Product\"}]},\"pack\":{},\"derivedConcepts\":{\"ingredientConcept\":[{\"ingredientRxcui\":\"2635\",\"ingredientName\":\"coal tar\"}]}}}",
+ "fetched_on": "2026-11-19"
+}

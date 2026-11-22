@@ -1,0 +1,10 @@
+# D3 curated pharmacodynamic flags. HUMAN-SUPPLIED: this file is never
+# written by code. One row per (drug, flag). Columns:
+#   drug_name  as you would type it into the CLI; resolved through D1
+#   pd_flag    one of config/property_rules.v1.yaml vocabulary.pd_flags
+#   strength   strong | moderate | weak | unknown  (unknown if unsure)
+#   citation   Stockley2010:<ref> | FDA:label:<setid> | PMID:<n>
+#   note       free text for the curator; never rendered to a user
+# A row with an uncheckable citation is refused by the loader, not
+# downgraded. Derived statements only: no verbatim Stockley text.
+drug_name,pd_flag,strength,citation,note

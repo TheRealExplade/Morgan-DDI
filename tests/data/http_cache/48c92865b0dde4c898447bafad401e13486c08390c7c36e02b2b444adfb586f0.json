@@ -1,0 +1,6 @@
+{
+ "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/warfarin%20sodium/property/SMILES,ConnectivitySMILES,InChIKey,MolecularFormula/JSON",
+ "status": 200,
+ "body": "{\n  \"PropertyTable\": {\n    \"Properties\": [\n      {\n        \"CID\": 16204922,\n        \"MolecularFormula\": \"C19H15NaO4\",\n        \"SMILES\": \"CC(=O)CC(C1=CC=CC=C1)C2=C(C3=CC=CC=C3OC2=O)[O-].[Na+]\",\n        \"ConnectivitySMILES\": \"CC(=O)CC(C1=CC=CC=C1)C2=C(C3=CC=CC=C3OC2=O)[O-].[Na+]\",\n        \"InChIKey\": \"KYITYFHKDODNCQ-UHFFFAOYSA-M\"\n      }\n    ]\n  }\n}\n",
+ "fetched_on": "2026-11-20"
+}

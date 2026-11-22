@@ -1,0 +1,6 @@
+{
+ "url": "https://rxnav.nlm.nih.gov/REST/rxcui/217649/historystatus.json",
+ "status": 200,
+ "body": "{\"rxcuiStatusHistory\":{\"metaData\":{\"status\":\"Obsolete\",\"source\":\"RXNORM\",\"releaseStartDate\":\"042005\",\"releaseEndDate\":\"\",\"isCurrent\":\"NO\",\"activeStartDate\":\"042005\",\"activeEndDate\":\"042013\",\"remappedDate\":\"\"},\"attributes\":{\"rxcui\":\"217649\",\"name\":\"Hydroxy-Cobal\",\"tty\":\"BN\",\"isMultipleIngredient\":\"NO\",\"isBranded\":\"YES\"},\"definitionalFeatures\":{},\"pack\":{},\"derivedConcepts\":{\"ingredientConcept\":[{\"ingredientRxcui\":\"5514\",\"ingredientName\":\"hydroxocobalamin\"}]}}}",
+ "fetched_on": "2026-11-19"
+}

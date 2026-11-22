@@ -1,0 +1,205 @@
+# category|input_name|expected_ingredient(s, ';'-separated)|expected_status|note
+# Hand labels. Ingredients use RxNorm IN naming (US adopted names).
+generic|atorvastatin|atorvastatin|verified|
+generic|simvastatin|simvastatin|verified|
+generic|rosuvastatin|rosuvastatin|verified|
+generic|pravastatin|pravastatin|verified|
+generic|lovastatin|lovastatin|verified|
+generic|metformin|metformin|verified|
+generic|glipizide|glipizide|verified|
+generic|glyburide|glyburide|verified|
+generic|glimepiride|glimepiride|verified|stereochemistry: unconfirmed - PubChem has no stereo, ChEMBL has trans; pending pharmacology review
+generic|pioglitazone|pioglitazone|verified|racemic
+generic|sitagliptin|sitagliptin|verified|
+generic|lisinopril|lisinopril|verified|
+generic|enalapril|enalapril|verified|
+generic|ramipril|ramipril|verified|
+generic|losartan|losartan|verified|
+generic|valsartan|valsartan|verified|
+generic|irbesartan|irbesartan|verified|
+generic|amlodipine|amlodipine|verified|racemic
+generic|nifedipine|nifedipine|verified|
+generic|diltiazem|diltiazem|verified|
+generic|verapamil|verapamil|verified|racemic
+generic|metoprolol|metoprolol|verified|racemic
+generic|atenolol|atenolol|verified|racemic
+generic|propranolol|propranolol|verified|racemic
+generic|carvedilol|carvedilol|verified|racemic
+generic|hydrochlorothiazide|hydrochlorothiazide|verified|
+generic|furosemide|furosemide|verified|
+generic|spironolactone|spironolactone|verified|
+generic|warfarin|warfarin|verified|racemic
+generic|apixaban|apixaban|verified|
+generic|rivaroxaban|rivaroxaban|verified|
+generic|clopidogrel|clopidogrel|verified|
+generic|aspirin|aspirin|verified|
+generic|digoxin|digoxin|verified|
+generic|amiodarone|amiodarone|verified|
+generic|omeprazole|omeprazole|verified|stereo partner of esomeprazole
+generic|pantoprazole|pantoprazole|verified|
+generic|lansoprazole|lansoprazole|verified|
+generic|famotidine|famotidine|verified|
+generic|ondansetron|ondansetron|verified|
+generic|metoclopramide|metoclopramide|verified|
+generic|sertraline|sertraline|verified|
+generic|fluoxetine|fluoxetine|verified|
+generic|paroxetine|paroxetine|verified|
+generic|citalopram|citalopram|verified|stereo partner of escitalopram
+generic|venlafaxine|venlafaxine|verified|
+generic|duloxetine|duloxetine|verified|
+generic|bupropion|bupropion|verified|
+generic|mirtazapine|mirtazapine|verified|
+generic|trazodone|trazodone|verified|
+generic|amitriptyline|amitriptyline|verified|
+generic|nortriptyline|nortriptyline|verified|
+generic|quetiapine|quetiapine|verified|
+generic|olanzapine|olanzapine|verified|
+generic|risperidone|risperidone|verified|
+generic|aripiprazole|aripiprazole|verified|
+generic|haloperidol|haloperidol|verified|
+generic|lamotrigine|lamotrigine|verified|
+generic|levetiracetam|levetiracetam|verified|
+generic|carbamazepine|carbamazepine|verified|
+generic|phenytoin|phenytoin|verified|
+generic|valproic acid|valproate=valproic acid|verified|RxNorm IN is 'valproate'; reference structure is the neutral parent
+generic|gabapentin|gabapentin|verified|
+generic|pregabalin|pregabalin|verified|
+generic|topiramate|topiramate|verified|
+generic|alprazolam|alprazolam|verified|
+generic|lorazepam|lorazepam|verified|
+generic|diazepam|diazepam|verified|
+generic|clonazepam|clonazepam|verified|
+generic|zolpidem|zolpidem|verified|
+generic|tramadol|tramadol|verified|stereochemistry: unconfirmed - PubChem draws one enantiomer, ChEMBL none; marketed as a racemate; pending pharmacology review
+generic|oxycodone|oxycodone|verified|
+generic|morphine|morphine|verified|
+generic|fentanyl|fentanyl|verified|
+generic|methadone|methadone|verified|
+generic|ibuprofen|ibuprofen|verified|racemic
+generic|naproxen|naproxen|verified|
+generic|celecoxib|celecoxib|verified|
+generic|acetaminophen|acetaminophen|verified|
+generic|prednisone|prednisone|verified|
+generic|dexamethasone|dexamethasone|verified|
+generic|levothyroxine|levothyroxine|verified|
+generic|allopurinol|allopurinol|verified|
+generic|colchicine|colchicine|verified|
+generic|tamsulosin|tamsulosin|verified|
+generic|finasteride|finasteride|verified|
+generic|sildenafil|sildenafil|verified|
+generic|montelukast|montelukast|verified|
+generic|cetirizine|cetirizine|verified|stereo partner of levocetirizine
+generic|loratadine|loratadine|verified|
+generic|albuterol|albuterol|verified|stereo partner of levalbuterol
+generic|amoxicillin|amoxicillin|verified|
+generic|azithromycin|azithromycin|verified|
+generic|ciprofloxacin|ciprofloxacin|verified|
+generic|ofloxacin|ofloxacin|verified|stereo partner of levofloxacin
+generic|doxycycline|doxycycline|verified|
+generic|sulfamethoxazole|sulfamethoxazole|verified|
+generic|fluconazole|fluconazole|verified|
+generic|clarithromycin|clarithromycin|verified|
+generic|tacrolimus|tacrolimus|verified|
+brand|Lipitor|atorvastatin|verified|
+brand|Zocor|simvastatin|verified|
+brand|Crestor|rosuvastatin|verified|
+brand|Glucophage|metformin|verified|
+brand|Zestril|lisinopril|verified|
+brand|Cozaar|losartan|verified|
+brand|Diovan|valsartan|verified|
+brand|Norvasc|amlodipine|verified|
+brand|Lopressor|metoprolol|verified|
+brand|Lasix|furosemide|verified|
+brand|Coumadin|warfarin|verified|
+brand|Eliquis|apixaban|verified|
+brand|Xarelto|rivaroxaban|verified|
+brand|Plavix|clopidogrel|verified|
+brand|Prilosec|omeprazole|verified|
+brand|Nexium|esomeprazole|verified|
+brand|Protonix|pantoprazole|verified|
+brand|Pepcid|famotidine|verified|
+brand|Zofran|ondansetron|verified|
+brand|Zoloft|sertraline|verified|
+brand|Prozac|fluoxetine|verified|
+brand|Paxil|paroxetine|verified|
+brand|Lexapro|escitalopram|verified|
+brand|Celexa|citalopram|verified|
+brand|Effexor|venlafaxine|verified|
+brand|Cymbalta|duloxetine|verified|
+brand|Wellbutrin|bupropion|verified|
+brand|Seroquel|quetiapine|verified|
+brand|Abilify|aripiprazole|verified|
+brand|Lamictal|lamotrigine|verified|
+brand|Keppra|levetiracetam|verified|
+brand|Neurontin|gabapentin|verified|
+brand|Lyrica|pregabalin|verified|
+brand|Xanax|alprazolam|verified|
+brand|Ativan|lorazepam|verified|
+brand|Ambien|zolpidem|verified|
+brand|Tylenol|acetaminophen|verified|
+brand|Celebrex|celecoxib|verified|
+brand|Synthroid|levothyroxine|verified|
+brand|Singulair|montelukast|verified|
+salt|metformin hydrochloride|metformin|verified|
+salt|atorvastatin calcium|atorvastatin|verified|
+salt|amlodipine besylate|amlodipine|verified|
+salt|losartan potassium|losartan|verified|
+salt|metoprolol tartrate|metoprolol|verified|
+salt|metoprolol succinate|metoprolol|verified|
+salt|sertraline hydrochloride|sertraline|verified|
+salt|fluoxetine hydrochloride|fluoxetine|verified|
+salt|escitalopram oxalate|escitalopram|verified|
+salt|venlafaxine hydrochloride|venlafaxine|verified|
+salt|bupropion hydrochloride|bupropion|verified|
+salt|quetiapine fumarate|quetiapine|verified|
+salt|clopidogrel bisulfate|clopidogrel|verified|
+salt|pantoprazole sodium|pantoprazole|verified|
+salt|esomeprazole magnesium|esomeprazole|verified|
+salt|levothyroxine sodium|levothyroxine|verified|
+salt|tramadol hydrochloride|tramadol|verified|stereochemistry: unconfirmed (see tramadol)
+salt|morphine sulfate|morphine|verified|
+salt|ondansetron hydrochloride|ondansetron|verified|
+salt|doxycycline hyclate|doxycycline|verified|
+combo|Percocet|acetaminophen;oxycodone|verified|
+combo|Norco|acetaminophen;hydrocodone|verified|
+combo|Vicodin|acetaminophen;hydrocodone|verified|brand made obsolete in RxNorm 2022-10
+combo|Augmentin|amoxicillin;clavulanate=clavulanic acid|verified|RxNorm IN is 'clavulanate'; reference structure is the neutral parent
+combo|Bactrim|sulfamethoxazole;trimethoprim|verified|
+combo|Hyzaar|hydrochlorothiazide;losartan|verified|
+combo|Zestoretic|hydrochlorothiazide;lisinopril|verified|
+combo|Lotrel|amlodipine;benazepril|verified|
+combo|Janumet|metformin;sitagliptin|verified|
+combo|Entresto|sacubitril;valsartan|verified|
+combo|Sinemet|carbidopa;levodopa|verified|
+combo|Caduet|amlodipine;atorvastatin|verified|
+combo|Vytorin|ezetimibe;simvastatin|verified|
+combo|Exforge|amlodipine;valsartan|verified|
+combo|acetaminophen / oxycodone|acetaminophen;oxycodone|verified|MIN name typed directly
+biologic|adalimumab|adalimumab|verified|monoclonal antibody
+biologic|Humira|adalimumab|verified|brand of a biologic
+biologic|infliximab|infliximab|verified|monoclonal antibody
+biologic|rituximab|rituximab|verified|monoclonal antibody
+biologic|trastuzumab|trastuzumab|verified|monoclonal antibody
+biologic|pembrolizumab|pembrolizumab|verified|monoclonal antibody
+biologic|bevacizumab|bevacizumab|verified|monoclonal antibody
+biologic|etanercept|etanercept|verified|fusion protein
+biologic|insulin glargine|insulin glargine|verified|PubChem HAS a structure; must still be not_applicable
+biologic|filgrastim|filgrastim|verified|recombinant G-CSF
+ambiguous|predni||ambiguous|prednisone vs prednisolone
+ambiguous|hydroxy||ambiguous|hydroxychloroquine / hydroxyzine / hydroxyurea
+ambiguous|chlorpro||ambiguous|chlorpromazine vs chlorpropamide
+ambiguous|sulfa||ambiguous|sulfamethoxazole / sulfasalazine / sulfadiazine
+ambiguous|metho||unresolved|a fragment (methotrexate / methocarbamol / methadone...); RxNav offers only obsolete concepts with no ingredients, so there is no candidate to list: unresolved, not ambiguous (DECISIONS.md)
+ambiguous|carba||ambiguous|carbamazepine / carbidopa / carbachol
+ambiguous|oxy||ambiguous|oxycodone / oxybutynin / oxymorphone
+ambiguous|hydro||ambiguous|hydrocodone / hydromorphone / hydralazine / hydrochlorothiazide
+ambiguous|fluvo||ambiguous|fluvoxamine vs fluvastatin
+ambiguous|levo||ambiguous|levothyroxine / levofloxacin / levetiracetam / levodopa
+stereo|esomeprazole|esomeprazole|verified|pair_with=omeprazole
+stereo|escitalopram|escitalopram|verified|pair_with=citalopram
+stereo|levocetirizine|levocetirizine|verified|pair_with=cetirizine
+stereo|levalbuterol|levalbuterol|verified|pair_with=albuterol
+stereo|levofloxacin|levofloxacin|verified|pair_with=ofloxacin
+# Known limitations: pinned as D1 behaves today, excluded from the accuracy headline.
+# The expected value is what D1 returns, NOT the clinically intended drug (see DECISIONS.md).
+limitation|crocin|crocin|verified|non-US brand collision: Crocin is an Indian paracetamol brand; RxNorm (US-only) has an IN named crocin (saffron carotenoid, rxcui 2262278)

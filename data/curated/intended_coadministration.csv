@@ -1,0 +1,52 @@
+# Intended co-administration: pairs given together BY DESIGN, where one
+# drug's action on the other is the therapeutic point (pharmacokinetic
+# boosting and its relatives). HUMAN-CURATED: never written or inferred by
+# code. A rule finding covered by a row renders as the intended effect, with
+# its mechanism intact; it is never suppressed and its tier never changes.
+#
+# Columns:
+#   drug_a, drug_b        names as typed into the CLI (D1-verified)
+#   drug_key_a/_b         D1 drug_keys at curation time
+#   enhancer              drug_a or drug_b: the drug whose action is the point
+#   mechanism             a MechanismCode; only findings with this mechanism,
+#                         perpetrated by the enhancer, are covered
+#   target                binding the finding must name (e.g. CYP3A), or empty
+#   rationale             one line, rendered with the finding
+#   fdc_rxcui, fdc_name   RxNorm multiple-ingredient concept (MIN) of EXACTLY
+#                         these two ingredients: the combination is deliberate
+#   enhancer_rxcui, enhancer_epc
+#                         the enhancer's FDA Established Pharmacologic Class
+#                         (FDA SPL, via RxClass): its labelled role IS the
+#                         inhibition
+#   as_of                 date the citations were retrieved
+#   curated_by            who checked the row
+#
+# EVIDENCE RULE: a row needs BOTH citations, from RxNorm/RxClass (an ingested
+# source). A fixed-dose combination alone is not enough (RxNorm also lists
+# carbidopa/aspirin and amlodipine/celecoxib); an inhibitor class alone is
+# not enough either. Seeded 2026-11-21 by the assistant (Person A's session),
+# AWAITING human review: curated_by says so until someone checks each row.
+#
+# NOT SEEDED — need a citation the ingest does not hold:
+#   bupropion + dextromethorphan: RxNorm MIN 2611256 exists, but bupropion's
+#     FDA EPC does not name CYP2D6 inhibition, so the 'inhibition is the
+#     point' half has no citation (found by the coadministration scan).
+#   ritonavir + darunavir / atazanavir / saquinavir / tipranavir /
+#     fosamprenavir / indinavir / nirmatrelvir: no fixed-dose MIN in RxNorm;
+#     the co-prescription is stated in the partner's FDA label, which is not
+#     ingested (label parsing is out of scope).
+#   ritonavir + paritaprevir, cobicistat + elvitegravir: only in 3-4
+#     ingredient MINs; the record does not say which component is boosted.
+#   probenecid + amoxicillin / ampicillin: MINs exist, but probenecid has no
+#     FDA EPC naming the inhibition (its RxClass MoA is "Organic Anion
+#     Transporter Interactions"), so the "inhibition is the point" half has no
+#     citation. probenecid + penicillin G / cefoxitin: no MIN either.
+drug_a,drug_b,drug_key_a,drug_key_b,enhancer,mechanism,target,rationale,fdc_rxcui,fdc_name,enhancer_rxcui,enhancer_epc,as_of,curated_by
+cobicistat,darunavir,dk_ZCIGNRJZKPOIKD-CQXVEOKZSA-N,dk_CJBJHOAVZSMMDJ-HEXNFIEUSA-N,cobicistat,cyp_inhibition,CYP3A,cobicistat is given to raise darunavir exposure through CYP3A inhibition (pharmacokinetic boosting),1598380,cobicistat / darunavir,1306284,Cytochrome P450 3A Inhibitor,2026-11-21,assistant-seeded; awaiting human review
+atazanavir,cobicistat,dk_AXRYRYVKAWYZBR-GASGPIRDSA-N,dk_ZCIGNRJZKPOIKD-CQXVEOKZSA-N,cobicistat,cyp_inhibition,CYP3A,cobicistat is given to raise atazanavir exposure through CYP3A inhibition (pharmacokinetic boosting),1601653,atazanavir / cobicistat,1306284,Cytochrome P450 3A Inhibitor,2026-11-21,assistant-seeded; awaiting human review
+lopinavir,ritonavir,dk_KJHKTHWMRKYKJE-SUGCFTRWSA-N,dk_NCDNCNXCDXHOMX-XGKFQTDJSA-N,ritonavir,cyp_inhibition,CYP3A,ritonavir is given to raise lopinavir exposure through CYP3A inhibition (pharmacokinetic boosting),284640,lopinavir / ritonavir,85762,Cytochrome P450 3A Inhibitor,2026-11-21,assistant-seeded; awaiting human review
+carbidopa,levodopa,dk_TZFNLOMSOLWIDK-JTQLQIEISA-N,dk_WTDRDQBEARUVNC-LURJTMIESA-N,carbidopa,other_unknown,,carbidopa is given to block peripheral decarboxylation of levodopa,103990,carbidopa / levodopa,2019,Aromatic Amino Acid Decarboxylation Inhibitor,2026-11-21,assistant-seeded; awaiting human review
+cilastatin,imipenem,dk_DHSUYTOATWAVLW-WFVMDLQDSA-N,dk_ZSKVGTPCRGIANV-ZXFLCMHBSA-N,cilastatin,other_unknown,,cilastatin is given to block renal dehydropeptidase metabolism of imipenem,34482,cilastatin / imipenem,2540,Renal Dehydropeptidase Inhibitor,2026-11-21,assistant-seeded; awaiting human review
+amoxicillin,clavulanate,dk_LSQZJLSUYDQPKJ-NJBDSQKTSA-N,dk_HZZVJAQRINQKSD-PBFISZAISA-N,clavulanate,other_unknown,,clavulanate is given to protect amoxicillin from bacterial beta-lactamase,19711,amoxicillin / clavulanate,48203,beta Lactamase Inhibitor,2026-11-21,assistant-seeded; awaiting human review
+clavulanate,ticarcillin,dk_HZZVJAQRINQKSD-PBFISZAISA-N,dk_OHKOGUYZJXTSFX-KZFFXBSXSA-N,clavulanate,other_unknown,,clavulanate is given to protect ticarcillin from bacterial beta-lactamase,113931,clavulanate / ticarcillin,48203,beta Lactamase Inhibitor,2026-11-21,assistant-seeded; awaiting human review
+dextromethorphan,quinidine,dk_MKXZASYAUGDDCJ-NJAFHUGGSA-N,dk_LOUPRKONTZGTKE-LHHVKLHASA-N,quinidine,cyp_inhibition,CYP2D6,quinidine is given to raise dextromethorphan exposure through CYP2D6 inhibition (found by the coadministration scan),1040053,dextromethorphan / quinidine,9068,Cytochrome P450 2D6 Inhibitor,2026-11-21,assistant-seeded; awaiting human review

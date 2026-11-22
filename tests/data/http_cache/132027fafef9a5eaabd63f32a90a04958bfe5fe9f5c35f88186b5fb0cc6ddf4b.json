@@ -1,0 +1,6 @@
+{
+ "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/naproxen/property/SMILES,ConnectivitySMILES,InChIKey,MolecularFormula/JSON",
+ "status": 200,
+ "body": "{\n  \"PropertyTable\": {\n    \"Properties\": [\n      {\n        \"CID\": 156391,\n        \"MolecularFormula\": \"C14H14O3\",\n        \"SMILES\": \"C[C@@H](C1=CC2=C(C=C1)C=C(C=C2)OC)C(=O)O\",\n        \"ConnectivitySMILES\": \"CC(C1=CC2=C(C=C1)C=C(C=C2)OC)C(=O)O\",\n        \"InChIKey\": \"CMWTZPSULFXXJA-VIFPVBQESA-N\"\n      }\n    ]\n  }\n}\n",
+ "fetched_on": "2026-11-19"
+}

@@ -1,0 +1,6 @@
+{
+ "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/carbetapentane/property/SMILES,ConnectivitySMILES,InChIKey,MolecularFormula/JSON",
+ "status": 200,
+ "body": "{\n  \"PropertyTable\": {\n    \"Properties\": [\n      {\n        \"CID\": 2562,\n        \"MolecularFormula\": \"C20H31NO3\",\n        \"SMILES\": \"CCN(CC)CCOCCOC(=O)C1(CCCC1)C2=CC=CC=C2\",\n        \"ConnectivitySMILES\": \"CCN(CC)CCOCCOC(=O)C1(CCCC1)C2=CC=CC=C2\",\n        \"InChIKey\": \"CFJMRBQWBDQYMK-UHFFFAOYSA-N\"\n      }\n    ]\n  }\n}\n",
+ "fetched_on": "2026-11-19"
+}

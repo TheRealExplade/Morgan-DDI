@@ -1,0 +1,6 @@
+{
+ "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/famotidine/property/SMILES,ConnectivitySMILES,InChIKey,MolecularFormula/JSON",
+ "status": 200,
+ "body": "{\n  \"PropertyTable\": {\n    \"Properties\": [\n      {\n        \"CID\": 5702160,\n        \"MolecularFormula\": \"C8H15N7O2S3\",\n        \"SMILES\": \"C1=C(N=C(S1)N=C(N)N)CSCC/C(=N/S(=O)(=O)N)/N\",\n        \"ConnectivitySMILES\": \"C1=C(N=C(S1)N=C(N)N)CSCCC(=NS(=O)(=O)N)N\",\n        \"InChIKey\": \"XUFQPHANEAPEMJ-UHFFFAOYSA-N\"\n      }\n    ]\n  }\n}\n",
+ "fetched_on": "2026-11-19"
+}

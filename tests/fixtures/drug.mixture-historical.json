@@ -1,0 +1,91 @@
+{
+  "drug_key": "dk_rx_214182",
+  "canonical_name": "acetaminophen / hydrocodone",
+  "rxcui": "214182",
+  "pubchem_cid": null,
+  "chembl_id": null,
+  "smiles_raw": null,
+  "smiles_std": null,
+  "inchikey": null,
+  "inchikey_skeleton": null,
+  "modality": "mixture",
+  "identity_status": "verified",
+  "structure_status": "not_applicable",
+  "ingredients": [
+    "dk_RZVAJINKPMORJF-UHFFFAOYSA-N",
+    "dk_LLPOLZWFYMWNKH-CMKMFDCUSA-N"
+  ],
+  "candidates": [],
+  "provenance": [
+    {
+      "kind": "retrieved",
+      "source": "RxNorm:approximateTerm:term=vicodin;rxcui=128793;rank=1;raw_score=8.624;similarity=100.0",
+      "confidence": null,
+      "as_of": "2026-11-19",
+      "model_version": null
+    },
+    {
+      "kind": "retrieved",
+      "source": "RxNorm:approximateTerm:term=vicodin;rxcui=1310179;rank=3;raw_score=8.099;similarity=73.7",
+      "confidence": null,
+      "as_of": "2026-11-19",
+      "model_version": null
+    },
+    {
+      "kind": "retrieved",
+      "source": "RxNorm:approximateTerm:term=vicodin;rxcui=1310200;rank=4;raw_score=7.651;similarity=51.9",
+      "confidence": null,
+      "as_of": "2026-11-19",
+      "model_version": null
+    },
+    {
+      "kind": "retrieved",
+      "source": "RxNorm:properties:rxcui=128793;none",
+      "confidence": null,
+      "as_of": "2026-11-19",
+      "model_version": null
+    },
+    {
+      "kind": "retrieved",
+      "source": "RxNav:historystatus:rxcui=128793;status=Obsolete;name=Vicodin;IN=161,5489;remapped=",
+      "confidence": null,
+      "as_of": "2026-11-19",
+      "model_version": null
+    },
+    {
+      "kind": "retrieved",
+      "source": "RxNorm:properties:rxcui=161;tty=IN",
+      "confidence": null,
+      "as_of": "2026-11-19",
+      "model_version": null
+    },
+    {
+      "kind": "retrieved",
+      "source": "RxNorm:properties:rxcui=5489;tty=IN",
+      "confidence": null,
+      "as_of": "2026-11-19",
+      "model_version": null
+    },
+    {
+      "kind": "retrieved",
+      "source": "RxNorm:rxcui:exact:MIN-name;rxcui=214182",
+      "confidence": null,
+      "as_of": "2026-11-19",
+      "model_version": null
+    },
+    {
+      "kind": "retrieved",
+      "source": "RxNorm:related:rxcui=214182;IN=161,5489",
+      "confidence": null,
+      "as_of": "2026-11-19",
+      "model_version": null
+    },
+    {
+      "kind": "inferred",
+      "source": "D1:approximate-accept:rxcui=128793;similarity=100.0",
+      "confidence": null,
+      "as_of": null,
+      "model_version": null
+    }
+  ]
+}

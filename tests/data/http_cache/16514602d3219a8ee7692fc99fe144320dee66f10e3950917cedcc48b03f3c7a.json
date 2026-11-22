@@ -1,0 +1,6 @@
+{
+ "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/lithium%20carbonate/property/SMILES,ConnectivitySMILES,InChIKey,MolecularFormula/JSON",
+ "status": 200,
+ "body": "{\n  \"PropertyTable\": {\n    \"Properties\": [\n      {\n        \"CID\": 11125,\n        \"MolecularFormula\": \"CLi2O3\",\n        \"SMILES\": \"[Li+].[Li+].C(=O)([O-])[O-]\",\n        \"ConnectivitySMILES\": \"[Li+].[Li+].C(=O)([O-])[O-]\",\n        \"InChIKey\": \"XGZVUEUWXADBQD-UHFFFAOYSA-L\"\n      }\n    ]\n  }\n}\n",
+ "fetched_on": "2026-11-20"
+}

@@ -1,0 +1,6 @@
+{
+ "url": "https://rxnav.nlm.nih.gov/REST/rxcui/261624/related.json?tty=PIN",
+ "status": 200,
+ "body": "{\"relatedGroup\":{\"rxcui\":null,\"conceptGroup\":[{\"tty\":\"PIN\",\"conceptProperties\":[{\"rxcui\":\"236632\",\"name\":\"pantoprazole (as pantoprazole sodium sesquihydrate)\",\"synonym\":\"\",\"tty\":\"PIN\",\"language\":\"ENG\",\"suppress\":\"N\",\"umlscui\":\"\"},{\"rxcui\":\"253191\",\"name\":\"pantoprazole sodium\",\"synonym\":\"\",\"tty\":\"PIN\",\"language\":\"ENG\",\"suppress\":\"N\",\"umlscui\":\"\"}]}]}}",
+ "fetched_on": "2026-11-20"
+}
