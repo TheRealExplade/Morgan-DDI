@@ -198,7 +198,7 @@ def render(r: dict) -> str:
           f"endpoint multiplicity); {s['committed_reproduced']} seed-0 clustered intervals were "
           "checked against the committed auroc_lo/auroc_hi in results/p2_results_v1.csv and "
           "reproduce them to 6 dp. The naive interval resamples pairs as if independent. "
-          "'Committed' here means a file on disk: the repository has no git commits yet.", "",
+          "'Committed' here means committed at git tag v1.0-measured.", "",
           "```",
           f"{'model':5} {'set':3} {'group':7} {'stratum':15} {'seed':>4} {'nPairs':>7} "
           f"{'nDrug':>5} {'AUROC':>6} {'naive 95% CI':>15} {'clustered 95% CI':>15} "

@@ -9,14 +9,13 @@ document: nothing here comes from DECISIONS.md prose, a chat report or a prior
 summary. Where a file supports a narrower claim than the one we expected, the
 narrower claim is written and the gap is said out loud.
 
-> **"Committed" currently means "a file on disk", not "a file in git".** The
-> repository has no commits yet. The artifact files below (in `results/`,
-> `reports/`, `rules/` and `data/curated/`) are therefore not under version
-> control. Nothing yet proves that a file has not changed since a number was
-> read from it, and the only reproducibility guarantee is the `make` target
-> that regenerates it. Wherever this document says *committed*, read *on disk,
-> not yet in git*. This qualifier lapses only when the first commit is made,
-> and every reference to a committed file should then be pinned to that commit.
+> **Every figure here is committed at git tag `v1.0-measured`** (commit
+> 394f508). The artifact files below (in `results/`, `reports/`, `rules/`,
+> `data/curated/`, `splits/v1/` and the P2 boosters in `models/`) are under
+> version control at that tag, and "committed" in this document means
+> committed there. To check a number, check out the tag and read the file its
+> tag names. Not in git, by design: the store (`data/ddi.sqlite`, rebuilt by
+> `make data`), raw downloads and the HTTP cache (see .gitignore).
 
 | tag | file | produced by |
 |---|---|---|
@@ -216,8 +215,7 @@ could at best match this.
     of its four all-pairs intervals lie entirely *below* zero (e.g. butina
     `full` −0.103 [−0.160, −0.041]) [ROUTES].
   - The apparent S2 gain is class popularity.
-- Every row of [ATC] states whether its B1 is the committed value (on disk,
-  not yet in git) of [CI]: 24 `/all`
+- Every row of [ATC] states whether its B1 is the committed value of [CI]: 24 `/all`
   rows match [CI] exactly; 48 `/covered` rows are recomputed on the covered
   subset, as a paired comparison requires.
 
@@ -241,7 +239,7 @@ AUROC, `controlled` stratum, seed 0 (marginal CI for P2; B1 on the same pairs):
 | S2 | fpident | 7,614 | 0.681 [0.621, 0.738] | 0.500 | +0.181 [+0.121, +0.238]; +0.157 [+0.095, +0.222]; +0.169 [+0.110, +0.228] |
 
 B1 here is computed on P2's in-domain pairs. On S0 these equal the committed
-values in [CI] (on disk, not yet in git), because S0 abstention is 0.0000 (§3.4; [CI]: 0.795464, 0.807179). On S1
+values in [CI], because S0 abstention is 0.0000 (§3.4; [CI]: 0.795464, 0.807179). On S1
 and S2 they do not: butina S1/controlled 0.7232 on 92,874 pairs [P2] vs 0.733586
 on 145,954 [CI].
 
@@ -375,7 +373,7 @@ reloading them is gated. Two gates passed before the file was written:
 
 1. P2's AUROC in every cell equals run 1's in [P2] to 6 dp.
 2. All 54 seed-0 clustered intervals (P2, B1, B2) equal the committed
-   `auroc_lo`/`auroc_hi` in [P2] (on disk, not yet in git) to 6 dp.
+   `auroc_lo`/`auroc_hi` in [P2] to 6 dp.
 
 So the clustered half of every ratio is the interval this document already
 reports. Only the naive half is new.
@@ -480,7 +478,7 @@ S1 test pairs and 0.5731 / 0.4689 of S2, identically across seeds [AB].
     are different flags, and additive bleeding across them has no chapter-1
     citation.
 - **Known gaps in the record.**
-  - The committed run-1 files (on disk, not yet in git) predate the S0
+  - The committed run-1 files predate the S0
     abstention annotation now emitted
     by ddi/evalh/final.py; that is why §3.4 states it.
   - The S0 rows of [SAMP] are stale (§3.2).
