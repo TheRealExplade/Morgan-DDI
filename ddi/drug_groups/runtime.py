@@ -23,6 +23,7 @@ from ddi.property_ml.study import load_study, read_only_store
 from ddi.reasoning.engine import fire
 from ddi.report.sections import _templates
 
+from . import gate as gate_mod
 from .data import CLASSES
 from .fit import FLOOR, NEAR, bit_vector, calibrated, closest
 
@@ -55,7 +56,9 @@ def representation(drug, store):
 
 
 class Study:
-    def __init__(self, db, model):
+    def __init__(self, db, model, gate=None):
+        """`gate=None` is the v1 mode and is unchanged. A Gate enables the filtered mode."""
+        self.gate = gate
         os.environ["DDI_OFFLINE"] = "1"
         self.store = read_only_store(db)
         self.services = cli.Services(self.store, default_registry())
@@ -119,7 +122,12 @@ class Study:
                                "evidence": self.artifact["assay_provenance"].get(drug.inchikey, {}).get(k)}
         predictions, status = self.scores(drug.drug_key)
         active = {k: r for k, r in predictions.items() if r["status"] == "accepted"} | reported
-        return reported, predictions, active, status
+        if self.gate is None:
+            return reported, predictions, active, status, {}
+        eligible, uncertain, excluded, decisions = self.gate.partition(active)
+        # Only eligible premises reach rule matching. Uncertain and excluded stay reported.
+        return reported, predictions, eligible, status, {
+            "decisions": decisions, "uncertain": uncertain, "excluded": excluded}
 
     def demo(self, names):
         resolved, refused = {}, []
@@ -139,15 +147,39 @@ class Study:
             drugs = [resolved[a], resolved[b]]
             record = lookup((a, b), store=self.store)
             findings = rules_for(assessments[a][2], assessments[b][2], self.rules)
-            pairs.append({"names": [d.canonical_name for d in drugs], "pair_key": [a, b],
-                          "documented_status": record.status, "documented_source": [p.model_dump(mode="json") for p in record.provenance],
-                          "sources_searched": record.sources_searched, "candidates": findings,
-                          "status": "candidate" if findings else "insufficient_evidence_for_group_mechanism"})
+            pair = {"names": [d.canonical_name for d in drugs], "pair_key": [a, b],
+                    "documented_status": record.status,
+                    "documented_source": [p.model_dump(mode="json") for p in record.provenance],
+                    "sources_searched": record.sources_searched, "candidates": findings,
+                    "status": "candidate" if findings else "insufficient_evidence_for_group_mechanism"}
+            if self.gate is not None:
+                pair["rule_scope"] = [self.gate.rule_scope(f) for f in findings]
+                # What the gate stopped from reaching rule matching for this pair, and what it
+                # kept but flagged. A withheld premise is reported, never silently dropped.
+                blocked = {k: v for side in (a, b) for k, v in assessments[side][4]["excluded"].items()}
+                review = {k: v for side in (a, b) for k, v in assessments[side][4]["uncertain"].items()}
+                withheld = rules_for({**assessments[a][2], **assessments[a][4]["excluded"],
+                                      **assessments[a][4]["uncertain"]},
+                                     {**assessments[b][2], **assessments[b][4]["excluded"],
+                                      **assessments[b][4]["uncertain"]}, self.rules)
+                pair["gate"] = {
+                    # Lists, not tuples, so in-process output matches the JSON round-trip.
+                    "excluded_premises": sorted([v["name"], k] for k, v in blocked.items()),
+                    "uncertain_premises": sorted([v["name"], k] for k, v in review.items()),
+                    "candidates_withheld_by_gate": len(withheld) - len(findings),
+                    "note": "A withheld candidate records that this mode did not use the "
+                            "premise. It states nothing about the pair's pharmacology.",
+                }
+
+            pairs.append(pair)
         out = {"research_only": True, "model_version": self.version,
+               "mode": "filtered" if self.gate is not None else "v1_unfiltered",
                "statement": "The probabilities estimate laboratory group membership. Clinical interaction probabilities and severity are unvalidated.",
                "drugs": [{"name": d.canonical_name, "inchikey": d.inchikey, "smiles": d.smiles_std,
                           "status": assessments[k][3], "retrieved": assessments[k][0],
-                          "predictions": assessments[k][1]} for k, d in resolved.items()],
+                          "predictions": assessments[k][1],
+                          **({"gate": assessments[k][4]["decisions"]} if self.gate is not None else {})}
+                         for k, d in resolved.items()],
                "unresolved_inputs": refused, "distinct_resolved_drugs": len(resolved), "pairs": pairs}
         phrases.assert_no_forbidden(json.dumps(out))
         return out
@@ -198,7 +230,8 @@ class Study:
                 cases.append({"names": [drugs[k].canonical_name for k in (a, b)], "pair_key": [a, b],
                               "both_DDInter_indexed": a in index and b in index, "findings": new})
         status = Counter(r["status"] for details in covers.values() for r in details[1].values())
-        return {"verified_small_molecules": len(available), "pairs_screened": len(available) * (len(available) - 1) // 2,
+        out = {"verified_small_molecules": len(available), "pairs_screened": len(available) * (len(available) - 1) // 2,
+                "mode": "filtered" if self.gate is not None else "v1_unfiltered",
                 "coverage": dict(buckets), "class_assessment_status": dict(status),
                 "molecule_scoring_status": dict(Counter(x[3] for x in covers.values())),
                 "unique_predicted_premises": len(prop_counts),
@@ -206,3 +239,23 @@ class Study:
                                        for k, n in prop_counts.most_common()],
                 "new_candidates": cases, "pair_level_precision": None,
                 "pair_validation_status": "Separate independent pair-level endpoints required"}
+        if self.gate is not None:
+            decisions = [d for details in covers.values() for d in details[4]["decisions"].values()]
+            out["gate"] = {
+                "policy": self.gate.policy["version"],
+                "premise_level": gate_mod.summarise(decisions),
+                "premises_excluded_by_check": dict(Counter(
+                    h["check"] for d in decisions for h in d["checks"]
+                    if h["outcome"] == gate_mod.EXCLUDED)),
+                "premises_uncertain_by_check": dict(Counter(
+                    h["check"] for d in decisions for h in d["checks"]
+                    if h["outcome"] == gate_mod.UNCERTAIN)),
+                "molecules_with_an_uncertain_premise": sum(
+                    1 for details in covers.values() if details[4]["uncertain"]),
+                "molecules_with_an_excluded_premise": sum(
+                    1 for details in covers.values() if details[4]["excluded"]),
+                "note": "Premise-level counts. A premise can trip several checks, so the "
+                        "per-check tallies overlap while the outcome tallies do not. Fewer "
+                        "candidates is not evidence of better pair-level precision.",
+            }
+        return out
