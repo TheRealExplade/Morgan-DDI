@@ -1,0 +1,1598 @@
+{
+  "class_holdout": {
+    "research_only": true,
+    "model_version": "drug-groups-v1",
+    "statement": "The probabilities estimate laboratory group membership. Clinical interaction probabilities and severity are unvalidated.",
+    "drugs": [
+      {
+        "name": "fluoxetine",
+        "inchikey": "RTHCYVBBDHJXIQ-UHFFFAOYSA-N",
+        "smiles": "CNCCC(Oc1ccc(C(F)(F)F)cc1)c1ccccc1",
+        "status": "scored",
+        "retrieved": {},
+        "predictions": {
+          "sert": {
+            "kind": "predicted",
+            "drug_key": "dk_RTHCYVBBDHJXIQ-UHFFFAOYSA-N",
+            "name": "fluoxetine",
+            "group": "sert",
+            "probability": 0.9516477576249688,
+            "similarity": 0.3877551020408163,
+            "status": "accepted",
+            "model": "drug-groups-v1",
+            "threshold": 0.5407139895696628,
+            "training_target": "CHEMBL228",
+            "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+          },
+          "maoa": {
+            "kind": "predicted",
+            "drug_key": "dk_RTHCYVBBDHJXIQ-UHFFFAOYSA-N",
+            "name": "fluoxetine",
+            "group": "maoa",
+            "probability": null,
+            "similarity": 0.2777777777777778,
+            "status": "outside_domain",
+            "model": "drug-groups-v1",
+            "threshold": null,
+            "training_target": "CHEMBL1951",
+            "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+          },
+          "maob": {
+            "kind": "predicted",
+            "drug_key": "dk_RTHCYVBBDHJXIQ-UHFFFAOYSA-N",
+            "name": "fluoxetine",
+            "group": "maob",
+            "probability": 0.7138430805540175,
+            "similarity": 0.3541666666666667,
+            "status": "accepted",
+            "model": "drug-groups-v1",
+            "threshold": 0.5055473119058166,
+            "training_target": "CHEMBL2039",
+            "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+          },
+          "cox1": {
+            "kind": "predicted",
+            "drug_key": "dk_RTHCYVBBDHJXIQ-UHFFFAOYSA-N",
+            "name": "fluoxetine",
+            "group": "cox1",
+            "probability": null,
+            "similarity": 0.26785714285714285,
+            "status": "outside_domain",
+            "model": "drug-groups-v1",
+            "threshold": null,
+            "training_target": "CHEMBL221",
+            "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+          },
+          "cox2": {
+            "kind": "predicted",
+            "drug_key": "dk_RTHCYVBBDHJXIQ-UHFFFAOYSA-N",
+            "name": "fluoxetine",
+            "group": "cox2",
+            "probability": null,
+            "similarity": 0.2898550724637681,
+            "status": "outside_domain",
+            "model": "drug-groups-v1",
+            "threshold": 0.9353486507521048,
+            "training_target": "CHEMBL230",
+            "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+          },
+          "herg": {
+            "kind": "predicted",
+            "drug_key": "dk_RTHCYVBBDHJXIQ-UHFFFAOYSA-N",
+            "name": "fluoxetine",
+            "group": "herg",
+            "probability": null,
+            "similarity": 0.2916666666666667,
+            "status": "outside_domain",
+            "model": "drug-groups-v1",
+            "threshold": 0.6524152848469061,
+            "training_target": "CHEMBL240",
+            "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+          }
+        }
+      }
+    ],
+    "unresolved_inputs": [],
+    "distinct_resolved_drugs": 1,
+    "pairs": []
+  },
+  "new_pair": {
+    "research_only": true,
+    "model_version": "drug-groups-v1",
+    "statement": "The probabilities estimate laboratory group membership. Clinical interaction probabilities and severity are unvalidated.",
+    "drugs": [
+      {
+        "name": "imipramine",
+        "inchikey": "BCGWQEUPMDMJNV-UHFFFAOYSA-N",
+        "smiles": "CN(C)CCCN1c2ccccc2CCc2ccccc21",
+        "status": "scored",
+        "retrieved": {},
+        "predictions": {
+          "sert": {
+            "kind": "predicted",
+            "drug_key": "dk_BCGWQEUPMDMJNV-UHFFFAOYSA-N",
+            "name": "imipramine",
+            "group": "sert",
+            "probability": 0.9061366601363866,
+            "similarity": 0.5909090909090909,
+            "status": "accepted",
+            "model": "drug-groups-v1",
+            "threshold": 0.5407139895696628,
+            "training_target": "CHEMBL228",
+            "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+          },
+          "maoa": {
+            "kind": "predicted",
+            "drug_key": "dk_BCGWQEUPMDMJNV-UHFFFAOYSA-N",
+            "name": "imipramine",
+            "group": "maoa",
+            "probability": null,
+            "similarity": 0.2692307692307692,
+            "status": "outside_domain",
+            "model": "drug-groups-v1",
+            "threshold": null,
+            "training_target": "CHEMBL1951",
+            "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+          },
+          "maob": {
+            "kind": "predicted",
+            "drug_key": "dk_BCGWQEUPMDMJNV-UHFFFAOYSA-N",
+            "name": "imipramine",
+            "group": "maob",
+            "probability": 0.408628507781273,
+            "similarity": 0.3333333333333333,
+            "status": "below_threshold",
+            "model": "drug-groups-v1",
+            "threshold": 0.5055473119058166,
+            "training_target": "CHEMBL2039",
+            "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+          },
+          "cox1": {
+            "kind": "predicted",
+            "drug_key": "dk_BCGWQEUPMDMJNV-UHFFFAOYSA-N",
+            "name": "imipramine",
+            "group": "cox1",
+            "probability": null,
+            "similarity": 0.23333333333333334,
+            "status": "outside_domain",
+            "model": "drug-groups-v1",
+            "threshold": null,
+            "training_target": "CHEMBL221",
+            "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+          },
+          "cox2": {
+            "kind": "predicted",
+            "drug_key": "dk_BCGWQEUPMDMJNV-UHFFFAOYSA-N",
+            "name": "imipramine",
+            "group": "cox2",
+            "probability": null,
+            "similarity": 0.2459016393442623,
+            "status": "outside_domain",
+            "model": "drug-groups-v1",
+            "threshold": 0.9353486507521048,
+            "training_target": "CHEMBL230",
+            "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+          },
+          "herg": {
+            "kind": "predicted",
+            "drug_key": "dk_BCGWQEUPMDMJNV-UHFFFAOYSA-N",
+            "name": "imipramine",
+            "group": "herg",
+            "probability": null,
+            "similarity": 0.29577464788732394,
+            "status": "outside_domain",
+            "model": "drug-groups-v1",
+            "threshold": 0.6524152848469061,
+            "training_target": "CHEMBL240",
+            "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+          }
+        }
+      },
+      {
+        "name": "apixaban",
+        "inchikey": "QNZCBYKSOIHPEH-UHFFFAOYSA-N",
+        "smiles": "COc1ccc(-n2nc(C(N)=O)c3c2C(=O)N(c2ccc(N4CCCCC4=O)cc2)CC3)cc1",
+        "status": "scored",
+        "retrieved": {
+          "anticoagulant": {
+            "group": "anticoagulant",
+            "source": "FDA Eliquis prescribing information, section 12.1",
+            "as_of": "2026",
+            "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220073s001lbl.pdf",
+            "kind": "retrieved",
+            "drug_key": "dk_QNZCBYKSOIHPEH-UHFFFAOYSA-N",
+            "name": "apixaban"
+          }
+        },
+        "predictions": {
+          "sert": {
+            "kind": "predicted",
+            "drug_key": "dk_QNZCBYKSOIHPEH-UHFFFAOYSA-N",
+            "name": "apixaban",
+            "group": "sert",
+            "probability": null,
+            "similarity": 0.25925925925925924,
+            "status": "outside_domain",
+            "model": "drug-groups-v1",
+            "threshold": 0.5407139895696628,
+            "training_target": "CHEMBL228",
+            "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+          },
+          "maoa": {
+            "kind": "predicted",
+            "drug_key": "dk_QNZCBYKSOIHPEH-UHFFFAOYSA-N",
+            "name": "apixaban",
+            "group": "maoa",
+            "probability": null,
+            "similarity": 0.2682926829268293,
+            "status": "outside_domain",
+            "model": "drug-groups-v1",
+            "threshold": null,
+            "training_target": "CHEMBL1951",
+            "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+          },
+          "maob": {
+            "kind": "predicted",
+            "drug_key": "dk_QNZCBYKSOIHPEH-UHFFFAOYSA-N",
+            "name": "apixaban",
+            "group": "maob",
+            "probability": null,
+            "similarity": 0.2857142857142857,
+            "status": "outside_domain",
+            "model": "drug-groups-v1",
+            "threshold": 0.5055473119058166,
+            "training_target": "CHEMBL2039",
+            "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+          },
+          "cox1": {
+            "kind": "predicted",
+            "drug_key": "dk_QNZCBYKSOIHPEH-UHFFFAOYSA-N",
+            "name": "apixaban",
+            "group": "cox1",
+            "probability": 0.46665166638190775,
+            "similarity": 0.31666666666666665,
+            "status": "release_gate_withheld",
+            "model": "drug-groups-v1",
+            "threshold": null,
+            "training_target": "CHEMBL221",
+            "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+          },
+          "cox2": {
+            "kind": "predicted",
+            "drug_key": "dk_QNZCBYKSOIHPEH-UHFFFAOYSA-N",
+            "name": "apixaban",
+            "group": "cox2",
+            "probability": 0.4233567858348197,
+            "similarity": 0.3333333333333333,
+            "status": "below_threshold",
+            "model": "drug-groups-v1",
+            "threshold": 0.9353486507521048,
+            "training_target": "CHEMBL230",
+            "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+          },
+          "herg": {
+            "kind": "predicted",
+            "drug_key": "dk_QNZCBYKSOIHPEH-UHFFFAOYSA-N",
+            "name": "apixaban",
+            "group": "herg",
+            "probability": 0.022105127767992446,
+            "similarity": 0.38271604938271603,
+            "status": "below_threshold",
+            "model": "drug-groups-v1",
+            "threshold": 0.6524152848469061,
+            "training_target": "CHEMBL240",
+            "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+          }
+        }
+      }
+    ],
+    "unresolved_inputs": [],
+    "distinct_resolved_drugs": 2,
+    "pairs": [
+      {
+        "names": [
+          "imipramine",
+          "apixaban"
+        ],
+        "pair_key": [
+          "dk_BCGWQEUPMDMJNV-UHFFFAOYSA-N",
+          "dk_QNZCBYKSOIHPEH-UHFFFAOYSA-N"
+        ],
+        "documented_status": "not_documented",
+        "documented_source": [
+          {
+            "kind": "retrieved",
+            "source": "DDInter2:no-record-for-pair",
+            "confidence": null,
+            "as_of": "2026-11-20",
+            "model_version": null
+          }
+        ],
+        "sources_searched": [
+          "DDInter2"
+        ],
+        "candidates": [
+          {
+            "id": "DG-004",
+            "groups": [
+              "sert",
+              "anticoagulant"
+            ],
+            "direction": "symmetric",
+            "mechanism": "Possible platelet serotonin uptake inhibition alongside anticoagulation",
+            "hypothesis": "Bleeding propensity could increase if the measured transporter activity translates to platelet effects.",
+            "qualifiers": [
+              "Therapeutic class evidence applies to established reuptake inhibitors. Applying it to assay predictions is a research extrapolation.",
+              "Exposure and patient factors matter."
+            ],
+            "source": "FDA Eliquis prescribing information, section 7.3, and Zoloft prescribing information, section 5.3",
+            "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fd383ae7-1e34-44ef-b8f1-ca6906dfbcef",
+            "premises": [
+              {
+                "kind": "predicted",
+                "drug_key": "dk_BCGWQEUPMDMJNV-UHFFFAOYSA-N",
+                "name": "imipramine",
+                "group": "sert",
+                "probability": 0.9061366601363866,
+                "similarity": 0.5909090909090909,
+                "status": "accepted",
+                "model": "drug-groups-v1",
+                "threshold": 0.5407139895696628,
+                "training_target": "CHEMBL228",
+                "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+              },
+              {
+                "group": "anticoagulant",
+                "source": "FDA Eliquis prescribing information, section 12.1",
+                "as_of": "2026",
+                "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220073s001lbl.pdf",
+                "kind": "retrieved",
+                "drug_key": "dk_QNZCBYKSOIHPEH-UHFFFAOYSA-N",
+                "name": "apixaban"
+              }
+            ],
+            "both_predicted": false
+          }
+        ],
+        "status": "candidate"
+      }
+    ]
+  },
+  "abstention": {
+    "research_only": true,
+    "model_version": "drug-groups-v1",
+    "statement": "The probabilities estimate laboratory group membership. Clinical interaction probabilities and severity are unvalidated.",
+    "drugs": [
+      {
+        "name": "caffeine",
+        "inchikey": "RYYVLZVUVIJVGH-UHFFFAOYSA-N",
+        "smiles": "Cn1c(=O)c2c(ncn2C)n(C)c1=O",
+        "status": "seen_in_development",
+        "retrieved": {},
+        "predictions": {}
+      },
+      {
+        "name": "apixaban",
+        "inchikey": "QNZCBYKSOIHPEH-UHFFFAOYSA-N",
+        "smiles": "COc1ccc(-n2nc(C(N)=O)c3c2C(=O)N(c2ccc(N4CCCCC4=O)cc2)CC3)cc1",
+        "status": "scored",
+        "retrieved": {
+          "anticoagulant": {
+            "group": "anticoagulant",
+            "source": "FDA Eliquis prescribing information, section 12.1",
+            "as_of": "2026",
+            "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220073s001lbl.pdf",
+            "kind": "retrieved",
+            "drug_key": "dk_QNZCBYKSOIHPEH-UHFFFAOYSA-N",
+            "name": "apixaban"
+          }
+        },
+        "predictions": {
+          "sert": {
+            "kind": "predicted",
+            "drug_key": "dk_QNZCBYKSOIHPEH-UHFFFAOYSA-N",
+            "name": "apixaban",
+            "group": "sert",
+            "probability": null,
+            "similarity": 0.25925925925925924,
+            "status": "outside_domain",
+            "model": "drug-groups-v1",
+            "threshold": 0.5407139895696628,
+            "training_target": "CHEMBL228",
+            "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+          },
+          "maoa": {
+            "kind": "predicted",
+            "drug_key": "dk_QNZCBYKSOIHPEH-UHFFFAOYSA-N",
+            "name": "apixaban",
+            "group": "maoa",
+            "probability": null,
+            "similarity": 0.2682926829268293,
+            "status": "outside_domain",
+            "model": "drug-groups-v1",
+            "threshold": null,
+            "training_target": "CHEMBL1951",
+            "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+          },
+          "maob": {
+            "kind": "predicted",
+            "drug_key": "dk_QNZCBYKSOIHPEH-UHFFFAOYSA-N",
+            "name": "apixaban",
+            "group": "maob",
+            "probability": null,
+            "similarity": 0.2857142857142857,
+            "status": "outside_domain",
+            "model": "drug-groups-v1",
+            "threshold": 0.5055473119058166,
+            "training_target": "CHEMBL2039",
+            "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+          },
+          "cox1": {
+            "kind": "predicted",
+            "drug_key": "dk_QNZCBYKSOIHPEH-UHFFFAOYSA-N",
+            "name": "apixaban",
+            "group": "cox1",
+            "probability": 0.46665166638190775,
+            "similarity": 0.31666666666666665,
+            "status": "release_gate_withheld",
+            "model": "drug-groups-v1",
+            "threshold": null,
+            "training_target": "CHEMBL221",
+            "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+          },
+          "cox2": {
+            "kind": "predicted",
+            "drug_key": "dk_QNZCBYKSOIHPEH-UHFFFAOYSA-N",
+            "name": "apixaban",
+            "group": "cox2",
+            "probability": 0.4233567858348197,
+            "similarity": 0.3333333333333333,
+            "status": "below_threshold",
+            "model": "drug-groups-v1",
+            "threshold": 0.9353486507521048,
+            "training_target": "CHEMBL230",
+            "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+          },
+          "herg": {
+            "kind": "predicted",
+            "drug_key": "dk_QNZCBYKSOIHPEH-UHFFFAOYSA-N",
+            "name": "apixaban",
+            "group": "herg",
+            "probability": 0.022105127767992446,
+            "similarity": 0.38271604938271603,
+            "status": "below_threshold",
+            "model": "drug-groups-v1",
+            "threshold": 0.6524152848469061,
+            "training_target": "CHEMBL240",
+            "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+          }
+        }
+      }
+    ],
+    "unresolved_inputs": [],
+    "distinct_resolved_drugs": 2,
+    "pairs": [
+      {
+        "names": [
+          "apixaban",
+          "caffeine"
+        ],
+        "pair_key": [
+          "dk_QNZCBYKSOIHPEH-UHFFFAOYSA-N",
+          "dk_RYYVLZVUVIJVGH-UHFFFAOYSA-N"
+        ],
+        "documented_status": "not_documented",
+        "documented_source": [
+          {
+            "kind": "retrieved",
+            "source": "DDInter2:no-record-for-pair",
+            "confidence": null,
+            "as_of": "2026-11-20",
+            "model_version": null
+          }
+        ],
+        "sources_searched": [
+          "DDInter2"
+        ],
+        "candidates": [],
+        "status": "insufficient_evidence_for_group_mechanism"
+      }
+    ]
+  },
+  "multi_drug": {
+    "research_only": true,
+    "model_version": "drug-groups-v1",
+    "statement": "The probabilities estimate laboratory group membership. Clinical interaction probabilities and severity are unvalidated.",
+    "drugs": [
+      {
+        "name": "fluoxetine",
+        "inchikey": "RTHCYVBBDHJXIQ-UHFFFAOYSA-N",
+        "smiles": "CNCCC(Oc1ccc(C(F)(F)F)cc1)c1ccccc1",
+        "status": "scored",
+        "retrieved": {},
+        "predictions": {
+          "sert": {
+            "kind": "predicted",
+            "drug_key": "dk_RTHCYVBBDHJXIQ-UHFFFAOYSA-N",
+            "name": "fluoxetine",
+            "group": "sert",
+            "probability": 0.9516477576249688,
+            "similarity": 0.3877551020408163,
+            "status": "accepted",
+            "model": "drug-groups-v1",
+            "threshold": 0.5407139895696628,
+            "training_target": "CHEMBL228",
+            "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+          },
+          "maoa": {
+            "kind": "predicted",
+            "drug_key": "dk_RTHCYVBBDHJXIQ-UHFFFAOYSA-N",
+            "name": "fluoxetine",
+            "group": "maoa",
+            "probability": null,
+            "similarity": 0.2777777777777778,
+            "status": "outside_domain",
+            "model": "drug-groups-v1",
+            "threshold": null,
+            "training_target": "CHEMBL1951",
+            "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+          },
+          "maob": {
+            "kind": "predicted",
+            "drug_key": "dk_RTHCYVBBDHJXIQ-UHFFFAOYSA-N",
+            "name": "fluoxetine",
+            "group": "maob",
+            "probability": 0.7138430805540175,
+            "similarity": 0.3541666666666667,
+            "status": "accepted",
+            "model": "drug-groups-v1",
+            "threshold": 0.5055473119058166,
+            "training_target": "CHEMBL2039",
+            "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+          },
+          "cox1": {
+            "kind": "predicted",
+            "drug_key": "dk_RTHCYVBBDHJXIQ-UHFFFAOYSA-N",
+            "name": "fluoxetine",
+            "group": "cox1",
+            "probability": null,
+            "similarity": 0.26785714285714285,
+            "status": "outside_domain",
+            "model": "drug-groups-v1",
+            "threshold": null,
+            "training_target": "CHEMBL221",
+            "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+          },
+          "cox2": {
+            "kind": "predicted",
+            "drug_key": "dk_RTHCYVBBDHJXIQ-UHFFFAOYSA-N",
+            "name": "fluoxetine",
+            "group": "cox2",
+            "probability": null,
+            "similarity": 0.2898550724637681,
+            "status": "outside_domain",
+            "model": "drug-groups-v1",
+            "threshold": 0.9353486507521048,
+            "training_target": "CHEMBL230",
+            "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+          },
+          "herg": {
+            "kind": "predicted",
+            "drug_key": "dk_RTHCYVBBDHJXIQ-UHFFFAOYSA-N",
+            "name": "fluoxetine",
+            "group": "herg",
+            "probability": null,
+            "similarity": 0.2916666666666667,
+            "status": "outside_domain",
+            "model": "drug-groups-v1",
+            "threshold": 0.6524152848469061,
+            "training_target": "CHEMBL240",
+            "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+          }
+        }
+      },
+      {
+        "name": "imipramine",
+        "inchikey": "BCGWQEUPMDMJNV-UHFFFAOYSA-N",
+        "smiles": "CN(C)CCCN1c2ccccc2CCc2ccccc21",
+        "status": "scored",
+        "retrieved": {},
+        "predictions": {
+          "sert": {
+            "kind": "predicted",
+            "drug_key": "dk_BCGWQEUPMDMJNV-UHFFFAOYSA-N",
+            "name": "imipramine",
+            "group": "sert",
+            "probability": 0.9061366601363866,
+            "similarity": 0.5909090909090909,
+            "status": "accepted",
+            "model": "drug-groups-v1",
+            "threshold": 0.5407139895696628,
+            "training_target": "CHEMBL228",
+            "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+          },
+          "maoa": {
+            "kind": "predicted",
+            "drug_key": "dk_BCGWQEUPMDMJNV-UHFFFAOYSA-N",
+            "name": "imipramine",
+            "group": "maoa",
+            "probability": null,
+            "similarity": 0.2692307692307692,
+            "status": "outside_domain",
+            "model": "drug-groups-v1",
+            "threshold": null,
+            "training_target": "CHEMBL1951",
+            "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+          },
+          "maob": {
+            "kind": "predicted",
+            "drug_key": "dk_BCGWQEUPMDMJNV-UHFFFAOYSA-N",
+            "name": "imipramine",
+            "group": "maob",
+            "probability": 0.408628507781273,
+            "similarity": 0.3333333333333333,
+            "status": "below_threshold",
+            "model": "drug-groups-v1",
+            "threshold": 0.5055473119058166,
+            "training_target": "CHEMBL2039",
+            "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+          },
+          "cox1": {
+            "kind": "predicted",
+            "drug_key": "dk_BCGWQEUPMDMJNV-UHFFFAOYSA-N",
+            "name": "imipramine",
+            "group": "cox1",
+            "probability": null,
+            "similarity": 0.23333333333333334,
+            "status": "outside_domain",
+            "model": "drug-groups-v1",
+            "threshold": null,
+            "training_target": "CHEMBL221",
+            "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+          },
+          "cox2": {
+            "kind": "predicted",
+            "drug_key": "dk_BCGWQEUPMDMJNV-UHFFFAOYSA-N",
+            "name": "imipramine",
+            "group": "cox2",
+            "probability": null,
+            "similarity": 0.2459016393442623,
+            "status": "outside_domain",
+            "model": "drug-groups-v1",
+            "threshold": 0.9353486507521048,
+            "training_target": "CHEMBL230",
+            "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+          },
+          "herg": {
+            "kind": "predicted",
+            "drug_key": "dk_BCGWQEUPMDMJNV-UHFFFAOYSA-N",
+            "name": "imipramine",
+            "group": "herg",
+            "probability": null,
+            "similarity": 0.29577464788732394,
+            "status": "outside_domain",
+            "model": "drug-groups-v1",
+            "threshold": 0.6524152848469061,
+            "training_target": "CHEMBL240",
+            "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+          }
+        }
+      },
+      {
+        "name": "apixaban",
+        "inchikey": "QNZCBYKSOIHPEH-UHFFFAOYSA-N",
+        "smiles": "COc1ccc(-n2nc(C(N)=O)c3c2C(=O)N(c2ccc(N4CCCCC4=O)cc2)CC3)cc1",
+        "status": "scored",
+        "retrieved": {
+          "anticoagulant": {
+            "group": "anticoagulant",
+            "source": "FDA Eliquis prescribing information, section 12.1",
+            "as_of": "2026",
+            "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220073s001lbl.pdf",
+            "kind": "retrieved",
+            "drug_key": "dk_QNZCBYKSOIHPEH-UHFFFAOYSA-N",
+            "name": "apixaban"
+          }
+        },
+        "predictions": {
+          "sert": {
+            "kind": "predicted",
+            "drug_key": "dk_QNZCBYKSOIHPEH-UHFFFAOYSA-N",
+            "name": "apixaban",
+            "group": "sert",
+            "probability": null,
+            "similarity": 0.25925925925925924,
+            "status": "outside_domain",
+            "model": "drug-groups-v1",
+            "threshold": 0.5407139895696628,
+            "training_target": "CHEMBL228",
+            "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+          },
+          "maoa": {
+            "kind": "predicted",
+            "drug_key": "dk_QNZCBYKSOIHPEH-UHFFFAOYSA-N",
+            "name": "apixaban",
+            "group": "maoa",
+            "probability": null,
+            "similarity": 0.2682926829268293,
+            "status": "outside_domain",
+            "model": "drug-groups-v1",
+            "threshold": null,
+            "training_target": "CHEMBL1951",
+            "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+          },
+          "maob": {
+            "kind": "predicted",
+            "drug_key": "dk_QNZCBYKSOIHPEH-UHFFFAOYSA-N",
+            "name": "apixaban",
+            "group": "maob",
+            "probability": null,
+            "similarity": 0.2857142857142857,
+            "status": "outside_domain",
+            "model": "drug-groups-v1",
+            "threshold": 0.5055473119058166,
+            "training_target": "CHEMBL2039",
+            "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+          },
+          "cox1": {
+            "kind": "predicted",
+            "drug_key": "dk_QNZCBYKSOIHPEH-UHFFFAOYSA-N",
+            "name": "apixaban",
+            "group": "cox1",
+            "probability": 0.46665166638190775,
+            "similarity": 0.31666666666666665,
+            "status": "release_gate_withheld",
+            "model": "drug-groups-v1",
+            "threshold": null,
+            "training_target": "CHEMBL221",
+            "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+          },
+          "cox2": {
+            "kind": "predicted",
+            "drug_key": "dk_QNZCBYKSOIHPEH-UHFFFAOYSA-N",
+            "name": "apixaban",
+            "group": "cox2",
+            "probability": 0.4233567858348197,
+            "similarity": 0.3333333333333333,
+            "status": "below_threshold",
+            "model": "drug-groups-v1",
+            "threshold": 0.9353486507521048,
+            "training_target": "CHEMBL230",
+            "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+          },
+          "herg": {
+            "kind": "predicted",
+            "drug_key": "dk_QNZCBYKSOIHPEH-UHFFFAOYSA-N",
+            "name": "apixaban",
+            "group": "herg",
+            "probability": 0.022105127767992446,
+            "similarity": 0.38271604938271603,
+            "status": "below_threshold",
+            "model": "drug-groups-v1",
+            "threshold": 0.6524152848469061,
+            "training_target": "CHEMBL240",
+            "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+          }
+        }
+      },
+      {
+        "name": "caffeine",
+        "inchikey": "RYYVLZVUVIJVGH-UHFFFAOYSA-N",
+        "smiles": "Cn1c(=O)c2c(ncn2C)n(C)c1=O",
+        "status": "seen_in_development",
+        "retrieved": {},
+        "predictions": {}
+      }
+    ],
+    "unresolved_inputs": [],
+    "distinct_resolved_drugs": 4,
+    "pairs": [
+      {
+        "names": [
+          "imipramine",
+          "apixaban"
+        ],
+        "pair_key": [
+          "dk_BCGWQEUPMDMJNV-UHFFFAOYSA-N",
+          "dk_QNZCBYKSOIHPEH-UHFFFAOYSA-N"
+        ],
+        "documented_status": "not_documented",
+        "documented_source": [
+          {
+            "kind": "retrieved",
+            "source": "DDInter2:no-record-for-pair",
+            "confidence": null,
+            "as_of": "2026-11-20",
+            "model_version": null
+          }
+        ],
+        "sources_searched": [
+          "DDInter2"
+        ],
+        "candidates": [
+          {
+            "id": "DG-004",
+            "groups": [
+              "sert",
+              "anticoagulant"
+            ],
+            "direction": "symmetric",
+            "mechanism": "Possible platelet serotonin uptake inhibition alongside anticoagulation",
+            "hypothesis": "Bleeding propensity could increase if the measured transporter activity translates to platelet effects.",
+            "qualifiers": [
+              "Therapeutic class evidence applies to established reuptake inhibitors. Applying it to assay predictions is a research extrapolation.",
+              "Exposure and patient factors matter."
+            ],
+            "source": "FDA Eliquis prescribing information, section 7.3, and Zoloft prescribing information, section 5.3",
+            "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fd383ae7-1e34-44ef-b8f1-ca6906dfbcef",
+            "premises": [
+              {
+                "kind": "predicted",
+                "drug_key": "dk_BCGWQEUPMDMJNV-UHFFFAOYSA-N",
+                "name": "imipramine",
+                "group": "sert",
+                "probability": 0.9061366601363866,
+                "similarity": 0.5909090909090909,
+                "status": "accepted",
+                "model": "drug-groups-v1",
+                "threshold": 0.5407139895696628,
+                "training_target": "CHEMBL228",
+                "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+              },
+              {
+                "group": "anticoagulant",
+                "source": "FDA Eliquis prescribing information, section 12.1",
+                "as_of": "2026",
+                "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220073s001lbl.pdf",
+                "kind": "retrieved",
+                "drug_key": "dk_QNZCBYKSOIHPEH-UHFFFAOYSA-N",
+                "name": "apixaban"
+              }
+            ],
+            "both_predicted": false
+          }
+        ],
+        "status": "candidate"
+      },
+      {
+        "names": [
+          "imipramine",
+          "fluoxetine"
+        ],
+        "pair_key": [
+          "dk_BCGWQEUPMDMJNV-UHFFFAOYSA-N",
+          "dk_RTHCYVBBDHJXIQ-UHFFFAOYSA-N"
+        ],
+        "documented_status": "documented",
+        "documented_source": [
+          {
+            "kind": "retrieved",
+            "source": "DDInter2:DDInter758-DDInter912:json",
+            "confidence": null,
+            "as_of": "2026-11-20",
+            "model_version": null
+          }
+        ],
+        "sources_searched": [
+          "DDInter2"
+        ],
+        "candidates": [],
+        "status": "insufficient_evidence_for_group_mechanism"
+      },
+      {
+        "names": [
+          "imipramine",
+          "caffeine"
+        ],
+        "pair_key": [
+          "dk_BCGWQEUPMDMJNV-UHFFFAOYSA-N",
+          "dk_RYYVLZVUVIJVGH-UHFFFAOYSA-N"
+        ],
+        "documented_status": "not_documented",
+        "documented_source": [
+          {
+            "kind": "retrieved",
+            "source": "DDInter2:no-record-for-pair",
+            "confidence": null,
+            "as_of": "2026-11-20",
+            "model_version": null
+          }
+        ],
+        "sources_searched": [
+          "DDInter2"
+        ],
+        "candidates": [],
+        "status": "insufficient_evidence_for_group_mechanism"
+      },
+      {
+        "names": [
+          "apixaban",
+          "fluoxetine"
+        ],
+        "pair_key": [
+          "dk_QNZCBYKSOIHPEH-UHFFFAOYSA-N",
+          "dk_RTHCYVBBDHJXIQ-UHFFFAOYSA-N"
+        ],
+        "documented_status": "documented",
+        "documented_source": [
+          {
+            "kind": "retrieved",
+            "source": "DDInter2:DDInter108-DDInter758:csv+json",
+            "confidence": null,
+            "as_of": "2026-11-20",
+            "model_version": null
+          }
+        ],
+        "sources_searched": [
+          "DDInter2"
+        ],
+        "candidates": [
+          {
+            "id": "DG-004",
+            "groups": [
+              "sert",
+              "anticoagulant"
+            ],
+            "direction": "symmetric",
+            "mechanism": "Possible platelet serotonin uptake inhibition alongside anticoagulation",
+            "hypothesis": "Bleeding propensity could increase if the measured transporter activity translates to platelet effects.",
+            "qualifiers": [
+              "Therapeutic class evidence applies to established reuptake inhibitors. Applying it to assay predictions is a research extrapolation.",
+              "Exposure and patient factors matter."
+            ],
+            "source": "FDA Eliquis prescribing information, section 7.3, and Zoloft prescribing information, section 5.3",
+            "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fd383ae7-1e34-44ef-b8f1-ca6906dfbcef",
+            "premises": [
+              {
+                "kind": "predicted",
+                "drug_key": "dk_RTHCYVBBDHJXIQ-UHFFFAOYSA-N",
+                "name": "fluoxetine",
+                "group": "sert",
+                "probability": 0.9516477576249688,
+                "similarity": 0.3877551020408163,
+                "status": "accepted",
+                "model": "drug-groups-v1",
+                "threshold": 0.5407139895696628,
+                "training_target": "CHEMBL228",
+                "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+              },
+              {
+                "group": "anticoagulant",
+                "source": "FDA Eliquis prescribing information, section 12.1",
+                "as_of": "2026",
+                "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220073s001lbl.pdf",
+                "kind": "retrieved",
+                "drug_key": "dk_QNZCBYKSOIHPEH-UHFFFAOYSA-N",
+                "name": "apixaban"
+              }
+            ],
+            "both_predicted": false
+          }
+        ],
+        "status": "candidate"
+      },
+      {
+        "names": [
+          "apixaban",
+          "caffeine"
+        ],
+        "pair_key": [
+          "dk_QNZCBYKSOIHPEH-UHFFFAOYSA-N",
+          "dk_RYYVLZVUVIJVGH-UHFFFAOYSA-N"
+        ],
+        "documented_status": "not_documented",
+        "documented_source": [
+          {
+            "kind": "retrieved",
+            "source": "DDInter2:no-record-for-pair",
+            "confidence": null,
+            "as_of": "2026-11-20",
+            "model_version": null
+          }
+        ],
+        "sources_searched": [
+          "DDInter2"
+        ],
+        "candidates": [],
+        "status": "insufficient_evidence_for_group_mechanism"
+      },
+      {
+        "names": [
+          "fluoxetine",
+          "caffeine"
+        ],
+        "pair_key": [
+          "dk_RTHCYVBBDHJXIQ-UHFFFAOYSA-N",
+          "dk_RYYVLZVUVIJVGH-UHFFFAOYSA-N"
+        ],
+        "documented_status": "not_documented",
+        "documented_source": [
+          {
+            "kind": "retrieved",
+            "source": "DDInter2:no-record-for-pair",
+            "confidence": null,
+            "as_of": "2026-11-20",
+            "model_version": null
+          }
+        ],
+        "sources_searched": [
+          "DDInter2"
+        ],
+        "candidates": [],
+        "status": "insufficient_evidence_for_group_mechanism"
+      }
+    ]
+  },
+  "topical_context": {
+    "research_only": true,
+    "model_version": "drug-groups-v1",
+    "statement": "The probabilities estimate laboratory group membership. Clinical interaction probabilities and severity are unvalidated.",
+    "drugs": [
+      {
+        "name": "warfarin",
+        "inchikey": "PJVWKTKQMONHTI-UHFFFAOYSA-N",
+        "smiles": "CC(=O)CC(c1ccccc1)c1c(O)c2ccccc2oc1=O",
+        "status": "scored",
+        "retrieved": {
+          "anticoagulant": {
+            "group": "anticoagulant",
+            "source": "FDA Coumadin prescribing information, sections 11 and 12.1",
+            "as_of": "2016",
+            "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2016/009218s116lbl.pdf",
+            "kind": "retrieved",
+            "drug_key": "dk_PJVWKTKQMONHTI-UHFFFAOYSA-N",
+            "name": "warfarin"
+          }
+        },
+        "predictions": {
+          "sert": {
+            "kind": "predicted",
+            "drug_key": "dk_PJVWKTKQMONHTI-UHFFFAOYSA-N",
+            "name": "warfarin",
+            "group": "sert",
+            "probability": null,
+            "similarity": 0.2711864406779661,
+            "status": "outside_domain",
+            "model": "drug-groups-v1",
+            "threshold": 0.5407139895696628,
+            "training_target": "CHEMBL228",
+            "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+          },
+          "maoa": {
+            "kind": "predicted",
+            "drug_key": "dk_PJVWKTKQMONHTI-UHFFFAOYSA-N",
+            "name": "warfarin",
+            "group": "maoa",
+            "probability": 0.29372593897774424,
+            "similarity": 0.34146341463414637,
+            "status": "release_gate_withheld",
+            "model": "drug-groups-v1",
+            "threshold": null,
+            "training_target": "CHEMBL1951",
+            "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+          },
+          "maob": {
+            "kind": "predicted",
+            "drug_key": "dk_PJVWKTKQMONHTI-UHFFFAOYSA-N",
+            "name": "warfarin",
+            "group": "maob",
+            "probability": 0.2069320201647152,
+            "similarity": 0.46938775510204084,
+            "status": "below_threshold",
+            "model": "drug-groups-v1",
+            "threshold": 0.5055473119058166,
+            "training_target": "CHEMBL2039",
+            "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+          },
+          "cox1": {
+            "kind": "predicted",
+            "drug_key": "dk_PJVWKTKQMONHTI-UHFFFAOYSA-N",
+            "name": "warfarin",
+            "group": "cox1",
+            "probability": 0.2661335479745142,
+            "similarity": 0.3469387755102041,
+            "status": "release_gate_withheld",
+            "model": "drug-groups-v1",
+            "threshold": null,
+            "training_target": "CHEMBL221",
+            "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+          },
+          "cox2": {
+            "kind": "predicted",
+            "drug_key": "dk_PJVWKTKQMONHTI-UHFFFAOYSA-N",
+            "name": "warfarin",
+            "group": "cox2",
+            "probability": 0.6305177296640516,
+            "similarity": 0.3333333333333333,
+            "status": "below_threshold",
+            "model": "drug-groups-v1",
+            "threshold": 0.9353486507521048,
+            "training_target": "CHEMBL230",
+            "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+          },
+          "herg": {
+            "kind": "predicted",
+            "drug_key": "dk_PJVWKTKQMONHTI-UHFFFAOYSA-N",
+            "name": "warfarin",
+            "group": "herg",
+            "probability": 0.36277222653327423,
+            "similarity": 0.3582089552238806,
+            "status": "below_threshold",
+            "model": "drug-groups-v1",
+            "threshold": 0.6524152848469061,
+            "training_target": "CHEMBL240",
+            "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+          }
+        }
+      }
+    ],
+    "unresolved_inputs": [
+      {
+        "input": "naphazoline",
+        "status": "identity_missing_from_offline_sources"
+      }
+    ],
+    "distinct_resolved_drugs": 1,
+    "pairs": []
+  },
+  "challenge": {
+    "research_only": true,
+    "model_version": "drug-groups-v1",
+    "statement": "The probabilities estimate laboratory group membership. Clinical interaction probabilities and severity are unvalidated.",
+    "drugs": [
+      {
+        "name": "propranolol",
+        "inchikey": "AQHHHDLHHXJYJD-UHFFFAOYSA-N",
+        "smiles": "CC(C)NCC(O)COc1cccc2ccccc12",
+        "status": "scored",
+        "retrieved": {},
+        "predictions": {
+          "sert": {
+            "kind": "predicted",
+            "drug_key": "dk_AQHHHDLHHXJYJD-UHFFFAOYSA-N",
+            "name": "propranolol",
+            "group": "sert",
+            "probability": 0.7220678829362388,
+            "similarity": 0.34545454545454546,
+            "status": "accepted",
+            "model": "drug-groups-v1",
+            "threshold": 0.5407139895696628,
+            "training_target": "CHEMBL228",
+            "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+          },
+          "maoa": {
+            "kind": "predicted",
+            "drug_key": "dk_AQHHHDLHHXJYJD-UHFFFAOYSA-N",
+            "name": "propranolol",
+            "group": "maoa",
+            "probability": 0.1962013517586731,
+            "similarity": 0.37254901960784315,
+            "status": "release_gate_withheld",
+            "model": "drug-groups-v1",
+            "threshold": null,
+            "training_target": "CHEMBL1951",
+            "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+          },
+          "maob": {
+            "kind": "predicted",
+            "drug_key": "dk_AQHHHDLHHXJYJD-UHFFFAOYSA-N",
+            "name": "propranolol",
+            "group": "maob",
+            "probability": 0.2823877209118387,
+            "similarity": 0.37254901960784315,
+            "status": "below_threshold",
+            "model": "drug-groups-v1",
+            "threshold": 0.5055473119058166,
+            "training_target": "CHEMBL2039",
+            "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+          },
+          "cox1": {
+            "kind": "predicted",
+            "drug_key": "dk_AQHHHDLHHXJYJD-UHFFFAOYSA-N",
+            "name": "propranolol",
+            "group": "cox1",
+            "probability": null,
+            "similarity": 0.21153846153846154,
+            "status": "outside_domain",
+            "model": "drug-groups-v1",
+            "threshold": null,
+            "training_target": "CHEMBL221",
+            "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+          },
+          "cox2": {
+            "kind": "predicted",
+            "drug_key": "dk_AQHHHDLHHXJYJD-UHFFFAOYSA-N",
+            "name": "propranolol",
+            "group": "cox2",
+            "probability": null,
+            "similarity": 0.24193548387096775,
+            "status": "outside_domain",
+            "model": "drug-groups-v1",
+            "threshold": 0.9353486507521048,
+            "training_target": "CHEMBL230",
+            "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+          },
+          "herg": {
+            "kind": "predicted",
+            "drug_key": "dk_AQHHHDLHHXJYJD-UHFFFAOYSA-N",
+            "name": "propranolol",
+            "group": "herg",
+            "probability": null,
+            "similarity": 0.25396825396825395,
+            "status": "outside_domain",
+            "model": "drug-groups-v1",
+            "threshold": 0.6524152848469061,
+            "training_target": "CHEMBL240",
+            "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+          }
+        }
+      },
+      {
+        "name": "apixaban",
+        "inchikey": "QNZCBYKSOIHPEH-UHFFFAOYSA-N",
+        "smiles": "COc1ccc(-n2nc(C(N)=O)c3c2C(=O)N(c2ccc(N4CCCCC4=O)cc2)CC3)cc1",
+        "status": "scored",
+        "retrieved": {
+          "anticoagulant": {
+            "group": "anticoagulant",
+            "source": "FDA Eliquis prescribing information, section 12.1",
+            "as_of": "2026",
+            "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220073s001lbl.pdf",
+            "kind": "retrieved",
+            "drug_key": "dk_QNZCBYKSOIHPEH-UHFFFAOYSA-N",
+            "name": "apixaban"
+          }
+        },
+        "predictions": {
+          "sert": {
+            "kind": "predicted",
+            "drug_key": "dk_QNZCBYKSOIHPEH-UHFFFAOYSA-N",
+            "name": "apixaban",
+            "group": "sert",
+            "probability": null,
+            "similarity": 0.25925925925925924,
+            "status": "outside_domain",
+            "model": "drug-groups-v1",
+            "threshold": 0.5407139895696628,
+            "training_target": "CHEMBL228",
+            "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+          },
+          "maoa": {
+            "kind": "predicted",
+            "drug_key": "dk_QNZCBYKSOIHPEH-UHFFFAOYSA-N",
+            "name": "apixaban",
+            "group": "maoa",
+            "probability": null,
+            "similarity": 0.2682926829268293,
+            "status": "outside_domain",
+            "model": "drug-groups-v1",
+            "threshold": null,
+            "training_target": "CHEMBL1951",
+            "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+          },
+          "maob": {
+            "kind": "predicted",
+            "drug_key": "dk_QNZCBYKSOIHPEH-UHFFFAOYSA-N",
+            "name": "apixaban",
+            "group": "maob",
+            "probability": null,
+            "similarity": 0.2857142857142857,
+            "status": "outside_domain",
+            "model": "drug-groups-v1",
+            "threshold": 0.5055473119058166,
+            "training_target": "CHEMBL2039",
+            "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+          },
+          "cox1": {
+            "kind": "predicted",
+            "drug_key": "dk_QNZCBYKSOIHPEH-UHFFFAOYSA-N",
+            "name": "apixaban",
+            "group": "cox1",
+            "probability": 0.46665166638190775,
+            "similarity": 0.31666666666666665,
+            "status": "release_gate_withheld",
+            "model": "drug-groups-v1",
+            "threshold": null,
+            "training_target": "CHEMBL221",
+            "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+          },
+          "cox2": {
+            "kind": "predicted",
+            "drug_key": "dk_QNZCBYKSOIHPEH-UHFFFAOYSA-N",
+            "name": "apixaban",
+            "group": "cox2",
+            "probability": 0.4233567858348197,
+            "similarity": 0.3333333333333333,
+            "status": "below_threshold",
+            "model": "drug-groups-v1",
+            "threshold": 0.9353486507521048,
+            "training_target": "CHEMBL230",
+            "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+          },
+          "herg": {
+            "kind": "predicted",
+            "drug_key": "dk_QNZCBYKSOIHPEH-UHFFFAOYSA-N",
+            "name": "apixaban",
+            "group": "herg",
+            "probability": 0.022105127767992446,
+            "similarity": 0.38271604938271603,
+            "status": "below_threshold",
+            "model": "drug-groups-v1",
+            "threshold": 0.6524152848469061,
+            "training_target": "CHEMBL240",
+            "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+          }
+        }
+      }
+    ],
+    "unresolved_inputs": [],
+    "distinct_resolved_drugs": 2,
+    "pairs": [
+      {
+        "names": [
+          "propranolol",
+          "apixaban"
+        ],
+        "pair_key": [
+          "dk_AQHHHDLHHXJYJD-UHFFFAOYSA-N",
+          "dk_QNZCBYKSOIHPEH-UHFFFAOYSA-N"
+        ],
+        "documented_status": "not_documented",
+        "documented_source": [
+          {
+            "kind": "retrieved",
+            "source": "DDInter2:no-record-for-pair",
+            "confidence": null,
+            "as_of": "2026-11-20",
+            "model_version": null
+          }
+        ],
+        "sources_searched": [
+          "DDInter2"
+        ],
+        "candidates": [
+          {
+            "id": "DG-004",
+            "groups": [
+              "sert",
+              "anticoagulant"
+            ],
+            "direction": "symmetric",
+            "mechanism": "Possible platelet serotonin uptake inhibition alongside anticoagulation",
+            "hypothesis": "Bleeding propensity could increase if the measured transporter activity translates to platelet effects.",
+            "qualifiers": [
+              "Therapeutic class evidence applies to established reuptake inhibitors. Applying it to assay predictions is a research extrapolation.",
+              "Exposure and patient factors matter."
+            ],
+            "source": "FDA Eliquis prescribing information, section 7.3, and Zoloft prescribing information, section 5.3",
+            "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fd383ae7-1e34-44ef-b8f1-ca6906dfbcef",
+            "premises": [
+              {
+                "kind": "predicted",
+                "drug_key": "dk_AQHHHDLHHXJYJD-UHFFFAOYSA-N",
+                "name": "propranolol",
+                "group": "sert",
+                "probability": 0.7220678829362388,
+                "similarity": 0.34545454545454546,
+                "status": "accepted",
+                "model": "drug-groups-v1",
+                "threshold": 0.5407139895696628,
+                "training_target": "CHEMBL228",
+                "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+              },
+              {
+                "group": "anticoagulant",
+                "source": "FDA Eliquis prescribing information, section 12.1",
+                "as_of": "2026",
+                "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/220073s001lbl.pdf",
+                "kind": "retrieved",
+                "drug_key": "dk_QNZCBYKSOIHPEH-UHFFFAOYSA-N",
+                "name": "apixaban"
+              }
+            ],
+            "both_predicted": false
+          }
+        ],
+        "status": "candidate"
+      }
+    ]
+  },
+  "channel_context": {
+    "research_only": true,
+    "model_version": "drug-groups-v1",
+    "statement": "The probabilities estimate laboratory group membership. Clinical interaction probabilities and severity are unvalidated.",
+    "drugs": [
+      {
+        "name": "cisapride",
+        "inchikey": "DCSUBABJRXZOMT-IRLDBZIGSA-N",
+        "smiles": "COc1cc(N)c(Cl)cc1C(=O)N[C@@H]1CCN(CCCOc2ccc(F)cc2)C[C@@H]1OC",
+        "status": "seen_in_development",
+        "retrieved": {
+          "herg": {
+            "kind": "retrieved",
+            "drug_key": "dk_DCSUBABJRXZOMT-IRLDBZIGSA-N",
+            "name": "cisapride",
+            "group": "herg",
+            "source": "ChEMBL:CHEMBL240",
+            "as_of": "ChEMBL v37",
+            "evidence": {
+              "activity": 28956116,
+              "assay": "CHEMBL5739084",
+              "document": "CHEMBL5729608",
+              "pubmed_id": null,
+              "relation": "=",
+              "nm": 150.0
+            }
+          }
+        },
+        "predictions": {}
+      },
+      {
+        "name": "chlorpheniramine",
+        "inchikey": "SOYKEARSMXGVTM-UHFFFAOYSA-N",
+        "smiles": "CN(C)CCC(c1ccc(Cl)cc1)c1ccccn1",
+        "status": "scored",
+        "retrieved": {},
+        "predictions": {
+          "sert": {
+            "kind": "predicted",
+            "drug_key": "dk_SOYKEARSMXGVTM-UHFFFAOYSA-N",
+            "name": "chlorpheniramine",
+            "group": "sert",
+            "probability": 0.9385753775518448,
+            "similarity": 0.3333333333333333,
+            "status": "accepted",
+            "model": "drug-groups-v1",
+            "threshold": 0.5407139895696628,
+            "training_target": "CHEMBL228",
+            "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+          },
+          "maoa": {
+            "kind": "predicted",
+            "drug_key": "dk_SOYKEARSMXGVTM-UHFFFAOYSA-N",
+            "name": "chlorpheniramine",
+            "group": "maoa",
+            "probability": null,
+            "similarity": 0.29411764705882354,
+            "status": "outside_domain",
+            "model": "drug-groups-v1",
+            "threshold": null,
+            "training_target": "CHEMBL1951",
+            "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+          },
+          "maob": {
+            "kind": "predicted",
+            "drug_key": "dk_SOYKEARSMXGVTM-UHFFFAOYSA-N",
+            "name": "chlorpheniramine",
+            "group": "maob",
+            "probability": null,
+            "similarity": 0.29411764705882354,
+            "status": "outside_domain",
+            "model": "drug-groups-v1",
+            "threshold": 0.5055473119058166,
+            "training_target": "CHEMBL2039",
+            "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+          },
+          "cox1": {
+            "kind": "predicted",
+            "drug_key": "dk_SOYKEARSMXGVTM-UHFFFAOYSA-N",
+            "name": "chlorpheniramine",
+            "group": "cox1",
+            "probability": null,
+            "similarity": 0.22580645161290322,
+            "status": "outside_domain",
+            "model": "drug-groups-v1",
+            "threshold": null,
+            "training_target": "CHEMBL221",
+            "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+          },
+          "cox2": {
+            "kind": "predicted",
+            "drug_key": "dk_SOYKEARSMXGVTM-UHFFFAOYSA-N",
+            "name": "chlorpheniramine",
+            "group": "cox2",
+            "probability": null,
+            "similarity": 0.2459016393442623,
+            "status": "outside_domain",
+            "model": "drug-groups-v1",
+            "threshold": 0.9353486507521048,
+            "training_target": "CHEMBL230",
+            "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+          },
+          "herg": {
+            "kind": "predicted",
+            "drug_key": "dk_SOYKEARSMXGVTM-UHFFFAOYSA-N",
+            "name": "chlorpheniramine",
+            "group": "herg",
+            "probability": 0.7474742983817667,
+            "similarity": 0.32142857142857145,
+            "status": "accepted",
+            "model": "drug-groups-v1",
+            "threshold": 0.6524152848469061,
+            "training_target": "CHEMBL240",
+            "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+          }
+        }
+      }
+    ],
+    "unresolved_inputs": [],
+    "distinct_resolved_drugs": 2,
+    "pairs": [
+      {
+        "names": [
+          "cisapride",
+          "chlorpheniramine"
+        ],
+        "pair_key": [
+          "dk_DCSUBABJRXZOMT-IRLDBZIGSA-N",
+          "dk_SOYKEARSMXGVTM-UHFFFAOYSA-N"
+        ],
+        "documented_status": "not_documented",
+        "documented_source": [
+          {
+            "kind": "retrieved",
+            "source": "DDInter2:no-record-for-pair",
+            "confidence": null,
+            "as_of": "2026-11-20",
+            "model_version": null
+          }
+        ],
+        "sources_searched": [
+          "DDInter2"
+        ],
+        "candidates": [
+          {
+            "id": "DG-002",
+            "groups": [
+              "herg",
+              "herg"
+            ],
+            "direction": "symmetric",
+            "mechanism": "Shared inhibition of the hERG-mediated repolarizing potassium current",
+            "hypothesis": "Concurrent channel block could reduce repolarization reserve at relevant unbound exposures.",
+            "qualifiers": [
+              "Individual hERG block does not establish QT prolongation or arrhythmia.",
+              "Exposure, concurrent ion-channel effects, electrolytes and patient susceptibility matter.",
+              "The evidence supports a channel-level hypothesis; additivity for this pair requires testing."
+            ],
+            "source": "ICH E14/S7B questions and answers (2022), integrated nonclinical and clinical risk assessment",
+            "url": "https://database.ich.org/sites/default/files/E14-S7B_QAs_Step4_2022_0221.pdf",
+            "premises": [
+              {
+                "kind": "retrieved",
+                "drug_key": "dk_DCSUBABJRXZOMT-IRLDBZIGSA-N",
+                "name": "cisapride",
+                "group": "herg",
+                "source": "ChEMBL:CHEMBL240",
+                "as_of": "ChEMBL v37",
+                "evidence": {
+                  "activity": 28956116,
+                  "assay": "CHEMBL5739084",
+                  "document": "CHEMBL5729608",
+                  "pubmed_id": null,
+                  "relation": "=",
+                  "nm": 150.0
+                }
+              },
+              {
+                "kind": "predicted",
+                "drug_key": "dk_SOYKEARSMXGVTM-UHFFFAOYSA-N",
+                "name": "chlorpheniramine",
+                "group": "herg",
+                "probability": 0.7474742983817667,
+                "similarity": 0.32142857142857145,
+                "status": "accepted",
+                "model": "drug-groups-v1",
+                "threshold": 0.6524152848469061,
+                "training_target": "CHEMBL240",
+                "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+              }
+            ],
+            "both_predicted": false
+          }
+        ],
+        "status": "candidate"
+      }
+    ]
+  }
+}

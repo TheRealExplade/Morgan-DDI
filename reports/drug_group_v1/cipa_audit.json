@@ -1,0 +1,210 @@
+{
+  "data": "FDA CiPA Model-Validation-2018 newCiPA.csv",
+  "input_sha256": "0045c577ff508bf8e9fd41aa9bbe4b865eb9bbdd024d057c12e287a1756aced9",
+  "rows": [
+    {
+      "name": "quinidine",
+      "raw_ic50_nm": "343.3833442",
+      "inchikey": "LOUPRKONTZGTKE-LHHVKLHASA-N",
+      "label": 1,
+      "status": "exact_connectivity_overlap"
+    },
+    {
+      "name": "bepridil",
+      "raw_ic50_nm": "149.2759972",
+      "inchikey": "UIEATEWHFDRYRU-UHFFFAOYSA-N",
+      "label": 1,
+      "status": "original_assay_overlap_unresolved"
+    },
+    {
+      "name": "dofetilide",
+      "raw_ic50_nm": "1.461870897",
+      "inchikey": "IXTMWRCNAAVVAI-UHFFFAOYSA-N",
+      "label": 1,
+      "status": "exact_connectivity_overlap"
+    },
+    {
+      "name": "sotalol",
+      "raw_ic50_nm": "86369.31485",
+      "inchikey": "ZBMZVLHSJCTVON-UHFFFAOYSA-N",
+      "label": 0,
+      "status": "shared_scaffold"
+    },
+    {
+      "name": "chlorpromazine",
+      "raw_ic50_nm": "1118.462175",
+      "inchikey": "ZPEIMTDSQAKGNT-UHFFFAOYSA-N",
+      "label": null,
+      "status": "shared_scaffold"
+    },
+    {
+      "name": "cisapride",
+      "raw_ic50_nm": "11.81658075",
+      "inchikey": "DCSUBABJRXZOMT-IRLDBZIGSA-N",
+      "label": 1,
+      "status": "exact_connectivity_overlap"
+    },
+    {
+      "name": "terfenadine",
+      "raw_ic50_nm": "18.50660197",
+      "inchikey": null,
+      "label": 1,
+      "status": "unresolved_identity"
+    },
+    {
+      "name": "ondansetron",
+      "raw_ic50_nm": "1492.45282",
+      "inchikey": "FELGMEQIXOGIFQ-UHFFFAOYSA-N",
+      "label": null,
+      "status": "exact_connectivity_overlap"
+    },
+    {
+      "name": "diltiazem",
+      "raw_ic50_nm": "6568.586333",
+      "inchikey": "HSUGRBWQSSZJOP-RTWAWAEBSA-N",
+      "label": null,
+      "status": "shared_scaffold"
+    },
+    {
+      "name": "flecainide",
+      "raw_ic50_nm": "692.0893213",
+      "inchikey": "DJBNUMBKLMJRSA-UHFFFAOYSA-N",
+      "label": 1,
+      "status": "original_assay_overlap_unresolved"
+    },
+    {
+      "name": "mexiletine",
+      "raw_ic50_nm": "24367.70617",
+      "inchikey": "VLPIATFUUWWMKC-UHFFFAOYSA-N",
+      "label": 0,
+      "status": "shared_scaffold"
+    },
+    {
+      "name": "ranolazine",
+      "raw_ic50_nm": "6490.474782",
+      "inchikey": "XKLMZUWKNUAPSZ-UHFFFAOYSA-N",
+      "label": null,
+      "status": "exact_connectivity_overlap"
+    },
+    {
+      "name": "verapamil",
+      "raw_ic50_nm": "498.6172819",
+      "inchikey": "SGTNSNPWRIOYBX-UHFFFAOYSA-N",
+      "label": 1,
+      "status": "exact_connectivity_overlap"
+    },
+    {
+      "name": "risperidone",
+      "raw_ic50_nm": "137.3",
+      "inchikey": "RAPZEAPATHNIPO-UHFFFAOYSA-N",
+      "label": 1,
+      "status": "exact_connectivity_overlap"
+    },
+    {
+      "name": "metoprolol",
+      "raw_ic50_nm": "20120",
+      "inchikey": "IUBSYMUCCVWXPE-UHFFFAOYSA-N",
+      "label": 0,
+      "status": "shared_scaffold"
+    },
+    {
+      "name": "ibutilide",
+      "raw_ic50_nm": "14.75",
+      "inchikey": "ALOBUEHUHMBRLE-UHFFFAOYSA-N",
+      "label": 1,
+      "status": "shared_scaffold"
+    },
+    {
+      "name": "domperidone",
+      "raw_ic50_nm": "131.4",
+      "status": "unresolved_identity"
+    },
+    {
+      "name": "clarithromycin",
+      "raw_ic50_nm": "61932",
+      "inchikey": "AGOYDEPGAOXOCK-KCBOHYOISA-N",
+      "label": 0,
+      "status": "original_assay_overlap_unresolved"
+    },
+    {
+      "name": "astemizole",
+      "raw_ic50_nm": "10.08",
+      "inchikey": "GXDALQBWZGODGZ-UHFFFAOYSA-N",
+      "label": 1,
+      "status": "exact_connectivity_overlap"
+    },
+    {
+      "name": "azimilide",
+      "raw_ic50_nm": "827",
+      "status": "unresolved_identity"
+    },
+    {
+      "name": "disopyramide",
+      "raw_ic50_nm": "11200",
+      "inchikey": "UVTNFZQICZKOEM-UHFFFAOYSA-N",
+      "label": 0,
+      "status": "original_assay_overlap_unresolved"
+    },
+    {
+      "name": "droperidol",
+      "raw_ic50_nm": "40.5",
+      "inchikey": "RMEDXOLNCUSCGS-UHFFFAOYSA-N",
+      "label": 1,
+      "status": "original_assay_overlap_unresolved"
+    },
+    {
+      "name": "pimozide",
+      "raw_ic50_nm": "33.78",
+      "inchikey": "YVUQSNJEYSNKRX-UHFFFAOYSA-N",
+      "label": 1,
+      "status": "original_assay_overlap_unresolved"
+    },
+    {
+      "name": "vandetanib",
+      "raw_ic50_nm": "251.9",
+      "inchikey": "UHTHHESEBZOYNR-UHFFFAOYSA-N",
+      "label": 1,
+      "status": "original_assay_overlap_unresolved"
+    },
+    {
+      "name": "tamoxifen",
+      "raw_ic50_nm": "3503",
+      "inchikey": "NKANXQFJJICGDU-QPLCGJKRSA-N",
+      "label": null,
+      "status": "exact_connectivity_overlap"
+    },
+    {
+      "name": "loratadine",
+      "raw_ic50_nm": "26825",
+      "inchikey": "JCCNYMKQOSZNPW-UHFFFAOYSA-N",
+      "label": 0,
+      "status": "shared_scaffold"
+    },
+    {
+      "name": "clozapine",
+      "raw_ic50_nm": "2620",
+      "inchikey": "QZUDBNBUXVUHMW-UHFFFAOYSA-N",
+      "label": null,
+      "status": "exact_connectivity_overlap"
+    },
+    {
+      "name": "nifedipine",
+      "raw_ic50_nm": "141260",
+      "inchikey": "HYIMSNHJOBLJNT-UHFFFAOYSA-N",
+      "label": 0,
+      "status": "original_assay_overlap_unresolved"
+    },
+    {
+      "name": "nitrendipine",
+      "raw_ic50_nm": "19744",
+      "status": "unresolved_identity"
+    }
+  ],
+  "counts": {
+    "exact_connectivity_overlap": 10,
+    "original_assay_overlap_unresolved": 8,
+    "shared_scaffold": 7,
+    "unresolved_identity": 4
+  },
+  "verified_external_evaluation": null
+}
