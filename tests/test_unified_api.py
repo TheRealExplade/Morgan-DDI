@@ -68,11 +68,18 @@ def test_index_and_presets_served(client):
 
 @needs_store
 def test_there_are_no_write_endpoints(client):
-    """Nothing may mutate the store. The only POST is the read-only analysis."""
+    """Nothing may mutate the store.
+
+    Both POSTs are read-only: they take a drug list in the body because it does not belong
+    in a URL, and neither writes anything. `/api/explore` re-runs the mechanistic route over
+    the same read-only store and model artifacts. The guarantee itself is enforced by SQLite
+    in `test_the_store_really_refuses_writes`; this stays an exact set so that a genuinely
+    new write endpoint still has to be justified here.
+    """
     from webapp.app import create_app
     app = create_app(CONFIG)
     posts = {r.rule for r in app.url_map.iter_rules() if "POST" in r.methods}
-    assert posts == {"/api/analyse"}
+    assert posts == {"/api/analyse", "/api/explore"}
     assert not any(m in r.methods for r in app.url_map.iter_rules()
                    for m in ("PUT", "PATCH", "DELETE"))
 

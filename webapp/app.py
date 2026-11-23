@@ -17,6 +17,8 @@ from collections import deque
 
 from flask import Flask, jsonify, render_template, request
 
+from ddi.data.cache import NetworkDisabled
+
 from . import subsystems
 from .adapters import evaluation as evaluation_adapter
 from .analysis import Engine, InputError
@@ -175,6 +177,41 @@ def create_app(config: Config | None = None) -> Flask:
         finally:
             _RUN_LOCK.release()
         return jsonify({**result, "elapsed_s": time.perf_counter() - started})
+
+    @app.post("/api/explore")
+    def explore():
+        """Optional research-only mechanism exploration for one pair.
+
+        Separate from /api/analyse on purpose: the baseline result is produced without this
+        code path ever running, so enabling exploration cannot change what the pipeline
+        reports. It is local-only and never part of the public deployment profile.
+        """
+        if config.public_demo:
+            return jsonify(error="Mechanism exploration requires the local workbench."), 404
+        payload = request.get_json(silent=True)
+        names = payload.get("drugs") if isinstance(payload, dict) else None
+        if (not isinstance(names, list) or len(names) != 2
+                or not all(isinstance(n, str) and n.strip() and len(n) <= 100
+                           and n.isprintable() for n in names)):
+            return jsonify(error="Send {\"drugs\": [\"name\", \"name\"]} with two valid names.",
+                           kind="input"), 400
+        if not _RUN_LOCK.acquire(blocking=False):
+            return jsonify(error="An analysis or replay is running. Try again shortly."), 429, {
+                "Retry-After": "5"}
+        try:
+            return jsonify(engine.exploration.explore([n.strip() for n in names]))
+        except (InputError, ValueError) as exc:
+            # UnresolvedInput is a ValueError, so an unknown drug name reports the name
+            # rather than surfacing a registry exception as a 500.
+            return jsonify(error=str(exc), kind="input"), 400
+        except NetworkDisabled as exc:
+            return jsonify(error=f"A lookup needed the network, which is disabled: {exc}",
+                           kind="input"), 400
+        except Exception as exc:                                   # noqa: BLE001
+            log.exception("exploration failed")
+            return jsonify(error=f"{type(exc).__name__}: {exc}", kind="internal"), 500
+        finally:
+            _RUN_LOCK.release()
 
     @app.post("/api/analyse")
     def analyse():

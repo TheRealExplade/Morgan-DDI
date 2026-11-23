@@ -149,6 +149,54 @@ The control reproduces the failure with none of this project's code, so the caus
 
 The remedy in the application is one transparent retry in the page, taken only when `fetch` rejects at the network level — never on an HTTP error status, which is a real answer from the server, and never on the user's own timeout. The analysis is read-only and idempotent, so a repeat cannot change any result. Browsers request gzip, so a six-drug response travels as 307 KB rather than 1.2 MB.
 
+### Mechanism exploration (added on `research/ddi-mechanism-exploration`)
+
+The optional route is covered by `tests/test_mechanism_exploration.py` — **30 test cases, all
+passing** — and by `scripts/browser_exploration.py`, **31/31 checks on real Chromium**.
+
+The property that matters most is that the validated pipeline is untouched. Two independent
+checks:
+
+| Check | Result |
+| --- | --- |
+| Seven analysis requests run on `research/unified-ddi-local-final` and on this branch, normalised and SHA-256 hashed | **7/7 identical** |
+| Running exploration between two analyses of the same pair, then comparing (a test, so it runs on every change) | identical |
+| Main dashboard browser acceptance re-run on this branch | 30/30 |
+
+An earlier version of that second test compared raw JSON and failed. The investigation found
+the only differing field was `p2.elapsed_s`, which also differs between two consecutive
+analyses with nothing in between — a wall-clock reading, not a state leak. The test now
+strips measured durations at any depth and compares everything else exactly.
+
+Two inherited tests needed a genuine update, both exact-set assertions that the new route
+legitimately extends:
+
+- `test_there_are_no_write_endpoints` asserted the only POST was `/api/analyse`. `/api/explore`
+  is a POST for the same reason — a drug list belongs in a body, not a URL — and writes
+  nothing. The allowlist is now `{"/api/analyse", "/api/explore"}`, still exact, and the
+  `PUT`/`PATCH`/`DELETE` assertion is untouched. Rather than only permitting the endpoint, a
+  new test asserts the point directly: the SQLite store and the P1 artifact are SHA-256
+  identical after exploration has run, and no `-wal` or `-journal` file is left behind.
+- `test_every_nav_tab_has_a_matching_panel` was already updated for the Architecture tab in
+  the previous milestone and is unchanged here.
+
+Behaviour across the four pair categories, each verified by test and by hand:
+
+| Pair | Record | Baseline | Exploration | Verdict |
+| --- | --- | --- | --- | --- |
+| atorvastatin + montelukast | documented, mechanism `unknown` | P1 suppressed, 0 findings | P1 ran, both drugs abstained, 0 findings | `no_mechanism` |
+| itraconazole + midazolam | documented, mechanism stated | P1 suppressed, 1 finding (tier 2) | identical finding, 0 new | `agrees_with_baseline` |
+| econazole + triazolam | not documented | P1 ran, 1 finding (tier 3) | identical | `agrees_with_baseline` |
+| caffeine + apixaban | not documented | 0 findings | 0 findings | `no_mechanism` |
+
+For the motivating pair, exploration ran P1 and still abstained: montelukast is outside the
+applicability domain (nearest training Tanimoto 0.2571 against a floor of 0.30) and
+atorvastatin's partner carries no independently retrieved FDA substrate claim for the CYP3A
+endpoint. The output names the premise each near-miss rule lacked — a `cyp_inhibitor` claim for
+R-007, a `transporter_inhibitor` claim for R-004 — alongside the substrate claims that were
+present. P2 was not called and its domain and threshold are untouched. Full account in
+[MECHANISM_EXPLORATION.md](MECHANISM_EXPLORATION.md).
+
 ### Integrity and isolation
 
 Eighty-eight protected artifacts — the 165,847,040-byte SQLite snapshot, every model file in the integration worktree, the original P1 artifact in the main repository, and the committed `splits/v1/` — were hashed with SHA-256 before and after this milestone and are **byte-identical**. The store's SHA-256 remains `200e6327d327b5a9760332630b0a9a12dc06cc955388d81dc2ea3f6f014f6e24`. One test run was started with `DDI_DB` pointed at the production store, caught immediately, stopped, and the store's hash re-verified unchanged before any further work; every later run used a scratch path.

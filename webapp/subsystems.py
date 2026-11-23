@@ -324,6 +324,29 @@ CATALOGUE: list[dict[str, Any]] = [
         "metrics": _candidate_metrics,
     },
     {
+        "id": "exploration", "name": "Mechanism exploration (optional)", "stage": "Reasoning",
+        "status": "live", "scope": NO_MODEL,
+        "purpose": "Investigate possible mechanisms for a pair the sources record without "
+                   "explaining, without letting a guess become evidence.",
+        "io": "One pair → the mechanistic route re-run with the documented-record suppression "
+              "lifted, beside the unchanged retrieved record.",
+        "method": "Calls the unmodified `Predictor.rule_inputs` with \"not_documented\" in place "
+                  "of the real status, then fires R2 and reconciles through X1 as usual. Every "
+                  "eligibility check, the applicability domain, the frozen threshold, TAU_RULE "
+                  "and the half-match discard are unchanged.",
+        "code": "webapp/exploration.py, /api/explore",
+        "data": "The same retrieved premises and the same P1 artifact as the baseline.",
+        "contribution": "Reaches the pairs the baseline is quietest about: a record whose "
+                        "mechanism the source left unknown. It generates leads and names the "
+                        "premise that would settle them.",
+        "limitation": "A hypothesis, never evidence, and never a revision of the record. It can "
+                      "only express mechanisms in the fireable rule base (R-004, R-007, R-008), "
+                      "and P1 predicts one endpoint, so a pair whose mechanism is transporter "
+                      "inhibition cannot be reached by prediction at all.",
+        "improvement": "Retrieve the missing perpetrator premises rather than widen any model's "
+                       "applicability domain.",
+    },
+    {
         "id": "x1", "name": "X1/X2 · Reconciliation, tiering and rendering", "stage": "Reasoning",
         "status": "retrieval_rules", "scope": NO_MODEL,
         "purpose": "Assign each claim its evidence tier and render it with provenance.",
@@ -503,7 +526,7 @@ PATHWAYS = {
         "title": "Experimental or on request",
         "note": "Available locally, clearly labelled, and never allowed to override retrieved "
                 "evidence or a mechanistic finding.",
-        "ids": ["p2", "p2-original", "substrate-overlay"],
+        "ids": ["p2", "p2-original", "substrate-overlay", "exploration"],
     },
     "withheld": {
         "title": "Deliberately withheld",

@@ -186,11 +186,190 @@ function renderPairExtras(pair, i) {
       <p class="quiet">${esc(pk.scope === "outside_reference" ? "No studies for this pair in the audited reference."
         : pk.error || `${readable(pk.scope)} cohort${pk.source_family_overlap ? " · evidence source family overlaps" : ""}`)}</p>
       ${study}</div>
+    ${explorationInvite(pair, i)}
     <div class="stage"><h4>Optional research replays</h4><p class="quiet">Each replay keeps the selected pair's
       baseline findings intact and uses its own source artifacts.</p>
       <div class="row"><button type="button" class="btn ghost" data-replay="original-p2" data-index="${i}">Original S0 P2 by grouping</button>
       <button type="button" class="btn ghost" data-replay="substrate" data-index="${i}">Replay curated FDA substrate evidence</button></div>
       <div class="replay-output" aria-live="polite"></div></div>`;
+}
+
+/* ---------- optional mechanism exploration ---------- */
+
+const UNKNOWN_TEXT = /^(unknown|not specified|unspecified|none|n\/a)$/i;
+
+function recordMechanismUnknown(pair) {
+  const doc = pair.documented || {};
+  if (!["documented", "partial"].includes(doc.status)) return false;
+  const text = String(doc.mechanism_text || "").trim();
+  if (!text) return true;
+  return UNKNOWN_TEXT.test(text.includes(":") ? text.split(":").pop().trim() : text);
+}
+
+function explorationInvite(pair, i) {
+  const doc = pair.documented || {};
+  const documented = ["documented", "partial"].includes(doc.status);
+  const unknown = recordMechanismUnknown(pair);
+  const prompt = unknown
+    ? `<p class="notice">This source record states no mechanism
+        (<span class="mono">${esc(doc.mechanism_text || "no mechanism text")}</span>, severity
+        <span class="mono">${esc(doc.severity_text || "none")}</span>). Because a record exists,
+        the validated pipeline gave it priority and did not run P1 for this pair. A record
+        without a mechanism is not an explained interaction, so exploration is most informative
+        here.</p>`
+    : documented
+      ? `<p class="quiet">A record exists and states a mechanism, so the validated pipeline gave
+          it priority and did not run P1 for this pair. Exploration re-runs the mechanistic route
+          anyway, as a research cross-check. It cannot revise the recorded mechanism.</p>`
+      : `<p class="quiet">No record was retrieved, so the baseline already ran the full
+          mechanistic route. Exploration should agree with it; running it here shows the premise
+          audit behind that result.</p>`;
+  return `<div class="stage exploration-stage"><h4>Mechanism exploration
+      ${tag("research only", "k-warn")}</h4>
+    <p class="quiet">Re-runs R2 with the documented-record suppression lifted, and nothing else
+      changed. Every eligibility check still applies: a retrieved premise still outranks the
+      model, P1 may only supply a perpetrator premise when the partner drug has an independently
+      retrieved FDA substrate claim, the applicability domain and frozen threshold are unchanged,
+      and a half-matched rule is still discarded. Output is a hypothesis, never evidence.</p>
+    ${prompt}
+    <div class="row"><button type="button" class="btn ghost" data-explore="${i}">
+      Explore possible mechanisms</button></div>
+    <div class="exploration-output" aria-live="polite"></div></div>`;
+}
+
+function explorationHypotheses(data) {
+  const rows = data.exploration.hypotheses;
+  if (!rows.length) return "";
+  return `<div class="panel explore-panel"><h5>Candidate mechanisms
+      ${tag("hypothesis", "k-hypothesis")}</h5>
+    ${rows.map(h => `<div class="rule-direction">
+      <b>${esc(h.text)}</b>
+      <div class="row-tags">${tag("tier " + h.tier, h.tier === 2 ? "k-retrieved" : "k-rule")}
+        ${tag(h.confidence_band, "k-dim")}
+        ${tag(h.novel ? "new under exploration" : "already in the baseline",
+              h.novel ? "k-hypothesis" : "k-dim")}
+        ${h.rule_ids.map(r => tag(r, "k-rule")).join("")}</div>
+      <ul class="plain quiet">${h.provenance.map(p =>
+        `<li>${esc(p.kind)} · ${esc(p.source)}${p.confidence == null ? ""
+          : ` · confidence ${num(p.confidence, 4)}`}</li>`).join("")}</ul>
+      </div>`).join("")}</div>`;
+}
+
+function explorationGroups(data) {
+  const groups = data.groups || {};
+  const list = (ids, cls) => ids && ids.length
+    ? ids.map(id => tag(id, cls)).join("") : `<span class="quiet">none</span>`;
+  return `<div class="panel explore-panel"><h5>Drug-group route</h5>
+    <p class="quiet">${esc(groups.note || "")}</p>
+    ${groups.status === "available"
+      ? `<p>Eligible group-rule candidates: ${list(groups.eligible_candidates, "k-hypothesis")}
+          <br>Withheld by the evidence gate: ${list(groups.withheld_by_gate, "k-warn")}</p>`
+      : `<p class="quiet">Group route ${esc(readable(groups.status))}${groups.error
+          ? ` · ${esc(groups.error)}` : ""}.</p>`}</div>`;
+}
+
+function explorationBlocked(data) {
+  const blocked = data.blocked_reasons;
+  const near = blocked.near_misses.map(m => `<li><b>${esc(m.rule_id)}</b> · ${esc(m.mechanism)}
+    <br><span>${esc(m.text)}</span>
+    ${m.have.length ? `<ul class="plain quiet">${m.have.map(h =>
+      `<li>present: ${esc(h)}</li>`).join("")}</ul>` : ""}</li>`).join("");
+  const model = blocked.model.map(m => `<li><b>P1 · ${esc(m.drug)}</b>
+    <span class="mono quiet">${esc(m.status)}</span><br><span>${esc(m.text)}</span></li>`).join("");
+  if (!near && !model && !blocked.unmatched_rules.length) return "";
+  return `<div class="panel explore-panel"><h5>Why no further mechanism could be inferred</h5>
+    ${near ? `<p class="sub">Rules that matched in part. Each names the one premise that would
+      change the answer.</p><ul class="plain explore-gaps">${near}</ul>` : ""}
+    ${model ? `<p class="sub">What the property model did.</p>
+      <ul class="plain explore-gaps">${model}</ul>` : ""}
+    ${blocked.unmatched_rules.length ? `<p class="quiet">Matched no premise at all:
+      ${blocked.unmatched_rules.map(r => tag(r, "k-dim")).join("")}</p>` : ""}
+    <p class="quiet">A missing premise is a statement about the evidence available here, not
+      evidence that the drugs do not interact.</p></div>`;
+}
+
+function renderExploration(data) {
+  const doc = data.documented;
+  const verdict = data.verdict;
+  const verdictClass = {
+    no_mechanism: "k-dim", agrees_with_baseline: "k-retrieved",
+    candidate_for_unknown_mechanism: "k-hypothesis", additional_hypothesis: "k-hypothesis",
+  }[verdict.outcome] || "k-dim";
+  const assessments = data.exploration.p1_assessments.map(row => `<tr>
+    <th scope="row">${esc(row.drug)}</th>
+    <td>${esc(readable(row.status))}</td>
+    <td>${scoreTrack(row.probability, row.threshold, `P1 ${row.drug}`)}</td>
+    <td class="mono">${row.max_train_tanimoto == null ? "—"
+      : `${num(row.max_train_tanimoto, 4)} / ${num(row.domain_floor, 2)}`}</td></tr>`).join("");
+  const trace = data.trace.map(step => `<li><b>${esc(step.stage)}</b>
+    <span>${esc(step.summary)}</span></li>`).join("");
+  return `<div class="exploration-result">
+    <div class="explore-verdict">${tag(readable(verdict.outcome), verdictClass)}
+      <b>${esc(verdict.headline)}</b><span class="quiet">${esc(verdict.detail)}</span></div>
+    <div class="explore-split">
+      <div class="panel explore-panel explore-source"><h5>Retrieved source evidence
+        ${tag("tier " + (doc.tier ?? "—"), "k-retrieved")}</h5>
+        <p class="quiet">Reproduced verbatim. Exploration never changes any of it.</p>
+        <dl class="arch-fields">
+          <div class="arch-field"><dt>Status</dt><dd>${esc(readable(doc.status))}</dd></div>
+          <div class="arch-field"><dt>Severity</dt><dd>${esc(doc.severity_text || "not stated")}
+            ${doc.severity_unknown ? tag("unknown", "k-warn") : ""}</dd></div>
+          <div class="arch-field"><dt>Mechanism</dt><dd>${esc(doc.mechanism_text || "not stated")}
+            ${doc.mechanism_unknown ? tag("unknown", "k-warn") : ""}</dd></div>
+          <div class="arch-field"><dt>Sources searched</dt>
+            <dd>${esc((doc.sources_searched || []).join(", ") || "none")}</dd></div>
+        </dl>
+        <p class="quiet">${esc(data.baseline.reason)}</p>
+        <p class="quiet">Baseline R2 findings: <b>${data.baseline.finding_count}</b>.</p></div>
+      <div class="panel explore-panel explore-research"><h5>Research exploration
+        ${tag("not evidence", "k-warn")}</h5>
+        <p class="quiet">P1 run with the suppression lifted. The domain column is nearest
+          training Tanimoto against the floor; below the floor the model abstains.</p>
+        <div class="scroll"><table><thead><tr><th>Drug</th><th>P1 outcome</th>
+          <th>Score / threshold</th><th>Domain</th></tr></thead>
+          <tbody>${assessments || `<tr><td colspan="4">No assessment was produced.</td></tr>`}</tbody>
+        </table></div>
+        <p class="quiet">Premises admitted on top of the retrieved claims:
+          <b>${data.exploration.admitted_premises.length}</b>.
+          New findings beyond the baseline: <b>${data.exploration.new_findings.length}</b>.</p></div>
+    </div>
+    ${explorationHypotheses(data)}
+    ${explorationGroups(data)}
+    ${explorationBlocked(data)}
+    <details class="raw"><summary>Deterministic execution trace (${data.trace.length} steps)</summary>
+      <ol class="reasoning-flow">${trace}</ol></details>
+    <details class="raw"><summary>Limitations of this route</summary>
+      <ul class="plain quiet">${data.limitations.map(l => `<li>${esc(l)}</li>`).join("")}</ul></details>
+    <details class="raw"><summary>Full exploration output</summary>
+      <pre>${esc(JSON.stringify(data, null, 2))}</pre></details></div>`;
+}
+
+async function runExploration(button) {
+  const pair = current.pairs[Number(button.dataset.explore)];
+  const output = button.closest(".stage").querySelector(".exploration-output");
+  button.disabled = true;
+  output.innerHTML = `<p class="quiet"><span class="spin"></span> Running the mechanistic route
+    with the documented-record suppression lifted…</p>`;
+  const send = () => fetch("/api/explore", {
+    method: "POST", headers: {"Content-Type": "application/json"},
+    body: JSON.stringify({drugs: pair.names}),
+  });
+  try {
+    let response;
+    try {
+      response = await send();
+    } catch (networkError) {
+      // Same transient local-POST reset the analysis path retries; exploration is read-only.
+      response = await send();
+    }
+    const data = await response.json();
+    if (!response.ok) throw new Error(data.error || "Exploration unavailable.");
+    output.innerHTML = renderExploration(data);
+  } catch (error) {
+    output.innerHTML = `<div class="error">${esc(error.message)}</div>`;
+  } finally {
+    button.disabled = false;
+  }
 }
 
 function renderTimeline(data) {
@@ -443,10 +622,15 @@ async function loadArchitecture() {
 }
 
 document.addEventListener("click", (event) => {
-  const target = event.target.closest("[data-pair], [data-heat-pair], [data-drug-key], [data-open-tab], [data-replay]");
+  const target = event.target.closest(
+    "[data-pair], [data-heat-pair], [data-drug-key], [data-open-tab], [data-replay], [data-explore]");
   if (!target) return;
   if (target.dataset.openTab) {
     openTab(target.dataset.openTab);
+    return;
+  }
+  if (target.dataset.explore !== undefined && current) {
+    runExploration(target);
     return;
   }
   if (target.dataset.replayDrugs) {

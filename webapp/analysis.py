@@ -18,6 +18,7 @@ from .adapters import baseline, evaluation, groups, molecules, pairwise
 from .adapters.research import ResearchAdapter
 from .config import Config
 from .explain import group_audit, r2_audit, similarities
+from .exploration import ExplorationAdapter
 from .schema import (AVAILABLE, DISABLED_FOR_CANDIDATES, EVALUATION_ONLY, UNAVAILABLE, Analysis,
                      DrugView, PairView, SubsystemStatus, TraceEvent)
 
@@ -65,6 +66,9 @@ class Engine:
         self.pairwise = pairwise.PairwiseAdapter(config, self.baseline.services)
         self.evaluation = evaluation.EvaluationAdapter(config)
         self.research = ResearchAdapter(config)
+        # Optional and on request only. It never runs during `analyse`, so the baseline
+        # result a user sees is produced by exactly the code path it always was.
+        self.exploration = ExplorationAdapter(config, self.baseline, self.groups)
 
     # ---------------------------------------------------------------- per-drug
 
