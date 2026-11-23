@@ -610,6 +610,45 @@ function modelPanel(pairKey, modelOnly) {
   return details;
 }
 
+function directModelPanel(ladder) {
+  const details = element("details", null, "panel model direct-model");
+  const body = element("div", null, "model-rows");
+  body.setAttribute("role", "status");
+  details.append(element("summary", "Experimental direct DDI signal"),
+    element("p", "Morgan fingerprint model for the recorded DDInter label. Clinical accuracy remains unestablished.", "small"), body);
+  let started = false;
+  details.addEventListener("toggle", async () => {
+    if (!details.open || started) return;
+    started = true;
+    body.textContent = "Loading frozen direct model…";
+    try {
+      const row = await api("/api/direct-ddi", {names: ladder.typed});
+      body.replaceChildren(element("p", row.description));
+      if (row.score != null) body.append(element("p", "Recorded-interaction benchmark score " +
+        row.score.toFixed(4) + " · threshold " + row.threshold.toFixed(4), "small"));
+      if (row.domain) body.append(element("p", "Nearest-training similarity by endpoint " +
+        row.domain.endpoint_similarity.map(n => n.toFixed(4)).join(" / ") + " · domain floor " +
+        row.domain.floor.toFixed(2), "small"));
+      const partition = row.frozen_fold ? " · original fold " + row.frozen_fold : "";
+      body.append(element("p", row.model_version + (row.setting ? " · " + row.grouping + " " +
+        row.setting + partition : ""), "mono muted"), element("p", row.benchmark_result, "small muted"));
+      if (row.independent_study) {
+        const study = row.independent_study;
+        const source = element("a", study.source);
+        source.href = study.url;
+        source.target = "_blank";
+        source.rel = "noopener noreferrer";
+        body.append(element("h4", "Independently checked human exposure study"),
+          element("p", study.text, "small"), source);
+      }
+    } catch (error) {
+      body.textContent = error.message;
+      started = false;
+    }
+  });
+  return details;
+}
+
 function showLadder(parent, ladder, focus = false) {
   const heading = element("div", null, "pair-heading");
   const title = element("h2", ladder.names.join(" + "));
@@ -630,8 +669,9 @@ function showLadder(parent, ladder, focus = false) {
     step(5, "Findings", findingCards(ladder)));
   if (ladder.three_states) steps.append(step(6, "Why the mechanism stayed silent",
     silentStates(ladder.three_states)));
-  parent.replaceChildren(heading, element("p", ladder.summary, "pair-summary"),
-    steps, modelPanel(ladder.pair_key, ladder.tiers.length === 0));
+  const model = document.querySelector('meta[name="ddi-direct"]')
+    ? directModelPanel(ladder) : modelPanel(ladder.pair_key, ladder.tiers.length === 0);
+  parent.replaceChildren(heading, element("p", ladder.summary, "pair-summary"), steps, model);
   if (focus) title.focus();
 }
 

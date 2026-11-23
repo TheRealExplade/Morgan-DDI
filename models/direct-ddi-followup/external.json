@@ -1,0 +1,143 @@
+{
+  "counts": {
+    "workbook_rows": 4277,
+    "unmapped_or_self_rows": 2314,
+    "mapped_rows": 1963,
+    "mapped_pairs": 1552,
+    "in_ddinter": 1145,
+    "used_for_fit_or_validation": 219,
+    "outside_crosswalk_scorable_universe": 20
+  },
+  "settings": {
+    "S0": {
+      "eligible": 83,
+      "classes": {
+        "effect": 8,
+        "exposure_control": 75
+      },
+      "in_domain": 83,
+      "evaluation_n": 83,
+      "evaluation_effect": 8,
+      "metrics": {
+        "B0": {
+          "auroc": 0.5,
+          "auprc": 0.0963855421686747,
+          "prevalence": 0.0963855421686747
+        },
+        "B1": {
+          "auroc": 0.7333333333333334,
+          "auprc": 0.3448773448773449,
+          "prevalence": 0.0963855421686747
+        },
+        "B2": {
+          "auroc": 0.6466666666666666,
+          "auprc": 0.31024096385542166,
+          "prevalence": 0.0963855421686747
+        },
+        "analogue_degree": {
+          "auroc": 0.6783333333333333,
+          "auprc": 0.2920962993514621,
+          "prevalence": 0.0963855421686747
+        },
+        "set_bit": {
+          "auroc": 0.7716666666666667,
+          "auprc": 0.3120484254307784,
+          "prevalence": 0.0963855421686747
+        },
+        "P2": {
+          "auroc": 0.49416666666666664,
+          "auprc": 0.2346126798834833,
+          "prevalence": 0.0963855421686747
+        }
+      }
+    },
+    "S1": {
+      "eligible": 50,
+      "classes": {
+        "exposure_control": 41,
+        "mixed": 3,
+        "effect": 6
+      },
+      "in_domain": 36,
+      "evaluation_n": 34,
+      "evaluation_effect": 5,
+      "metrics": {
+        "B0": {
+          "auroc": 0.5,
+          "auprc": 0.14705882352941177,
+          "prevalence": 0.14705882352941177
+        },
+        "B1": {
+          "auroc": 0.5551724137931034,
+          "auprc": 0.19100840336134453,
+          "prevalence": 0.14705882352941177
+        },
+        "B2": {
+          "auroc": 0.4827586206896552,
+          "auprc": 0.14705882352941177,
+          "prevalence": 0.14705882352941177
+        },
+        "analogue_degree": {
+          "auroc": 0.43448275862068964,
+          "auprc": 0.150163304188072,
+          "prevalence": 0.14705882352941177
+        },
+        "set_bit": {
+          "auroc": 0.6275862068965516,
+          "auprc": 0.23158730158730162,
+          "prevalence": 0.14705882352941177
+        },
+        "P2": {
+          "auroc": 0.4482758620689655,
+          "auprc": 0.18049610098945962,
+          "prevalence": 0.14705882352941177
+        }
+      }
+    },
+    "S2": {
+      "eligible": 35,
+      "classes": {
+        "exposure_control": 34,
+        "effect": 1
+      },
+      "in_domain": 8,
+      "evaluation_n": 8,
+      "evaluation_effect": 1,
+      "metrics": {
+        "B0": {
+          "auroc": 0.5,
+          "auprc": 0.125,
+          "prevalence": 0.125
+        },
+        "B1": {
+          "auroc": 0.5,
+          "auprc": 0.125,
+          "prevalence": 0.125
+        },
+        "B2": {
+          "auroc": 0.5,
+          "auprc": 0.125,
+          "prevalence": 0.125
+        },
+        "analogue_degree": {
+          "auroc": 0.0,
+          "auprc": 0.125,
+          "prevalence": 0.125
+        },
+        "set_bit": {
+          "auroc": 0.2857142857142857,
+          "auprc": 0.16666666666666666,
+          "prevalence": 0.125
+        },
+        "P2": {
+          "auroc": 0.8571428571428572,
+          "auprc": 0.5,
+          "prevalence": 0.125
+        }
+      }
+    }
+  },
+  "crosswalk_version": "# GtoPdb Version: 2026.3.1 - published: 2026-10-12",
+  "workbook_sha256": "471dba4e3f6fc925a323ebaf200a6983ed6c0ae4ae4a327bf3f1bc1693792707",
+  "crosswalk_sha256": "f3c4f271d05e8778401c2a48d9bafa01229d9fad148593e6d934100d582817ce"
+}
