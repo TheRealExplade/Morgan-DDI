@@ -35,9 +35,11 @@ class Config:
         "DDI_UNIFIED_P1", WORKTREE / "models" / "p1-chembl-cyp3a4-v1" / "model.joblib"))
     group_model: Path = field(default_factory=lambda: _path(
         "DDI_UNIFIED_GROUPS", WORKTREE / "models" / "drug-groups-v1" / "model.joblib"))
+    research_root: Path = field(default_factory=lambda: _path(
+        "DDI_UNIFIED_RESEARCH", WORKTREE.parent / "direct-ddi-generalization"))
     host: str = os.environ.get("DDI_UNIFIED_HOST", "127.0.0.1")
-    port: int = int(os.environ.get("DDI_UNIFIED_PORT", "5055"))
-    max_drugs: int = int(os.environ.get("DDI_UNIFIED_MAX_DRUGS", "8"))
+    port: int = int(os.environ.get("DDI_UNIFIED_PORT", "5058"))
+    max_drugs: int = int(os.environ.get("DDI_UNIFIED_MAX_DRUGS", "6"))
     subsystem_timeout_s: float = float(os.environ.get("DDI_UNIFIED_TIMEOUT", "180"))
     offline: bool = os.environ.get("DDI_UNIFIED_OFFLINE", "1") == "1"
     public_demo: bool = False
@@ -59,9 +61,7 @@ class Config:
 
     def missing(self) -> list[str]:
         """Which configured artifacts are absent. Checked before a run, never auto-created."""
-        required = (self.store, self.p1_model)
-        if not self.public_demo:
-            required += (self.group_model,)
+        required = (self.store, self.p1_model) if self.public_demo else (self.store,)
         return [str(p) for p in required if not p.is_file()]
 
     def apply_environment(self) -> None:
@@ -76,6 +76,8 @@ class Config:
         os.environ["DDI_CACHE_DIR"] = str(self.http_cache)
         if self.offline:
             os.environ["DDI_OFFLINE"] = "1"
+        else:
+            os.environ.pop("DDI_OFFLINE", None)
 
 
 CONFIG = Config()

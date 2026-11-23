@@ -71,9 +71,14 @@ class DrugView:
     structure_status: str | None = None
     candidates: list[str] = field(default_factory=list)
     identity_sources: list[str] = field(default_factory=list)
+    identity_route: str | None = None
+    pubchem_cid: int | None = None
+    rxcui: str | None = None
     fingerprint: dict[str, Any] | None = None
+    structure_png: str | None = None
     descriptors: dict[str, float] = field(default_factory=dict)
     p1: dict[str, Any] | None = None
+    p1_diagnostic: dict[str, Any] | None = None
     groups: list[dict[str, Any]] = field(default_factory=list)
     retrieved_claims: list[dict[str, Any]] = field(default_factory=list)
     group_scoring_status: str | None = None
@@ -94,6 +99,9 @@ class PairView:
     group_gate: dict[str, Any] | None = None
     group_candidates_v1: list[dict[str, Any]] = field(default_factory=list)
     p2: dict[str, Any] | None = None
+    rule_audit: list[dict[str, Any]] = field(default_factory=list)
+    group_rule_audit: list[dict[str, Any]] = field(default_factory=list)
+    clinical_pk: dict[str, Any] | None = None
     contradictions: list[dict[str, Any]] = field(default_factory=list)
     limitations: list[str] = field(default_factory=list)
     evidence_classes: list[str] = field(default_factory=list)
@@ -116,6 +124,8 @@ class Analysis:
     subsystems: list[SubsystemStatus] = field(default_factory=list)
     counts: dict[str, Any] = field(default_factory=dict)
     notices: list[str] = field(default_factory=list)
+    similarities: list[dict[str, Any]] = field(default_factory=list)
+    timeline: list[dict[str, Any]] = field(default_factory=list)
     raw: dict[str, Any] = field(default_factory=dict)
 
     def to_dict(self) -> dict[str, Any]:

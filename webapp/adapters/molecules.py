@@ -7,11 +7,32 @@ computed by the same function otherwise. The bit indices are real; nothing here 
 
 from __future__ import annotations
 
+import base64
+from functools import lru_cache
+
+from rdkit import Chem
+from rdkit.Chem import rdDepictor
+from rdkit.Chem.Draw import rdMolDraw2D
+
 from ddi.data.chem.features import (REPRESENTATION_VERSION, feature_smiles, featurizable,
                                     representation_from_smiles)
 
 NAME = "molecular-features"
 ROLE = "RDKit standardisation, ECFP4 Morgan fingerprints and physicochemical descriptors"
+
+
+@lru_cache(maxsize=128)
+def depiction(smiles: str) -> str | None:
+    """Draw the actual stored standardized structure, independently of fingerprinting."""
+    mol = Chem.MolFromSmiles(smiles)
+    if mol is None:
+        return None
+    rdDepictor.Compute2DCoords(mol)
+    drawer = rdMolDraw2D.MolDraw2DCairo(440, 240)
+    drawer.drawOptions().padding = 0.13
+    drawer.DrawMolecule(mol)
+    drawer.FinishDrawing()
+    return base64.b64encode(drawer.GetDrawingText()).decode("ascii")
 
 
 def representation(drug, store):

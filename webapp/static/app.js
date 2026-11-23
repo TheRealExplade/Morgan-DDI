@@ -75,6 +75,8 @@ document.querySelectorAll('nav button[role="tab"]').forEach((btn) => {
     document.querySelectorAll('section[role="tabpanel"]').forEach((s) => { s.hidden = true; });
     $("#tab-" + btn.dataset.tab).hidden = false;
     if (btn.dataset.tab === "evaluation") loadEvaluation();
+    // The architecture view ships with the local workbench only.
+    if (btn.dataset.tab === "architecture" && typeof loadArchitecture === "function") loadArchitecture();
   });
 });
 
@@ -151,10 +153,16 @@ function renderMolecules(a) {
     const fp = d.fingerprint;
     const desc = Object.entries(d.descriptors || {}).map(([k, v]) =>
       `<tr><td>${esc(k)}</td><td class="n mono">${num(v, 4)}</td></tr>`).join("");
-    return `<div class="panel">
+    return `<div class="panel molecule-card" id="molecule-${esc(d.drug_key)}">
       <h3>${esc(d.canonical_name)} <span class="quiet">— entered as "${esc(d.input_name)}"</span></h3>
+      ${d.structure_png ? `<img class="molecule-drawing" src="data:image/png;base64,${esc(d.structure_png)}"
+        width="440" height="240" alt="RDKit structure of ${esc(d.canonical_name)}">` : ""}
       <table><tbody>
         <tr><th>Identity</th><td>${tag(d.identity_status, "k-retrieved")} ${esc(d.modality || "")}</td></tr>
+        <tr><th>Resolution</th><td>${esc(d.identity_route || "Recorded identity")}
+          ${d.rxcui ? ` · RxCUI ${esc(d.rxcui)}` : ""}
+          ${d.pubchem_cid ? ` · <a href="https://pubchem.ncbi.nlm.nih.gov/compound/${esc(d.pubchem_cid)}"
+            target="_blank" rel="noopener">PubChem ${esc(d.pubchem_cid)}</a>` : ""}</td></tr>
         <tr><th>Drug key</th><td class="mono">${esc(d.drug_key)}</td></tr>
         <tr><th>InChIKey</th><td class="mono">${esc(d.inchikey)}</td></tr>
         <tr><th>SMILES (standardised)</th><td class="mono">${esc(d.smiles_std)}</td></tr>
@@ -176,7 +184,7 @@ function renderMolecules(a) {
     <p class="sub">Standardisation, fingerprints and descriptors from the project's own
       <span class="mono">ddi.data.chem.features</span>. The bit grids are the real generated
       vectors, folded only for display.</p>
-    <div class="cards">${cards}</div>`;
+    ${!publicDemo ? renderSimilarity(a) : ""}<div class="cards">${cards}</div>`;
 }
 
 /* ---------- models ---------- */
@@ -212,8 +220,9 @@ function groupRows(d) {
   return d.groups.map((g) => {
     const gateCls = { eligible: "k-retrieved", uncertain: "k-warn", excluded: "k-bad" }[g.gate_outcome];
     const checks = (g.gate_checks || []).map((h) => h.check).join(", ");
-    return `<tr><td><b>${esc(g.label)}</b><br><span class="quiet mono">${esc(g.training_target || "")}</span></td>
-      <td>${g.retrieved ? kindTag("measured") : kindTag("predicted")}</td>
+    return `<tr><td><b>${esc(g.label)}</b><br><span class="quiet mono">${esc(g.training_target || "")}
+        ${g.family ? ` · ${esc(g.family)}` : ""}</span></td>
+      <td>${g.retrieved ? kindTag("measured") : g.probability == null ? "—" : kindTag("predicted")}</td>
       <td class="n mono">${num(g.probability, 5)}</td>
       <td class="n mono">${num(g.threshold, 4)}</td>
       <td class="n mono">${num(g.similarity, 4)}</td>
@@ -259,6 +268,7 @@ function renderModels(a) {
         <th>Domain</th><th>Outcome</th><th>Why</th></tr></thead><tbody>${p1}</tbody></table></div>
     </div>
 
+    ${!publicDemo ? renderPropertyComparison(a) : ""}
     <div class="panel"><h3>Drug-group classification — six molecular classes</h3>
       <p class="sub">Per-class calibrated probability against that class's own validation-selected
         threshold and applicability domain [.30,.85). The <b>Gate</b> column is the v1.1 evidence
@@ -351,12 +361,12 @@ function groupBlock(p) {
   return live + withheldBlock;
 }
 
-function pairCard(p, i) {
+function pairCard(p, i, active = false) {
   const [label, cls] = HEADLINE[p.headline] || [p.headline, "k-dim"];
   const doc = p.documented || {};
   const documented = doc.status === "documented" || doc.status === "partial";
   const p2 = p.p2 || {};
-  return `<details class="pair" data-i="${i}">
+  return `<details class="pair" data-i="${i}" ${active ? "open" : ""}>
     <summary><span class="name">${esc(p.names.join("  +  "))}</span>
       ${tag(label, cls)}
       ${p.evidence_classes.filter((c) => c !== p.headline).map((c) =>
@@ -371,8 +381,11 @@ function pairCard(p, i) {
                <span class="quiet">(quoted verbatim, never modelled)</span>` : ""}</p>
              ${doc.mechanism_text ? `<p class="quiet">Source mechanism text:
                “${esc(doc.mechanism_text)}”</p>` : ""}
+             ${doc.description ? `<p class="quiet">${esc(doc.description)}</p>` : ""}
+             ${doc.management_text ? `<p class="quiet">Source annotation · ${esc(doc.management_text)}</p>` : ""}
              <p class="quiet mono">${esc((doc.provenance || []).map((v) => v.source).join("; "))}</p>`
-          : `<p class="quiet">No interaction record found in the sources searched
+          : doc.status === "unavailable" ? `<p class="quiet">Documented lookup has incomplete source
+             coverage for this pair.</p>` : `<p class="quiet">No interaction record found in the sources searched
              (${esc((doc.sources_searched || []).join(", ") || "none")}). That is a statement about
              the coverage of those sources, not about this pair's pharmacology.</p>`}
       </div>
@@ -383,7 +396,8 @@ function pairCard(p, i) {
           properties.</p>`}
         ${p.p1_assessments.length ? `<details class="raw"><summary>P1 assessments for this pair
           (${p.p1_assessments.length})</summary><pre>${esc(JSON.stringify(p.p1_assessments, null, 1))}</pre>
-          </details>` : ""}
+          </details>` : `<p class="quiet">P1 supplied no pairwise premise. Documented records and
+            retrieved evidence take priority. The molecular diagnostic is shown under Model inference.</p>`}
       </div>
 
       <div class="stage ${p.group_candidates.length ? "on" : ""}">
@@ -400,6 +414,9 @@ function pairCard(p, i) {
              score <span class="mono">${num(p2.score, 5)}</span> vs frozen threshold
              <span class="mono">${num(p2.threshold, 5)}</span>, setting ${esc(p2.setting || "—")}</p>
              <p class="quiet">${esc(p2.description || "")}</p>
+             <p class="quiet">${esc(p2.model_version)} · ${esc(p2.grouping)} · fold ${esc(p2.frozen_fold || "outside splits")}
+               ${p2.domain ? ` · nearest training similarity ${num(p2.domain.min_similarity, 4)}
+                  (floor ${num(p2.domain.floor, 2)})` : ""}</p>
              <p class="quiet">${esc(p2.benchmark || "")}</p>`
           : `<p class="quiet">${tag("unavailable", "k-bad")} ${esc(p2.error || p2.note || "not run")}</p>`}
       </div>
@@ -419,6 +436,7 @@ function pairCard(p, i) {
           No combined probability, no severity, no LLM.</p>
       </div>
 
+      ${active && !publicDemo ? renderPairExtras(p, i) : ""}
       <details class="raw"><summary>Raw subsystem output for this pair</summary>
         <pre>${esc(JSON.stringify({ documented: p.documented, r2_findings: p.r2_findings,
           group_candidates: p.group_candidates, group_gate: p.group_gate, p2: p.p2 }, null, 1))}</pre>
@@ -538,6 +556,7 @@ async function loadEvaluation() {
     out.innerHTML = `<h2>Research evaluation — frozen figures</h2>
       <div class="banner" style="margin:0 0 14px">P1 and drug-group metrics measure
         ${esc(g.task)}.<span>${esc(g.not_ddi)}</span></div>
+      ${!publicDemo ? renderWorkbenchEvaluation(e) : ""}
 
       <div class="panel"><h3>Drug-group classification, six labels</h3>
         <div class="grid">${aggRow("released_selection", "Macro AP · released per-class selection")}
@@ -619,29 +638,54 @@ async function analyse() {
     <span class="quiet">${publicDemo ? "The first analysis can take longer while models load."
       : "The first P2 call loads its frozen benchmark and can take longer."}</span></div>`;
   const controller = new AbortController();
-  const deadline = publicDemo ? setTimeout(() => controller.abort(), 55000) : null;
+  const deadline = setTimeout(() => controller.abort(), publicDemo ? 55000 : 200000);
   try {
-    const res = await fetch("/api/analyse", {
+    // One transparent retry, for a dropped connection only. On this host, loopback POSTs are
+    // intermittently reset mid-body by something outside the application: a bare stdlib HTTP
+    // server serving a static body reproduces it, so a retry is the honest remedy rather than a
+    // workaround for an app defect. Retried only on a network-level failure (fetch rejects with
+    // a TypeError) — never on an HTTP error status, which is a real answer from the server, and
+    // never on an abort, which is the user's own timeout. The analysis is read-only and
+    // idempotent, so repeating it cannot change any result.
+    const send = () => fetch("/api/analyse", {
       method: "POST", headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ drugs }),
       signal: controller.signal,
     });
+    let res;
+    try {
+      res = await send();
+    } catch (networkError) {
+      if (networkError.name === "AbortError") throw networkError;
+      $("#overview-out").innerHTML = `<div class="panel"><span class="spin"></span>
+        The connection dropped before the response arrived. Retrying once…</div>`;
+      res = await send();
+    }
     if (!(res.headers.get("content-type") || "").includes("application/json")) {
       throw new Error("The service may be starting or busy. Wait briefly and try again.");
     }
     const data = await res.json();
     if (!res.ok) {
       $("#overview-out").innerHTML = "";
-      showError(data.error || "Analysis failed.");
+      const choices = (data.unresolved || []).filter(r => r.candidates?.length).map(r =>
+        `${r.input}: candidates ${r.candidates.join(", ")}`);
+      showError([data.error || "Analysis failed.", ...choices].join(" "));
       return;
     }
     current = data;
     renderOverview(data);
     renderMolecules(data);
     renderModels(data);
-    renderPairs(data);
     renderTrace(data);
     renderSources(data);
+    if (publicDemo) {
+      renderPairs(data);
+    } else {
+      $("#trace-out").insertAdjacentHTML("afterbegin", renderTimeline(data));
+      renderPairWorkbench(data);
+      openTab("pairs");
+      window.scrollTo({top: 0, behavior: "instant"});
+    }
   } catch (err) {
     $("#overview-out").innerHTML = "";
     showError(err.name === "AbortError" ? "Analysis timed out. Try again with fewer drugs." : err.message);
@@ -660,10 +704,27 @@ $("#chips").addEventListener("click", (e) => {
   const i = e.target.dataset.i;
   if (i !== undefined) { drugs.splice(Number(i), 1); renderChips(); }
 });
-$("#clear-btn").addEventListener("click", () => { drugs = []; clearError(); renderChips(); });
+$("#clear-btn").addEventListener("click", () => {
+  drugs = [];
+  $("#demo-hint").hidden = true;
+  clearError();
+  renderChips();
+});
 $("#analyse-btn").addEventListener("click", analyse);
 document.querySelectorAll(".preset").forEach((b) => b.addEventListener("click", () => {
   drugs = b.dataset.drugs.split(",");
+    const hint = $("#demo-hint");
+    const destinations = {
+      documented: "Open the DDInter record and the retrieved R2 tier.",
+      "p1-hypothesis": "Inspect R-007, then compare the molecular and pairwise P1 assessments.",
+      "group-hypothesis": "Open the group-rule and gate details for DG-002.",
+      withheld: "Open the DG-004 audit and look for GATE-3.",
+      abstention: "Open Model inference to see the development-identity holdout.",
+      multi: "Select edges in the network to inspect two different evidence categories.",
+      six: "Compare the network with the molecular similarity heatmap.",
+    };
+    hint.textContent = b.title + " " + (destinations[b.dataset.preset] || "");
+    hint.hidden = false;
   clearError();
   renderChips();
 }));

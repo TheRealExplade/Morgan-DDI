@@ -7,7 +7,6 @@ Where a subsystem fails, the failure is recorded and the remaining results stand
 
 from __future__ import annotations
 
-import itertools
 import time
 import uuid
 
@@ -16,13 +15,19 @@ from ddi.data.chem.features import featurizable
 
 from . import schema
 from .adapters import baseline, evaluation, groups, molecules, pairwise
+from .adapters.research import ResearchAdapter
 from .config import Config
+from .explain import group_audit, r2_audit, similarities
 from .schema import (AVAILABLE, DISABLED_FOR_CANDIDATES, EVALUATION_ONLY, UNAVAILABLE, Analysis,
                      DrugView, PairView, SubsystemStatus, TraceEvent)
 
 
 class InputError(ValueError):
     """A problem with what the user typed, reported back rather than guessed around."""
+
+    def __init__(self, message: str, unresolved: list[dict] | None = None):
+        super().__init__(message)
+        self.unresolved = unresolved
 
 
 def validate(names: list[str], config: Config) -> list[str]:
@@ -56,14 +61,16 @@ class Engine:
     def __init__(self, config: Config):
         self.config = config
         self.baseline = baseline.BaselineAdapter(config)
-        self.groups = groups.GroupsAdapter(config)
+        self.groups = groups.GroupsAdapter(config, self.baseline.services)
         self.pairwise = pairwise.PairwiseAdapter(config, self.baseline.services)
         self.evaluation = evaluation.EvaluationAdapter(config)
+        self.research = ResearchAdapter(config)
 
     # ---------------------------------------------------------------- per-drug
 
     def _drug_views(self, check: dict, group_doc: dict | None,
-                    statuses: dict[str, str]) -> tuple[list[DrugView], dict[str, DrugView]]:
+                    statuses: dict[str, str], identity_routes: dict[str, str]
+                    ) -> tuple[list[DrugView], dict[str, DrugView]]:
         store = self.baseline.services().store
         views, by_key = [], {}
         for entry in check["output"].get("inputs", []):
@@ -78,7 +85,9 @@ class Engine:
                 identity_status=record.get("identity_status"),
                 structure_status=record.get("structure_status"),
                 candidates=list(record.get("candidates") or []),
-                identity_sources=[p.get("source", "") for p in record.get("provenance") or []])
+                identity_sources=[p.get("source", "") for p in record.get("provenance") or []],
+                identity_route=identity_routes.get(entry.get("input")), pubchem_cid=record.get("pubchem_cid"),
+                rxcui=record.get("rxcui"))
             drug = (self.baseline.services().drug(view.drug_key) if view.drug_key else None)
             if drug is not None and featurizable(drug):
                 fingerprint = molecules.fingerprint_view(drug, store)
@@ -89,10 +98,15 @@ class Engine:
                     view.failure = fingerprint["error"]
             elif view.resolved:
                 view.failure = "no usable structure for fingerprinting (%s)" % view.structure_status
+            if not self.config.public_demo and view.smiles_std and view.resolved:
+                try:
+                    view.structure_png = molecules.depiction(view.smiles_std)
+                except (ValueError, RuntimeError):
+                    pass
             if group_doc and statuses.get(groups.NAME) == AVAILABLE and view.drug_key:
                 filtered_drug = groups.drug_entry(group_doc["filtered"], view.drug_key)
                 plain_drug = groups.drug_entry(group_doc["v1"], view.drug_key)
-                view.groups = groups.group_rows(filtered_drug, plain_drug)
+                view.groups = groups.group_rows(filtered_drug, plain_drug, group_doc["models"])
                 view.group_scoring_status = (filtered_drug or {}).get("status")
             views.append(view)
             if view.drug_key:
@@ -132,6 +146,10 @@ class Engine:
 
         self._classify(view, pair, drug_by_key, statuses)
         view.trace = self._trace(view, pair, drug_by_key, statuses)
+        if not self.config.public_demo:
+            view.rule_audit = r2_audit(view, self.baseline.services().store)
+            if group_doc:
+                view.group_rule_audit = group_audit(view, group_doc)
         return view
 
     def _classify(self, view: PairView, pair: dict, drug_by_key: dict[str, DrugView],
@@ -347,7 +365,7 @@ class Engine:
 
     # ---------------------------------------------------------------- entry point
 
-    def _prescreen(self, names: list[str]) -> tuple[list[str], list[dict]]:
+    def _prescreen(self, names: list[str]) -> tuple[list[str], list[dict], dict[str, str]]:
         """Resolve each name on its own so one unknown name cannot fail the whole request.
 
         With the network disabled a name absent from the cached registry raises
@@ -355,10 +373,18 @@ class Engine:
         rather than guessed at or allowed to surface as a server error.
         """
         services = self.baseline.services()
-        usable, refused = [], []
+        from ddi.data.registry import normalise
+
+        usable, refused, routes = [], [], {}
         for name in names:
             try:
-                drug = services.resolve(name)
+                drug = services.store.drug_for_name(normalise(name))
+                if drug is None:
+                    drug = services.resolve(name)
+                    routes[name] = ("offline API cache" if self.config.offline else
+                                    "RxNorm/PubChem resolver (network permitted)")
+                else:
+                    routes[name] = "local SQLite identity index"
             except NetworkDisabled:
                 refused.append({
                     "input": name, "status": "not_in_offline_registry", "candidates": [],
@@ -377,7 +403,7 @@ class Engine:
                                         % drug.identity_status})
                 continue
             usable.append(name)
-        return usable, refused
+        return usable, refused, routes
 
     def analyse(self, names: list[str]) -> Analysis:
         names = validate(names, self.config)
@@ -385,22 +411,27 @@ class Engine:
                             inputs=list(names), notices=list(schema.NOTICES))
         statuses: dict[str, str] = {}
         timings: dict[str, float] = {}
+        phases = analysis.timeline
 
         started = time.perf_counter()
-        names, refused = self._prescreen(names)
+        names, refused, routes = self._prescreen(names)
+        phases.append({"stage": "Identity resolution and service initialization",
+                       "elapsed_s": time.perf_counter() - started, "status": "complete"})
         if len(names) < 2:
             detail = "; ".join("%s (%s)" % (r["input"], r["status"]) for r in refused)
             raise InputError(
                 "Fewer than two inputs resolved to a verified identity, so no pair can be "
-                "analysed. Unresolved: %s." % (detail or "none"))
+                "analysed. Unresolved: %s." % (detail or "none"), unresolved=refused)
         check = self.baseline.check(names)
         statuses[baseline.NAME] = AVAILABLE
         timings[baseline.NAME] = check["elapsed_s"]
         analysis.raw["check"] = check
+        phases.append({"stage": "DDInter lookup, pair-eligible P1 and R2",
+                       "elapsed_s": check["elapsed_s"], "status": "complete"})
 
         group_doc, group_error = None, None
+        t = time.perf_counter()
         try:
-            t = time.perf_counter()
             group_doc = self.groups.analyse(names)
             statuses[groups.NAME] = AVAILABLE
             timings[groups.NAME] = group_doc["elapsed_s"]
@@ -409,9 +440,26 @@ class Engine:
         except Exception as exc:                               # noqa: BLE001
             group_error = "%s: %s" % (type(exc).__name__, exc)
             statuses[groups.NAME] = UNAVAILABLE
+        phases.append({"stage": "Six drug groups and v1.1 gate",
+                       "elapsed_s": time.perf_counter() - t, "status": statuses[groups.NAME]})
 
-        drugs, drug_by_key = self._drug_views(check, group_doc, statuses)
+        t = time.perf_counter()
+        drugs, drug_by_key = self._drug_views(check, group_doc, statuses, routes)
         self._attach_p1(drug_by_key, check)
+        svc = self.baseline.services()
+        diagnostic_error = None
+        if not self.config.public_demo and svc.property_predictor:
+            try:
+                entries = [svc.drug(key) for key in drug_by_key]
+                scores = svc.property_predictor.assess(
+                    [d for d in entries if d is not None], svc.store)
+                for row in scores:
+                    drug_by_key[row["drug_key"]].p1_diagnostic = row
+            except Exception as exc:
+                diagnostic_error = f"{type(exc).__name__}: {exc}"
+        phases.append({"stage": "Molecular views and diagnostic P1",
+                       "elapsed_s": time.perf_counter() - t,
+                       "status": "partial" if diagnostic_error or self.baseline.p1_error else "complete"})
         analysis.drugs = drugs
         analysis.unresolved = list(refused) + [
             {"input": e.get("input"),
@@ -423,24 +471,56 @@ class Engine:
             analysis.unresolved.append({"input": entry, "status": "not_identified",
                                         "candidates": [], "note": ""})
 
-        p2_docs: dict[tuple[str, ...], dict] = {}
-        resolved_names = [d.canonical_name for d in drugs if d.resolved and d.canonical_name]
-        for a, b in itertools.combinations(sorted(resolved_names), 2):
-            p2_docs[(a, b)] = self.pairwise.score([a, b])
+        t = time.perf_counter()
+        p2_docs = {}
+        pairs = check["output"].get("pairs", [])
+        for pair in pairs:
+            key = tuple(pair["pair_key"])
+            if time.perf_counter() - started >= self.config.subsystem_timeout_s:
+                p2_docs[key] = {"status": "subsystem_unavailable", "score": None, "threshold": None,
+                                "error": "Analysis time budget was reached before this pair."}
+                continue
+            p2_docs[key] = self.pairwise.score([drug_by_key[k].input_name for k in key])
         if p2_docs:
             ok = any(d.get("status") not in {"subsystem_unavailable", "subsystem_error"}
                      for d in p2_docs.values())
             statuses[pairwise.NAME] = AVAILABLE if ok else UNAVAILABLE
-            timings[pairwise.NAME] = self.pairwise.load_seconds or 0.0
+            timings[pairwise.NAME] = time.perf_counter() - t
         else:
             statuses[pairwise.NAME] = UNAVAILABLE
 
-        for pair in check["output"].get("pairs", []):
-            key = tuple(sorted(pair.get("names", [])))
-            analysis.pairs.append(self._pair_view(
-                pair, group_doc, p2_docs.get(key), drug_by_key, statuses))
+        phases.append({"stage": "Experimental direct P2",
+                       "elapsed_s": timings.get(pairwise.NAME), "status": statuses[pairwise.NAME]})
+        t = time.perf_counter()
+        reference, reference_error = (None, None) if self.config.public_demo else self.research.reference
+        phases.append({"stage": "Audited human PK reference",
+                       "elapsed_s": None if self.config.public_demo else time.perf_counter() - t,
+                       "status": "available" if reference else "unavailable"})
 
+        t = time.perf_counter()
+        for pair in pairs:
+            view = self._pair_view(pair, group_doc, p2_docs.get(tuple(pair["pair_key"])),
+                                   drug_by_key, statuses)
+            if not self.config.public_demo:
+                view.clinical_pk = self.research.clinical_pair(view.pair_key)
+            analysis.pairs.append(view)
+        analysis.similarities = similarities(drugs)
+        phases.append({"stage": "Rule audit, pair explanations and similarities",
+                       "elapsed_s": time.perf_counter() - t, "status": "complete"})
         analysis.subsystems = self._statuses(statuses, timings, group_error)
+        if not self.config.public_demo:
+            p1_error = self.baseline.p1_error or diagnostic_error
+            analysis.subsystems.extend([
+                SubsystemStatus("p1-diagnostic", self.baseline.p1_version,
+                                UNAVAILABLE if p1_error else AVAILABLE, "Molecular P1 diagnostic",
+                                "Uses Predictor.assess outside pair eligibility. Display only.", error=p1_error),
+                SubsystemStatus("human-pk-reference", "v1", AVAILABLE if reference else UNAVAILABLE,
+                                "Measured human exposure evidence for audited pairs",
+                                "Study-specific retrieval. Source overlap is shown.", error=reference_error),
+                SubsystemStatus("cyp3a-retrieved-overlay", "v1", "on_demand",
+                                "Separate FDA substrate evidence replay",
+                                "Uses original exact-identity replay and keeps the baseline unchanged."),
+            ])
         if self.config.public_demo:
             analysis.notices.append(
                 "Public evidence coverage includes FDA property tables and cited group evidence. "

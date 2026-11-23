@@ -7,7 +7,9 @@ endpoints and no migrations. Model artifacts are opened read-only by joblib and 
 
 from __future__ import annotations
 
+import gzip
 import logging
+import os
 import threading
 import time
 import unicodedata
@@ -15,6 +17,7 @@ from collections import deque
 
 from flask import Flask, jsonify, render_template, request
 
+from . import subsystems
 from .adapters import evaluation as evaluation_adapter
 from .analysis import Engine, InputError
 from .config import CONFIG, Config
@@ -38,6 +41,7 @@ def create_app(config: Config | None = None) -> Flask:
     evaluation = evaluation_adapter.EvaluationAdapter(config)
     examples = PUBLIC_PRESETS if config.public_demo else PRESETS
     recent_runs: deque[float] = deque()
+    original_p2 = None
 
     @app.after_request
     def security_headers(response):
@@ -46,11 +50,17 @@ def create_app(config: Config | None = None) -> Flask:
         response.headers["Referrer-Policy"] = "no-referrer"
         response.headers["Content-Security-Policy"] = (
             "default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; "
-            "img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'self'; "
+            f"img-src 'self'{'' if config.public_demo else ' data:'}; "
+            "connect-src 'self'; base-uri 'none'; form-action 'self'; "
             "frame-ancestors 'none'"
         )
         if request.path.startswith("/api/"):
             response.headers["Cache-Control"] = "no-store"
+        if not config.public_demo and response.is_json and (response.content_length or 0) >= 65_536:
+            response.vary.add("Accept-Encoding")
+            if request.accept_encodings["gzip"] > 0:
+                response.set_data(gzip.compress(response.get_data(), compresslevel=3))
+                response.headers["Content-Encoding"] = "gzip"
         return response
 
     @app.errorhandler(413)
@@ -68,12 +78,38 @@ def create_app(config: Config | None = None) -> Flask:
         missing = config.missing()
         if config.public_demo:
             return jsonify(ok=not missing), (200 if not missing else 503)
+        store_error = None
+        if not missing:
+            try:
+                from ui.readonly import ReadOnlyStore
+                store = ReadOnlyStore(config.store)
+                with store.engine.connect() as conn:
+                    if not conn.exec_driver_sql("SELECT 1 FROM drugs LIMIT 1").first():
+                        store_error = "The SQLite identity index is empty."
+                store.engine.dispose()
+            except Exception as exc:
+                store_error = f"{type(exc).__name__}: {exc}"
+        ready = not missing and store_error is None
         return jsonify({
-            "ok": not missing, "missing_artifacts": missing,
+            "ok": ready, "missing_artifacts": missing, "store_error": store_error,
             "store": str(config.store), "store_mode": "read-only (sqlite mode=ro)",
             "offline": config.offline, "max_drugs": config.max_drugs,
             "p1_model": str(config.p1_model), "group_model": str(config.group_model),
-        }), (200 if not missing else 503)
+            "subsystems": {
+                "database": "ready" if ready else "unavailable",
+                "p1": "unavailable" if engine.baseline.p1_error or not config.p1_model.is_file()
+                      else "ready" if engine.baseline.p1_version else "load_on_first_use",
+                "groups": "load_on_first_use" if config.group_model.is_file() else "unavailable",
+                "direct_p2": "unavailable" if engine.pairwise.error else
+                             "ready" if engine.pairwise.load_seconds is not None else "load_on_first_use",
+                "human_pk_reference": "load_on_first_use" if (
+                    config.research_root / "reports/poorly_documented_ddi/summary.json"
+                ).is_file() else "unavailable",
+                "substrate_replay": "on_demand" if (
+                    config.research_root / "ddi/substrate_ml/coverage.py"
+                ).is_file() else "unavailable",
+            },
+        }), (200 if ready else 503)
 
     @app.get("/api/presets")
     def presets():
@@ -83,21 +119,74 @@ def create_app(config: Config | None = None) -> Flask:
     def evaluation_view():
         return jsonify(evaluation.bundle())
 
+    @app.get("/api/subsystems")
+    def subsystems_view():
+        """The architecture catalogue. Descriptions are editorial; every number is read from
+        the same frozen artifacts the Research evaluation view uses."""
+        if config.public_demo:
+            return jsonify(error="The subsystem catalogue requires the local workbench."), 404
+        live = {
+            "d4": "available",
+            "p1": "unavailable" if engine.baseline.p1_error or not config.p1_model.is_file()
+                  else "available",
+            "p1-diagnostic": "unavailable" if engine.baseline.p1_error else "available",
+            "groups": "available" if config.group_model.is_file() else "unavailable",
+            "herg": "available" if config.group_model.is_file() else "unavailable",
+            "sert": "disabled_for_candidate_generation",
+            "p2": "unavailable" if engine.pairwise.error else "available",
+            "pk-reference": "available" if (
+                config.research_root / "reports/poorly_documented_ddi/summary.json").is_file()
+                else "unavailable",
+            "substrate-overlay": "on_demand" if (
+                config.research_root / "ddi/substrate_ml/coverage.py").is_file() else "unavailable",
+        }
+        return jsonify(subsystems.bundle(evaluation.bundle(), live))
+
+    @app.get("/api/local-replay")
+    def local_replay():
+        nonlocal original_p2
+        if config.public_demo:
+            return jsonify(error="This replay requires the local workbench."), 404
+        names = request.args.getlist("drug")
+        mode = request.args.get("mode")
+        if (mode not in {"original-p2", "substrate"} or len(names) != 2
+                or any(not n.strip() or len(n) > 100 or not n.isprintable() for n in names)):
+            return jsonify(error="Select a replay and two valid drug names."), 400
+        if not _RUN_LOCK.acquire(blocking=False):
+            return jsonify(error="An analysis or replay is running. Try again shortly."), 429
+        started = time.perf_counter()
+        try:
+            if mode == "substrate":
+                result = engine.research.substrate_replay(tuple(n.strip() for n in names))
+            else:
+                from ui.p2panel import Panel
+                resolved, _, _ = engine._prescreen(names)
+                if len(resolved) != 2:
+                    return jsonify(error="Two verified identities are required."), 400
+                svc = engine.baseline.services()
+                keys = tuple(svc.resolve(n).drug_key for n in names)
+                if len(set(keys)) != 2:
+                    return jsonify(error="Select two distinct drug identities."), 400
+                if original_p2 is None:
+                    original_p2 = Panel(svc.store)
+                result = {"status": "available", "result": original_p2.score(keys)}
+        except Exception as exc:
+            result = {"status": "unavailable", "error": f"{type(exc).__name__}: {exc}"}
+        finally:
+            _RUN_LOCK.release()
+        return jsonify({**result, "elapsed_s": time.perf_counter() - started})
+
     @app.post("/api/analyse")
     def analyse():
         payload = request.get_json(silent=True)
         names = payload.get("drugs") if isinstance(payload, dict) else None
         if not isinstance(names, list) or not all(isinstance(n, str) for n in names):
             return jsonify({"error": "Send {\"drugs\": [\"name\", ...]} with string names."}), 400
-        if config.public_demo and (
-            len(names) > config.max_drugs
-            or any(len(name) > 100 or any(unicodedata.category(c) in {"Cc", "Cs"} for c in name)
-                   for name in names)
-        ):
-            return jsonify(error=f"Enter up to {config.max_drugs} names of at most 100 characters "
-                                 "each, without control characters."), 400
-        lock_timeout = 0 if config.public_demo else config.subsystem_timeout_s
-        if not _RUN_LOCK.acquire(timeout=lock_timeout):
+        if len(names) > config.max_drugs:
+            return jsonify(error=f"At most {config.max_drugs} drug names per analysis.", kind="input"), 400
+        if any(any(unicodedata.category(c) in {"Cc", "Cs"} for c in name) for name in names):
+            return jsonify(error="Drug names cannot contain control characters.", kind="input"), 400
+        if not _RUN_LOCK.acquire(blocking=False):
             return jsonify(error="Another analysis is running. Try again shortly."), 429, {"Retry-After": "5"}
         try:
             if config.public_demo:
@@ -110,7 +199,7 @@ def create_app(config: Config | None = None) -> Flask:
                 recent_runs.append(now)
             result = engine.analyse(names)
         except InputError as exc:
-            return jsonify({"error": str(exc), "kind": "input"}), 400
+            return jsonify(error=str(exc), kind="input", unresolved=exc.unresolved or []), 400
         except FileNotFoundError as exc:
             message = "A required inference artifact is unavailable." if config.public_demo else str(exc)
             return jsonify({"error": message, "kind": "artifact"}), 503
@@ -135,6 +224,7 @@ def main() -> None:
     if missing:
         raise SystemExit("Missing required artifacts (nothing is created automatically):\n  "
                          + "\n  ".join(missing))
+    os.chdir(config.worktree)
     app = create_app(config)
     print("Unified DDI research dashboard - research prototype, not for clinical use.")
     print("  store      %s (read-only)" % config.store)

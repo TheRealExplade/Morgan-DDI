@@ -71,7 +71,10 @@ def test_every_nav_tab_has_a_matching_panel(client):
     tabs = set(re.findall(r'data-tab="([a-z]+)"', html))
     panels = set(re.findall(r'id="tab-([a-z]+)"', html))
     assert tabs == panels
-    assert tabs == {"overview", "molecules", "models", "pairs", "trace", "sources", "evaluation"}
+    # "architecture" is local-only: the public deployment profile omits both tab and panel,
+    # which is covered by test_subsystem_catalogue_is_absent_from_the_public_profile.
+    assert tabs == {"overview", "molecules", "models", "pairs", "trace", "sources",
+                    "evaluation", "architecture"}
 
 
 @needs_store

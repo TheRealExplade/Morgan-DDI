@@ -13,11 +13,14 @@ from __future__ import annotations
 import json
 import threading
 import time
+from copy import copy
 from pathlib import Path
 
 from ddi.drug_groups.data import CLASSES
 from ddi.drug_groups.gate import Gate
+from ddi.drug_groups.fit import FLOOR, NEAR
 from ddi.drug_groups.runtime import ANCHORS, RULEBOOK, Study
+from ui.readonly import ReadOnlyStore
 
 from ..config import Config
 
@@ -30,8 +33,9 @@ _LOCK = threading.Lock()
 
 
 class GroupsAdapter:
-    def __init__(self, config: Config):
+    def __init__(self, config: Config, services_provider=None):
         self.config = config
+        self.services_provider = services_provider
         self._plain: Study | None = None
         self._filtered: Study | None = None
         self._gate: Gate | None = None
@@ -40,9 +44,19 @@ class GroupsAdapter:
         with _LOCK:
             if self._plain is None:
                 store, model = Path(self.config.store), Path(self.config.group_model)
-                self._gate = Gate()
-                self._plain = Study(store, model)
-                self._filtered = Study(store, model, gate=self._gate)
+                gate = Gate()
+                plain = Study(store, model)
+                # The standalone Study uses a per-thread SQLite pool. Flask
+                # serves repeated requests on different threads, so use the
+                # dashboard's cross-thread, read-only connection instead.
+                read_only = self.services_provider().store if self.services_provider else ReadOnlyStore(store)
+                plain.store = plain.services.store = read_only
+                if self.services_provider is not None:
+                    plain.services.registry = self.services_provider().registry
+                filtered = copy(plain)
+                filtered.gate = gate
+                filtered.scores = plain.scores
+                self._gate, self._plain, self._filtered = gate, plain, filtered
             return self._plain, self._filtered
 
     @property
@@ -59,6 +73,9 @@ class GroupsAdapter:
         v1 = plain.demo(names)
         v11 = filtered.demo(names)
         return {"v1": v1, "filtered": v11,
+                "models": {k: {"family": m["family"], "threshold": m["threshold"],
+                               "domain_floor": FLOOR, "domain_ceiling": NEAR}
+                           for k, m in plain.artifact["models"].items()},
                 "rules": json.loads(RULEBOOK.read_bytes()),
                 "anchors": json.loads(ANCHORS.read_bytes()),
                 "gate_policy": self._gate.policy if self._gate else None,
@@ -75,26 +92,34 @@ def drug_entry(document: dict, drug_key: str) -> dict | None:
     return None
 
 
-def group_rows(filtered_drug: dict | None, plain_drug: dict | None) -> list[dict]:
+def group_rows(filtered_drug: dict | None, plain_drug: dict | None,
+               models: dict | None = None) -> list[dict]:
     """One row per class: score, threshold, domain status, gate verdict, evidence kind.
 
     SERT is included deliberately. Its probability is shown as a diagnostic with the gate
     verdict that withholds it, because hiding the score would hide the reason.
     """
-    if filtered_drug is None:
+    if filtered_drug is None and not models:
         return []
+    filtered_drug = filtered_drug or {}
     gate_log = filtered_drug.get("gate") or {}
     retrieved = filtered_drug.get("retrieved") or {}
     rows = []
-    for key, prediction in (filtered_drug.get("predictions") or {}).items():
+    predictions = filtered_drug.get("predictions") or {}
+    for key in models or predictions:
+        prediction = predictions.get(key, {})
+        model = (models or {}).get(key, {})
         decision = gate_log.get(key) or {}
         rows.append({
             "group": key, "label": LABELS.get(key, key),
-            "training_target": prediction.get("training_target"),
+            "training_target": CLASSES[key][0],
+            "family": model.get("family"),
+            "domain_floor": model.get("domain_floor"),
+            "domain_ceiling": model.get("domain_ceiling"),
             "probability": prediction.get("probability"),
             "similarity": prediction.get("similarity"),
-            "threshold": prediction.get("threshold"),
-            "model_status": prediction.get("status"),
+            "threshold": prediction.get("threshold", model.get("threshold")),
+            "model_status": prediction.get("status", filtered_drug.get("status", "not_assessed")),
             "model_version": prediction.get("model"),
             "gate_outcome": decision.get("outcome"),
             "gate_checks": decision.get("checks", []),
@@ -103,7 +128,7 @@ def group_rows(filtered_drug: dict | None, plain_drug: dict | None) -> list[dict
             "retrieved_evidence": (retrieved.get(key) or {}).get("evidence"),
         })
     for key, entry in retrieved.items():
-        if key in (filtered_drug.get("predictions") or {}):
+        if key in (models or predictions):
             continue
         # A retrieved-only membership (anticoagulant, say) is still an active premise, so the
         # gate judges it. Same row shape as a predicted row, so the table never renders a hole.

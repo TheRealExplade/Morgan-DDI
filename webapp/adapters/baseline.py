@@ -18,7 +18,7 @@ import time
 from ddi import cli
 from ddi.data.cache import Fetcher, httpx_transport
 from ddi.data.registry import Registry
-from ddi.property_ml.runtime import from_env
+from ddi.property_ml.runtime import load
 from ui import bridge
 from ui.readonly import ReadOnlyStore, ViewerCache
 
@@ -36,23 +36,26 @@ class BaselineAdapter:
         self.config = config
         self._services: cli.Services | None = None
         self._p1_version: str | None = None
+        self.p1_error: str | None = None
 
     def services(self) -> cli.Services:
         """Read-only services, built once. Raises if the store is absent; never creates one."""
         with _BUILD_LOCK:
             if self._services is None:
                 cache = ViewerCache(self.config.http_cache)
-                transport = None if self.config.offline else httpx_transport()
-                predictor = from_env()
-                if predictor is None:
-                    raise RuntimeError(
-                        "DDI_PROPERTY_MODEL is not set, so the CYP3A4 P1 predictor cannot be "
-                        "attached. Config.apply_environment() sets it from the configured path.")
+                transport = None if self.config.offline else httpx_transport(timeout=5)
+                predictor = None
+                try:
+                    predictor = load(self.config.p1_model)
+                except Exception as exc:
+                    if self.config.public_demo:
+                        raise
+                    self.p1_error = f"{type(exc).__name__}: {exc}"
                 self._p1_version = predictor.artifact.get("version") if hasattr(
                     predictor, "artifact") else None
                 self._services = cli.Services(
                     store=ReadOnlyStore(self.config.store),
-                    registry=Registry(Fetcher(cache, transport)),
+                    registry=Registry(Fetcher(cache, transport, max_retries=0)),
                     property_predictor=predictor)
             return self._services
 
