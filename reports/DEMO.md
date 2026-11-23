@@ -3,15 +3,29 @@
 **Research prototype — not for clinical use.**
 
 ```
-make demo
+make demo         # full, auditable output  -> reports/demo_output.txt
+make demo-brief   # about one screen         -> reports/demo_brief.txt
 ```
 
-This runs eight fixed drug pairs through `ddi check` and writes the same text to
-`reports/demo_output.txt`. Before printing a pair, the demo checks through
-`ddi check --json` that the system still produces the outcome the pair is there
-to show. If an outcome has drifted (a rule stops firing, a record appears), the
-run fails instead of narrating something that is no longer true. Two consecutive
-runs are byte-identical.
+Both commands run eight fixed drug pairs through `ddi check` once and write
+both renderings from that single run, so the two can never disagree. Before
+printing a pair, the demo checks through `ddi check --json` that the system
+still produces the outcome the pair is there to show. If an outcome has drifted
+(a rule stops firing, a record appears), the run fails instead of narrating
+something that is no longer true. Each rendering is byte-identical across
+consecutive runs, and a test asserts that every pair in the full output also
+appears in the brief one.
+
+**The full output** is the auditable artifact: every input with its drug key,
+every source behind every premise, every exception, and the three-state block
+for each silent pair. **The brief rendering** is for showing people:
+- the prototype warning and one sources line, given once;
+- about five lines per pair: the pair and its tiers, what it demonstrates, the
+  record line, the finding (perpetrator → victim, both premises with grades),
+  and its conclusion and citation;
+- exceptions collapsed to a count;
+- for a silent pair, the data-gap sentence and the single state that applies;
+- a closing one-line tally of what the eight pairs showed.
 
 ## How to read a pair
 
@@ -50,6 +64,17 @@ They are documented interactions that the mechanistic route cannot reach. Pair 7
 is blocked by property coverage, pair 8 by both coverage and the rule base's
 pharmacokinetic scope. The honest output is the record (tier 1) plus a stated
 reason the derivation route stayed silent.
+
+## The strongest contrast: pairs 2 and 6
+
+Pairs 2 and 6 are the same mechanism with opposite framings: the same rule
+(R-007), the same enzyme (CYP3A), the same victim (darunavir). In pair 2 it is
+a risk; in pair 6 it is the therapy, because cobicistat + darunavir is curated
+as a deliberate combination with two citations. The engine derives the
+mechanism both times, and only the cited framing differs. That is the clearest
+evidence in the demo that the rule engine is not naive pattern-matching. Both
+renderings say so, and the demo checks the shared rule, enzyme and victim
+against the data on every run rather than asserting it.
 
 ## The three silent states
 

@@ -202,7 +202,7 @@ def scan(store=None, evidence: RxEvidence | None = None) -> dict:
 def render(r: dict) -> str:
     label = {"path_a_documented": "Path A — documented (all firing pairs)",
              "path_b_undocumented_ddinter_covers_both":
-                 "Path B — undocumented, DDInter covers both (the 587)",
+                 "Path B — undocumented, DDInter covers both",
              "path_b_undocumented_ddinter_does_not_cover_both":
                  "Path B — undocumented, DDInter does not cover both"}
     L = ["# Deliberate-inhibitor scan — candidates for review, not decisions", "",

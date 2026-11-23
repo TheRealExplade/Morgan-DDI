@@ -148,6 +148,9 @@ property_claims = Table(
     Column("value", Text, nullable=False),
     Column("strength", String, nullable=False),
     Column("grade_conflict", Text),      # verbatim rival wording, or NULL
+    Column("needs_review", Integer, nullable=False, server_default="0"),
+    Column("parent_class", Text),
+    Column("probe_substrate", Integer, nullable=False, server_default="0"),
     *[c for c in _prov_columns() if c.name != "pos"],
     UniqueConstraint("drug_key", "field", "value", "prov_source", name="claim_natural_key"),
     CheckConstraint(_in("strength", ["strong", "moderate", "weak", "unknown"]),
@@ -233,6 +236,15 @@ source_drugs = Table(
 )
 
 
+def claim_from_row(r) -> PropertyClaim:
+    """One property_claims row as a contract record: the single row -> claim
+    mapping, shared by every reader so no reader drops a column."""
+    return PropertyClaim(field=r.field, value=r.value, strength=r.strength,
+                         grade_conflict=r.grade_conflict, provenance=_prov(r),
+                         needs_review=bool(r.needs_review), parent_class=r.parent_class,
+                         probe_substrate=bool(r.probe_substrate))
+
+
 def _bits(v: list[int]) -> str:
     return "".join("1" if b else "0" for b in v)
 
@@ -277,6 +289,11 @@ class Store:
             have = {r[1] for r in c.exec_driver_sql("PRAGMA table_info(property_claims)")}
             if have and "grade_conflict" not in have:
                 c.exec_driver_sql("ALTER TABLE property_claims ADD COLUMN grade_conflict TEXT")
+            for col, ddl in (("needs_review", "INTEGER NOT NULL DEFAULT 0"),
+                             ("parent_class", "TEXT"),
+                             ("probe_substrate", "INTEGER NOT NULL DEFAULT 0")):
+                if have and col not in have:
+                    c.exec_driver_sql(f"ALTER TABLE property_claims ADD COLUMN {col} {ddl}")
 
     @contextmanager
     def tx(self) -> Iterator[Connection]:
@@ -361,12 +378,15 @@ class Store:
                 p = cl.provenance
                 row = dict(drug_key=drug_key, field=cl.field, value=cl.value,
                            strength=cl.strength, grade_conflict=cl.grade_conflict,
+                           needs_review=int(cl.needs_review), parent_class=cl.parent_class,
+                           probe_substrate=int(cl.probe_substrate),
                            prov_kind=p.kind, prov_source=p.source,
                            prov_conf=p.confidence, prov_as_of=p.as_of,
                            prov_model_version=p.model_version)
                 c.execute(insert(property_claims).values(row).on_conflict_do_update(
                     index_elements=["drug_key", "field", "value", "prov_source"],
-                    set_={k: row[k] for k in ("strength", "grade_conflict", "prov_kind",
+                    set_={k: row[k] for k in ("strength", "grade_conflict", "needs_review",
+                                              "parent_class", "probe_substrate", "prov_kind",
                                               "prov_conf", "prov_as_of",
                                               "prov_model_version")}))
 
@@ -393,9 +413,7 @@ class Store:
             rows = c.execute(select(property_claims)
                              .where(property_claims.c.drug_key == drug_key)
                              .order_by(property_claims.c.id)).all()
-        return [PropertyClaim(field=r.field, value=r.value, strength=r.strength,
-                              grade_conflict=r.grade_conflict, provenance=_prov(r))
-                for r in rows]
+        return [claim_from_row(r) for r in rows]
 
     def get_coverage(self, drug_key: str) -> dict[str, str]:
         with self.engine.connect() as c:

@@ -30,14 +30,19 @@ from __future__ import annotations
 
 import itertools
 import json
+import os
 import sys
 from collections.abc import Callable
 from dataclasses import dataclass, field
+from typing import TYPE_CHECKING
 
 import typer
 
 from ddi import phrases
 from ddi.contracts.records import DocumentedInteraction, Drug
+
+if TYPE_CHECKING:
+    from ddi.property_ml.runtime import Predictor
 
 PROTOTYPE = "Research prototype — not for clinical use."
 
@@ -56,6 +61,7 @@ class Services:
     """Everything the CLI reads. Injected so tests can use a fixture store."""
     store: object
     registry: object
+    property_predictor: Predictor | None = None
 
     def resolve(self, name: str) -> Drug:
         """D1's recorded answer for a name the store has seen, else D1 live.
@@ -90,7 +96,11 @@ class Services:
 def default_services() -> Services:
     from ddi.data.registry import default_registry
     from ddi.data.store import default_store
-    return Services(store=default_store(), registry=default_registry())
+    predictor = None
+    if os.environ.get("DDI_PROPERTY_MODEL"):
+        from ddi.property_ml.runtime import from_env
+        predictor = from_env()
+    return Services(store=default_store(), registry=default_registry(), property_predictor=predictor)
 
 
 # Tests replace this.
@@ -303,7 +313,9 @@ def summary_line(rep: PairReport) -> str:
         doc = next((s for s in rep.sections if s.route == "documented"), None)
         searched = (((doc.record or {}).get("documented_interaction") or {})
                     .get("sources_searched", []) if doc else [])
-        return (f"Summary: ★ DERIVED ONLY — mechanism {derived} from retrieved drug "
+        predicted = any(p.get("kind") == "predicted" for c in claims for p in c["provenance"])
+        evidence = "retrieved and experimental predicted" if predicted else "retrieved"
+        return (f"Summary: ★ DERIVED ONLY — mechanism {derived} from {evidence} drug "
                 f"properties. {phrases.no_record(searched)}")
     if documented:
         return ("Summary: RETRIEVED record only (tier 1); no mechanism derived — the reason "
@@ -342,7 +354,8 @@ def _emit_json(obj: object) -> None:
 
 def _source_names(info: list[dict]) -> str:
     return ", ".join(
-        f"{s['source']} {s.get('version') or ''} (as of {s.get('as_of')})".replace("  ", " ")
+        (f"{s['source']} {s.get('version') or ''}".strip()
+         + (f" (as of {s['as_of']})" if s.get("as_of") else ""))
         for s in info)
 
 
@@ -355,7 +368,8 @@ def _sources_line(svc: Services) -> str:
     lines = ["Interaction sources searched: "
              + (_source_names(pair_sources) + "." if pair_sources else "none ingested.")]
     if prop_sources:
-        lines.append("Drug property sources (these document no pair): "
+        lines.append("Drug property sources (these describe individual drugs' properties only "
+                     "and are not a source of interaction records): "
                      + _source_names(prop_sources) + ".")
     return "\n".join(lines)
 

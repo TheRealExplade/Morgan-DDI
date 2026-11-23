@@ -62,7 +62,7 @@ sources:
     status: not_ingested      # API unavailable 2026-11-20
   Stockley2010:
     role: rule_premises
-    status: awaiting_curation # data/curated/stockley_triples.csv, human-supplied
+    status: ingested          # data/curated/stockleys_ch1_cyp_properties.csv, human-supplied (ch.1 T1.2-1.4)
   curated_pd_flags:
     role: rule_premises
     status: awaiting_curation # data/curated/pd_flags.csv, human-supplied

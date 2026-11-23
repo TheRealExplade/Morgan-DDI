@@ -7,24 +7,26 @@ Generated from the store by `make card`. Every number below is computed; none is
 - **DDInter2** 2.0 — as of 2026-11-20; CC BY-NC-SA 4.0 (non-commercial)
 - **FDA:dd_index** 2023-06-05 — as of 2023-06-05; Public domain (US federal government work)
 - **FDA:examples** 2026-05-29 — as of 2026-05-29; Public domain (US federal government work)
+- **Stockley2010** 9th ed. (2010), ch.1 Tables 1.2-1.4 — as of None; All rights reserved; derived triples and page citations only
 
 ## Drugs
 
-- Total drug records: **2292**
+- Total drug records: **2297**
 - ambiguous: 121
 - unresolved: 70
-- verified: 2101
+- verified: 2106
 - Verified, by modality / structure:
   - biologic/not_applicable: 249
   - mixture/not_applicable: 7
-  - small_molecule/available: 1552
+  - small_molecule/available: 1557
   - small_molecule/unavailable: 105
   - unknown/unavailable: 188
-- Featurisable (verified small molecule with a structure): **1552**
+- Featurisable (verified small molecule with a structure): **1557**
 - With a stored Representation (std-v2/rdkit-2026.09.2+feat-v2): 1528
 - Covered by DDInter2: 1984
 - Covered by FDA:dd_index: 25
 - Covered by FDA:examples: 228
+- Covered by Stockley2010: 174
 
 ## Documented pairs
 
@@ -73,24 +75,24 @@ base_rate = positives / ( C(drugs in the universe, 2) - excluded )
 | label_major | all_drugs | 1977 | 205735 | 53211 | 1900065 | **0.108278** | 67 | 175.0 | 848 |
 | label_major | featurisable_graph | 1510 | 156765 | 46649 | 1092646 | **0.143473** | 66 | 195.0 | 732 |
 
-For comparison, the same positives over the **wider** denominator (every structured drug in the store, including drugs appearing in no documented record, 1552 drugs, C = 1203576):
+For comparison, the same positives over the **wider** denominator (every structured drug in the store, including drugs appearing in no documented record, 1557 drugs, C = 1211346):
 
-- `label_all`: 0.169008
-- `label_major`: 0.135501
+- `label_all`: 0.167924
+- `label_major`: 0.134597
 
 ## Properties (D3) — coverage of the documented graph
 
-- Retrieved claims: **425** over **228** drugs.
-- By source: FDA:examples 394, FDA:dd_index 31
-- By field: cyp_inhibitor 121, cyp_substrate 120, transporter_inhibitor 73, cyp_inducer 61, transporter_substrate 50
-- Of the 1977 drugs in the documented graph, **214** have at least one retrieved property (10.8%); 213 of those are featurisable.
-- Documented pairs with **both** endpoints characterised (Path A: R2 can corroborate the record; Path B, the undocumented pairs, is in reports/r2_reach.md): **13208** of 258946 (5.1%). One endpoint: 83196. Neither: 162542.
+- Retrieved claims: **655** over **304** drugs: **304** characterised by a metabolic (CYP/transporter) claim, **0** by a pharmacodynamic flag. Populations are per evidence family and never merged; 'characterised' below means metabolic.
+- By source: FDA:examples 394, Stockley2010 230, FDA:dd_index 31
+- By field: cyp_substrate 272, cyp_inhibitor 181, cyp_inducer 79, transporter_inhibitor 73, transporter_substrate 50
+- Of the 1977 drugs in the documented graph, **285** have at least one retrieved metabolic property (14.4%); 283 of those are featurisable.
+- Documented pairs with **both** endpoints characterised (Path A: R2 can corroborate the record; Path B, the undocumented pairs, is in reports/r2_reach.md): **22487** of 258946 (8.7%). One endpoint: 100310. Neither: 136149.
 
 Coverage per field family, over drugs that have any claim at all. `complete` is never assigned: both FDA pages state they are not exhaustive, so a missing record means **no record found**, never "does not" (invariant 2).
 
-- cyp_substrate: none 122, partial 106
-- cyp_inhibitor: none 144, partial 84
-- cyp_inducer: none 195, partial 33
+- cyp_substrate: none 104, partial 188
+- cyp_inhibitor: none 143, partial 100
+- cyp_inducer: none 195, partial 34
 - transporter_substrate: none 196, partial 32
 - transporter_inhibitor: none 187, partial 41
 - pd_flag: none 228
@@ -101,7 +103,7 @@ Coverage per field family, over drugs that have any claim at all. `complete` is 
 
 Accepted, with the reason. A gap that closes shows a non-zero claim count.
 
-- **apixaban** — D3 claims now: 0. Not in the FDA DDI tables. Its CYP3A / P-gp substrate status is stated in the Eliquis label, and extracting properties from label prose is a different problem from parsing the FDA tables; label parsing is out of scope. Accepted gap (2026-11-21).
+- **apixaban** — metabolic claims now: 0. Not in the FDA DDI tables. Its CYP3A / P-gp substrate status is stated in the Eliquis label, and extracting properties from label prose is a different problem from parsing the FDA tables; label parsing is out of scope. Accepted gap (2026-11-21).
 
 ### Label support (distinct drugs, not claims)
 
@@ -109,13 +111,13 @@ A label with a handful of positive drugs cannot be learned; this table is where 
 
 | enzyme | substrate | inhibitor | inducer |
 |---|---|---|---|
-| CYP1A2 | **11** (strong 8, moderate 3) | **10** (strong 1, moderate 5, weak 4) | **3** (moderate 3) |
-| CYP2B6 | **2** (strong 1, moderate 1) | **4** (weak 4) | **8** (strong 1, moderate 2, weak 5) |
-| CYP2C8 | **9** (strong 2, moderate 7) | **10** (strong 1, moderate 5, weak 4) | **1** (moderate 1) |
-| CYP2C9 | **5** (strong 1, moderate 4) | **9** (moderate 3, weak 6) | **8** (moderate 2, weak 6) |
-| CYP2C19 | **6** (strong 2, moderate 4) | **9** (strong 4, moderate 3, weak 2) | **7** (strong 1, moderate 4, weak 2) |
-| CYP2D6 | **16** (strong 8, moderate 8) | **21** (strong 5, moderate 6, weak 10) | 0 |
-| CYP3A | **60** (strong 40, moderate 20) | **45** (strong 14, moderate 11, weak 20) | **27** (strong 8, moderate 11, weak 8) |
+| CYP1A2 | **23** (strong 8, moderate 3, unknown 19) | **15** (strong 1, moderate 5, weak 4, unknown 11) | **3** (moderate 3, unknown 1) |
+| CYP2B6 | **5** (strong 1, moderate 1, unknown 4) | **5** (weak 4, unknown 3) | **10** (strong 1, moderate 2, weak 5, unknown 3) |
+| CYP2C8 | **9** (strong 2, moderate 7, unknown 3) | **10** (strong 1, moderate 5, weak 4, unknown 2) | **1** (moderate 1, unknown 1) |
+| CYP2C9 | **16** (strong 1, moderate 4, unknown 16) | **13** (moderate 3, weak 6, unknown 10) | **8** (moderate 2, weak 6, unknown 2) |
+| CYP2C19 | **11** (strong 2, moderate 4, unknown 7) | **12** (strong 4, moderate 3, weak 2, unknown 6) | **7** (strong 1, moderate 4, weak 2) |
+| CYP2D6 | **30** (strong 8, moderate 8, unknown 24) | **26** (strong 5, moderate 6, weak 10, unknown 14) | **1** (unknown 1) |
+| CYP3A | **113** (strong 40, moderate 20, unknown 79) | **48** (strong 14, moderate 11, weak 20, unknown 14) | **30** (strong 8, moderate 11, weak 8, unknown 10) |
 
 | transporter | substrate | inhibitor |
 |---|---|---|
@@ -151,7 +153,7 @@ A label with a handful of positive drugs cannot be learned; this table is where 
 ### label_all — featurisable_graph
 
 - degree (drugs with ≥1 positive): drugs 1504, min 1, median 242.0, mean 270.5, p90 567, p99 780, max 873
-- highest degree: citalopram (873), carbamazepine (862), phenytoin (833), dexamethasone (821), venlafaxine (810), sertraline (807), clozapine (806), quetiapine (800), diltiazem (800), fentanyl (794)
+- highest degree: citalopram (873), carbamazepine (862), phenytoin (833), dexamethasone (821), venlafaxine (810), sertraline (807), clozapine (806), diltiazem (800), quetiapine (800), fentanyl (794)
 
 ```
          1 | ###                                      35

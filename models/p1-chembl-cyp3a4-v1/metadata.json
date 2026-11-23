@@ -1,0 +1,50 @@
+{
+  "version": "p1-chembl-cyp3a4-v1",
+  "as_of": "2026-11-23",
+  "endpoint": {
+    "target_id": "CHEMBL340",
+    "model_property": "experimental CYP3A4 inhibition",
+    "rule_value": "CYP3A",
+    "field": "cyp_inhibitor",
+    "assay_target": "\\b(?:cyp\\s*3a4|(?:cytochrome\\s+)?p\\s*450\\s*3a4)\\b",
+    "activity_type": "IC50",
+    "cutoff_nm": 10000.0
+  },
+  "input_sha256": "7c4d95aa584507c4fdd530f3bf64c14f38658bed57901a5eee160ca3dea362ce",
+  "features": {
+    "version": "std-v2/rdkit-2026.09.2+feat-v2",
+    "radius": 2,
+    "bits": 1024,
+    "descriptors": [
+      "mw",
+      "clogp",
+      "tpsa",
+      "hbd",
+      "hba",
+      "rotatable_bonds",
+      "fsp3",
+      "aromatic_rings",
+      "heavy_atoms",
+      "formal_charge"
+    ]
+  },
+  "dependencies": {
+    "rdkit": "2026.09.2",
+    "numpy": "1.26.4",
+    "scipy": "1.15.2",
+    "sklearn": "1.6.1",
+    "xgboost": "3.4.1",
+    "joblib": "1.4.2"
+  },
+  "seed": 20261123,
+  "min_tanimoto": 0.3,
+  "near_duplicate_tanimoto": 0.85,
+  "validation_precision_floor": 0.8,
+  "min_emitted": 15,
+  "bootstrap_draws": 300,
+  "selection_split": "scaffold",
+  "gate": "scaffold test >=15 in-domain emissions, precision >=.75, bootstrap precision lower >=.65 and paired in-domain AP gain over descriptors lower >0",
+  "family": "random_forest",
+  "threshold": 0.6443414492336824,
+  "eligible_for_rule_hypotheses": true
+}

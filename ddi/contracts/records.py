@@ -142,6 +142,23 @@ class PropertyClaim(BaseModel):
     # rule fires on this claim instead of burying it in an ingest log.
     grade_conflict: str | None = None
     provenance: Provenance
+    # Curated-source annotations (added 2026-11-23 for the Stockley ch.1 ingest).
+    # needs_review: the row awaits expert sign-off. It never changes a tier; X2
+    #   says so wherever a finding rests on such a claim.
+    # parent_class: the source's class heading the drug was listed under
+    #   ("Azoles"), kept so a future class-level rule can bind on it. Never used
+    #   to extend a claim to a class member the source did not list.
+    # probe_substrate: the source footnotes this drug as a preferred in vivo
+    #   probe substrate for the enzyme. Substrate claims only.
+    needs_review: bool = False
+    parent_class: str | None = None
+    probe_substrate: bool = False
+
+    @model_validator(mode="after")
+    def _probe_only_on_substrates(self) -> "PropertyClaim":
+        if self.probe_substrate and self.field != "cyp_substrate":
+            raise ValueError("probe_substrate is meaningful on cyp_substrate claims only")
+        return self
 
 
 class DrugProperties(BaseModel):

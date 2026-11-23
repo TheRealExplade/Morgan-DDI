@@ -515,11 +515,8 @@ def stored_claims(store: Store | None = None) -> list[tuple[str, PropertyClaim]]
     from ddi.data.store import property_claims
     with store.engine.connect() as c:
         rows = c.execute(property_claims.select()).all()
-    return [(r.drug_key, PropertyClaim(field=r.field, value=r.value, strength=r.strength,
-                                       provenance=Provenance(kind=r.prov_kind,
-                                                             source=r.prov_source,
-                                                             confidence=r.prov_conf)))
-            for r in rows]
+    from ddi.data.store import claim_from_row
+    return [(r.drug_key, claim_from_row(r)) for r in rows]
 
 
 def cyp_label_counts(store: Store | None = None) -> dict:

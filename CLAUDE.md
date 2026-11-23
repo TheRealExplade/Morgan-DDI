@@ -161,6 +161,12 @@ class PropertyClaim(BaseModel):
     value: str
     strength: Literal["strong", "moderate", "weak", "unknown"] = "unknown"
     provenance: Provenance
+    needs_review: bool = False         # curated row awaiting expert sign-off;
+                                       # never changes a tier, always rendered
+    parent_class: str | None = None    # source's class heading (e.g. "Azoles");
+                                       # NEVER extends a claim to unlisted members
+    probe_substrate: bool = False      # source's preferred in vivo probe;
+                                       # cyp_substrate claims only (validator)
 
 class DrugProperties(BaseModel):
     drug_key: str

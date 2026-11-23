@@ -1,6 +1,6 @@
 PYTHON ?= python
 
-.PHONY: test data card splits negatives eval train-p1 reach coadmin-scan atc-ceiling bootstrap-widths demo pd-survey pd-flags
+.PHONY: test data card splits negatives eval train-p1 reach coadmin-scan atc-ceiling bootstrap-widths demo pd-survey pd-flags stockley demo-brief
 
 test:
 	$(PYTHON) -m pytest -q
@@ -67,3 +67,13 @@ pd-survey:
 # unaffected by construction (ddi.data.properties.EVIDENCE_FAMILIES).
 pd-flags:
 	$(PYTHON) -m ddi.data.pd_classes
+
+# D3: Stockley's ch.1 Tables 1.2-1.4 CYP claims (data/curated/stockleys_ch1_cyp_properties.csv)
+# into the store beside the FDA claims; derived triples with page citations only.
+# Run after `make data`.
+stockley:
+	$(PYTHON) -m ddi.data.stockley
+
+# The same run as `make demo`, rendered in about one screen (reports/demo_brief.txt).
+demo-brief:
+	$(PYTHON) scripts/demo.py --brief

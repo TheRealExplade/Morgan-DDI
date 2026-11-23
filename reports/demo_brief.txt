@@ -1,0 +1,54 @@
+Research prototype — not for clinical use.
+Interaction records: DDInter2 2.0 (as of 2026-11-20). Drug-property sources, which describe individual drugs' properties only and are not a source of interaction records: FDA:dd_index (as of 2023-06-05); FDA:examples (as of 2026-05-29); Stockley2010 9th ed. (2010), ch.1 Tables 1.2-1.4.
+
+1. warfarin + fluconazole  [tier 1, tier 2]
+   Documented, and the mechanism is derived too: a record (tier 1) and R-007 on CYP2C9 (tier 2), side by side.
+   record: DDInter2 Major, DDInter actions: metabolism [DDInter2:DDInter1951-DDInter743:csv+json]
+   R-007 fluconazole → warfarin: fluconazole CYP2C9 inhibitor (moderate); warfarin CYP2C9 substrate (moderate)
+   ⇒ exposure to warfarin may increase, with risk of toxicity. [Stockley's Drug Interactions, 9th ed. (2010), ch.1 pp.5, 7] · 4 exceptions, see full output
+
+2. darunavir + posaconazole ★  [tier 2]
+   ★ THE CASE THE SYSTEM EXISTS FOR. No interaction record found in the sources searched (DDInter2), yet R-007 derives a CYP3A mechanism from the two drugs' retrieved properties. Compare pair 6: same rule, same enzyme, same victim.
+   record: No interaction record found in the sources searched (DDInter2).
+   R-007 posaconazole → darunavir: posaconazole CYP3A inhibitor (strong); darunavir CYP3A substrate (strong)
+   ⇒ exposure to darunavir may increase, with risk of toxicity. [Stockley's Drug Interactions, 9th ed. (2010), ch.1 pp.5, 7] · 4 exceptions, see full output
+
+3. posaconazole + sildenafil ★  [tier 2]
+   ★ Derived only, R-007 on CYP3A: a pair flagged during the R2 reach review (DECISIONS.md, 2026-11-21) as a likely gap in the interaction source.
+   record: No interaction record found in the sources searched (DDInter2).
+   R-007 posaconazole → sildenafil: posaconazole CYP3A inhibitor (strong); sildenafil CYP3A substrate (strong)
+   ⇒ exposure to sildenafil may increase, with risk of toxicity. [Stockley's Drug Interactions, 9th ed. (2010), ch.1 pp.5, 7] · 4 exceptions, see full output
+
+4. clozapine + mexiletine ★  [tier 2]
+   ★ Derived only, R-007 on CYP1A2: the route is not only CYP3A.
+   record: No interaction record found in the sources searched (DDInter2).
+   R-007 mexiletine → clozapine: mexiletine CYP1A2 inhibitor (moderate); clozapine CYP1A2 substrate (moderate)
+   ⇒ exposure to clozapine may increase, with risk of toxicity. [Stockley's Drug Interactions, 9th ed. (2010), ch.1 pp.5, 7] · 4 exceptions, see full output
+
+5. tacrolimus + zanubrutinib ★  [tier 2]
+   ★ Derived only, R-008: induction, so exposure FALLS — the other direction.
+   record: No interaction record found in the sources searched (DDInter2).
+   R-008 zanubrutinib → tacrolimus: zanubrutinib CYP3A inducer (weak); tacrolimus CYP3A substrate (strong)
+   ⇒ exposure to tacrolimus may decrease, with loss of effect. [Stockley's Drug Interactions, 9th ed. (2010), ch.1 p.5] · 4 exceptions, see full output
+
+6. cobicistat + darunavir ★  [tier 2]
+   Pair 2's mechanism exactly (R-007, CYP3A, darunavir the victim) on a deliberate combination: framed as the INTENDED EFFECT, the curated rationale in place of the risk conclusion.
+   record: No interaction record found in the sources searched (DDInter2).
+   R-007 cobicistat → darunavir: cobicistat CYP3A inhibitor (strong); darunavir CYP3A substrate (strong)
+   ⇒ INTENDED EFFECT: cobicistat is given to raise darunavir exposure through CYP3A inhibition (pharmacokinetic boosting); the rule's risk conclusion does not apply. [Stockley's Drug Interactions, 9th ed. (2010), ch.1 pp.5, 7] · risk exceptions withheld for an intended effect, see full output
+
+7. apixaban + fluconazole  [tier 1]
+   LIMIT: a data gap. Documented, but apixaban has no property claims, so R-007 matches only fluconazole's half and is discarded.
+   record: DDInter2 Moderate, DDInter actions: metabolism [DDInter2:DDInter108-DDInter743:csv+json]
+   Data gap: apixaban has 0 property claims; uncharacterised, not shown to lack the properties.
+   No mechanistic route identified from the available properties. State: matched in part, then discarded as incomplete (R-007).
+
+8. warfarin + aspirin  [tier 1]
+   LIMIT: documented, rules matched in part and discarded as incomplete. The record's action is pharmacodynamic ('synergy'); no active rule is.
+   record: DDInter2 Major, DDInter actions: synergy [DDInter2:DDInter1951-DDInter20:csv+json]
+   Data gap: aspirin has 0 property claims; uncharacterised, not shown to lack the properties.
+   No mechanistic route identified from the available properties. State: matched in part, then discarded as incomplete (R-007, R-008).
+
+Pairs 2 and 6 are the same mechanism with opposite framings: the same rule (R-007), the same enzyme (CYP3A), the same victim (darunavir). In pair 2 it is a risk; in pair 6 it is the therapy, because the combination is curated as deliberate, with citations. The engine derives the mechanism both times and only the cited framing differs: it is not naive pattern-matching.
+
+8 pairs: 1 documented and derived · 4 derived only ★ · 1 intended effect ★ · 2 documented, no mechanism derived. Every exception and every source: make demo.

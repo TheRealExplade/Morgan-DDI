@@ -1,0 +1,277 @@
+entry_name,resolve_hint,entity_kind,parent_class,field,value,preferred_in_vivo_substrate,provenance,source,source_table,citation,needs_review
+Cimetidine,,drug,,cyp_inhibitor,CYP1A2,,retrieved,stockleys_9e_ch1,1.2,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.2, p.4",true
+Fluoroquinolones,,class,,cyp_inhibitor,CYP1A2,,retrieved,stockleys_9e_ch1,1.2,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.2, p.4",true
+Ciprofloxacin,,drug,Fluoroquinolones,cyp_inhibitor,CYP1A2,,retrieved,stockleys_9e_ch1,1.2,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.2, p.4",true
+Enoxacin,,drug,Fluoroquinolones,cyp_inhibitor,CYP1A2,,retrieved,stockleys_9e_ch1,1.2,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.2, p.4",true
+Fluvoxamine,,drug,,cyp_inhibitor,CYP1A2,,retrieved,stockleys_9e_ch1,1.2,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.2, p.4",true
+Methoxsalen,,drug,,cyp_inhibitor,CYP1A2,,retrieved,stockleys_9e_ch1,1.2,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.2, p.4",true
+Mexiletine,,drug,,cyp_inhibitor,CYP1A2,,retrieved,stockleys_9e_ch1,1.2,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.2, p.4",true
+Oestrogens,,class_no_members,,cyp_inhibitor,CYP1A2,,retrieved,stockleys_9e_ch1,1.2,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.2, p.4",true
+Rofecoxib,,drug,,cyp_inhibitor,CYP1A2,,retrieved,stockleys_9e_ch1,1.2,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.2, p.4",true
+Tacrine,,drug,,cyp_inhibitor,CYP1A2,,retrieved,stockleys_9e_ch1,1.2,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.2, p.4",true
+Tiabendazole,,drug,,cyp_inhibitor,CYP1A2,,retrieved,stockleys_9e_ch1,1.2,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.2, p.4",true
+Ticlopidine,,drug,,cyp_inhibitor,CYP1A2,,retrieved,stockleys_9e_ch1,1.2,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.2, p.4",true
+Zileuton,,drug,,cyp_inhibitor,CYP1A2,,retrieved,stockleys_9e_ch1,1.2,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.2, p.4",true
+Barbiturates,,class_no_members,,cyp_inducer,CYP1A2,,retrieved,stockleys_9e_ch1,1.2,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.2, p.4",true
+Phenytoin,,drug,,cyp_inducer,CYP1A2,,retrieved,stockleys_9e_ch1,1.2,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.2, p.4",true
+Tobacco smoke,,environmental,,cyp_inducer,CYP1A2,,retrieved,stockleys_9e_ch1,1.2,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.2, p.4",true
+Alosetron,,drug,,cyp_substrate,CYP1A2,,retrieved,stockleys_9e_ch1,1.2,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.2, p.4",true
+Caffeine,,drug,,cyp_substrate,CYP1A2,,retrieved,stockleys_9e_ch1,1.2,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.2, p.4",true
+Clozapine,,drug,,cyp_substrate,CYP1A2,,retrieved,stockleys_9e_ch1,1.2,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.2, p.4",true
+Duloxetine,,drug,,cyp_substrate,CYP1A2,,retrieved,stockleys_9e_ch1,1.2,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.2, p.4",true
+Flecainide,,drug,,cyp_substrate,CYP1A2,,retrieved,stockleys_9e_ch1,1.2,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.2, p.4",true
+Melatonin,,drug,,cyp_substrate,CYP1A2,,retrieved,stockleys_9e_ch1,1.2,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.2, p.4",true
+Olanzapine,,drug,,cyp_substrate,CYP1A2,,retrieved,stockleys_9e_ch1,1.2,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.2, p.4",true
+Rasagiline,,drug,,cyp_substrate,CYP1A2,,retrieved,stockleys_9e_ch1,1.2,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.2, p.4",true
+Ropinirole,,drug,,cyp_substrate,CYP1A2,,retrieved,stockleys_9e_ch1,1.2,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.2, p.4",true
+Ropivacaine,,drug,,cyp_substrate,CYP1A2,,retrieved,stockleys_9e_ch1,1.2,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.2, p.4",true
+Tacrine,,drug,,cyp_substrate,CYP1A2,,retrieved,stockleys_9e_ch1,1.2,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.2, p.4",true
+Theophylline,,drug,,cyp_substrate,CYP1A2,true,retrieved,stockleys_9e_ch1,1.2,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.2, p.4",true
+Tizanidine,,drug,,cyp_substrate,CYP1A2,true,retrieved,stockleys_9e_ch1,1.2,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.2, p.4",true
+Tricyclic antidepressants,,class_no_members,,cyp_substrate,CYP1A2,,retrieved,stockleys_9e_ch1,1.2,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.2, p.4",true
+Amitriptyline,,drug,Tricyclic antidepressants,cyp_substrate,CYP1A2,,retrieved,stockleys_9e_ch1,1.2,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.2, p.4",true
+Clomipramine,,drug,Tricyclic antidepressants,cyp_substrate,CYP1A2,,retrieved,stockleys_9e_ch1,1.2,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.2, p.4",true
+Imipramine,,drug,Tricyclic antidepressants,cyp_substrate,CYP1A2,,retrieved,stockleys_9e_ch1,1.2,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.2, p.4",true
+Triptans,,class,,cyp_substrate,CYP1A2,,retrieved,stockleys_9e_ch1,1.2,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.2, p.4",true
+Frovatriptan,,drug,Triptans,cyp_substrate,CYP1A2,,retrieved,stockleys_9e_ch1,1.2,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.2, p.4",true
+Zolmitriptan,,drug,Triptans,cyp_substrate,CYP1A2,,retrieved,stockleys_9e_ch1,1.2,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.2, p.4",true
+R-Warfarin,warfarin,drug,,cyp_substrate,CYP1A2,,retrieved,stockleys_9e_ch1,1.2,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.2, p.4",true
+Clopidogrel,,drug,,cyp_inhibitor,CYP2B6,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Thiotepa,,drug,,cyp_inhibitor,CYP2B6,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Ticlopidine,,drug,,cyp_inhibitor,CYP2B6,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Phenobarbital,,drug,,cyp_inducer,CYP2B6,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Phenytoin,,drug,,cyp_inducer,CYP2B6,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Rifampicin,,drug,,cyp_inducer,CYP2B6,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Bupropion,,drug,,cyp_substrate,CYP2B6,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Cyclophosphamide,,drug,,cyp_substrate,CYP2B6,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Ifosfamide,,drug,,cyp_substrate,CYP2B6,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Paclitaxel,,drug,,cyp_substrate,CYP2B6,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Gemfibrozil,,drug,,cyp_inhibitor,CYP2C8,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Trimethoprim,,drug,,cyp_inhibitor,CYP2C8,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Rifampicin,,drug,,cyp_inducer,CYP2C8,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Pioglitazone,,drug,,cyp_substrate,CYP2C8,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Repaglinide,,drug,,cyp_substrate,CYP2C8,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Rosiglitazone,,drug,,cyp_substrate,CYP2C8,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Amiodarone,,drug,,cyp_inhibitor,CYP2C9,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Azoles,,class,,cyp_inhibitor,CYP2C9,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Fluconazole,,drug,Azoles,cyp_inhibitor,CYP2C9,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Miconazole,,drug,Azoles,cyp_inhibitor,CYP2C9,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Voriconazole,,drug,Azoles,cyp_inhibitor,CYP2C9,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Fluvastatin,,drug,,cyp_inhibitor,CYP2C9,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+SSRIs,,class,,cyp_inhibitor,CYP2C9,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Fluoxetine,,drug,SSRIs,cyp_inhibitor,CYP2C9,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Fluvoxamine,,drug,SSRIs,cyp_inhibitor,CYP2C9,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Sulfinpyrazone,,drug,,cyp_inhibitor,CYP2C9,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Ticlopidine,,drug,,cyp_inhibitor,CYP2C9,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Zafirlukast,,drug,,cyp_inhibitor,CYP2C9,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Aprepitant,,drug,,cyp_inducer,CYP2C9,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Rifampicin,,drug,,cyp_inducer,CYP2C9,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Irbesartan,,drug,,cyp_substrate,CYP2C9,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Losartan,,drug,,cyp_substrate,CYP2C9,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Nateglinide,,drug,,cyp_substrate,CYP2C9,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+NSAIDs,,class,,cyp_substrate,CYP2C9,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Celecoxib,,drug,NSAIDs,cyp_substrate,CYP2C9,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Diclofenac,,drug,NSAIDs,cyp_substrate,CYP2C9,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Etoricoxib,,drug,NSAIDs,cyp_substrate,CYP2C9,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Valdecoxib,,drug,NSAIDs,cyp_substrate,CYP2C9,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Phenytoin,,drug,,cyp_substrate,CYP2C9,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Statins,,class,,cyp_substrate,CYP2C9,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Fluvastatin,,drug,Statins,cyp_substrate,CYP2C9,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Rosuvastatin,,drug,Statins,cyp_substrate,CYP2C9,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Sulphonylureas,,class,,cyp_substrate,CYP2C9,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Glibenclamide,,drug,Sulphonylureas,cyp_substrate,CYP2C9,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Gliclazide,,drug,Sulphonylureas,cyp_substrate,CYP2C9,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Glimepiride,,drug,Sulphonylureas,cyp_substrate,CYP2C9,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Glipizide,,drug,Sulphonylureas,cyp_substrate,CYP2C9,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Tolbutamide,,drug,Sulphonylureas,cyp_substrate,CYP2C9,true,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+S-Warfarin,warfarin,drug,,cyp_substrate,CYP2C9,true,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Fluvoxamine,,drug,,cyp_inhibitor,CYP2C19,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Isoniazid,,drug,,cyp_inhibitor,CYP2C19,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Proton pump inhibitors,,class,,cyp_inhibitor,CYP2C19,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Esomeprazole,,drug,Proton pump inhibitors,cyp_inhibitor,CYP2C19,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Omeprazole,,drug,Proton pump inhibitors,cyp_inhibitor,CYP2C19,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Ticlopidine,,drug,,cyp_inhibitor,CYP2C19,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Valdecoxib,,drug,,cyp_inhibitor,CYP2C19,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Cilostazol,,drug,,cyp_substrate,CYP2C19,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Diazepam,,drug,,cyp_substrate,CYP2C19,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Escitalopram,,drug,,cyp_substrate,CYP2C19,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Moclobemide,,drug,,cyp_substrate,CYP2C19,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Omeprazole,,drug,,cyp_substrate,CYP2C19,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Phenytoin,,drug,,cyp_substrate,CYP2C19,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Proguanil,,drug,,cyp_substrate,CYP2C19,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Amiodarone,,drug,,cyp_inhibitor,CYP2D6,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Bupropion,,drug,,cyp_inhibitor,CYP2D6,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Cimetidine,,drug,,cyp_inhibitor,CYP2D6,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Cinacalcet,,drug,,cyp_inhibitor,CYP2D6,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Dextropropoxyphene,,drug,,cyp_inhibitor,CYP2D6,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Diphenhydramine,,drug,,cyp_inhibitor,CYP2D6,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Duloxetine,,drug,,cyp_inhibitor,CYP2D6,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Propafenone,,drug,,cyp_inhibitor,CYP2D6,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Quinidine,,drug,,cyp_inhibitor,CYP2D6,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Ritonavir,,drug,,cyp_inhibitor,CYP2D6,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+SSRIs,,class,,cyp_inhibitor,CYP2D6,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Fluoxetine,,drug,SSRIs,cyp_inhibitor,CYP2D6,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Paroxetine,,drug,SSRIs,cyp_inhibitor,CYP2D6,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Terbinafine,,drug,,cyp_inhibitor,CYP2D6,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Valdecoxib,,drug,,cyp_inhibitor,CYP2D6,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Rifampicin,,drug,,cyp_inducer,CYP2D6,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+"Anticholinesterases, centrally-acting",,class,,cyp_substrate,CYP2D6,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Donepezil,,drug,"Anticholinesterases, centrally-acting",cyp_substrate,CYP2D6,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Galantamine,,drug,"Anticholinesterases, centrally-acting",cyp_substrate,CYP2D6,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Antipsychotics,,class,,cyp_substrate,CYP2D6,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Clozapine,,drug,Antipsychotics,cyp_substrate,CYP2D6,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Risperidone,,drug,Antipsychotics,cyp_substrate,CYP2D6,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Thioridazine,,drug,Antipsychotics,cyp_substrate,CYP2D6,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Beta blockers,,class,,cyp_substrate,CYP2D6,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Carvedilol,,drug,Beta blockers,cyp_substrate,CYP2D6,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Metoprolol,,drug,Beta blockers,cyp_substrate,CYP2D6,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Propranolol,,drug,Beta blockers,cyp_substrate,CYP2D6,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Cyclobenzaprine,,drug,,cyp_substrate,CYP2D6,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Flecainide,,drug,,cyp_substrate,CYP2D6,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Mexiletine,,drug,,cyp_substrate,CYP2D6,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Opioids,,class,,cyp_substrate,CYP2D6,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Codeine,,drug,Opioids,cyp_substrate,CYP2D6,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Dextromethorphan,,drug,Opioids,cyp_substrate,CYP2D6,true,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Dihydrocodeine,,drug,Opioids,cyp_substrate,CYP2D6,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Hydrocodone,,drug,Opioids,cyp_substrate,CYP2D6,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Oxycodone,,drug,Opioids,cyp_substrate,CYP2D6,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Propafenone,,drug,,cyp_substrate,CYP2D6,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Tamoxifen,,drug,,cyp_substrate,CYP2D6,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Tolterodine,,drug,,cyp_substrate,CYP2D6,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Tricyclics,,class,,cyp_substrate,CYP2D6,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Desipramine,,drug,Tricyclics,cyp_substrate,CYP2D6,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Imipramine,,drug,Tricyclics,cyp_substrate,CYP2D6,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Nortriptyline,,drug,Tricyclics,cyp_substrate,CYP2D6,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Trimipramine,,drug,Tricyclics,cyp_substrate,CYP2D6,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Venlafaxine,,drug,,cyp_substrate,CYP2D6,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Disulfiram,,drug,,cyp_inhibitor,CYP2E1,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Alcohol,,other,,cyp_inducer,CYP2E1,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Isoniazid,,drug,,cyp_inducer,CYP2E1,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Chlorzoxazone,,drug,,cyp_substrate,CYP2E1,true,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Paracetamol,,drug,,cyp_substrate,CYP2E1,,retrieved,stockleys_9e_ch1,1.3,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.3, p.6",true
+Aprepitant,,drug,,cyp_inhibitor,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Azoles,,class,,cyp_inhibitor,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Itraconazole,,drug,Azoles,cyp_inhibitor,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Ketoconazole,,drug,Azoles,cyp_inhibitor,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Voriconazole,,drug,Azoles,cyp_inhibitor,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Cimetidine,,drug,,cyp_inhibitor,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Delavirdine,,drug,,cyp_inhibitor,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Diltiazem,,drug,,cyp_inhibitor,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Grapefruit juice,,food,,cyp_inhibitor,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Imatinib,,drug,,cyp_inhibitor,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Macrolides,,class,,cyp_inhibitor,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Clarithromycin,,drug,Macrolides,cyp_inhibitor,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Erythromycin,,drug,Macrolides,cyp_inhibitor,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Troleandomycin,,drug,Macrolides,cyp_inhibitor,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Nefazodone,,drug,,cyp_inhibitor,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Nicardipine,,drug,,cyp_inhibitor,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Protease inhibitors,,class_no_members,,cyp_inhibitor,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Verapamil,,drug,,cyp_inhibitor,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Aprepitant,,drug,,cyp_inducer,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Bosentan,,drug,,cyp_inducer,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Carbamazepine,,drug,,cyp_inducer,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Efavirenz,,drug,,cyp_inducer,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Nevirapine,,drug,,cyp_inducer,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Phenobarbital,,drug,,cyp_inducer,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Phenytoin,,drug,,cyp_inducer,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Rifabutin,,drug,,cyp_inducer,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Rifampicin,,drug,,cyp_inducer,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Rufinamide,,drug,,cyp_inducer,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+St John's wort,,herbal,,cyp_inducer,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Amiodarone,,drug,,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+"Anticholinesterases, centrally-acting",,class,,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Donepezil,,drug,"Anticholinesterases, centrally-acting",cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Galantamine,,drug,"Anticholinesterases, centrally-acting",cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Antihistamines,,class,,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Astemizole,,drug,Antihistamines,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Terfenadine,,drug,Antihistamines,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Aprepitant,,drug,,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Azoles,,class,,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Itraconazole,,drug,Azoles,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Voriconazole,,drug,Azoles,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Benzodiazepines,,class,,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Alprazolam,,drug,Benzodiazepines,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Triazolam,,drug,Benzodiazepines,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Midazolam,,drug,Benzodiazepines,cyp_substrate,CYP3A4,true,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Bosentan,,drug,,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Bromocriptine,,drug,,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Buspirone,,drug,,cyp_substrate,CYP3A4,true,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Cabergoline,,drug,,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Calcium-channel blockers,,class,,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Diltiazem,,drug,Calcium-channel blockers,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Felodipine,,drug,Calcium-channel blockers,cyp_substrate,CYP3A4,true,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Lercanidipine,,drug,Calcium-channel blockers,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Carbamazepine,,drug,,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Ciclosporin,,drug,,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Cilostazol,,drug,,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Cisapride,,drug,,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Corticosteroids,,class,,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Budesonide,,drug,Corticosteroids,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Dexamethasone,,drug,Corticosteroids,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Fluticasone,,drug,Corticosteroids,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Hydrocortisone,,drug,Corticosteroids,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Methylprednisolone,,drug,Corticosteroids,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Cyclophosphamide,,drug,,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Delavirdine,,drug,,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Disopyramide,,drug,,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Docetaxel,,drug,,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Dutasteride,,drug,,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Eletriptan,,drug,,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Eplerenone,,drug,,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Ergot derivatives,,class_no_members,,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Ifosfamide,,drug,,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Irinotecan,,drug,,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+"Lidocaine, oral",lidocaine,drug,,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Maraviroc,,drug,,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Oestrogens,,class_no_members,,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Combined hormonal contraceptives,,class_no_members,Oestrogens,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Opioids,,class,,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Alfentanil,,drug,Opioids,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Buprenorphine,,drug,Opioids,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Fentanyl,,drug,Opioids,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Methadone,,drug,Opioids,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Phosphodiesterase type-5 inhibitors,,class,,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Sildenafil,,drug,Phosphodiesterase type-5 inhibitors,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Tadalafil,,drug,Phosphodiesterase type-5 inhibitors,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Vardenafil,,drug,Phosphodiesterase type-5 inhibitors,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Pimozide,,drug,,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Progestogens,,class_no_members,,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Hormonal contraceptives,,class_no_members,Progestogens,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Propafenone,,drug,,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Protease inhibitors,,class_no_members,,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Amprenavir,,drug,Protease inhibitors,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Atazanavir,,drug,Protease inhibitors,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Darunavir,,drug,Protease inhibitors,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Fosamprenavir,,drug,Protease inhibitors,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Indinavir,,drug,Protease inhibitors,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Nelfinavir,,drug,Protease inhibitors,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Ritonavir,,drug,Protease inhibitors,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Saquinavir,,drug,Protease inhibitors,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Tipranavir,,drug,Protease inhibitors,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Quetiapine,,drug,,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Quinidine,,drug,,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Reboxetine,,drug,,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Rifabutin,,drug,,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Sibutramine,,drug,,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Sirolimus,,drug,,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Solifenacin,,drug,,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Statins,,class,,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Atorvastatin,,drug,Statins,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Lovastatin,,drug,Statins,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Simvastatin,,drug,Statins,cyp_substrate,CYP3A4,true,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Tacrolimus,,drug,,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Tamoxifen,,drug,,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Tolterodine,,drug,,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Toremifene,,drug,,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Tricyclics,,class,,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Amitriptyline,,drug,Tricyclics,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Imipramine,,drug,Tricyclics,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Tyrosine kinase inhibitors,,class,,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Dasatinib,,drug,Tyrosine kinase inhibitors,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Erlotinib,,drug,Tyrosine kinase inhibitors,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Imatinib,,drug,Tyrosine kinase inhibitors,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Vinca alkaloids,,class,,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Vinblastine,,drug,Vinca alkaloids,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Vincristine,,drug,Vinca alkaloids,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Zolpidem,,drug,,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true
+Zopiclone,,drug,,cyp_substrate,CYP3A4,,retrieved,stockleys_9e_ch1,1.4,"Stockley's Drug Interactions, 9th ed. (2010), ch.1 Table 1.4, p.6",true

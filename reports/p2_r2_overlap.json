@@ -1,40 +1,40 @@
 {
-  "population": 12670,
-  "r2_fires_risk": 1126,
-  "r2_fires_any": 1127,
-  "r2_intended_only": 1,
+  "population": 23569,
+  "r2_fires_risk": 2474,
+  "r2_fires_any": 2476,
+  "r2_intended_only": 2,
   "r2_definition": "risk findings (pairs with at least one finding not annotated as an intended co-administration effect)",
   "groupings": {
     "butina": {
       "threshold": 0.2556,
-      "unscorable": 3157,
-      "scorable": 9513,
-      "out_of_domain": 2697,
-      "p2_above_threshold": 1468,
-      "r2_fires_among_scorable": 579,
-      "r2_fires_unscorable": 547,
+      "unscorable": 5849,
+      "scorable": 17720,
+      "out_of_domain": 4906,
+      "p2_above_threshold": 2452,
+      "r2_fires_among_scorable": 1485,
+      "r2_fires_unscorable": 989,
       "cells": {
-        "p2_above_and_r2_fires": 162,
-        "p2_above_only": 1306,
-        "r2_fires_only": 417,
-        "neither": 7628
+        "p2_above_and_r2_fires": 358,
+        "p2_above_only": 2094,
+        "r2_fires_only": 1127,
+        "neither": 14141
       },
-      "p_above_given_fired": 0.2798,
-      "p_above_given_not_fired": 0.1462,
+      "p_above_given_fired": 0.2411,
+      "p_above_given_not_fired": 0.129,
       "folds": {
         "p2_above": {
-          "val": 127,
-          "involves a drug outside S0's training universe": 719,
-          "train": 325,
-          "S0 training negative (seen by P2, labelled 0)": 155,
-          "test": 142
+          "involves a drug outside S0's training universe": 1107,
+          "S0 training negative (seen by P2, labelled 0)": 258,
+          "train": 588,
+          "test": 258,
+          "val": 241
         },
         "both": {
-          "involves a drug outside S0's training universe": 76,
-          "test": 23,
-          "S0 training negative (seen by P2, labelled 0)": 32,
-          "val": 12,
-          "train": 19
+          "S0 training negative (seen by P2, labelled 0)": 60,
+          "train": 78,
+          "val": 53,
+          "involves a drug outside S0's training universe": 120,
+          "test": 47
         }
       },
       "both_pairs": [
@@ -46,6 +46,20 @@
               "rule": "R-007",
               "perpetrator": "fosaprepitant",
               "victim": "aprepitant",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "rifabutin + rifampin",
+          "p2_probability": 0.9296,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "rifampin",
+              "victim": "rifabutin",
               "binding": "CYP3A",
               "intended": false
             }
@@ -67,6 +81,48 @@
           "s0_fold": "val"
         },
         {
+          "pair": "mobocertinib + vincristine",
+          "p2_probability": 0.8901,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "mobocertinib",
+              "victim": "vincristine",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "val"
+        },
+        {
+          "pair": "ritonavir + telithromycin",
+          "p2_probability": 0.8901,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "telithromycin",
+              "victim": "ritonavir",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "test"
+        },
+        {
+          "pair": "mobocertinib + vinblastine",
+          "p2_probability": 0.8537,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "mobocertinib",
+              "victim": "vinblastine",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "val"
+        },
+        {
           "pair": "darunavir + posaconazole",
           "p2_probability": 0.8371,
           "findings": [
@@ -79,6 +135,20 @@
             }
           ],
           "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "dutasteride + mobocertinib",
+          "p2_probability": 0.8371,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "mobocertinib",
+              "victim": "dutasteride",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "val"
         },
         {
           "pair": "indinavir + posaconazole",
@@ -109,6 +179,20 @@
           "s0_fold": "val"
         },
         {
+          "pair": "nelfinavir + posaconazole",
+          "p2_probability": 0.8371,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "posaconazole",
+              "victim": "nelfinavir",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
           "pair": "posaconazole + tipranavir",
           "p2_probability": 0.8371,
           "findings": [
@@ -116,6 +200,48 @@
               "rule": "R-007",
               "perpetrator": "posaconazole",
               "victim": "tipranavir",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "delavirdine + posaconazole",
+          "p2_probability": 0.8125,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "posaconazole",
+              "victim": "delavirdine",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "rifampin + zopiclone",
+          "p2_probability": 0.8125,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "rifampin",
+              "victim": "zopiclone",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "val"
+        },
+        {
+          "pair": "adagrasib + dexamethasone",
+          "p2_probability": 0.8,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "adagrasib",
+              "victim": "dexamethasone",
               "binding": "CYP3A",
               "intended": false
             }
@@ -165,6 +291,20 @@
           "s0_fold": "train"
         },
         {
+          "pair": "irinotecan + zanubrutinib",
+          "p2_probability": 0.7414,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "zanubrutinib",
+              "victim": "irinotecan",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
           "pair": "phenobarbital + vardenafil",
           "p2_probability": 0.7414,
           "findings": [
@@ -193,6 +333,34 @@
           "s0_fold": "test"
         },
         {
+          "pair": "docetaxel + zanubrutinib",
+          "p2_probability": 0.7124,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "zanubrutinib",
+              "victim": "docetaxel",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "fosamprenavir + imatinib",
+          "p2_probability": 0.7124,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "imatinib",
+              "victim": "fosamprenavir",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "val"
+        },
+        {
           "pair": "posaconazole + sildenafil",
           "p2_probability": 0.7124,
           "findings": [
@@ -219,6 +387,20 @@
             }
           ],
           "s0_fold": "test"
+        },
+        {
+          "pair": "ceritinib + zopiclone",
+          "p2_probability": 0.7098,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "ceritinib",
+              "victim": "zopiclone",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
         },
         {
           "pair": "clozapine + zileuton",
@@ -263,6 +445,34 @@
           "s0_fold": "test"
         },
         {
+          "pair": "dutasteride + rifabutin",
+          "p2_probability": 0.7098,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "rifabutin",
+              "victim": "dutasteride",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
+          "pair": "dutasteride + rifampin",
+          "p2_probability": 0.7098,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "rifampin",
+              "victim": "dutasteride",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
           "pair": "eletriptan + phenobarbital",
           "p2_probability": 0.7098,
           "findings": [
@@ -270,6 +480,20 @@
               "rule": "R-008",
               "perpetrator": "phenobarbital",
               "victim": "eletriptan",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "rifabutin + simvastatin",
+          "p2_probability": 0.7,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "rifabutin",
+              "victim": "simvastatin",
               "binding": "CYP3A",
               "intended": false
             }
@@ -289,6 +513,20 @@
             }
           ],
           "s0_fold": "S0 training negative (seen by P2, labelled 0)"
+        },
+        {
+          "pair": "imipramine + mitotane",
+          "p2_probability": 0.6834,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "mitotane",
+              "victim": "imipramine",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
         },
         {
           "pair": "darolutamide + paclitaxel",
@@ -312,6 +550,34 @@
           "s0_fold": "train"
         },
         {
+          "pair": "elagolix + vincristine",
+          "p2_probability": 0.6818,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "elagolix",
+              "victim": "vincristine",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "val"
+        },
+        {
+          "pair": "fluticasone + mobocertinib",
+          "p2_probability": 0.6818,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "mobocertinib",
+              "victim": "fluticasone",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
           "pair": "loperamide + phenobarbital",
           "p2_probability": 0.6818,
           "findings": [
@@ -324,6 +590,34 @@
             }
           ],
           "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "nevirapine + pimozide",
+          "p2_probability": 0.6818,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "nevirapine",
+              "victim": "pimozide",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "test"
+        },
+        {
+          "pair": "amprenavir + tucatinib",
+          "p2_probability": 0.65,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "tucatinib",
+              "victim": "amprenavir",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "S0 training negative (seen by P2, labelled 0)"
         },
         {
           "pair": "apalutamide + lomitapide",
@@ -349,6 +643,13 @@
               "victim": "tipranavir",
               "binding": "CYP3A",
               "intended": false
+            },
+            {
+              "rule": "R-008",
+              "perpetrator": "aprepitant",
+              "victim": "tipranavir",
+              "binding": "CYP3A",
+              "intended": false
             }
           ],
           "s0_fold": "test"
@@ -361,6 +662,20 @@
               "rule": "R-007",
               "perpetrator": "entrectinib",
               "victim": "avanafil",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "cabergoline + zanubrutinib",
+          "p2_probability": 0.65,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "zanubrutinib",
+              "victim": "cabergoline",
               "binding": "CYP3A",
               "intended": false
             }
@@ -382,6 +697,34 @@
           "s0_fold": "test"
         },
         {
+          "pair": "sotorasib + zopiclone",
+          "p2_probability": 0.65,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "sotorasib",
+              "victim": "zopiclone",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
+          "pair": "clomipramine + zileuton",
+          "p2_probability": 0.6471,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "zileuton",
+              "victim": "clomipramine",
+              "binding": "CYP1A2",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
           "pair": "apalutamide + conivaptan",
           "p2_probability": 0.6416,
           "findings": [
@@ -394,6 +737,48 @@
             }
           ],
           "s0_fold": "S0 training negative (seen by P2, labelled 0)"
+        },
+        {
+          "pair": "bosentan + dutasteride",
+          "p2_probability": 0.6416,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "bosentan",
+              "victim": "dutasteride",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
+          "pair": "cabergoline + ceritinib",
+          "p2_probability": 0.6416,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "ceritinib",
+              "victim": "cabergoline",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
+          "pair": "docetaxel + tazemetostat",
+          "p2_probability": 0.6416,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "tazemetostat",
+              "victim": "docetaxel",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "val"
         },
         {
           "pair": "eletriptan + phenytoin",
@@ -424,6 +809,20 @@
           "s0_fold": "test"
         },
         {
+          "pair": "imipramine + mexiletine",
+          "p2_probability": 0.6416,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "mexiletine",
+              "victim": "imipramine",
+              "binding": "CYP1A2",
+              "intended": false
+            }
+          ],
+          "s0_fold": "S0 training negative (seen by P2, labelled 0)"
+        },
+        {
           "pair": "loperamide + tazemetostat",
           "p2_probability": 0.6416,
           "findings": [
@@ -438,6 +837,20 @@
               "rule": "R-008",
               "perpetrator": "tazemetostat",
               "victim": "loperamide",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "mitotane + sibutramine",
+          "p2_probability": 0.6416,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "mitotane",
+              "victim": "sibutramine",
               "binding": "CYP3A",
               "intended": false
             }
@@ -487,6 +900,20 @@
           "s0_fold": "test"
         },
         {
+          "pair": "cisapride + rifampin",
+          "p2_probability": 0.6324,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "rifampin",
+              "victim": "cisapride",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
           "pair": "darolutamide + docetaxel",
           "p2_probability": 0.6324,
           "findings": [
@@ -502,6 +929,20 @@
               "perpetrator": "darolutamide",
               "victim": "docetaxel",
               "binding": "OATP1B3",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
+          "pair": "dutasteride + vemurafenib",
+          "p2_probability": 0.6324,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "vemurafenib",
+              "victim": "dutasteride",
+              "binding": "CYP3A",
               "intended": false
             }
           ],
@@ -536,6 +977,20 @@
           "s0_fold": "involves a drug outside S0's training universe"
         },
         {
+          "pair": "nelfinavir + zopiclone",
+          "p2_probability": 0.6324,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "nelfinavir",
+              "victim": "zopiclone",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
           "pair": "ranitidine + rivaroxaban",
           "p2_probability": 0.6324,
           "findings": [
@@ -564,6 +1019,34 @@
           "s0_fold": "train"
         },
         {
+          "pair": "cilostazol + sotorasib",
+          "p2_probability": 0.6271,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "sotorasib",
+              "victim": "cilostazol",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "test"
+        },
+        {
+          "pair": "cobicistat + zopiclone",
+          "p2_probability": 0.6271,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "cobicistat",
+              "victim": "zopiclone",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
           "pair": "darunavir + imatinib",
           "p2_probability": 0.6271,
           "findings": [
@@ -576,6 +1059,20 @@
             }
           ],
           "s0_fold": "val"
+        },
+        {
+          "pair": "erlotinib + imatinib",
+          "p2_probability": 0.6271,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "imatinib",
+              "victim": "erlotinib",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "test"
         },
         {
           "pair": "mobocertinib + sildenafil",
@@ -620,6 +1117,34 @@
           "s0_fold": "test"
         },
         {
+          "pair": "dronedarone + erlotinib",
+          "p2_probability": 0.5676,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "dronedarone",
+              "victim": "erlotinib",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "val"
+        },
+        {
+          "pair": "dutasteride + tazemetostat",
+          "p2_probability": 0.5676,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "tazemetostat",
+              "victim": "dutasteride",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
           "pair": "amiodarone + avanafil",
           "p2_probability": 0.5435,
           "findings": [
@@ -634,6 +1159,76 @@
           "s0_fold": "involves a drug outside S0's training universe"
         },
         {
+          "pair": "amiodarone + cabergoline",
+          "p2_probability": 0.5435,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "amiodarone",
+              "victim": "cabergoline",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "val"
+        },
+        {
+          "pair": "amitriptyline + ticlopidine",
+          "p2_probability": 0.5435,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "ticlopidine",
+              "victim": "amitriptyline",
+              "binding": "CYP1A2",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "cabergoline + idelalisib",
+          "p2_probability": 0.5435,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "idelalisib",
+              "victim": "cabergoline",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "val"
+        },
+        {
+          "pair": "cenobamate + fluticasone",
+          "p2_probability": 0.5435,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "cenobamate",
+              "victim": "fluticasone",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
+          "pair": "cilostazol + phenobarbital",
+          "p2_probability": 0.5435,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "phenobarbital",
+              "victim": "cilostazol",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "val"
+        },
+        {
           "pair": "cilostazol + triazolam",
           "p2_probability": 0.5435,
           "findings": [
@@ -646,6 +1241,76 @@
             }
           ],
           "s0_fold": "val"
+        },
+        {
+          "pair": "cinacalcet + hydrocodone",
+          "p2_probability": 0.5435,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "cinacalcet",
+              "victim": "hydrocodone",
+              "binding": "CYP2D6",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "duloxetine + galantamine",
+          "p2_probability": 0.5435,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "duloxetine",
+              "victim": "galantamine",
+              "binding": "CYP2D6",
+              "intended": false
+            }
+          ],
+          "s0_fold": "S0 training negative (seen by P2, labelled 0)"
+        },
+        {
+          "pair": "efavirenz + sibutramine",
+          "p2_probability": 0.5435,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "efavirenz",
+              "victim": "sibutramine",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "val"
+        },
+        {
+          "pair": "erlotinib + fosaprepitant",
+          "p2_probability": 0.5435,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "fosaprepitant",
+              "victim": "erlotinib",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "test"
+        },
+        {
+          "pair": "fluticasone + tazemetostat",
+          "p2_probability": 0.5435,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "tazemetostat",
+              "victim": "fluticasone",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
         },
         {
           "pair": "istradefylline + tacrolimus",
@@ -676,6 +1341,20 @@
           "s0_fold": "involves a drug outside S0's training universe"
         },
         {
+          "pair": "phenobarbital + zopiclone",
+          "p2_probability": 0.5435,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "phenobarbital",
+              "victim": "zopiclone",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "val"
+        },
+        {
           "pair": "tazemetostat + zanubrutinib",
           "p2_probability": 0.5435,
           "findings": [
@@ -697,6 +1376,20 @@
           "s0_fold": "involves a drug outside S0's training universe"
         },
         {
+          "pair": "vincristine + zanubrutinib",
+          "p2_probability": 0.5435,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "zanubrutinib",
+              "victim": "vincristine",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
           "pair": "atorvastatin + zanubrutinib",
           "p2_probability": 0.5354,
           "findings": [
@@ -711,6 +1404,34 @@
           "s0_fold": "involves a drug outside S0's training universe"
         },
         {
+          "pair": "cabergoline + dabrafenib",
+          "p2_probability": 0.5354,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "dabrafenib",
+              "victim": "cabergoline",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
+          "pair": "cabergoline + phenytoin",
+          "p2_probability": 0.5354,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "phenytoin",
+              "victim": "cabergoline",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
           "pair": "cilostazol + midazolam",
           "p2_probability": 0.5354,
           "findings": [
@@ -718,6 +1439,34 @@
               "rule": "R-007",
               "perpetrator": "cilostazol",
               "victim": "midazolam",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "val"
+        },
+        {
+          "pair": "crizotinib + erlotinib",
+          "p2_probability": 0.5354,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "crizotinib",
+              "victim": "erlotinib",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "val"
+        },
+        {
+          "pair": "dutasteride + elagolix",
+          "p2_probability": 0.5354,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "elagolix",
+              "victim": "dutasteride",
               "binding": "CYP3A",
               "intended": false
             }
@@ -781,6 +1530,20 @@
           "s0_fold": "involves a drug outside S0's training universe"
         },
         {
+          "pair": "lovastatin + rifabutin",
+          "p2_probability": 0.5354,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "rifabutin",
+              "victim": "lovastatin",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
           "pair": "phenytoin + vardenafil",
           "p2_probability": 0.5354,
           "findings": [
@@ -795,6 +1558,20 @@
           "s0_fold": "val"
         },
         {
+          "pair": "erlotinib + pirtobrutinib",
+          "p2_probability": 0.5091,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "pirtobrutinib",
+              "victim": "erlotinib",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
           "pair": "lovastatin + phenobarbital",
           "p2_probability": 0.5091,
           "findings": [
@@ -802,6 +1579,90 @@
               "rule": "R-008",
               "perpetrator": "phenobarbital",
               "victim": "lovastatin",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "adagrasib + cabergoline",
+          "p2_probability": 0.5079,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "adagrasib",
+              "victim": "cabergoline",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "test"
+        },
+        {
+          "pair": "amiodarone + istradefylline",
+          "p2_probability": 0.5079,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "istradefylline",
+              "victim": "amiodarone",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "test"
+        },
+        {
+          "pair": "diphenhydramine + mexiletine",
+          "p2_probability": 0.5079,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "diphenhydramine",
+              "victim": "mexiletine",
+              "binding": "CYP2D6",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
+          "pair": "nevirapine + zopiclone",
+          "p2_probability": 0.5079,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "nevirapine",
+              "victim": "zopiclone",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "val"
+        },
+        {
+          "pair": "selpercatinib + zopiclone",
+          "p2_probability": 0.5079,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "selpercatinib",
+              "victim": "zopiclone",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
+          "pair": "vinblastine + zanubrutinib",
+          "p2_probability": 0.5079,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "zanubrutinib",
+              "victim": "vinblastine",
               "binding": "CYP3A",
               "intended": false
             }
@@ -914,6 +1775,167 @@
           "s0_fold": "S0 training negative (seen by P2, labelled 0)"
         },
         {
+          "pair": "cabergoline + efavirenz",
+          "p2_probability": 0.4829,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "efavirenz",
+              "victim": "cabergoline",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
+          "pair": "cabergoline + pirtobrutinib",
+          "p2_probability": 0.4829,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "pirtobrutinib",
+              "victim": "cabergoline",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
+          "pair": "cabergoline + posaconazole",
+          "p2_probability": 0.4829,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "posaconazole",
+              "victim": "cabergoline",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "cabergoline + sotorasib",
+          "p2_probability": 0.4829,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "sotorasib",
+              "victim": "cabergoline",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
+          "pair": "carbamazepine + cisapride",
+          "p2_probability": 0.4829,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "carbamazepine",
+              "victim": "cisapride",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "ceritinib + losartan",
+          "p2_probability": 0.4829,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "ceritinib",
+              "victim": "losartan",
+              "binding": "CYP2C9",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "cilostazol + phenytoin",
+          "p2_probability": 0.4829,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "phenytoin",
+              "victim": "cilostazol",
+              "binding": "CYP2C19",
+              "intended": false
+            },
+            {
+              "rule": "R-008",
+              "perpetrator": "phenytoin",
+              "victim": "cilostazol",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "val"
+        },
+        {
+          "pair": "cisapride + phenytoin",
+          "p2_probability": 0.4829,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "phenytoin",
+              "victim": "cisapride",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "dabrafenib + dutasteride",
+          "p2_probability": 0.4829,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "dabrafenib",
+              "victim": "dutasteride",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
+          "pair": "duloxetine + tacrine",
+          "p2_probability": 0.4829,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "tacrine",
+              "victim": "duloxetine",
+              "binding": "CYP1A2",
+              "intended": false
+            }
+          ],
+          "s0_fold": "test"
+        },
+        {
+          "pair": "dutasteride + phenobarbital",
+          "p2_probability": 0.4829,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "phenobarbital",
+              "victim": "dutasteride",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "val"
+        },
+        {
           "pair": "entrectinib + tolvaptan",
           "p2_probability": 0.4829,
           "findings": [
@@ -928,6 +1950,34 @@
           "s0_fold": "involves a drug outside S0's training universe"
         },
         {
+          "pair": "fluticasone + sotorasib",
+          "p2_probability": 0.4829,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "sotorasib",
+              "victim": "fluticasone",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
+          "pair": "fluvastatin + ritonavir",
+          "p2_probability": 0.4829,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "ritonavir",
+              "victim": "fluvastatin",
+              "binding": "CYP2C9",
+              "intended": false
+            }
+          ],
+          "s0_fold": "S0 training negative (seen by P2, labelled 0)"
+        },
+        {
           "pair": "fostamatinib + tazemetostat",
           "p2_probability": 0.4829,
           "findings": [
@@ -936,6 +1986,55 @@
               "perpetrator": "tazemetostat",
               "victim": "fostamatinib",
               "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "S0 training negative (seen by P2, labelled 0)"
+        },
+        {
+          "pair": "glyburide + ticlopidine",
+          "p2_probability": 0.4829,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "ticlopidine",
+              "victim": "glyburide",
+              "binding": "CYP2C9",
+              "intended": false
+            }
+          ],
+          "s0_fold": "test"
+        },
+        {
+          "pair": "ifosfamide + phenobarbital",
+          "p2_probability": 0.4829,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "phenobarbital",
+              "victim": "ifosfamide",
+              "binding": "CYP2B6",
+              "intended": false
+            },
+            {
+              "rule": "R-008",
+              "perpetrator": "phenobarbital",
+              "victim": "ifosfamide",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "S0 training negative (seen by P2, labelled 0)"
+        },
+        {
+          "pair": "imipramine + zileuton",
+          "p2_probability": 0.4829,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "zileuton",
+              "victim": "imipramine",
+              "binding": "CYP1A2",
               "intended": false
             }
           ],
@@ -970,6 +2069,20 @@
           "s0_fold": "involves a drug outside S0's training universe"
         },
         {
+          "pair": "cabergoline + nelfinavir",
+          "p2_probability": 0.4824,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "nelfinavir",
+              "victim": "cabergoline",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
           "pair": "loperamide + rifampin",
           "p2_probability": 0.4824,
           "findings": [
@@ -991,6 +2104,48 @@
           "s0_fold": "involves a drug outside S0's training universe"
         },
         {
+          "pair": "adagrasib + zopiclone",
+          "p2_probability": 0.4503,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "adagrasib",
+              "victim": "zopiclone",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
+          "pair": "cabergoline + dronedarone",
+          "p2_probability": 0.4503,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "dronedarone",
+              "victim": "cabergoline",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
+          "pair": "cabergoline + itraconazole",
+          "p2_probability": 0.4503,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "itraconazole",
+              "victim": "cabergoline",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "val"
+        },
+        {
           "pair": "crizotinib + tipranavir",
           "p2_probability": 0.4503,
           "findings": [
@@ -1003,6 +2158,34 @@
             }
           ],
           "s0_fold": "S0 training negative (seen by P2, labelled 0)"
+        },
+        {
+          "pair": "phenytoin + zolmitriptan",
+          "p2_probability": 0.4503,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "phenytoin",
+              "victim": "zolmitriptan",
+              "binding": "CYP1A2",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "cilostazol + primidone",
+          "p2_probability": 0.4498,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "primidone",
+              "victim": "cilostazol",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "val"
         },
         {
           "pair": "colchicine + rifampin",
@@ -1033,6 +2216,20 @@
           "s0_fold": "train"
         },
         {
+          "pair": "fluticasone + rifampin",
+          "p2_probability": 0.4498,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "rifampin",
+              "victim": "fluticasone",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
           "pair": "loperamide + zanubrutinib",
           "p2_probability": 0.4498,
           "findings": [
@@ -1047,6 +2244,34 @@
           "s0_fold": "involves a drug outside S0's training universe"
         },
         {
+          "pair": "quinidine + zanubrutinib",
+          "p2_probability": 0.4498,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "zanubrutinib",
+              "victim": "quinidine",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "buprenorphine + zanubrutinib",
+          "p2_probability": 0.4299,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "zanubrutinib",
+              "victim": "buprenorphine",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
           "pair": "buspirone + clotrimazole",
           "p2_probability": 0.4299,
           "findings": [
@@ -1054,6 +2279,34 @@
               "rule": "R-007",
               "perpetrator": "clotrimazole",
               "victim": "buspirone",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
+          "pair": "cabergoline + nefazodone",
+          "p2_probability": 0.4299,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "nefazodone",
+              "victim": "cabergoline",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
+          "pair": "cabergoline + voriconazole",
+          "p2_probability": 0.4299,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "voriconazole",
+              "victim": "cabergoline",
               "binding": "CYP3A",
               "intended": false
             }
@@ -1089,6 +2342,48 @@
           "s0_fold": "involves a drug outside S0's training universe"
         },
         {
+          "pair": "clomipramine + methoxsalen",
+          "p2_probability": 0.4299,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "methoxsalen",
+              "victim": "clomipramine",
+              "binding": "CYP1A2",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
+          "pair": "clomipramine + teriflunomide",
+          "p2_probability": 0.4299,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "teriflunomide",
+              "victim": "clomipramine",
+              "binding": "CYP1A2",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "elagolix + vinblastine",
+          "p2_probability": 0.4299,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "elagolix",
+              "victim": "vinblastine",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "val"
+        },
+        {
           "pair": "entrectinib + istradefylline",
           "p2_probability": 0.4299,
           "findings": [
@@ -1103,6 +2398,34 @@
           "s0_fold": "val"
         },
         {
+          "pair": "escitalopram + mexiletine",
+          "p2_probability": 0.4299,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "escitalopram",
+              "victim": "mexiletine",
+              "binding": "CYP2D6",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
+          "pair": "fluticasone + phenobarbital",
+          "p2_probability": 0.4299,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "phenobarbital",
+              "victim": "fluticasone",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
           "pair": "mobocertinib + simvastatin",
           "p2_probability": 0.4299,
           "findings": [
@@ -1115,6 +2438,48 @@
             }
           ],
           "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "mobocertinib + zopiclone",
+          "p2_probability": 0.4299,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "mobocertinib",
+              "victim": "zopiclone",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "val"
+        },
+        {
+          "pair": "posaconazole + zopiclone",
+          "p2_probability": 0.4299,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "posaconazole",
+              "victim": "zopiclone",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "rifabutin + zopiclone",
+          "p2_probability": 0.4299,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "rifabutin",
+              "victim": "zopiclone",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "val"
         },
         {
           "pair": "simvastatin + zanubrutinib",
@@ -1173,6 +2538,20 @@
           "s0_fold": "train"
         },
         {
+          "pair": "apalutamide + zopiclone",
+          "p2_probability": 0.4239,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "apalutamide",
+              "victim": "zopiclone",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
           "pair": "avanafil + zanubrutinib",
           "p2_probability": 0.4239,
           "findings": [
@@ -1199,6 +2578,27 @@
             }
           ],
           "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "carbamazepine + cilostazol",
+          "p2_probability": 0.4239,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "cilostazol",
+              "victim": "carbamazepine",
+              "binding": "CYP3A",
+              "intended": false
+            },
+            {
+              "rule": "R-008",
+              "perpetrator": "carbamazepine",
+              "victim": "cilostazol",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "S0 training negative (seen by P2, labelled 0)"
         },
         {
           "pair": "clarithromycin + nisoldipine",
@@ -1257,6 +2657,20 @@
           "s0_fold": "test"
         },
         {
+          "pair": "galantamine + primidone",
+          "p2_probability": 0.3922,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "primidone",
+              "victim": "galantamine",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "val"
+        },
+        {
           "pair": "amiodarone + buspirone",
           "p2_probability": 0.3812,
           "findings": [
@@ -1269,6 +2683,76 @@
             }
           ],
           "s0_fold": "S0 training negative (seen by P2, labelled 0)"
+        },
+        {
+          "pair": "amitriptyline + mexiletine",
+          "p2_probability": 0.3812,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "mexiletine",
+              "victim": "amitriptyline",
+              "binding": "CYP1A2",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "cabergoline + ranolazine",
+          "p2_probability": 0.3812,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "ranolazine",
+              "victim": "cabergoline",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
+          "pair": "cabergoline + tucatinib",
+          "p2_probability": 0.3812,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "tucatinib",
+              "victim": "cabergoline",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "val"
+        },
+        {
+          "pair": "cisapride + phenobarbital",
+          "p2_probability": 0.3812,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "phenobarbital",
+              "victim": "cisapride",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "cisapride + rifabutin",
+          "p2_probability": 0.3812,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "rifabutin",
+              "victim": "cisapride",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
         },
         {
           "pair": "clotrimazole + saquinavir",
@@ -1299,6 +2783,48 @@
           "s0_fold": "involves a drug outside S0's training universe"
         },
         {
+          "pair": "nevirapine + nisoldipine",
+          "p2_probability": 0.3812,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "nevirapine",
+              "victim": "nisoldipine",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "test"
+        },
+        {
+          "pair": "ticlopidine + tolbutamide",
+          "p2_probability": 0.3812,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "ticlopidine",
+              "victim": "tolbutamide",
+              "binding": "CYP2C9",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "efavirenz + zopiclone",
+          "p2_probability": 0.375,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "efavirenz",
+              "victim": "zopiclone",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
           "pair": "pimozide + zanubrutinib",
           "p2_probability": 0.375,
           "findings": [
@@ -1311,6 +2837,48 @@
             }
           ],
           "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "bosentan + zopiclone",
+          "p2_probability": 0.3535,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "bosentan",
+              "victim": "zopiclone",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "val"
+        },
+        {
+          "pair": "cenobamate + cyclosporine",
+          "p2_probability": 0.3535,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "cenobamate",
+              "victim": "cyclosporine",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "S0 training negative (seen by P2, labelled 0)"
+        },
+        {
+          "pair": "cilostazol + zolpidem",
+          "p2_probability": 0.3535,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "cilostazol",
+              "victim": "zolpidem",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "S0 training negative (seen by P2, labelled 0)"
         },
         {
           "pair": "cimetidine + perphenazine",
@@ -1327,6 +2895,20 @@
           "s0_fold": "test"
         },
         {
+          "pair": "crizotinib + zolpidem",
+          "p2_probability": 0.3535,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "crizotinib",
+              "victim": "zolpidem",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "S0 training negative (seen by P2, labelled 0)"
+        },
+        {
           "pair": "dabrafenib + loperamide",
           "p2_probability": 0.3535,
           "findings": [
@@ -1334,6 +2916,20 @@
               "rule": "R-008",
               "perpetrator": "dabrafenib",
               "victim": "loperamide",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "dutasteride + zanubrutinib",
+          "p2_probability": 0.3535,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "zanubrutinib",
+              "victim": "dutasteride",
               "binding": "CYP3A",
               "intended": false
             }
@@ -1383,6 +2979,34 @@
           "s0_fold": "involves a drug outside S0's training universe"
         },
         {
+          "pair": "entrectinib + erlotinib",
+          "p2_probability": 0.3535,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "entrectinib",
+              "victim": "erlotinib",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
+          "pair": "etravirine + fluticasone",
+          "p2_probability": 0.3535,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "etravirine",
+              "victim": "fluticasone",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
           "pair": "fostamatinib + selpercatinib",
           "p2_probability": 0.3535,
           "findings": [
@@ -1395,6 +3019,20 @@
             }
           ],
           "s0_fold": "S0 training negative (seen by P2, labelled 0)"
+        },
+        {
+          "pair": "itraconazole + zopiclone",
+          "p2_probability": 0.3535,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "itraconazole",
+              "victim": "zopiclone",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
         },
         {
           "pair": "loperamide + mitotane",
@@ -1425,6 +3063,20 @@
           "s0_fold": "S0 training negative (seen by P2, labelled 0)"
         },
         {
+          "pair": "methoxsalen + warfarin",
+          "p2_probability": 0.3535,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "methoxsalen",
+              "victim": "warfarin",
+              "binding": "CYP1A2",
+              "intended": false
+            }
+          ],
+          "s0_fold": "test"
+        },
+        {
           "pair": "alosetron + rifampin",
           "p2_probability": 0.3495,
           "findings": [
@@ -1451,6 +3103,20 @@
             }
           ],
           "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "amiodarone + nicardipine",
+          "p2_probability": 0.3495,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "nicardipine",
+              "victim": "amiodarone",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "val"
         },
         {
           "pair": "amiodarone + nisoldipine",
@@ -1481,6 +3147,62 @@
           "s0_fold": "involves a drug outside S0's training universe"
         },
         {
+          "pair": "bromocriptine + zanubrutinib",
+          "p2_probability": 0.3495,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "zanubrutinib",
+              "victim": "bromocriptine",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "cabergoline + crizotinib",
+          "p2_probability": 0.3495,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "crizotinib",
+              "victim": "cabergoline",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
+          "pair": "cabergoline + phenobarbital",
+          "p2_probability": 0.3495,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "phenobarbital",
+              "victim": "cabergoline",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
+          "pair": "cabergoline + primidone",
+          "p2_probability": 0.3495,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "primidone",
+              "victim": "cabergoline",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "S0 training negative (seen by P2, labelled 0)"
+        },
+        {
           "pair": "caffeine + phenytoin",
           "p2_probability": 0.3495,
           "findings": [
@@ -1493,6 +3215,55 @@
             }
           ],
           "s0_fold": "train"
+        },
+        {
+          "pair": "carbamazepine + disopyramide",
+          "p2_probability": 0.3495,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "carbamazepine",
+              "victim": "disopyramide",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "val"
+        },
+        {
+          "pair": "cilostazol + rifabutin",
+          "p2_probability": 0.3495,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "cilostazol",
+              "victim": "rifabutin",
+              "binding": "CYP3A",
+              "intended": false
+            },
+            {
+              "rule": "R-008",
+              "perpetrator": "rifabutin",
+              "victim": "cilostazol",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "test"
+        },
+        {
+          "pair": "darunavir + delavirdine",
+          "p2_probability": 0.3495,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "delavirdine",
+              "victim": "darunavir",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "S0 training negative (seen by P2, labelled 0)"
         },
         {
           "pair": "darunavir + ritonavir",
@@ -1509,6 +3280,62 @@
           "s0_fold": "S0 training negative (seen by P2, labelled 0)"
         },
         {
+          "pair": "diltiazem + sotorasib",
+          "p2_probability": 0.3495,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "sotorasib",
+              "victim": "diltiazem",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "val"
+        },
+        {
+          "pair": "docetaxel + mobocertinib",
+          "p2_probability": 0.3495,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "mobocertinib",
+              "victim": "docetaxel",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "S0 training negative (seen by P2, labelled 0)"
+        },
+        {
+          "pair": "elagolix + fluticasone",
+          "p2_probability": 0.3495,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "elagolix",
+              "victim": "fluticasone",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "test"
+        },
+        {
+          "pair": "etravirine + galantamine",
+          "p2_probability": 0.3495,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "etravirine",
+              "victim": "galantamine",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
           "pair": "etravirine + lomitapide",
           "p2_probability": 0.3495,
           "findings": [
@@ -1517,6 +3344,20 @@
               "perpetrator": "etravirine",
               "victim": "lomitapide",
               "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "felbamate + proguanil",
+          "p2_probability": 0.3495,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "felbamate",
+              "victim": "proguanil",
+              "binding": "CYP2C19",
               "intended": false
             }
           ],
@@ -1537,6 +3378,48 @@
           "s0_fold": "involves a drug outside S0's training universe"
         },
         {
+          "pair": "fluticasone + selpercatinib",
+          "p2_probability": 0.3495,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "selpercatinib",
+              "victim": "fluticasone",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
+          "pair": "galantamine + phenytoin",
+          "p2_probability": 0.3495,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "phenytoin",
+              "victim": "galantamine",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "val"
+        },
+        {
+          "pair": "glipizide + ticlopidine",
+          "p2_probability": 0.3495,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "ticlopidine",
+              "victim": "glipizide",
+              "binding": "CYP2C9",
+              "intended": false
+            }
+          ],
+          "s0_fold": "test"
+        },
+        {
           "pair": "imatinib + tipranavir",
           "p2_probability": 0.3495,
           "findings": [
@@ -1549,6 +3432,20 @@
             }
           ],
           "s0_fold": "S0 training negative (seen by P2, labelled 0)"
+        },
+        {
+          "pair": "imipramine + methoxsalen",
+          "p2_probability": 0.3495,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "methoxsalen",
+              "victim": "imipramine",
+              "binding": "CYP1A2",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
         },
         {
           "pair": "istradefylline + lomitapide",
@@ -1565,6 +3462,20 @@
           "s0_fold": "train"
         },
         {
+          "pair": "loperamide + rifabutin",
+          "p2_probability": 0.3495,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "rifabutin",
+              "victim": "loperamide",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
           "pair": "lovastatin + mobocertinib",
           "p2_probability": 0.3495,
           "findings": [
@@ -1579,9 +3490,58 @@
           "s0_fold": "involves a drug outside S0's training universe"
         },
         {
+          "pair": "mitotane + tolterodine",
+          "p2_probability": 0.3495,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "mitotane",
+              "victim": "tolterodine",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "phenobarbital + rifabutin",
+          "p2_probability": 0.3495,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "phenobarbital",
+              "victim": "rifabutin",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "test"
+        },
+        {
+          "pair": "phenobarbital + tolterodine",
+          "p2_probability": 0.3495,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "phenobarbital",
+              "victim": "tolterodine",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "S0 training negative (seen by P2, labelled 0)"
+        },
+        {
           "pair": "pimozide + rifampin",
           "p2_probability": 0.3495,
           "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "rifampin",
+              "victim": "pimozide",
+              "binding": "CYP2D6",
+              "intended": false
+            },
             {
               "rule": "R-008",
               "perpetrator": "rifampin",
@@ -1605,6 +3565,34 @@
             }
           ],
           "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "rifampin + valdecoxib",
+          "p2_probability": 0.3495,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "rifampin",
+              "victim": "valdecoxib",
+              "binding": "CYP2C9",
+              "intended": false
+            }
+          ],
+          "s0_fold": "test"
+        },
+        {
+          "pair": "ropinirole + zileuton",
+          "p2_probability": 0.3495,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "zileuton",
+              "victim": "ropinirole",
+              "binding": "CYP1A2",
+              "intended": false
+            }
+          ],
+          "s0_fold": "val"
         },
         {
           "pair": "simvastatin + vemurafenib",
@@ -1649,6 +3637,34 @@
           "s0_fold": "test"
         },
         {
+          "pair": "troleandomycin + zopiclone",
+          "p2_probability": 0.3495,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "troleandomycin",
+              "victim": "zopiclone",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "test"
+        },
+        {
+          "pair": "amiodarone + dihydrocodeine",
+          "p2_probability": 0.3457,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "amiodarone",
+              "victim": "dihydrocodeine",
+              "binding": "CYP2D6",
+              "intended": false
+            }
+          ],
+          "s0_fold": "val"
+        },
+        {
           "pair": "buspirone + imatinib",
           "p2_probability": 0.3457,
           "findings": [
@@ -1663,6 +3679,34 @@
           "s0_fold": "S0 training negative (seen by P2, labelled 0)"
         },
         {
+          "pair": "irbesartan + sulfinpyrazone",
+          "p2_probability": 0.3457,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "sulfinpyrazone",
+              "victim": "irbesartan",
+              "binding": "CYP2C9",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
+          "pair": "carbamazepine + mitotane",
+          "p2_probability": 0.319,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "mitotane",
+              "victim": "carbamazepine",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
           "pair": "rilpivirine + ritonavir",
           "p2_probability": 0.319,
           "findings": [
@@ -1670,6 +3714,34 @@
               "rule": "R-007",
               "perpetrator": "ritonavir",
               "victim": "rilpivirine",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "S0 training negative (seen by P2, labelled 0)"
+        },
+        {
+          "pair": "dabrafenib + fluticasone",
+          "p2_probability": 0.3146,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "dabrafenib",
+              "victim": "fluticasone",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "test"
+        },
+        {
+          "pair": "adagrasib + bosentan",
+          "p2_probability": 0.2989,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "adagrasib",
+              "victim": "bosentan",
               "binding": "CYP3A",
               "intended": false
             }
@@ -1689,6 +3761,41 @@
             }
           ],
           "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "amiodarone + sibutramine",
+          "p2_probability": 0.2989,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "amiodarone",
+              "victim": "sibutramine",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "S0 training negative (seen by P2, labelled 0)"
+        },
+        {
+          "pair": "aprepitant + cabergoline",
+          "p2_probability": 0.2989,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "aprepitant",
+              "victim": "cabergoline",
+              "binding": "CYP3A",
+              "intended": false
+            },
+            {
+              "rule": "R-008",
+              "perpetrator": "aprepitant",
+              "victim": "cabergoline",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
         },
         {
           "pair": "avanafil + cilostazol",
@@ -1733,6 +3840,34 @@
           "s0_fold": "involves a drug outside S0's training universe"
         },
         {
+          "pair": "cilostazol + fentanyl",
+          "p2_probability": 0.2989,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "cilostazol",
+              "victim": "fentanyl",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "S0 training negative (seen by P2, labelled 0)"
+        },
+        {
+          "pair": "cisapride + primidone",
+          "p2_probability": 0.2989,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "primidone",
+              "victim": "cisapride",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
           "pair": "colchicine + phenobarbital",
           "p2_probability": 0.2989,
           "findings": [
@@ -1745,6 +3880,20 @@
             }
           ],
           "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "cyclosporine + erlotinib",
+          "p2_probability": 0.2989,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "cyclosporine",
+              "victim": "erlotinib",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "test"
         },
         {
           "pair": "darunavir + nelfinavir",
@@ -1775,6 +3924,20 @@
           "s0_fold": "S0 training negative (seen by P2, labelled 0)"
         },
         {
+          "pair": "dronedarone + zopiclone",
+          "p2_probability": 0.2989,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "dronedarone",
+              "victim": "zopiclone",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
           "pair": "entrectinib + tipranavir",
           "p2_probability": 0.2989,
           "findings": [
@@ -1787,6 +3950,62 @@
             }
           ],
           "s0_fold": "S0 training negative (seen by P2, labelled 0)"
+        },
+        {
+          "pair": "galantamine + mitotane",
+          "p2_probability": 0.2989,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "mitotane",
+              "victim": "galantamine",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "galantamine + phenobarbital",
+          "p2_probability": 0.2989,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "phenobarbital",
+              "victim": "galantamine",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "val"
+        },
+        {
+          "pair": "idelalisib + zopiclone",
+          "p2_probability": 0.2989,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "idelalisib",
+              "victim": "zopiclone",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
+          "pair": "indinavir + troleandomycin",
+          "p2_probability": 0.2989,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "troleandomycin",
+              "victim": "indinavir",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "test"
         },
         {
           "pair": "ivabradine + zanubrutinib",
@@ -1831,6 +4050,20 @@
           "s0_fold": "S0 training negative (seen by P2, labelled 0)"
         },
         {
+          "pair": "phenytoin + proguanil",
+          "p2_probability": 0.2989,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "phenytoin",
+              "victim": "proguanil",
+              "binding": "CYP2C19",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
           "pair": "pralsetinib + ranitidine",
           "p2_probability": 0.2989,
           "findings": [
@@ -1857,6 +4090,48 @@
             }
           ],
           "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "tacrine + ticlopidine",
+          "p2_probability": 0.2989,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "ticlopidine",
+              "victim": "tacrine",
+              "binding": "CYP1A2",
+              "intended": false
+            }
+          ],
+          "s0_fold": "S0 training negative (seen by P2, labelled 0)"
+        },
+        {
+          "pair": "ticagrelor + zolpidem",
+          "p2_probability": 0.2989,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "ticagrelor",
+              "victim": "zolpidem",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "val"
+        },
+        {
+          "pair": "voriconazole + zopiclone",
+          "p2_probability": 0.2989,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "voriconazole",
+              "victim": "zopiclone",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "test"
         },
         {
           "pair": "acyclovir + caffeine",
@@ -1887,6 +4162,20 @@
           "s0_fold": "involves a drug outside S0's training universe"
         },
         {
+          "pair": "cenobamate + methylprednisolone",
+          "p2_probability": 0.2901,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "cenobamate",
+              "victim": "methylprednisolone",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "val"
+        },
+        {
           "pair": "cilostazol + tolvaptan",
           "p2_probability": 0.2901,
           "findings": [
@@ -1908,6 +4197,20 @@
               "rule": "R-008",
               "perpetrator": "dabrafenib",
               "victim": "ibrutinib",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "S0 training negative (seen by P2, labelled 0)"
+        },
+        {
+          "pair": "dronedarone + methylprednisolone",
+          "p2_probability": 0.2901,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "dronedarone",
+              "victim": "methylprednisolone",
               "binding": "CYP3A",
               "intended": false
             }
@@ -1943,6 +4246,20 @@
           "s0_fold": "involves a drug outside S0's training universe"
         },
         {
+          "pair": "eplerenone + rifabutin",
+          "p2_probability": 0.2901,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "rifabutin",
+              "victim": "eplerenone",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "test"
+        },
+        {
           "pair": "erythromycin + nisoldipine",
           "p2_probability": 0.2901,
           "findings": [
@@ -1957,6 +4274,34 @@
           "s0_fold": "test"
         },
         {
+          "pair": "fluticasone + vemurafenib",
+          "p2_probability": 0.2901,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "vemurafenib",
+              "victim": "fluticasone",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "test"
+        },
+        {
+          "pair": "hydrocodone + propafenone",
+          "p2_probability": 0.2901,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "propafenone",
+              "victim": "hydrocodone",
+              "binding": "CYP2D6",
+              "intended": false
+            }
+          ],
+          "s0_fold": "S0 training negative (seen by P2, labelled 0)"
+        },
+        {
           "pair": "loperamide + teriflunomide",
           "p2_probability": 0.2901,
           "findings": [
@@ -1969,6 +4314,20 @@
             }
           ],
           "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "mexiletine + tacrine",
+          "p2_probability": 0.2901,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "mexiletine",
+              "victim": "tacrine",
+              "binding": "CYP1A2",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
         },
         {
           "pair": "midazolam + mitotane",
@@ -1997,6 +4356,20 @@
             }
           ],
           "s0_fold": "train"
+        },
+        {
+          "pair": "primidone + rifabutin",
+          "p2_probability": 0.2901,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "primidone",
+              "victim": "rifabutin",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "test"
         },
         {
           "pair": "quetiapine + zanubrutinib",
@@ -2041,6 +4414,20 @@
           "s0_fold": "S0 training negative (seen by P2, labelled 0)"
         },
         {
+          "pair": "cabergoline + selpercatinib",
+          "p2_probability": 0.2794,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "selpercatinib",
+              "victim": "cabergoline",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "val"
+        },
+        {
           "pair": "cenobamate + simvastatin",
           "p2_probability": 0.2794,
           "findings": [
@@ -2053,6 +4440,48 @@
             }
           ],
           "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "clotrimazole + irinotecan",
+          "p2_probability": 0.2794,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "clotrimazole",
+              "victim": "irinotecan",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
+          "pair": "cyclophosphamide + telithromycin",
+          "p2_probability": 0.2794,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "telithromycin",
+              "victim": "cyclophosphamide",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
+          "pair": "dihydrocodeine + lorcaserin",
+          "p2_probability": 0.2794,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "lorcaserin",
+              "victim": "dihydrocodeine",
+              "binding": "CYP2D6",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
         },
         {
           "pair": "fluvastatin + phenytoin",
@@ -2069,6 +4498,41 @@
           "s0_fold": "S0 training negative (seen by P2, labelled 0)"
         },
         {
+          "pair": "galantamine + rifampin",
+          "p2_probability": 0.2794,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "rifampin",
+              "victim": "galantamine",
+              "binding": "CYP2D6",
+              "intended": false
+            },
+            {
+              "rule": "R-008",
+              "perpetrator": "rifampin",
+              "victim": "galantamine",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "val"
+        },
+        {
+          "pair": "lomitapide + zopiclone",
+          "p2_probability": 0.2794,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "lomitapide",
+              "victim": "zopiclone",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
           "pair": "pimozide + ranitidine",
           "p2_probability": 0.2794,
           "findings": [
@@ -2076,6 +4540,34 @@
               "rule": "R-007",
               "perpetrator": "ranitidine",
               "victim": "pimozide",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
+          "pair": "ropivacaine + ticlopidine",
+          "p2_probability": 0.2794,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "ticlopidine",
+              "victim": "ropivacaine",
+              "binding": "CYP1A2",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "tucatinib + zopiclone",
+          "p2_probability": 0.2794,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "tucatinib",
+              "victim": "zopiclone",
               "binding": "CYP3A",
               "intended": false
             }
@@ -2097,6 +4589,48 @@
           "s0_fold": "involves a drug outside S0's training universe"
         },
         {
+          "pair": "cabergoline + cenobamate",
+          "p2_probability": 0.2578,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "cenobamate",
+              "victim": "cabergoline",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
+          "pair": "cabergoline + fosaprepitant",
+          "p2_probability": 0.2578,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "fosaprepitant",
+              "victim": "cabergoline",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
+          "pair": "cabergoline + telithromycin",
+          "p2_probability": 0.2578,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "telithromycin",
+              "victim": "cabergoline",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "S0 training negative (seen by P2, labelled 0)"
+        },
+        {
           "pair": "carbamazepine + colchicine",
           "p2_probability": 0.2578,
           "findings": [
@@ -2109,6 +4643,20 @@
             }
           ],
           "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "carbamazepine + propafenone",
+          "p2_probability": 0.2578,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "carbamazepine",
+              "victim": "propafenone",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "S0 training negative (seen by P2, labelled 0)"
         },
         {
           "pair": "cenobamate + lomitapide",
@@ -2153,6 +4701,34 @@
           "s0_fold": "test"
         },
         {
+          "pair": "cisapride + lomitapide",
+          "p2_probability": 0.2578,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "lomitapide",
+              "victim": "cisapride",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "cyclophosphamide + primidone",
+          "p2_probability": 0.2578,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "primidone",
+              "victim": "cyclophosphamide",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "val"
+        },
+        {
           "pair": "deferasirox + loperamide",
           "p2_probability": 0.2578,
           "findings": [
@@ -2195,6 +4771,20 @@
           "s0_fold": "S0 training negative (seen by P2, labelled 0)"
         },
         {
+          "pair": "lomitapide + zolpidem",
+          "p2_probability": 0.2578,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "lomitapide",
+              "victim": "zolpidem",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "S0 training negative (seen by P2, labelled 0)"
+        },
+        {
           "pair": "mitotane + simvastatin",
           "p2_probability": 0.2578,
           "findings": [
@@ -2202,6 +4792,20 @@
               "rule": "R-008",
               "perpetrator": "mitotane",
               "victim": "simvastatin",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "nicardipine + tolvaptan",
+          "p2_probability": 0.2578,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "nicardipine",
+              "victim": "tolvaptan",
               "binding": "CYP3A",
               "intended": false
             }
@@ -2223,6 +4827,20 @@
           "s0_fold": "involves a drug outside S0's training universe"
         },
         {
+          "pair": "ranitidine + solifenacin",
+          "p2_probability": 0.2578,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "ranitidine",
+              "victim": "solifenacin",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
           "pair": "ranitidine + tipranavir",
           "p2_probability": 0.2578,
           "findings": [
@@ -2235,6 +4853,48 @@
             }
           ],
           "s0_fold": "train"
+        },
+        {
+          "pair": "tamoxifen + troleandomycin",
+          "p2_probability": 0.2578,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "troleandomycin",
+              "victim": "tamoxifen",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "S0 training negative (seen by P2, labelled 0)"
+        },
+        {
+          "pair": "vemurafenib + vincristine",
+          "p2_probability": 0.2578,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "vemurafenib",
+              "victim": "vincristine",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "S0 training negative (seen by P2, labelled 0)"
+        },
+        {
+          "pair": "zanubrutinib + zopiclone",
+          "p2_probability": 0.2578,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "zanubrutinib",
+              "victim": "zopiclone",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
         },
         {
           "pair": "cilostazol + lovastatin",
@@ -2251,6 +4911,34 @@
           "s0_fold": "involves a drug outside S0's training universe"
         },
         {
+          "pair": "cilostazol + ranitidine",
+          "p2_probability": 0.2556,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "ranitidine",
+              "victim": "cilostazol",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
+          "pair": "cyclophosphamide + nicardipine",
+          "p2_probability": 0.2556,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "nicardipine",
+              "victim": "cyclophosphamide",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "val"
+        },
+        {
           "pair": "darunavir + voriconazole",
           "p2_probability": 0.2556,
           "findings": [
@@ -2263,6 +4951,20 @@
             }
           ],
           "s0_fold": "test"
+        },
+        {
+          "pair": "entrectinib + fluticasone",
+          "p2_probability": 0.2556,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "entrectinib",
+              "victim": "fluticasone",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
         },
         {
           "pair": "entrectinib + ranitidine",
@@ -2307,6 +5009,20 @@
           "s0_fold": "S0 training negative (seen by P2, labelled 0)"
         },
         {
+          "pair": "itraconazole + primidone",
+          "p2_probability": 0.2556,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "primidone",
+              "victim": "itraconazole",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "S0 training negative (seen by P2, labelled 0)"
+        },
+        {
           "pair": "lansoprazole + zanubrutinib",
           "p2_probability": 0.2556,
           "findings": [
@@ -2319,6 +5035,76 @@
             }
           ],
           "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "lomitapide + methadone",
+          "p2_probability": 0.2556,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "lomitapide",
+              "victim": "methadone",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "mexiletine + propoxyphene",
+          "p2_probability": 0.2556,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "propoxyphene",
+              "victim": "mexiletine",
+              "binding": "CYP2D6",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
+          "pair": "midazolam + nicardipine",
+          "p2_probability": 0.2556,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "nicardipine",
+              "victim": "midazolam",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "val"
+        },
+        {
+          "pair": "rasagiline + tacrine",
+          "p2_probability": 0.2556,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "tacrine",
+              "victim": "rasagiline",
+              "binding": "CYP1A2",
+              "intended": false
+            }
+          ],
+          "s0_fold": "S0 training negative (seen by P2, labelled 0)"
+        },
+        {
+          "pair": "sibutramine + voriconazole",
+          "p2_probability": 0.2556,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "voriconazole",
+              "victim": "sibutramine",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "S0 training negative (seen by P2, labelled 0)"
         },
         {
           "pair": "sirolimus + zanubrutinib",
@@ -2347,42 +5133,84 @@
             }
           ],
           "s0_fold": "test"
+        },
+        {
+          "pair": "tipranavir + troleandomycin",
+          "p2_probability": 0.2556,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "troleandomycin",
+              "victim": "tipranavir",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "val"
         }
       ]
     },
     "fpident": {
       "threshold": 0.2571,
-      "unscorable": 3157,
-      "scorable": 9513,
-      "out_of_domain": 2121,
-      "p2_above_threshold": 1456,
-      "r2_fires_among_scorable": 579,
-      "r2_fires_unscorable": 547,
+      "unscorable": 5849,
+      "scorable": 17720,
+      "out_of_domain": 3254,
+      "p2_above_threshold": 2602,
+      "r2_fires_among_scorable": 1485,
+      "r2_fires_unscorable": 989,
       "cells": {
-        "p2_above_and_r2_fires": 109,
-        "p2_above_only": 1347,
-        "r2_fires_only": 470,
-        "neither": 7587
+        "p2_above_and_r2_fires": 296,
+        "p2_above_only": 2306,
+        "r2_fires_only": 1189,
+        "neither": 13929
       },
-      "p_above_given_fired": 0.1883,
-      "p_above_given_not_fired": 0.1508,
+      "p_above_given_fired": 0.1993,
+      "p_above_given_not_fired": 0.142,
       "folds": {
         "p2_above": {
-          "test": 148,
-          "involves a drug outside S0's training universe": 609,
-          "train": 394,
-          "val": 173,
-          "S0 training negative (seen by P2, labelled 0)": 132
+          "involves a drug outside S0's training universe": 1239,
+          "val": 284,
+          "test": 250,
+          "train": 630,
+          "S0 training negative (seen by P2, labelled 0)": 199
         },
         "both": {
-          "involves a drug outside S0's training universe": 37,
-          "test": 17,
-          "S0 training negative (seen by P2, labelled 0)": 23,
-          "val": 21,
-          "train": 11
+          "involves a drug outside S0's training universe": 124,
+          "train": 52,
+          "test": 39,
+          "val": 44,
+          "S0 training negative (seen by P2, labelled 0)": 37
         }
       },
       "both_pairs": [
+        {
+          "pair": "rifabutin + rifampin",
+          "p2_probability": 0.8901,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "rifampin",
+              "victim": "rifabutin",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "amitriptyline + ticlopidine",
+          "p2_probability": 0.8721,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "ticlopidine",
+              "victim": "amitriptyline",
+              "binding": "CYP1A2",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
         {
           "pair": "aprepitant + fosaprepitant",
           "p2_probability": 0.8721,
@@ -2468,6 +5296,174 @@
           "s0_fold": "val"
         },
         {
+          "pair": "bosentan + ivosidenib",
+          "p2_probability": 0.7785,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "ivosidenib",
+              "victim": "bosentan",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "val"
+        },
+        {
+          "pair": "clozapine + thiabendazole",
+          "p2_probability": 0.7785,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "thiabendazole",
+              "victim": "clozapine",
+              "binding": "CYP1A2",
+              "intended": false
+            }
+          ],
+          "s0_fold": "test"
+        },
+        {
+          "pair": "dabrafenib + dutasteride",
+          "p2_probability": 0.7785,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "dabrafenib",
+              "victim": "dutasteride",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
+          "pair": "dutasteride + rifampin",
+          "p2_probability": 0.7785,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "rifampin",
+              "victim": "dutasteride",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
+          "pair": "ivosidenib + rifabutin",
+          "p2_probability": 0.7785,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "ivosidenib",
+              "victim": "rifabutin",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "apalutamide + cabergoline",
+          "p2_probability": 0.7767,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "apalutamide",
+              "victim": "cabergoline",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
+          "pair": "cabergoline + dronedarone",
+          "p2_probability": 0.7652,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "dronedarone",
+              "victim": "cabergoline",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
+          "pair": "dutasteride + ivosidenib",
+          "p2_probability": 0.7652,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "ivosidenib",
+              "victim": "dutasteride",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "val"
+        },
+        {
+          "pair": "dutasteride + vemurafenib",
+          "p2_probability": 0.7652,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "vemurafenib",
+              "victim": "dutasteride",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "val"
+        },
+        {
+          "pair": "fosamprenavir + imatinib",
+          "p2_probability": 0.7652,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "imatinib",
+              "victim": "fosamprenavir",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "apalutamide + zopiclone",
+          "p2_probability": 0.684,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "apalutamide",
+              "victim": "zopiclone",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
+          "pair": "cabergoline + ceritinib",
+          "p2_probability": 0.684,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "ceritinib",
+              "victim": "cabergoline",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "test"
+        },
+        {
           "pair": "clozapine + mexiletine",
           "p2_probability": 0.684,
           "findings": [
@@ -2496,6 +5492,48 @@
           "s0_fold": "test"
         },
         {
+          "pair": "esomeprazole + omeprazole",
+          "p2_probability": 0.684,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "esomeprazole",
+              "victim": "omeprazole",
+              "binding": "CYP2C19",
+              "intended": false
+            }
+          ],
+          "s0_fold": "val"
+        },
+        {
+          "pair": "hydrocodone + lorcaserin",
+          "p2_probability": 0.684,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "lorcaserin",
+              "victim": "hydrocodone",
+              "binding": "CYP2D6",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "ritonavir + telithromycin",
+          "p2_probability": 0.684,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "telithromycin",
+              "victim": "ritonavir",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
           "pair": "lovastatin + vemurafenib",
           "p2_probability": 0.6837,
           "findings": [
@@ -2522,6 +5560,90 @@
             }
           ],
           "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "cabergoline + enzalutamide",
+          "p2_probability": 0.6659,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "enzalutamide",
+              "victim": "cabergoline",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
+          "pair": "cabergoline + nefazodone",
+          "p2_probability": 0.6659,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "nefazodone",
+              "victim": "cabergoline",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "val"
+        },
+        {
+          "pair": "cinacalcet + hydrocodone",
+          "p2_probability": 0.6659,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "cinacalcet",
+              "victim": "hydrocodone",
+              "binding": "CYP2D6",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "clomipramine + thiabendazole",
+          "p2_probability": 0.6659,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "thiabendazole",
+              "victim": "clomipramine",
+              "binding": "CYP1A2",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "cyclobenzaprine + lorcaserin",
+          "p2_probability": 0.6659,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "lorcaserin",
+              "victim": "cyclobenzaprine",
+              "binding": "CYP2D6",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
+          "pair": "dihydrocodeine + lorcaserin",
+          "p2_probability": 0.6659,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "lorcaserin",
+              "victim": "dihydrocodeine",
+              "binding": "CYP2D6",
+              "intended": false
+            }
+          ],
+          "s0_fold": "test"
         },
         {
           "pair": "efavirenz + eplerenone",
@@ -2566,6 +5688,20 @@
           "s0_fold": "involves a drug outside S0's training universe"
         },
         {
+          "pair": "mobocertinib + vincristine",
+          "p2_probability": 0.6659,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "mobocertinib",
+              "victim": "vincristine",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
           "pair": "simvastatin + vemurafenib",
           "p2_probability": 0.6659,
           "findings": [
@@ -2580,6 +5716,20 @@
           "s0_fold": "involves a drug outside S0's training universe"
         },
         {
+          "pair": "astemizole + lomitapide",
+          "p2_probability": 0.6567,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "lomitapide",
+              "victim": "astemizole",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "test"
+        },
+        {
           "pair": "dabrafenib + ibrutinib",
           "p2_probability": 0.6567,
           "findings": [
@@ -2587,6 +5737,34 @@
               "rule": "R-008",
               "perpetrator": "dabrafenib",
               "victim": "ibrutinib",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "delavirdine + posaconazole",
+          "p2_probability": 0.6567,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "posaconazole",
+              "victim": "delavirdine",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "S0 training negative (seen by P2, labelled 0)"
+        },
+        {
+          "pair": "entrectinib + erlotinib",
+          "p2_probability": 0.6567,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "entrectinib",
+              "victim": "erlotinib",
               "binding": "CYP3A",
               "intended": false
             }
@@ -2608,6 +5786,34 @@
           "s0_fold": "test"
         },
         {
+          "pair": "imipramine + thiabendazole",
+          "p2_probability": 0.6567,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "thiabendazole",
+              "victim": "imipramine",
+              "binding": "CYP1A2",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
+          "pair": "nevirapine + pimozide",
+          "p2_probability": 0.6567,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "nevirapine",
+              "victim": "pimozide",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "val"
+        },
+        {
           "pair": "sotorasib + vardenafil",
           "p2_probability": 0.6567,
           "findings": [
@@ -2620,6 +5826,97 @@
             }
           ],
           "s0_fold": "S0 training negative (seen by P2, labelled 0)"
+        },
+        {
+          "pair": "cabergoline + mobocertinib",
+          "p2_probability": 0.6337,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "mobocertinib",
+              "victim": "cabergoline",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
+          "pair": "dexamethasone + rufinamide",
+          "p2_probability": 0.6337,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "rufinamide",
+              "victim": "dexamethasone",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "val"
+        },
+        {
+          "pair": "fluticasone + rifampin",
+          "p2_probability": 0.6337,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "rifampin",
+              "victim": "fluticasone",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "imipramine + mexiletine",
+          "p2_probability": 0.6337,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "mexiletine",
+              "victim": "imipramine",
+              "binding": "CYP1A2",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "troleandomycin + zopiclone",
+          "p2_probability": 0.6279,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "troleandomycin",
+              "victim": "zopiclone",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "carbamazepine + cilostazol",
+          "p2_probability": 0.6228,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "cilostazol",
+              "victim": "carbamazepine",
+              "binding": "CYP3A",
+              "intended": false
+            },
+            {
+              "rule": "R-008",
+              "perpetrator": "carbamazepine",
+              "victim": "cilostazol",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "test"
         },
         {
           "pair": "clozapine + zileuton",
@@ -2636,6 +5933,20 @@
           "s0_fold": "train"
         },
         {
+          "pair": "dutasteride + rifabutin",
+          "p2_probability": 0.6228,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "rifabutin",
+              "victim": "dutasteride",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
           "pair": "ivosidenib + lomitapide",
           "p2_probability": 0.6228,
           "findings": [
@@ -2648,6 +5959,20 @@
             }
           ],
           "s0_fold": "S0 training negative (seen by P2, labelled 0)"
+        },
+        {
+          "pair": "amitriptyline + thiabendazole",
+          "p2_probability": 0.5975,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "thiabendazole",
+              "victim": "amitriptyline",
+              "binding": "CYP1A2",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
         },
         {
           "pair": "avanafil + cyclosporine",
@@ -2664,6 +5989,90 @@
           "s0_fold": "val"
         },
         {
+          "pair": "bosentan + dutasteride",
+          "p2_probability": 0.5975,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "bosentan",
+              "victim": "dutasteride",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
+          "pair": "cabergoline + cyclosporine",
+          "p2_probability": 0.5975,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "cyclosporine",
+              "victim": "cabergoline",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
+          "pair": "cabergoline + ketoconazole",
+          "p2_probability": 0.5975,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "ketoconazole",
+              "victim": "cabergoline",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "val"
+        },
+        {
+          "pair": "cabergoline + vemurafenib",
+          "p2_probability": 0.5975,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "vemurafenib",
+              "victim": "cabergoline",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "test"
+        },
+        {
+          "pair": "duloxetine + galantamine",
+          "p2_probability": 0.5975,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "duloxetine",
+              "victim": "galantamine",
+              "binding": "CYP2D6",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "dutasteride + pexidartinib",
+          "p2_probability": 0.5975,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "pexidartinib",
+              "victim": "dutasteride",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "test"
+        },
+        {
           "pair": "fluvoxamine + voriconazole",
           "p2_probability": 0.5975,
           "findings": [
@@ -2672,6 +6081,13 @@
               "perpetrator": "fluvoxamine",
               "victim": "voriconazole",
               "binding": "CYP2C19",
+              "intended": false
+            },
+            {
+              "rule": "R-007",
+              "perpetrator": "fluvoxamine",
+              "victim": "voriconazole",
+              "binding": "CYP3A",
               "intended": false
             }
           ],
@@ -2706,6 +6122,34 @@
           "s0_fold": "S0 training negative (seen by P2, labelled 0)"
         },
         {
+          "pair": "phenobarbital + zopiclone",
+          "p2_probability": 0.5975,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "phenobarbital",
+              "victim": "zopiclone",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
+          "pair": "phenytoin + zolmitriptan",
+          "p2_probability": 0.5975,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "phenytoin",
+              "victim": "zolmitriptan",
+              "binding": "CYP1A2",
+              "intended": false
+            }
+          ],
+          "s0_fold": "val"
+        },
+        {
           "pair": "cimetidine + perphenazine",
           "p2_probability": 0.5665,
           "findings": [
@@ -2732,6 +6176,20 @@
             }
           ],
           "s0_fold": "train"
+        },
+        {
+          "pair": "escitalopram + mexiletine",
+          "p2_probability": 0.5665,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "escitalopram",
+              "victim": "mexiletine",
+              "binding": "CYP2D6",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
         },
         {
           "pair": "fexofenadine + lapatinib",
@@ -2776,6 +6234,20 @@
           "s0_fold": "involves a drug outside S0's training universe"
         },
         {
+          "pair": "amitriptyline + mexiletine",
+          "p2_probability": 0.5443,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "mexiletine",
+              "victim": "amitriptyline",
+              "binding": "CYP1A2",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
           "pair": "cobicistat + fexofenadine",
           "p2_probability": 0.5443,
           "findings": [
@@ -2790,6 +6262,34 @@
           "s0_fold": "involves a drug outside S0's training universe"
         },
         {
+          "pair": "cobicistat + zopiclone",
+          "p2_probability": 0.5443,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "cobicistat",
+              "victim": "zopiclone",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
+          "pair": "fluvoxamine + irbesartan",
+          "p2_probability": 0.5443,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "fluvoxamine",
+              "victim": "irbesartan",
+              "binding": "CYP2C9",
+              "intended": false
+            }
+          ],
+          "s0_fold": "val"
+        },
+        {
           "pair": "fluvoxamine + loperamide",
           "p2_probability": 0.5443,
           "findings": [
@@ -2802,6 +6302,20 @@
             }
           ],
           "s0_fold": "val"
+        },
+        {
+          "pair": "ifosfamide + ticlopidine",
+          "p2_probability": 0.5443,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "ticlopidine",
+              "victim": "ifosfamide",
+              "binding": "CYP2B6",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
         },
         {
           "pair": "mobocertinib + pirtobrutinib",
@@ -2832,6 +6346,34 @@
           "s0_fold": "S0 training negative (seen by P2, labelled 0)"
         },
         {
+          "pair": "vinblastine + zanubrutinib",
+          "p2_probability": 0.5443,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "zanubrutinib",
+              "victim": "vinblastine",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "abiraterone + cyclobenzaprine",
+          "p2_probability": 0.5297,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "abiraterone",
+              "victim": "cyclobenzaprine",
+              "binding": "CYP2D6",
+              "intended": false
+            }
+          ],
+          "s0_fold": "val"
+        },
+        {
           "pair": "atorvastatin + zanubrutinib",
           "p2_probability": 0.5297,
           "findings": [
@@ -2844,6 +6386,76 @@
             }
           ],
           "s0_fold": "train"
+        },
+        {
+          "pair": "cabergoline + entrectinib",
+          "p2_probability": 0.5297,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "entrectinib",
+              "victim": "cabergoline",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
+          "pair": "ceritinib + losartan",
+          "p2_probability": 0.5297,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "ceritinib",
+              "victim": "losartan",
+              "binding": "CYP2C9",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "eplerenone + rifabutin",
+          "p2_probability": 0.5297,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "rifabutin",
+              "victim": "eplerenone",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "imipramine + zileuton",
+          "p2_probability": 0.5297,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "zileuton",
+              "victim": "imipramine",
+              "binding": "CYP1A2",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
+          "pair": "lorcaserin + oxycodone",
+          "p2_probability": 0.5297,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "lorcaserin",
+              "victim": "oxycodone",
+              "binding": "CYP2D6",
+              "intended": false
+            }
+          ],
+          "s0_fold": "val"
         },
         {
           "pair": "nelfinavir + rilpivirine",
@@ -2860,6 +6472,20 @@
           "s0_fold": "val"
         },
         {
+          "pair": "rifampin + zopiclone",
+          "p2_probability": 0.5297,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "rifampin",
+              "victim": "zopiclone",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
           "pair": "tazemetostat + tolvaptan",
           "p2_probability": 0.5297,
           "findings": [
@@ -2872,6 +6498,62 @@
             }
           ],
           "s0_fold": "S0 training negative (seen by P2, labelled 0)"
+        },
+        {
+          "pair": "ceritinib + irbesartan",
+          "p2_probability": 0.4703,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "ceritinib",
+              "victim": "irbesartan",
+              "binding": "CYP2C9",
+              "intended": false
+            }
+          ],
+          "s0_fold": "test"
+        },
+        {
+          "pair": "cilostazol + erlotinib",
+          "p2_probability": 0.4703,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "cilostazol",
+              "victim": "erlotinib",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "clomipramine + methoxsalen",
+          "p2_probability": 0.4703,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "methoxsalen",
+              "victim": "clomipramine",
+              "binding": "CYP1A2",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "cobicistat + methadone",
+          "p2_probability": 0.4703,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "cobicistat",
+              "victim": "methadone",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "val"
         },
         {
           "pair": "darunavir + nefazodone",
@@ -2888,6 +6570,76 @@
           "s0_fold": "S0 training negative (seen by P2, labelled 0)"
         },
         {
+          "pair": "dutasteride + tazemetostat",
+          "p2_probability": 0.4703,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "tazemetostat",
+              "victim": "dutasteride",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
+          "pair": "imipramine + methoxsalen",
+          "p2_probability": 0.4703,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "methoxsalen",
+              "victim": "imipramine",
+              "binding": "CYP1A2",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
+          "pair": "imipramine + nicardipine",
+          "p2_probability": 0.4703,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "nicardipine",
+              "victim": "imipramine",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "itraconazole + primidone",
+          "p2_probability": 0.4703,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "primidone",
+              "victim": "itraconazole",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "ketoconazole + zopiclone",
+          "p2_probability": 0.4703,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "ketoconazole",
+              "victim": "zopiclone",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
           "pair": "mephenytoin + phenytoin",
           "p2_probability": 0.4703,
           "findings": [
@@ -2900,6 +6652,20 @@
             }
           ],
           "s0_fold": "val"
+        },
+        {
+          "pair": "mobocertinib + vinblastine",
+          "p2_probability": 0.4703,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "mobocertinib",
+              "victim": "vinblastine",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
         },
         {
           "pair": "phenobarbital + vardenafil",
@@ -2979,6 +6745,20 @@
           "s0_fold": "involves a drug outside S0's training universe"
         },
         {
+          "pair": "clozapine + valdecoxib",
+          "p2_probability": 0.4358,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "valdecoxib",
+              "victim": "clozapine",
+              "binding": "CYP2D6",
+              "intended": false
+            }
+          ],
+          "s0_fold": "val"
+        },
+        {
           "pair": "darunavir + telithromycin",
           "p2_probability": 0.4358,
           "findings": [
@@ -2986,6 +6766,76 @@
               "rule": "R-007",
               "perpetrator": "telithromycin",
               "victim": "darunavir",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "fluvastatin + ritonavir",
+          "p2_probability": 0.4358,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "ritonavir",
+              "victim": "fluvastatin",
+              "binding": "CYP2C9",
+              "intended": false
+            }
+          ],
+          "s0_fold": "test"
+        },
+        {
+          "pair": "idelalisib + zopiclone",
+          "p2_probability": 0.4358,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "idelalisib",
+              "victim": "zopiclone",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "test"
+        },
+        {
+          "pair": "astemizole + verapamil",
+          "p2_probability": 0.4242,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "verapamil",
+              "victim": "astemizole",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "S0 training negative (seen by P2, labelled 0)"
+        },
+        {
+          "pair": "clotrimazole + rifabutin",
+          "p2_probability": 0.4242,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "clotrimazole",
+              "victim": "rifabutin",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "phenobarbital + rifabutin",
+          "p2_probability": 0.4242,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "phenobarbital",
+              "victim": "rifabutin",
               "binding": "CYP3A",
               "intended": false
             }
@@ -3021,6 +6871,48 @@
           "s0_fold": "involves a drug outside S0's training universe"
         },
         {
+          "pair": "amitriptyline + zileuton",
+          "p2_probability": 0.4241,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "zileuton",
+              "victim": "amitriptyline",
+              "binding": "CYP1A2",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "amprenavir + tucatinib",
+          "p2_probability": 0.4241,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "tucatinib",
+              "victim": "amprenavir",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "S0 training negative (seen by P2, labelled 0)"
+        },
+        {
+          "pair": "bosentan + zopiclone",
+          "p2_probability": 0.4241,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "bosentan",
+              "victim": "zopiclone",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "val"
+        },
+        {
           "pair": "brigatinib + cilostazol",
           "p2_probability": 0.4241,
           "findings": [
@@ -3028,6 +6920,20 @@
               "rule": "R-007",
               "perpetrator": "cilostazol",
               "victim": "brigatinib",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "bromocriptine + zanubrutinib",
+          "p2_probability": 0.4241,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "zanubrutinib",
+              "victim": "bromocriptine",
               "binding": "CYP3A",
               "intended": false
             }
@@ -3049,6 +6955,90 @@
           "s0_fold": "test"
         },
         {
+          "pair": "cabergoline + cobicistat",
+          "p2_probability": 0.4241,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "cobicistat",
+              "victim": "cabergoline",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
+          "pair": "cabergoline + dabrafenib",
+          "p2_probability": 0.4241,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "dabrafenib",
+              "victim": "cabergoline",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "test"
+        },
+        {
+          "pair": "cabergoline + imatinib",
+          "p2_probability": 0.4241,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "imatinib",
+              "victim": "cabergoline",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "val"
+        },
+        {
+          "pair": "cabergoline + posaconazole",
+          "p2_probability": 0.4241,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "posaconazole",
+              "victim": "cabergoline",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
+          "pair": "cabergoline + sotorasib",
+          "p2_probability": 0.4241,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "sotorasib",
+              "victim": "cabergoline",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "val"
+        },
+        {
+          "pair": "cabergoline + tucatinib",
+          "p2_probability": 0.4241,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "tucatinib",
+              "victim": "cabergoline",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
           "pair": "carbamazepine + tolbutamide",
           "p2_probability": 0.4241,
           "findings": [
@@ -3057,6 +7047,62 @@
               "perpetrator": "carbamazepine",
               "victim": "tolbutamide",
               "binding": "CYP2C9",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "ceritinib + zopiclone",
+          "p2_probability": 0.4241,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "ceritinib",
+              "victim": "zopiclone",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
+          "pair": "cinacalcet + cyclobenzaprine",
+          "p2_probability": 0.4241,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "cinacalcet",
+              "victim": "cyclobenzaprine",
+              "binding": "CYP2D6",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "clomipramine + zileuton",
+          "p2_probability": 0.4241,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "zileuton",
+              "victim": "clomipramine",
+              "binding": "CYP1A2",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "cyclosporine + erlotinib",
+          "p2_probability": 0.4241,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "cyclosporine",
+              "victim": "erlotinib",
+              "binding": "CYP3A",
               "intended": false
             }
           ],
@@ -3077,6 +7123,90 @@
           "s0_fold": "S0 training negative (seen by P2, labelled 0)"
         },
         {
+          "pair": "dronedarone + methylprednisolone",
+          "p2_probability": 0.4241,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "dronedarone",
+              "victim": "methylprednisolone",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "duloxetine + tacrine",
+          "p2_probability": 0.4241,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "tacrine",
+              "victim": "duloxetine",
+              "binding": "CYP1A2",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "enzalutamide + zopiclone",
+          "p2_probability": 0.4241,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "enzalutamide",
+              "victim": "zopiclone",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
+          "pair": "erlotinib + pirtobrutinib",
+          "p2_probability": 0.4241,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "pirtobrutinib",
+              "victim": "erlotinib",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "fluticasone + vemurafenib",
+          "p2_probability": 0.4241,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "vemurafenib",
+              "victim": "fluticasone",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "fluvoxamine + zopiclone",
+          "p2_probability": 0.4241,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "fluvoxamine",
+              "victim": "zopiclone",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "test"
+        },
+        {
           "pair": "fostamatinib + tazemetostat",
           "p2_probability": 0.4241,
           "findings": [
@@ -3089,6 +7219,55 @@
             }
           ],
           "s0_fold": "S0 training negative (seen by P2, labelled 0)"
+        },
+        {
+          "pair": "ifosfamide + phenobarbital",
+          "p2_probability": 0.4241,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "phenobarbital",
+              "victim": "ifosfamide",
+              "binding": "CYP2B6",
+              "intended": false
+            },
+            {
+              "rule": "R-008",
+              "perpetrator": "phenobarbital",
+              "victim": "ifosfamide",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "test"
+        },
+        {
+          "pair": "itraconazole + mitotane",
+          "p2_probability": 0.4241,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "mitotane",
+              "victim": "itraconazole",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "ketoconazole + lidocaine",
+          "p2_probability": 0.4241,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "ketoconazole",
+              "victim": "lidocaine",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "test"
         },
         {
           "pair": "labetalol + tramadol",
@@ -3161,6 +7340,20 @@
           "s0_fold": "train"
         },
         {
+          "pair": "maraviroc + nicardipine",
+          "p2_probability": 0.4241,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "nicardipine",
+              "victim": "maraviroc",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
           "pair": "mobocertinib + simvastatin",
           "p2_probability": 0.4241,
           "findings": [
@@ -3178,6 +7371,13 @@
           "pair": "pimozide + rifampin",
           "p2_probability": 0.4241,
           "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "rifampin",
+              "victim": "pimozide",
+              "binding": "CYP2D6",
+              "intended": false
+            },
             {
               "rule": "R-008",
               "perpetrator": "rifampin",
@@ -3201,6 +7401,20 @@
             }
           ],
           "s0_fold": "test"
+        },
+        {
+          "pair": "rifabutin + zopiclone",
+          "p2_probability": 0.4241,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "rifabutin",
+              "victim": "zopiclone",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
         },
         {
           "pair": "rifampin + vardenafil",
@@ -3229,6 +7443,62 @@
             }
           ],
           "s0_fold": "test"
+        },
+        {
+          "pair": "vemurafenib + vinblastine",
+          "p2_probability": 0.4241,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "vemurafenib",
+              "victim": "vinblastine",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "vemurafenib + vincristine",
+          "p2_probability": 0.4241,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "vemurafenib",
+              "victim": "vincristine",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "verapamil + vinblastine",
+          "p2_probability": 0.4241,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "verapamil",
+              "victim": "vinblastine",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "vincristine + zanubrutinib",
+          "p2_probability": 0.4241,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "zanubrutinib",
+              "victim": "vincristine",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
         },
         {
           "pair": "eplerenone + fluvoxamine",
@@ -3273,6 +7543,48 @@
           "s0_fold": "involves a drug outside S0's training universe"
         },
         {
+          "pair": "amiodarone + dihydrocodeine",
+          "p2_probability": 0.3707,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "amiodarone",
+              "victim": "dihydrocodeine",
+              "binding": "CYP2D6",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "cabergoline + nelfinavir",
+          "p2_probability": 0.3707,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "nelfinavir",
+              "victim": "cabergoline",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "test"
+        },
+        {
+          "pair": "cisapride + lomitapide",
+          "p2_probability": 0.3707,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "lomitapide",
+              "victim": "cisapride",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "test"
+        },
+        {
           "pair": "colchicine + dabrafenib",
           "p2_probability": 0.3707,
           "findings": [
@@ -3287,6 +7599,20 @@
           "s0_fold": "test"
         },
         {
+          "pair": "dutasteride + mobocertinib",
+          "p2_probability": 0.3707,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "mobocertinib",
+              "victim": "dutasteride",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
           "pair": "eplerenone + pexidartinib",
           "p2_probability": 0.3707,
           "findings": [
@@ -3294,6 +7620,20 @@
               "rule": "R-008",
               "perpetrator": "pexidartinib",
               "victim": "eplerenone",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "erlotinib + zanubrutinib",
+          "p2_probability": 0.3707,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "zanubrutinib",
+              "victim": "erlotinib",
               "binding": "CYP3A",
               "intended": false
             }
@@ -3343,6 +7683,48 @@
           "s0_fold": "involves a drug outside S0's training universe"
         },
         {
+          "pair": "pexidartinib + vinblastine",
+          "p2_probability": 0.3707,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "pexidartinib",
+              "victim": "vinblastine",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "amiodarone + cabergoline",
+          "p2_probability": 0.3461,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "amiodarone",
+              "victim": "cabergoline",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "astemizole + primidone",
+          "p2_probability": 0.3461,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "primidone",
+              "victim": "astemizole",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "test"
+        },
+        {
           "pair": "buspirone + ranolazine",
           "p2_probability": 0.3461,
           "findings": [
@@ -3355,6 +7737,34 @@
             }
           ],
           "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "carbamazepine + disopyramide",
+          "p2_probability": 0.3461,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "carbamazepine",
+              "victim": "disopyramide",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "val"
+        },
+        {
+          "pair": "cilostazol + sotorasib",
+          "p2_probability": 0.3461,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "sotorasib",
+              "victim": "cilostazol",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "S0 training negative (seen by P2, labelled 0)"
         },
         {
           "pair": "conivaptan + rifampin",
@@ -3371,6 +7781,48 @@
           "s0_fold": "S0 training negative (seen by P2, labelled 0)"
         },
         {
+          "pair": "dabrafenib + fluticasone",
+          "p2_probability": 0.3461,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "dabrafenib",
+              "victim": "fluticasone",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "darunavir + delavirdine",
+          "p2_probability": 0.3461,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "delavirdine",
+              "victim": "darunavir",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "S0 training negative (seen by P2, labelled 0)"
+        },
+        {
+          "pair": "diphenhydramine + mexiletine",
+          "p2_probability": 0.3461,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "diphenhydramine",
+              "victim": "mexiletine",
+              "binding": "CYP2D6",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
           "pair": "etravirine + lomitapide",
           "p2_probability": 0.3461,
           "findings": [
@@ -3383,6 +7835,62 @@
             }
           ],
           "s0_fold": "val"
+        },
+        {
+          "pair": "fluticasone + ivacaftor",
+          "p2_probability": 0.3461,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "ivacaftor",
+              "victim": "fluticasone",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "fluticasone + phenobarbital",
+          "p2_probability": 0.3461,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "phenobarbital",
+              "victim": "fluticasone",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "fluticasone + sotorasib",
+          "p2_probability": 0.3461,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "sotorasib",
+              "victim": "fluticasone",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "frovatriptan + ticlopidine",
+          "p2_probability": 0.3461,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "ticlopidine",
+              "victim": "frovatriptan",
+              "binding": "CYP1A2",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
         },
         {
           "pair": "lomitapide + phenobarbital",
@@ -3399,6 +7907,62 @@
           "s0_fold": "val"
         },
         {
+          "pair": "lorlatinib + zopiclone",
+          "p2_probability": 0.3461,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "lorlatinib",
+              "victim": "zopiclone",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "test"
+        },
+        {
+          "pair": "mexiletine + propoxyphene",
+          "p2_probability": 0.3461,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "propoxyphene",
+              "victim": "mexiletine",
+              "binding": "CYP2D6",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "nelfinavir + zopiclone",
+          "p2_probability": 0.3461,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "nelfinavir",
+              "victim": "zopiclone",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "val"
+        },
+        {
+          "pair": "nevirapine + zopiclone",
+          "p2_probability": 0.3461,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "nevirapine",
+              "victim": "zopiclone",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
           "pair": "omeprazole + zanubrutinib",
           "p2_probability": 0.3461,
           "findings": [
@@ -3411,6 +7975,20 @@
             }
           ],
           "s0_fold": "test"
+        },
+        {
+          "pair": "pirtobrutinib + zopiclone",
+          "p2_probability": 0.3461,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "pirtobrutinib",
+              "victim": "zopiclone",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
         },
         {
           "pair": "tazemetostat + vardenafil",
@@ -3441,6 +8019,76 @@
           "s0_fold": "val"
         },
         {
+          "pair": "amiodarone + sibutramine",
+          "p2_probability": 0.3449,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "amiodarone",
+              "victim": "sibutramine",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "astemizole + carbamazepine",
+          "p2_probability": 0.3449,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "carbamazepine",
+              "victim": "astemizole",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "test"
+        },
+        {
+          "pair": "cabergoline + fluconazole",
+          "p2_probability": 0.3449,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "fluconazole",
+              "victim": "cabergoline",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
+          "pair": "cimetidine + frovatriptan",
+          "p2_probability": 0.3449,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "cimetidine",
+              "victim": "frovatriptan",
+              "binding": "CYP1A2",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
+          "pair": "clotrimazole + erlotinib",
+          "p2_probability": 0.3449,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "clotrimazole",
+              "victim": "erlotinib",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
           "pair": "eletriptan + phenobarbital",
           "p2_probability": 0.3449,
           "findings": [
@@ -3448,6 +8096,48 @@
               "rule": "R-008",
               "perpetrator": "phenobarbital",
               "victim": "eletriptan",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "enoxacin + flecainide",
+          "p2_probability": 0.3449,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "enoxacin",
+              "victim": "flecainide",
+              "binding": "CYP1A2",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "fluvoxamine + proguanil",
+          "p2_probability": 0.3449,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "fluvoxamine",
+              "victim": "proguanil",
+              "binding": "CYP2C19",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
+          "pair": "imipramine + troleandomycin",
+          "p2_probability": 0.3449,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "troleandomycin",
+              "victim": "imipramine",
               "binding": "CYP3A",
               "intended": false
             }
@@ -3469,6 +8159,20 @@
           "s0_fold": "val"
         },
         {
+          "pair": "larotrectinib + zopiclone",
+          "p2_probability": 0.3449,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "larotrectinib",
+              "victim": "zopiclone",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
           "pair": "mitotane + simvastatin",
           "p2_probability": 0.3449,
           "findings": [
@@ -3481,6 +8185,20 @@
             }
           ],
           "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "nevirapine + vardenafil",
+          "p2_probability": 0.3449,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "nevirapine",
+              "victim": "vardenafil",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "S0 training negative (seen by P2, labelled 0)"
         },
         {
           "pair": "phenytoin + vardenafil",
@@ -3497,6 +8215,48 @@
           "s0_fold": "S0 training negative (seen by P2, labelled 0)"
         },
         {
+          "pair": "proguanil + ticlopidine",
+          "p2_probability": 0.3449,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "ticlopidine",
+              "victim": "proguanil",
+              "binding": "CYP2C19",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "sotorasib + zopiclone",
+          "p2_probability": 0.3449,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "sotorasib",
+              "victim": "zopiclone",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
+          "pair": "tacrine + ticlopidine",
+          "p2_probability": 0.3449,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "ticlopidine",
+              "victim": "tacrine",
+              "binding": "CYP1A2",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
           "pair": "darunavir + nelfinavir",
           "p2_probability": 0.3443,
           "findings": [
@@ -3509,6 +8269,20 @@
             }
           ],
           "s0_fold": "test"
+        },
+        {
+          "pair": "erlotinib + imatinib",
+          "p2_probability": 0.3443,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "imatinib",
+              "victim": "erlotinib",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
         },
         {
           "pair": "lovastatin + rufinamide",
@@ -3539,6 +8313,34 @@
           "s0_fold": "test"
         },
         {
+          "pair": "astemizole + phenobarbital",
+          "p2_probability": 0.2858,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "phenobarbital",
+              "victim": "astemizole",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "test"
+        },
+        {
+          "pair": "astemizole + rifampin",
+          "p2_probability": 0.2858,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "rifampin",
+              "victim": "astemizole",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "S0 training negative (seen by P2, labelled 0)"
+        },
+        {
           "pair": "atorvastatin + cilostazol",
           "p2_probability": 0.2858,
           "findings": [
@@ -3565,6 +8367,111 @@
             }
           ],
           "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "cabergoline + ivosidenib",
+          "p2_probability": 0.2858,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "ivosidenib",
+              "victim": "cabergoline",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "S0 training negative (seen by P2, labelled 0)"
+        },
+        {
+          "pair": "cabergoline + larotrectinib",
+          "p2_probability": 0.2858,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "larotrectinib",
+              "victim": "cabergoline",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
+          "pair": "cabergoline + mitotane",
+          "p2_probability": 0.2858,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "mitotane",
+              "victim": "cabergoline",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "test"
+        },
+        {
+          "pair": "cilostazol + nevirapine",
+          "p2_probability": 0.2858,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "nevirapine",
+              "victim": "cilostazol",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "S0 training negative (seen by P2, labelled 0)"
+        },
+        {
+          "pair": "cilostazol + pexidartinib",
+          "p2_probability": 0.2858,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "pexidartinib",
+              "victim": "cilostazol",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "S0 training negative (seen by P2, labelled 0)"
+        },
+        {
+          "pair": "cilostazol + rifabutin",
+          "p2_probability": 0.2858,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "cilostazol",
+              "victim": "rifabutin",
+              "binding": "CYP3A",
+              "intended": false
+            },
+            {
+              "rule": "R-008",
+              "perpetrator": "rifabutin",
+              "victim": "cilostazol",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "cilostazol + zopiclone",
+          "p2_probability": 0.2858,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "cilostazol",
+              "victim": "zopiclone",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
         },
         {
           "pair": "darolutamide + docetaxel",
@@ -3602,6 +8509,34 @@
           "s0_fold": "involves a drug outside S0's training universe"
         },
         {
+          "pair": "etravirine + fluticasone",
+          "p2_probability": 0.2858,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "etravirine",
+              "victim": "fluticasone",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "irinotecan + zanubrutinib",
+          "p2_probability": 0.2858,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "zanubrutinib",
+              "victim": "irinotecan",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
           "pair": "mobocertinib + sildenafil",
           "p2_probability": 0.2858,
           "findings": [
@@ -3614,6 +8549,90 @@
             }
           ],
           "s0_fold": "S0 training negative (seen by P2, labelled 0)"
+        },
+        {
+          "pair": "posaconazole + zopiclone",
+          "p2_probability": 0.2858,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "posaconazole",
+              "victim": "zopiclone",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
+          "pair": "primidone + rifabutin",
+          "p2_probability": 0.2858,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "primidone",
+              "victim": "rifabutin",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "proguanil + voriconazole",
+          "p2_probability": 0.2858,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "voriconazole",
+              "victim": "proguanil",
+              "binding": "CYP2C19",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "rifampin + valdecoxib",
+          "p2_probability": 0.2858,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "rifampin",
+              "victim": "valdecoxib",
+              "binding": "CYP2C9",
+              "intended": false
+            }
+          ],
+          "s0_fold": "test"
+        },
+        {
+          "pair": "tucatinib + zopiclone",
+          "p2_probability": 0.2858,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "tucatinib",
+              "victim": "zopiclone",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
+          "pair": "zanubrutinib + zopiclone",
+          "p2_probability": 0.2858,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "zanubrutinib",
+              "victim": "zopiclone",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
         },
         {
           "pair": "avanafil + lomitapide",
@@ -3630,6 +8649,34 @@
           "s0_fold": "val"
         },
         {
+          "pair": "delavirdine + zopiclone",
+          "p2_probability": 0.2685,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "delavirdine",
+              "victim": "zopiclone",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
+          "pair": "diltiazem + sotorasib",
+          "p2_probability": 0.2685,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "sotorasib",
+              "victim": "diltiazem",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
           "pair": "fexofenadine + ranolazine",
           "p2_probability": 0.2685,
           "findings": [
@@ -3642,6 +8689,41 @@
             }
           ],
           "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "lomitapide + rifabutin",
+          "p2_probability": 0.2685,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "lomitapide",
+              "victim": "rifabutin",
+              "binding": "CYP3A",
+              "intended": false
+            },
+            {
+              "rule": "R-008",
+              "perpetrator": "rifabutin",
+              "victim": "lomitapide",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "lomitapide + zopiclone",
+          "p2_probability": 0.2685,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "lomitapide",
+              "victim": "zopiclone",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "val"
         },
         {
           "pair": "lovastatin + mitotane",
@@ -3686,6 +8768,118 @@
           "s0_fold": "S0 training negative (seen by P2, labelled 0)"
         },
         {
+          "pair": "pimozide + rifabutin",
+          "p2_probability": 0.2685,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "rifabutin",
+              "victim": "pimozide",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "rifabutin + rufinamide",
+          "p2_probability": 0.2685,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "rufinamide",
+              "victim": "rifabutin",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "amiodarone + nicardipine",
+          "p2_probability": 0.2652,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "nicardipine",
+              "victim": "amiodarone",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "cabergoline + pexidartinib",
+          "p2_probability": 0.2652,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "pexidartinib",
+              "victim": "cabergoline",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
+          "pair": "cabergoline + ranolazine",
+          "p2_probability": 0.2652,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "ranolazine",
+              "victim": "cabergoline",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "ciprofloxacin + delavirdine",
+          "p2_probability": 0.2652,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "ciprofloxacin",
+              "victim": "delavirdine",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "S0 training negative (seen by P2, labelled 0)"
+        },
+        {
+          "pair": "dronedarone + erlotinib",
+          "p2_probability": 0.2652,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "dronedarone",
+              "victim": "erlotinib",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "irinotecan + nicardipine",
+          "p2_probability": 0.2652,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "nicardipine",
+              "victim": "irinotecan",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
           "pair": "sirolimus + zanubrutinib",
           "p2_probability": 0.2652,
           "findings": [
@@ -3693,6 +8887,34 @@
               "rule": "R-008",
               "perpetrator": "zanubrutinib",
               "victim": "sirolimus",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "abiraterone + dihydrocodeine",
+          "p2_probability": 0.2584,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "abiraterone",
+              "victim": "dihydrocodeine",
+              "binding": "CYP2D6",
+              "intended": false
+            }
+          ],
+          "s0_fold": "val"
+        },
+        {
+          "pair": "armodafinil + fluticasone",
+          "p2_probability": 0.2584,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "armodafinil",
+              "victim": "fluticasone",
               "binding": "CYP3A",
               "intended": false
             }
@@ -3714,6 +8936,20 @@
           "s0_fold": "S0 training negative (seen by P2, labelled 0)"
         },
         {
+          "pair": "atorvastatin + nicardipine",
+          "p2_probability": 0.2584,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "nicardipine",
+              "victim": "atorvastatin",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
           "pair": "belumosudil + rosuvastatin",
           "p2_probability": 0.2584,
           "findings": [
@@ -3726,6 +8962,20 @@
             }
           ],
           "s0_fold": "train"
+        },
+        {
+          "pair": "cabergoline + ciprofloxacin",
+          "p2_probability": 0.2584,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "ciprofloxacin",
+              "victim": "cabergoline",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "val"
         },
         {
           "pair": "caffeine + methoxsalen",
@@ -3770,6 +9020,20 @@
           "s0_fold": "val"
         },
         {
+          "pair": "colchicine + rifabutin",
+          "p2_probability": 0.2584,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "rifabutin",
+              "victim": "colchicine",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
           "pair": "darolutamide + paclitaxel",
           "p2_probability": 0.2584,
           "findings": [
@@ -3805,6 +9069,48 @@
           "s0_fold": "val"
         },
         {
+          "pair": "diosmin + glipizide",
+          "p2_probability": 0.2584,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "diosmin",
+              "victim": "glipizide",
+              "binding": "CYP2C9",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "entrectinib + zopiclone",
+          "p2_probability": 0.2584,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "entrectinib",
+              "victim": "zopiclone",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "train"
+        },
+        {
+          "pair": "enzalutamide + sibutramine",
+          "p2_probability": 0.2584,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "enzalutamide",
+              "victim": "sibutramine",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "S0 training negative (seen by P2, labelled 0)"
+        },
+        {
           "pair": "eplerenone + ivosidenib",
           "p2_probability": 0.2584,
           "findings": [
@@ -3812,6 +9118,34 @@
               "rule": "R-008",
               "perpetrator": "ivosidenib",
               "victim": "eplerenone",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "erlotinib + fosaprepitant",
+          "p2_probability": 0.2584,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "fosaprepitant",
+              "victim": "erlotinib",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "erlotinib + rufinamide",
+          "p2_probability": 0.2584,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "rufinamide",
+              "victim": "erlotinib",
               "binding": "CYP3A",
               "intended": false
             }
@@ -3847,6 +9181,34 @@
           "s0_fold": "involves a drug outside S0's training universe"
         },
         {
+          "pair": "fluticasone + mobocertinib",
+          "p2_probability": 0.2584,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "mobocertinib",
+              "victim": "fluticasone",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "fluticasone + rifabutin",
+          "p2_probability": 0.2584,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "rifabutin",
+              "victim": "fluticasone",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
           "pair": "fostamatinib + zanubrutinib",
           "p2_probability": 0.2584,
           "findings": [
@@ -3859,6 +9221,20 @@
             }
           ],
           "s0_fold": "S0 training negative (seen by P2, labelled 0)"
+        },
+        {
+          "pair": "hydrocodone + rolapitant",
+          "p2_probability": 0.2584,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "rolapitant",
+              "victim": "hydrocodone",
+              "binding": "CYP2D6",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
         },
         {
           "pair": "labetalol + pimozide",
@@ -3896,6 +9272,34 @@
           "s0_fold": "S0 training negative (seen by P2, labelled 0)"
         },
         {
+          "pair": "nateglinide + rifampin",
+          "p2_probability": 0.2584,
+          "findings": [
+            {
+              "rule": "R-008",
+              "perpetrator": "rifampin",
+              "victim": "nateglinide",
+              "binding": "CYP2C9",
+              "intended": false
+            }
+          ],
+          "s0_fold": "S0 training negative (seen by P2, labelled 0)"
+        },
+        {
+          "pair": "nelfinavir + posaconazole",
+          "p2_probability": 0.2584,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "posaconazole",
+              "victim": "nelfinavir",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "S0 training negative (seen by P2, labelled 0)"
+        },
+        {
           "pair": "rabeprazole + zanubrutinib",
           "p2_probability": 0.2584,
           "findings": [
@@ -3910,6 +9314,34 @@
           "s0_fold": "test"
         },
         {
+          "pair": "ranitidine + solifenacin",
+          "p2_probability": 0.2584,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "ranitidine",
+              "victim": "solifenacin",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "val"
+        },
+        {
+          "pair": "sibutramine + voriconazole",
+          "p2_probability": 0.2584,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "voriconazole",
+              "victim": "sibutramine",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
           "pair": "simvastatin + zanubrutinib",
           "p2_probability": 0.2584,
           "findings": [
@@ -3918,6 +9350,20 @@
               "perpetrator": "zanubrutinib",
               "victim": "simvastatin",
               "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
+        },
+        {
+          "pair": "ticlopidine + tolbutamide",
+          "p2_probability": 0.2584,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "ticlopidine",
+              "victim": "tolbutamide",
+              "binding": "CYP2C9",
               "intended": false
             }
           ],
@@ -3936,6 +9382,20 @@
             }
           ],
           "s0_fold": "S0 training negative (seen by P2, labelled 0)"
+        },
+        {
+          "pair": "cabergoline + itraconazole",
+          "p2_probability": 0.2571,
+          "findings": [
+            {
+              "rule": "R-007",
+              "perpetrator": "itraconazole",
+              "victim": "cabergoline",
+              "binding": "CYP3A",
+              "intended": false
+            }
+          ],
+          "s0_fold": "involves a drug outside S0's training universe"
         }
       ]
     }

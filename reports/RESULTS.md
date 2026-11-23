@@ -1,6 +1,7 @@
 # Results — the single source the paper is written from
 
-Research prototype, not for clinical use. Status as of 2026-11-22. Primary label
+Research prototype, not for clinical use. Status as of 2026-11-23, branch
+`feat/stockleys-cyp-ingest`. Primary label
 `label_major` (DDInter Moderate/Major) throughout, unless a line says otherwise.
 
 **Rules for this document.** Every number carries a tag naming the file it was
@@ -16,6 +17,13 @@ narrower claim is written and the gap is said out loud.
 > committed there. To check a number, check out the tag and read the file its
 > tag names. Not in git, by design: the store (`data/ddi.sqlite`, rebuilt by
 > `make data`), raw downloads and the HTTP cache (see .gitignore).
+>
+> **On this branch,** Stockley's ch.1 Tables 1.2–1.4 are ingested as a second
+> retrieved property source, and every figure that depends on the
+> characterised (metabolic) population has moved. Those figures are listed old
+> → new in "Changes from v1.0-measured" below; every other figure is as at the
+> tag. Counting FDA claims only, the enlarged store reproduces every v1.0
+> metabolic figure exactly (DECISIONS.md, 2026-11-23).
 
 | tag | file | produced by |
 |---|---|---|
@@ -39,7 +47,35 @@ narrower claim is written and the gap is said out loud.
 | [SAMP] | results/b1_sampler_check_v1.csv | E3 sampler diagnostic |
 | [BW] | reports/bootstrap_widths.md (+ .json) | `make bootstrap-widths` (run 1's saved boosters, gated; never retrained) |
 | [PDS] | reports/pd_flag_survey.md (+ .json) | `make pd-survey` (RxClass EPC/MoA → PD flags, measured; nothing ingested) |
+| [STK] | reports/stockley_ingest.json; data/curated/stockleys_ch1_cyp_properties.csv | `make stockley` (Stockley's ch.1 T1.2–1.4, derived triples + page citations) |
 | [TM] | tests/test_metrics.py | test suite (assertions only; no numbers quoted from it) |
+
+## Changes from v1.0-measured (this branch)
+
+The Stockley ingest [STK] adds 230 claims (all retrieved, ungraded, marked
+`needs_review`). 177 drug names resolved, 172 already in the store and 5 new.
+4 CYP2E1 rows are held because the enzyme is outside the frozen vocabulary.
+
+| figure | v1.0-measured | this branch | file |
+|---|---:|---:|---|
+| characterised (metabolic) drugs | 228 | 304 | [REACH] |
+| of which in the DDInter graph | 214 | 285 | [REACH] |
+| undocumented pairs between them | 12,670 | 23,569 | [REACH] |
+| risk findings, DDInter covers both | 586 / 9,583 (**6.1%**) | 1,525 / 17,983 (**8.5%**) | [REACH] |
+| risk findings, DDInter does not cover both | 540 / 3,087 (**17.5%**) | 949 / 5,586 (**17.0%**) | [REACH] |
+| risk findings, all undocumented | 1,126 / 12,670 (8.9%) | 2,474 / 23,569 (10.5%) | [REACH] |
+| any finding, all undocumented | 1,127 | 2,476 | [OVL] |
+| Path A risk findings | 4,077 / 13,208 (30.9%) | 7,852 / 22,487 (34.9%) | [REACH] |
+| "metabolism" where R-007 fires | 85.0% of 2,568 | 79.6% of 5,145 | [CONC] |
+| "metabolism" where R-008 fires | 88.9% of 1,367 | 87.5% of 2,763 | [CONC] |
+| "metabolism" base rate | 55.4% | 49.7% | [CONC] |
+| intended-effect pairs, undocumented | 1 | 2 | [REACH] |
+| R2 odds ratios and fired counts | §1.3 | §1.3 | [ROUTES] |
+| P(P2 above threshold \| R2 risk finding), butina / fpident | 0.280 / 0.188 | 0.241 / 0.199 | [OVL] |
+| P(P2 above threshold \| R2 silent), butina / fpident | 0.146 / 0.151 | 0.129 / 0.142 | [OVL] |
+
+Nothing in §2.1–2.3 or §3 moves: P1, ATC, P2 and the methods findings do not
+read the property population.
 
 **Settings.** S0 holds out drug *pairs*; both endpoints of every test pair are
 training drugs. S1 holds out one endpoint. S2 holds out both. Each is reported
@@ -56,9 +92,9 @@ interaction labels).
 
 ## 1. The working system
 
-The mechanistic route (R2) reasons over **retrieved** drug properties. Today that
-means the FDA DDI tables. It works wherever both drugs are characterised, and
-that coverage bounds its reach.
+The mechanistic route (R2) reasons over **retrieved** drug properties. Today
+these are the FDA DDI tables and Stockley's ch.1 Tables 1.2–1.4. It works
+wherever both drugs are characterised, and that coverage bounds its reach.
 
 ### 1.1 Rule inventory [RULES]
 
@@ -83,20 +119,23 @@ not yet verified the mechanism/exception pairings.
 
 ### 1.2 Reach on undocumented pairs (Path B) [REACH]
 
-There are 228 characterised drugs, 214 of them in the DDInter graph. Between
-them lie **12,670 undocumented pairs**. A **risk finding** counts a pair with
+There are 304 characterised drugs, 285 of them in the DDInter graph. Between
+them lie **23,569 undocumented pairs**. A **risk finding** counts a pair with
 at least one finding not annotated as an intended co-administration effect. It
 is the headline definition, because a risk finding is what the system claims.
 
 | population | risk findings | rate |
 |---|---:|---:|
-| DDInter covers both drugs (D2: `not_documented`) | **586** of 9,583 | **6.1%** |
-| DDInter does not cover both (D2: `unavailable`) | **540** of 3,087 | **17.5%** |
-| all undocumented | 1,126 of 12,670 | 8.9% |
+| DDInter covers both drugs (D2: `not_documented`) | **1,525** of 17,983 | **8.5%** |
+| DDInter does not cover both (D2: `unavailable`) | **949** of 5,586 | **17.0%** |
+| all undocumented | 2,474 of 23,569 | 10.5% |
 
-Counting *any* finding, which adds the one intended-effect pair (cobicistat +
-darunavir), gives 1,127 [OVL]. On documented pairs (Path A), where R2 can only
-corroborate, risk findings cover 4,077 of 13,208 (30.9%) [REACH].
+Counting *any* finding, which adds the two intended-effect pairs (cobicistat +
+darunavir, atazanavir + cobicistat), gives 2,476 [OVL]. On documented pairs
+(Path A), where R2 can only corroborate, risk findings cover 7,852 of 22,487
+(34.9%) [REACH]. Part of this growth rests on ungraded Stockley premises: R-007
+and R-008 set no minimum grade, and every such premise is marked as awaiting
+pharmacologist review wherever it is rendered.
 
 ### 1.3 Signal that degree does not explain [ROUTES]
 
@@ -107,29 +146,31 @@ fires against when it does not, within deciles of B1.
 
 | setting | stratum | butina: fired / characterised, OR [95% CI] | fpident: fired / characterised, OR [95% CI] |
 |---|---|---|---|
-| S0 | controlled | 27 / 200, 13.87 [1.905, 99.382] | 51 / 265, 13.07 [1.949, 140.116] |
-| S0 | full | 324 / 1,294, 4.94 [2.383, 12.394] | 354 / 1,421, 9.51 [5.138, 23.001] |
-| S1 | controlled | 131 / 994, 11.11 [3.943, 85.163] | 100 / 713, 10.96 [3.242, 174.381] |
-| S1 | full | 716 / 3,655, 7.51 [3.536, 19.323] | 880 / 4,172, 7.96 [4.054, 20.697] |
+| S0 | controlled | 83 / 465, 5.19 [1.951, 20.397] | 104 / 540, 4.88 [1.598, 19.100] |
+| S0 | full | 699 / 2,418, 5.66 [3.498, 10.239] | 651 / 2,420, 5.51 [3.210, 10.023] |
+| S1 | controlled | 268 / 1,887, 8.33 [3.683, 28.421] | 245 / 1,352, 8.41 [3.229, 44.239] |
+| S1 | full | 1,368 / 6,473, 6.73 [3.681, 15.071] | 1,820 / 7,602, 6.41 [3.675, 12.383] |
 
-All eight S0/S1 intervals exclude 1. They rest on 27–880 fired pairs, so they
-establish direction, not magnitude. S2 (stratified by CLSDEG deciles instead,
-since B1 is degenerate there) is too small to read: butina controlled
-18.06 [0.000, 78.565] on 17 fired pairs; fpident controlled 9.43 with no
-interval, on 6.
+All eight S0/S1 intervals exclude 1, on 83–1,820 fired pairs. The point
+estimates are lower than at v1.0-measured (S0/controlled was 13.87 and 13.07 on
+27 and 51 fired pairs) and the intervals much tighter: the larger population
+gives a more stable and more modest estimate. S2 (stratified by CLSDEG deciles,
+since B1 is degenerate there) remains too small to read: butina controlled
+7.96 [0.000, 111.977] on 25 fired pairs; fpident controlled 38.94
+[1.962, 95.862] on 23.
 
 ### 1.4 Concordance with DDInter's mechanism labels [CONC]
 
-On the 13,208 documented pairs with both drugs characterised:
+On the 22,487 documented pairs with both drugs characterised:
 
 | rule | pairs with a risk finding | labelled "metabolism" by DDInter | base rate |
 |---|---:|---:|---:|
-| R-007 (CYP inhibition) | 2,568 | **85.0%** | **55.4%** |
-| R-008 (CYP induction) | 1,367 | **88.9%** | 55.4% |
+| R-007 (CYP inhibition) | 5,145 | **79.6%** | **49.7%** |
+| R-008 (CYP induction) | 2,763 | **87.5%** | 49.7% |
 
 R-004 (transporter inhibition) is the contrast. Where it fires, "absorption"
-(0.297 vs base 0.039) and "excretion" (0.185 vs 0.013) are over-represented, and
-"metabolism" is under-represented (0.338 vs 0.554), as a transporter route
+(0.297 vs base 0.030) and "excretion" (0.185 vs 0.009) are over-represented, and
+"metabolism" is under-represented (0.338 vs 0.497), as a transporter route
 predicts. **This is overlap with DDInter's labels, not accuracy** (§4).
 
 ### 1.5 Intended co-administration [INT], [REACH]
@@ -155,13 +196,13 @@ The file holds 8 rows, all marked "assistant-seeded; awaiting human review".
 Four are CYP inhibitions (cobicistat/darunavir, atazanavir/cobicistat,
 lopinavir/ritonavir, dextromethorphan/quinidine) and four are `other_unknown`
 (carbidopa/levodopa, cilastatin/imipenem, amoxicillin/clavulanate,
-clavulanate/ticarcillin) [INT]. On current data the annotation applies to one
-undocumented pair (cobicistat + darunavir) and one documented pair
-(dextromethorphan + quinidine) [REACH].
+clavulanate/ticarcillin) [INT]. On current data the annotation applies to two
+undocumented pairs (cobicistat + darunavir, atazanavir + cobicistat) and one
+documented pair (dextromethorphan + quinidine) [REACH].
 
 ---
 
-## 2. Three negative results, each with the control that killed it
+## 2. Four negative results, each with the control that killed it
 
 ### 2.1 P1 — structure → CYP3A property prediction. Killed by molecular size [P1]
 
@@ -303,6 +344,38 @@ Two implications follow, for any evaluation built this way.
 These statements describe what our measurements imply for comparisons that omit
 such a baseline. They make no claim about any specific published study.
 
+### 2.4 The pharmacodynamic route. Killed by documentation coverage [PDS], [RULES]
+
+Measured, then closed. R-013..R-018 stay draft and the cross-flag bleeding rules
+R-020..R-023 (Stockley ch.12 p.407, ch.19 p.813) stay blocked permanently. PD
+flags were derived from RxClass FDA EPC/MoA classes and measured; they were
+never ingested.
+
+- **Control: what DDInter already documents.** Over every identified drug
+  carrying the flags, the cross-flag rules reach 496 pairs, of which **475
+  (96%) are already documented** [PDS]. The shared-flag rules' flagged pairs
+  are mostly documented too: serotonergic 866 of 903, CNS depressant 423 of
+  528, hyperkalaemic 271 of 325 [PDS].
+- **The 21 undocumented cross-flag pairs carry no clean signal.** 13 run only
+  through trazodone or nefazodone, which FDA files under "Serotonin Reuptake
+  Inhibitor" although they are not selective. **Through an actual SSRI there
+  are 0.** Several of the remaining 8 are deliberate cardiac combinations
+  around PCI (aspirin, bivalirudin, cangrelor, ticagrelor), and two involve
+  bromfenac, an ophthalmic NSAID [PDS].
+- **The flag source was not clean** (config/pd_flag_map.v1.yaml):
+  - the FDA EPC "Anti-coagulant" also holds citric acid, edetic acid (EDTA)
+    and protein C;
+  - through FDA's EPC the only thrombolytic is urokinase, and the MED-RT
+    classes that carry the others also misfile plasminogen and defibrotide;
+  - the "Serotonin Reuptake Inhibitor" EPC is not selective.
+
+**Reading:** pharmacodynamic interactions are predominantly already
+documented, because they are the mechanistically obvious ones, so a PD rule
+engine has little novel to contribute. The undocumented gaps are concentrated
+in non-obvious metabolic interactions, which is where R-007 and R-008 already
+operate (§1.2). No symmetric finding type was added to the contract and the
+pd_flag vocabulary was not extended.
+
 ---
 
 ## 3. Four methods findings
@@ -405,32 +478,39 @@ S1 test pairs and 0.5731 / 0.4689 of S2, identically across seeds [AB].
 - **Cold start is not claimed.** The claim targets undocumented interactions
   between *characterised* drugs (S0 and Path B). S1 and S2 are reported in
   full but labelled out of scope. Every route to an undocumented drug failed
-  here: structure → property (P1, §2.1), therapeutic class (ATC, §2.2) and
-  pairwise structure (P2, §2.3). P2's S1/S2 figures describe in-domain subsets
+  here: structure → property (P1, §2.1), therapeutic class (ATC, §2.2),
+  pairwise structure (P2, §2.3) and pharmacodynamic class flags (§2.4). P2's S1/S2 figures describe in-domain subsets
   after 27–57% abstention [AB].
 - **Severity is not predicted.** DDInter's severity grade is read only to
   define `label_major` and is never modelled. Severity and management text are
   passed through verbatim with their citation.
 - **Nothing outside the characterised universe.** R2 reasons only over retrieved
-  properties: 228 characterised drugs, 12,670 undocumented pairs [REACH].
+  properties: 304 characterised drugs, 23,569 undocumented pairs [REACH].
   Absence of a property record is never read as absence of the property, and
   R2's silence is never read as absence of an interaction. Its only permitted
   wording is "No mechanistic route identified from the available properties."
 - **Concordance is overlap, not accuracy.** DDInter's action labels are not a
   mechanism gold standard, and a pair may carry several [CONC]. The FDA tables
-  and DDInter can also derive from the same drug labels, so R2's agreement is
-  with a partly overlapping source, not independent validation.
-- **R2's odds ratios rest on few fired pairs** (27 at the smallest S0 cell) and
-  establish direction, not magnitude (§1.3).
+  and DDInter can also derive from the same drug labels, and Stockley's is a
+  standard secondary reference that interaction compilers also read, so R2's
+  agreement is with partly overlapping sources, not independent validation.
+- **R2's odds ratios rest on modest fired-pair counts** (83 at the smallest S0
+  cell) and establish direction more firmly than magnitude (§1.3).
 - **The rule base and the curated list await human review.** The chapter-1
   page references and mechanism/exception pairings are marked for pharmacologist
   verification [RULES]. All 8 intended co-administration rows are marked
-  "awaiting human review" [INT].
+  "awaiting human review" [INT]. All 230 Stockley-derived property claims are
+  ungraded and `needs_review` [STK], and they now support part of the reach
+  in §1.2.
+- **Stockley's tables are 2010 and not exhaustive.** Every claim is tagged
+  `Stockley2010:T1.x` so its age stays visible. The tables' lists are not
+  mutually exclusive (p.7). Four CYP2E1 rows are held out, because the enzyme
+  is not in the frozen property vocabulary [STK].
 - **P2 and R2 agreeing is not corroboration.** P2 is largely a popularity
   signal (§2.3), and R2 fires more on well-characterised drugs.
   - On undocumented characterised pairs P2 can score, P(P2 above its
-    validation threshold | R2 risk finding) is 0.280 (butina) and 0.188
-    (fpident), against 0.146 and 0.151 when R2 is silent.
+    validation threshold | R2 risk finding) is 0.241 (butina) and 0.199
+    (fpident), against 0.129 and 0.142 when R2 is silent [OVL].
   - The top agreeing pair, aprepitant + fosaprepitant, is a prodrug and its
     active drug [OVL].
 - **Reproducibility bound.** Two re-runs of the ATC measurement each reproduced
@@ -458,25 +538,10 @@ S1 test pairs and 0.5731 / 0.4689 of S2, identically across seeds [AB].
   That needs a revived P1 or another predictor, and the characterised-universe
   sparsity that parked P1 (§2.1) is what stands in the way. The code paths
   for 4 and 5 are covered by unit tests, not by data.
-- **No pharmacodynamic rule fires. R-013..R-018 are draft and R-020..R-023
-  blocked; their reach is measured, not built** [PDS].
-  - On the metabolic population, no undocumented pair has both drugs flagged
-    for the same shared-flag rule.
-  - Measured over every identified drug, which is the PD rules' natural
-    population, flagged pairs are mostly documented already: serotonergic 866
-    of 903, CNS depressant 423 of 528, hyperkalaemic 271 of 325.
-  - The cross-flag bleeding rules reach 496 pairs, 475 documented and 21
-    undocumented [PDS]. 13 of those 21 run only through trazodone or
-    nefazodone, which sit in FDA's Serotonin Reuptake Inhibitor class without
-    being selective. Through an actual SSRI there are 0.
-  - RxClass flags are not ingested into the store. A dry run on a copy
-    confirms the metabolic figures in this document do not move when they are
-    (reports/pd_ingest_dryrun.txt).
-  - QT prolongation and nephrotoxicity are adverse effects that no
-    pharmacologic class names, so R-014 and R-017 would need curated lists.
-  - warfarin + aspirin stays silent by design: anticoagulant and antiplatelet
-    are different flags, and additive bleeding across them has no chapter-1
-    citation.
+- **No pharmacodynamic rule fires** (§2.4). On the 304-drug metabolic
+  population no undocumented pair has both drugs flagged for the same
+  shared-flag rule [PDS]. QT prolongation and nephrotoxicity are adverse effects
+  that no pharmacologic class names. warfarin + aspirin stays silent by design.
 - **Known gaps in the record.**
   - The committed run-1 files predate the S0
     abstention annotation now emitted

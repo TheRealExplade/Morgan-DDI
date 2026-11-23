@@ -1,0 +1,661 @@
+{
+  "snapshot": "data\\ddi.sqlite",
+  "snapshot_sha256": "200e6327d327b5a9760332630b0a9a12dc06cc955388d81dc2ea3f6f014f6e24",
+  "model_version": "p1-chembl-cyp3a4-v1",
+  "cases": [
+    {
+      "names": [
+        "warfarin",
+        "fluconazole"
+      ],
+      "category": "tier1",
+      "lookup": {
+        "pair_key": [
+          "dk_PJVWKTKQMONHTI-UHFFFAOYSA-N",
+          "dk_RFHAOTPXVQNOHP-UHFFFAOYSA-N"
+        ],
+        "status": "documented",
+        "description": null,
+        "mechanism_text": "DDInter actions: metabolism",
+        "severity_text": "Major",
+        "management_text": null,
+        "sources_searched": [
+          "DDInter2"
+        ],
+        "provenance": [
+          {
+            "kind": "retrieved",
+            "source": "DDInter2:DDInter1951-DDInter743:csv+json",
+            "confidence": null,
+            "as_of": "2026-11-20",
+            "model_version": null
+          }
+        ]
+      },
+      "claims": [
+        {
+          "text": "fluconazole \u2192 warfarin: fluconazole: cyp_inhibitor = CYP2C9 (moderate); also recorded by FDA:examples, Stockley2010:T1.3; warfarin: cyp_substrate = CYP2C9 (moderate); also recorded by Stockley2010:T1.3. exposure to warfarin may increase, with risk of toxicity [R-007, mechanism; Stockley's Drug Interactions, 9th ed. (2010), ch.1 pp.5, 7]",
+          "mechanism": "cyp_inhibition",
+          "tier": 2,
+          "confidence_band": "moderate",
+          "provenance": [
+            {
+              "kind": "retrieved",
+              "source": "FDA:dd_index:T2-2",
+              "confidence": null,
+              "as_of": "2023-06-05",
+              "model_version": null
+            },
+            {
+              "kind": "retrieved",
+              "source": "FDA:examples",
+              "confidence": null,
+              "as_of": "2026-05-29",
+              "model_version": null
+            },
+            {
+              "kind": "inferred",
+              "source": "rule:R-007",
+              "confidence": null,
+              "as_of": null,
+              "model_version": null
+            }
+          ],
+          "framing": "risk"
+        }
+      ],
+      "findings": [
+        {
+          "rule_id": "R-007",
+          "mechanism": "cyp_inhibition",
+          "perpetrator": "dk_RFHAOTPXVQNOHP-UHFFFAOYSA-N",
+          "victim": "dk_PJVWKTKQMONHTI-UHFFFAOYSA-N",
+          "direction": "exposure to warfarin may increase, with risk of toxicity",
+          "premises": [
+            {
+              "statement": "fluconazole: cyp_inhibitor = CYP2C9 (moderate); also recorded by FDA:examples, Stockley2010:T1.3",
+              "claim": {
+                "field": "cyp_inhibitor",
+                "value": "CYP2C9",
+                "strength": "moderate",
+                "grade_conflict": null,
+                "provenance": {
+                  "kind": "retrieved",
+                  "source": "FDA:dd_index:T2-2",
+                  "confidence": null,
+                  "as_of": "2023-06-05",
+                  "model_version": null
+                },
+                "needs_review": false,
+                "parent_class": null,
+                "probe_substrate": false
+              }
+            },
+            {
+              "statement": "warfarin: cyp_substrate = CYP2C9 (moderate); also recorded by Stockley2010:T1.3",
+              "claim": {
+                "field": "cyp_substrate",
+                "value": "CYP2C9",
+                "strength": "moderate",
+                "grade_conflict": null,
+                "provenance": {
+                  "kind": "retrieved",
+                  "source": "FDA:examples",
+                  "confidence": null,
+                  "as_of": "2026-05-29",
+                  "model_version": null
+                },
+                "needs_review": false,
+                "parent_class": null,
+                "probe_substrate": false
+              }
+            }
+          ],
+          "citation": "Stockley's Drug Interactions, 9th ed. (2010), ch.1 pp.5, 7",
+          "exceptions": [
+            "Onset is fast \u2014 two to three days \u2014 unlike induction, so toxicity can appear quickly.",
+            "Significance depends on how far levels rise. If they stay inside the therapeutic range the interaction may not matter clinically.",
+            "If the substrate is cleared by more than one isoenzyme, another route may take up the slack and blunt the effect.",
+            "Knowing the isoenzyme is a good start but not a prediction: the text is explicit that in vitro findings do not always hold clinically, and gives a case where the observed direction was the opposite of the predicted one.",
+            "Premise grades (within-field, not comparable to each other): cyp_inhibitor moderate, cyp_substrate moderate"
+          ],
+          "weakest_premise_kind": "retrieved",
+          "min_premise_confidence": null
+        }
+      ],
+      "p1": [],
+      "text": "Research prototype \u2014 not for clinical use.\n\nInteraction sources searched: DDInter2 2.0 (as of 2026-11-20).\nDrug property sources (these describe individual drugs' properties only and are not a source of interaction records): FDA:dd_index 2023-06-05 (as of 2023-06-05), FDA:examples 2026-05-29 (as of 2026-05-29), Stockley2010 9th ed. (2010), ch.1 Tables 1.2-1.4.\n2 drugs, 1 unordered pair analysed. Each pair is assessed on its own; there is no combined score.\n\nInputs\n  \"warfarin\" \u2192 warfarin  (small molecule; structure available)  [dk_PJVWKTKQMONHTI-UHFFFAOYSA-N]\n  \"fluconazole\" \u2192 fluconazole  (small molecule; structure available)  [dk_RFHAOTPXVQNOHP-UHFFFAOYSA-N]\n\nwarfarin + fluconazole\n  Summary: RETRIEVED record (tier 1) and DERIVED mechanism R-007 (tier 2), reported side by side; neither raises the other's tier.\n  Documented interaction (DDInter2, Major)                       [tier 1]\n    source mechanism text (verbatim): DDInter actions: metabolism\n    record: DDInter2:DDInter1951-DDInter743:csv+json, as of 2026-11-20\n  Mechanism derived by the rule engine (R2): 1 finding           [tier 2]\n    [tier 2 \u2014 mechanistic (retrieved premises); confidence moderate]\n      fluconazole \u2192 warfarin: fluconazole: cyp_inhibitor = CYP2C9 (moderate); also recorded by FDA:examples, Stockley2010:T1.3; warfarin: cyp_substrate = CYP2C9 (moderate); also recorded by Stockley2010:T1.3. exposure to warfarin may increase, with risk of toxicity [R-007, mechanism; Stockley's Drug Interactions, 9th ed. (2010), ch.1 pp.5, 7]  [FDA:dd_index:T2-2 \u00b7 as of 2023-06-05; FDA:examples \u00b7 as of 2026-05-29; rule:R-007]\n    exception (R-007): Onset is fast \u2014 two to three days \u2014 unlike induction, so toxicity can appear quickly.\n    exception (R-007): Significance depends on how far levels rise. If they stay inside the therapeutic range the interaction may not matter clinically.\n    exception (R-007): If the substrate is cleared by more than one isoenzyme, another route may take up the slack and blunt the effect.\n    exception (R-007): Knowing the isoenzyme is a good start but not a prediction: the text is explicit that in vitro findings do not always hold clinically, and gives a case where the observed direction was the opposite of the predicted one.\n    grades: Premise grades (within-field, not comparable to each other): cyp_inhibitor moderate, cyp_substrate moderate\n\n"
+    },
+    {
+      "names": [
+        "darunavir",
+        "posaconazole"
+      ],
+      "category": "tier2",
+      "lookup": {
+        "pair_key": [
+          "dk_CJBJHOAVZSMMDJ-HEXNFIEUSA-N",
+          "dk_RAGOYPUPXAKGKH-XAKZXMRKSA-N"
+        ],
+        "status": "not_documented",
+        "description": null,
+        "mechanism_text": null,
+        "severity_text": null,
+        "management_text": null,
+        "sources_searched": [
+          "DDInter2"
+        ],
+        "provenance": [
+          {
+            "kind": "retrieved",
+            "source": "DDInter2:no-record-for-pair",
+            "confidence": null,
+            "as_of": "2026-11-20",
+            "model_version": null
+          }
+        ]
+      },
+      "claims": [
+        {
+          "text": "posaconazole \u2192 darunavir: posaconazole: cyp_inhibitor = CYP3A (strong); darunavir: cyp_substrate = CYP3A (strong); also recorded by Stockley2010:T1.4. exposure to darunavir may increase, with risk of toxicity [R-007, mechanism; Stockley's Drug Interactions, 9th ed. (2010), ch.1 pp.5, 7]",
+          "mechanism": "cyp_inhibition",
+          "tier": 2,
+          "confidence_band": "moderate",
+          "provenance": [
+            {
+              "kind": "retrieved",
+              "source": "FDA:examples",
+              "confidence": null,
+              "as_of": "2026-05-29",
+              "model_version": null
+            },
+            {
+              "kind": "retrieved",
+              "source": "FDA:examples",
+              "confidence": null,
+              "as_of": "2026-05-29",
+              "model_version": null
+            },
+            {
+              "kind": "inferred",
+              "source": "rule:R-007",
+              "confidence": null,
+              "as_of": null,
+              "model_version": null
+            }
+          ],
+          "framing": "risk"
+        }
+      ],
+      "findings": [
+        {
+          "rule_id": "R-007",
+          "mechanism": "cyp_inhibition",
+          "perpetrator": "dk_RAGOYPUPXAKGKH-XAKZXMRKSA-N",
+          "victim": "dk_CJBJHOAVZSMMDJ-HEXNFIEUSA-N",
+          "direction": "exposure to darunavir may increase, with risk of toxicity",
+          "premises": [
+            {
+              "statement": "posaconazole: cyp_inhibitor = CYP3A (strong)",
+              "claim": {
+                "field": "cyp_inhibitor",
+                "value": "CYP3A",
+                "strength": "strong",
+                "grade_conflict": null,
+                "provenance": {
+                  "kind": "retrieved",
+                  "source": "FDA:examples",
+                  "confidence": null,
+                  "as_of": "2026-05-29",
+                  "model_version": null
+                },
+                "needs_review": false,
+                "parent_class": null,
+                "probe_substrate": false
+              }
+            },
+            {
+              "statement": "darunavir: cyp_substrate = CYP3A (strong); also recorded by Stockley2010:T1.4",
+              "claim": {
+                "field": "cyp_substrate",
+                "value": "CYP3A",
+                "strength": "strong",
+                "grade_conflict": null,
+                "provenance": {
+                  "kind": "retrieved",
+                  "source": "FDA:examples",
+                  "confidence": null,
+                  "as_of": "2026-05-29",
+                  "model_version": null
+                },
+                "needs_review": false,
+                "parent_class": null,
+                "probe_substrate": false
+              }
+            }
+          ],
+          "citation": "Stockley's Drug Interactions, 9th ed. (2010), ch.1 pp.5, 7",
+          "exceptions": [
+            "Onset is fast \u2014 two to three days \u2014 unlike induction, so toxicity can appear quickly.",
+            "Significance depends on how far levels rise. If they stay inside the therapeutic range the interaction may not matter clinically.",
+            "If the substrate is cleared by more than one isoenzyme, another route may take up the slack and blunt the effect.",
+            "Knowing the isoenzyme is a good start but not a prediction: the text is explicit that in vitro findings do not always hold clinically, and gives a case where the observed direction was the opposite of the predicted one.",
+            "Premise grades (within-field, not comparable to each other): cyp_inhibitor strong, cyp_substrate strong"
+          ],
+          "weakest_premise_kind": "retrieved",
+          "min_premise_confidence": null
+        }
+      ],
+      "p1": [
+        {
+          "drug_key": "dk_CJBJHOAVZSMMDJ-HEXNFIEUSA-N",
+          "drug": "darunavir",
+          "status": "missing_independent_substrate",
+          "property": "experimental CYP3A4 inhibition",
+          "field": "cyp_inhibitor",
+          "target": "CHEMBL340",
+          "ic50_cutoff_nm": 10000.0,
+          "model_version": "p1-chembl-cyp3a4-v1",
+          "as_of": "2026-11-23",
+          "training_source": "ChEMBL:CHEMBL340",
+          "probability": null,
+          "max_train_tanimoto": null,
+          "in_domain": null,
+          "domain_floor": 0.3,
+          "threshold": 0.6443414492336824
+        },
+        {
+          "drug_key": "dk_RAGOYPUPXAKGKH-XAKZXMRKSA-N",
+          "drug": "posaconazole",
+          "status": "retrieved_property",
+          "property": "experimental CYP3A4 inhibition",
+          "field": "cyp_inhibitor",
+          "target": "CHEMBL340",
+          "ic50_cutoff_nm": 10000.0,
+          "model_version": "p1-chembl-cyp3a4-v1",
+          "as_of": "2026-11-23",
+          "training_source": "ChEMBL:CHEMBL340",
+          "probability": null,
+          "max_train_tanimoto": null,
+          "in_domain": null,
+          "domain_floor": 0.3,
+          "threshold": 0.6443414492336824
+        }
+      ],
+      "text": "Research prototype \u2014 not for clinical use.\n\nInteraction sources searched: DDInter2 2.0 (as of 2026-11-20).\nDrug property sources (these describe individual drugs' properties only and are not a source of interaction records): FDA:dd_index 2023-06-05 (as of 2023-06-05), FDA:examples 2026-05-29 (as of 2026-05-29), Stockley2010 9th ed. (2010), ch.1 Tables 1.2-1.4.\n2 drugs, 1 unordered pair analysed. Each pair is assessed on its own; there is no combined score.\n\nInputs\n  \"darunavir\" \u2192 darunavir  (small molecule; structure available)  [dk_CJBJHOAVZSMMDJ-HEXNFIEUSA-N]\n  \"posaconazole\" \u2192 posaconazole  (small molecule; structure available)  [dk_RAGOYPUPXAKGKH-XAKZXMRKSA-N]\n\ndarunavir + posaconazole\n  Summary: \u2605 DERIVED ONLY \u2014 mechanism R-007 (tier 2) from retrieved drug properties. No interaction record found in the sources searched (DDInter2).\n  No interaction record found in the sources searched (DDInter2).\n  Mechanism derived by the rule engine (R2): 1 finding           [tier 2]\n    [tier 2 \u2014 mechanistic (retrieved premises); confidence moderate]\n      posaconazole \u2192 darunavir: posaconazole: cyp_inhibitor = CYP3A (strong); darunavir: cyp_substrate = CYP3A (strong); also recorded by Stockley2010:T1.4. exposure to darunavir may increase, with risk of toxicity [R-007, mechanism; Stockley's Drug Interactions, 9th ed. (2010), ch.1 pp.5, 7]  [FDA:examples \u00b7 as of 2026-05-29; FDA:examples \u00b7 as of 2026-05-29; rule:R-007]\n    P1 darunavir \u00b7 experimental CYP3A4 inhibition (IC50 \u2264 10000 nM). The partner lacks an independently retrieved FDA substrate premise. [p1-chembl-cyp3a4-v1; ChEMBL:CHEMBL340; as of 2026-11-23]\n    P1 posaconazole \u00b7 experimental CYP3A4 inhibition (IC50 \u2264 10000 nM). Retrieved inhibitor evidence took priority. [p1-chembl-cyp3a4-v1; ChEMBL:CHEMBL340; as of 2026-11-23]\n    P1 measures a laboratory endpoint. Clinical interaction probability and severity remain unvalidated.\n    exception (R-007): Onset is fast \u2014 two to three days \u2014 unlike induction, so toxicity can appear quickly.\n    exception (R-007): Significance depends on how far levels rise. If they stay inside the therapeutic range the interaction may not matter clinically.\n    exception (R-007): If the substrate is cleared by more than one isoenzyme, another route may take up the slack and blunt the effect.\n    exception (R-007): Knowing the isoenzyme is a good start but not a prediction: the text is explicit that in vitro findings do not always hold clinically, and gives a case where the observed direction was the opposite of the predicted one.\n    grades: Premise grades (within-field, not comparable to each other): cyp_inhibitor strong, cyp_substrate strong\n\n"
+    },
+    {
+      "names": [
+        "triazolam",
+        "econazole"
+      ],
+      "category": "tier3",
+      "lookup": {
+        "pair_key": [
+          "dk_JOFWLTCLBGQGBO-UHFFFAOYSA-N",
+          "dk_LEZWWPYKPKIXLL-UHFFFAOYSA-N"
+        ],
+        "status": "not_documented",
+        "description": null,
+        "mechanism_text": null,
+        "severity_text": null,
+        "management_text": null,
+        "sources_searched": [
+          "DDInter2"
+        ],
+        "provenance": [
+          {
+            "kind": "retrieved",
+            "source": "DDInter2:no-record-for-pair",
+            "confidence": null,
+            "as_of": "2026-11-20",
+            "model_version": null
+          }
+        ]
+      },
+      "claims": [
+        {
+          "text": "econazole \u2192 triazolam: econazole: cyp_inhibitor = CYP3A; triazolam: cyp_substrate = CYP3A (strong); also recorded by FDA:examples, Stockley2010:T1.4. exposure to triazolam may increase, with risk of toxicity [R-007, mechanism; Stockley's Drug Interactions, 9th ed. (2010), ch.1 pp.5, 7]",
+          "mechanism": "cyp_inhibition",
+          "tier": 3,
+          "confidence_band": "low",
+          "provenance": [
+            {
+              "kind": "predicted",
+              "source": "model:p1-chembl-cyp3a4-v1:ChEMBL:CHEMBL340",
+              "confidence": 0.9608704787477416,
+              "as_of": "2026-11-23",
+              "model_version": "p1-chembl-cyp3a4-v1"
+            },
+            {
+              "kind": "retrieved",
+              "source": "FDA:dd_index:T2-1",
+              "confidence": null,
+              "as_of": "2023-06-05",
+              "model_version": null
+            },
+            {
+              "kind": "inferred",
+              "source": "rule:R-007",
+              "confidence": null,
+              "as_of": null,
+              "model_version": null
+            }
+          ],
+          "framing": "risk"
+        }
+      ],
+      "findings": [
+        {
+          "rule_id": "R-007",
+          "mechanism": "cyp_inhibition",
+          "perpetrator": "dk_LEZWWPYKPKIXLL-UHFFFAOYSA-N",
+          "victim": "dk_JOFWLTCLBGQGBO-UHFFFAOYSA-N",
+          "direction": "exposure to triazolam may increase, with risk of toxicity",
+          "premises": [
+            {
+              "statement": "econazole: cyp_inhibitor = CYP3A",
+              "claim": {
+                "field": "cyp_inhibitor",
+                "value": "CYP3A",
+                "strength": "unknown",
+                "grade_conflict": null,
+                "provenance": {
+                  "kind": "predicted",
+                  "source": "model:p1-chembl-cyp3a4-v1:ChEMBL:CHEMBL340",
+                  "confidence": 0.9608704787477416,
+                  "as_of": "2026-11-23",
+                  "model_version": "p1-chembl-cyp3a4-v1"
+                },
+                "needs_review": false,
+                "parent_class": null,
+                "probe_substrate": false
+              }
+            },
+            {
+              "statement": "triazolam: cyp_substrate = CYP3A (strong); also recorded by FDA:examples, Stockley2010:T1.4",
+              "claim": {
+                "field": "cyp_substrate",
+                "value": "CYP3A",
+                "strength": "strong",
+                "grade_conflict": null,
+                "provenance": {
+                  "kind": "retrieved",
+                  "source": "FDA:dd_index:T2-1",
+                  "confidence": null,
+                  "as_of": "2023-06-05",
+                  "model_version": null
+                },
+                "needs_review": false,
+                "parent_class": null,
+                "probe_substrate": false
+              }
+            }
+          ],
+          "citation": "Stockley's Drug Interactions, 9th ed. (2010), ch.1 pp.5, 7",
+          "exceptions": [
+            "Onset is fast \u2014 two to three days \u2014 unlike induction, so toxicity can appear quickly.",
+            "Significance depends on how far levels rise. If they stay inside the therapeutic range the interaction may not matter clinically.",
+            "If the substrate is cleared by more than one isoenzyme, another route may take up the slack and blunt the effect.",
+            "Knowing the isoenzyme is a good start but not a prediction: the text is explicit that in vitro findings do not always hold clinically, and gives a case where the observed direction was the opposite of the predicted one.",
+            "Premise grades (within-field, not comparable to each other): cyp_substrate strong"
+          ],
+          "weakest_premise_kind": "predicted",
+          "min_premise_confidence": 0.9608704787477416
+        }
+      ],
+      "p1": [
+        {
+          "drug_key": "dk_JOFWLTCLBGQGBO-UHFFFAOYSA-N",
+          "drug": "triazolam",
+          "status": "missing_independent_substrate",
+          "property": "experimental CYP3A4 inhibition",
+          "field": "cyp_inhibitor",
+          "target": "CHEMBL340",
+          "ic50_cutoff_nm": 10000.0,
+          "model_version": "p1-chembl-cyp3a4-v1",
+          "as_of": "2026-11-23",
+          "training_source": "ChEMBL:CHEMBL340",
+          "probability": null,
+          "max_train_tanimoto": null,
+          "in_domain": null,
+          "domain_floor": 0.3,
+          "threshold": 0.6443414492336824
+        },
+        {
+          "drug_key": "dk_LEZWWPYKPKIXLL-UHFFFAOYSA-N",
+          "drug": "econazole",
+          "status": "accepted",
+          "property": "experimental CYP3A4 inhibition",
+          "field": "cyp_inhibitor",
+          "target": "CHEMBL340",
+          "ic50_cutoff_nm": 10000.0,
+          "model_version": "p1-chembl-cyp3a4-v1",
+          "as_of": "2026-11-23",
+          "training_source": "ChEMBL:CHEMBL340",
+          "probability": 0.9608704787477416,
+          "max_train_tanimoto": 0.7142857313156128,
+          "in_domain": true,
+          "domain_floor": 0.3,
+          "threshold": 0.6443414492336824
+        }
+      ],
+      "text": "Research prototype \u2014 not for clinical use.\n\nInteraction sources searched: DDInter2 2.0 (as of 2026-11-20).\nDrug property sources (these describe individual drugs' properties only and are not a source of interaction records): FDA:dd_index 2023-06-05 (as of 2023-06-05), FDA:examples 2026-05-29 (as of 2026-05-29), Stockley2010 9th ed. (2010), ch.1 Tables 1.2-1.4.\n2 drugs, 1 unordered pair analysed. Each pair is assessed on its own; there is no combined score.\n\nInputs\n  \"triazolam\" \u2192 triazolam  (small molecule; structure available)  [dk_JOFWLTCLBGQGBO-UHFFFAOYSA-N]\n  \"econazole\" \u2192 econazole  (small molecule; structure available)  [dk_LEZWWPYKPKIXLL-UHFFFAOYSA-N]\n\ntriazolam + econazole\n  Summary: \u2605 DERIVED ONLY \u2014 mechanism R-007 (tier 3) from retrieved and experimental predicted drug properties. No interaction record found in the sources searched (DDInter2).\n  No interaction record found in the sources searched (DDInter2).\n  Mechanism derived by the rule engine (R2): 1 finding           [tier 3]\n    [tier 3 \u2014 mechanistic (predicted premise or class-level rule); confidence low]\n      econazole \u2192 triazolam: econazole: cyp_inhibitor = CYP3A; triazolam: cyp_substrate = CYP3A (strong); also recorded by FDA:examples, Stockley2010:T1.4. exposure to triazolam may increase, with risk of toxicity [R-007, mechanism; Stockley's Drug Interactions, 9th ed. (2010), ch.1 pp.5, 7]  [model:p1-chembl-cyp3a4-v1:ChEMBL:CHEMBL340 \u00b7 confidence 0.96 \u00b7 as of 2026-11-23; FDA:dd_index:T2-1 \u00b7 as of 2023-06-05; rule:R-007]\n    P1 triazolam \u00b7 experimental CYP3A4 inhibition (IC50 \u2264 10000 nM). The partner lacks an independently retrieved FDA substrate premise. [p1-chembl-cyp3a4-v1; ChEMBL:CHEMBL340; as of 2026-11-23]\n    P1 econazole \u00b7 experimental CYP3A4 inhibition (IC50 \u2264 10000 nM). Accepted as an ungraded experimental premise. Calibrated property probability 0.9609. Nearest training Tanimoto 0.7143. [p1-chembl-cyp3a4-v1; ChEMBL:CHEMBL340; as of 2026-11-23]\n    P1 measures a laboratory endpoint. Clinical interaction probability and severity remain unvalidated.\n    exception (R-007): Onset is fast \u2014 two to three days \u2014 unlike induction, so toxicity can appear quickly.\n    exception (R-007): Significance depends on how far levels rise. If they stay inside the therapeutic range the interaction may not matter clinically.\n    exception (R-007): If the substrate is cleared by more than one isoenzyme, another route may take up the slack and blunt the effect.\n    exception (R-007): Knowing the isoenzyme is a good start but not a prediction: the text is explicit that in vitro findings do not always hold clinically, and gives a case where the observed direction was the opposite of the predicted one.\n    grades: Premise grades (within-field, not comparable to each other): cyp_substrate strong\n\n"
+    },
+    {
+      "names": [
+        "erlotinib",
+        "ivabradine"
+      ],
+      "category": "abstention",
+      "lookup": {
+        "pair_key": [
+          "dk_AAKJLRGGTJKAMG-UHFFFAOYSA-N",
+          "dk_ACRHBAYQBXXRTO-OAQYLSRUSA-N"
+        ],
+        "status": "not_documented",
+        "description": null,
+        "mechanism_text": null,
+        "severity_text": null,
+        "management_text": null,
+        "sources_searched": [
+          "DDInter2"
+        ],
+        "provenance": [
+          {
+            "kind": "retrieved",
+            "source": "DDInter2:no-record-for-pair",
+            "confidence": null,
+            "as_of": "2026-11-20",
+            "model_version": null
+          }
+        ]
+      },
+      "claims": [],
+      "findings": [],
+      "p1": [
+        {
+          "drug_key": "dk_AAKJLRGGTJKAMG-UHFFFAOYSA-N",
+          "drug": "erlotinib",
+          "status": "below_threshold",
+          "property": "experimental CYP3A4 inhibition",
+          "field": "cyp_inhibitor",
+          "target": "CHEMBL340",
+          "ic50_cutoff_nm": 10000.0,
+          "model_version": "p1-chembl-cyp3a4-v1",
+          "as_of": "2026-11-23",
+          "training_source": "ChEMBL:CHEMBL340",
+          "probability": 0.15099960402390258,
+          "max_train_tanimoto": 0.6724137663841248,
+          "in_domain": true,
+          "domain_floor": 0.3,
+          "threshold": 0.6443414492336824,
+          "phrase": "Below the model's reporting threshold."
+        },
+        {
+          "drug_key": "dk_ACRHBAYQBXXRTO-OAQYLSRUSA-N",
+          "drug": "ivabradine",
+          "status": "missing_independent_substrate",
+          "property": "experimental CYP3A4 inhibition",
+          "field": "cyp_inhibitor",
+          "target": "CHEMBL340",
+          "ic50_cutoff_nm": 10000.0,
+          "model_version": "p1-chembl-cyp3a4-v1",
+          "as_of": "2026-11-23",
+          "training_source": "ChEMBL:CHEMBL340",
+          "probability": null,
+          "max_train_tanimoto": null,
+          "in_domain": null,
+          "domain_floor": 0.3,
+          "threshold": 0.6443414492336824
+        }
+      ],
+      "text": "Research prototype \u2014 not for clinical use.\n\nInteraction sources searched: DDInter2 2.0 (as of 2026-11-20).\nDrug property sources (these describe individual drugs' properties only and are not a source of interaction records): FDA:dd_index 2023-06-05 (as of 2023-06-05), FDA:examples 2026-05-29 (as of 2026-05-29), Stockley2010 9th ed. (2010), ch.1 Tables 1.2-1.4.\n2 drugs, 1 unordered pair analysed. Each pair is assessed on its own; there is no combined score.\n\nInputs\n  \"erlotinib\" \u2192 erlotinib  (small molecule; structure available)  [dk_AAKJLRGGTJKAMG-UHFFFAOYSA-N]\n  \"ivabradine\" \u2192 ivabradine  (small molecule; structure available)  [dk_ACRHBAYQBXXRTO-OAQYLSRUSA-N]\n\nerlotinib + ivabradine\n  Summary: nothing retrieved and no mechanism derived \u2014 the reasons are stated below.\n  No interaction record found in the sources searched (DDInter2).\n  No mechanistic route identified from the available properties. 2 rule(s) matched in part and were discarded as incomplete.\n    P1 erlotinib \u00b7 experimental CYP3A4 inhibition (IC50 \u2264 10000 nM). Below the model's reporting threshold. Calibrated property probability 0.1510. Nearest training Tanimoto 0.6724. [p1-chembl-cyp3a4-v1; ChEMBL:CHEMBL340; as of 2026-11-23]\n    P1 ivabradine \u00b7 experimental CYP3A4 inhibition (IC50 \u2264 10000 nM). The partner lacks an independently retrieved FDA substrate premise. [p1-chembl-cyp3a4-v1; ChEMBL:CHEMBL340; as of 2026-11-23]\n    P1 measures a laboratory endpoint. Clinical interaction probability and severity remain unvalidated.\n    Why no mechanism \u2014 the state that applies is marked [x]:\n      [ ] 1. no rule matched any part of these drugs' properties\n      [x] 2. matched in part, then discarded as incomplete: R-007, R-008\n      [ ] 3. matched fully, but the weakest predicted premise is below TAU_RULE (0.50) \u2014 cannot apply here: every property claim on this pair is retrieved, and TAU_RULE gates predicted premises only\n\n"
+    }
+  ],
+  "regimen": [
+    "warfarin",
+    "fluconazole",
+    "darunavir",
+    "posaconazole",
+    "triazolam",
+    "econazole"
+  ],
+  "pair_count": 15,
+  "regimen_pairs": [
+    {
+      "names": [
+        "warfarin",
+        "fluconazole"
+      ],
+      "lookup_tier": 1,
+      "rule_tiers": [
+        2
+      ]
+    },
+    {
+      "names": [
+        "warfarin",
+        "darunavir"
+      ],
+      "lookup_tier": 1,
+      "rule_tiers": []
+    },
+    {
+      "names": [
+        "warfarin",
+        "posaconazole"
+      ],
+      "lookup_tier": 1,
+      "rule_tiers": []
+    },
+    {
+      "names": [
+        "warfarin",
+        "triazolam"
+      ],
+      "lookup_tier": 1,
+      "rule_tiers": []
+    },
+    {
+      "names": [
+        "warfarin",
+        "econazole"
+      ],
+      "lookup_tier": null,
+      "rule_tiers": []
+    },
+    {
+      "names": [
+        "fluconazole",
+        "darunavir"
+      ],
+      "lookup_tier": null,
+      "rule_tiers": [
+        2
+      ]
+    },
+    {
+      "names": [
+        "fluconazole",
+        "posaconazole"
+      ],
+      "lookup_tier": 1,
+      "rule_tiers": []
+    },
+    {
+      "names": [
+        "fluconazole",
+        "triazolam"
+      ],
+      "lookup_tier": 1,
+      "rule_tiers": [
+        2
+      ]
+    },
+    {
+      "names": [
+        "fluconazole",
+        "econazole"
+      ],
+      "lookup_tier": 1,
+      "rule_tiers": []
+    },
+    {
+      "names": [
+        "darunavir",
+        "posaconazole"
+      ],
+      "lookup_tier": null,
+      "rule_tiers": [
+        2
+      ]
+    },
+    {
+      "names": [
+        "darunavir",
+        "triazolam"
+      ],
+      "lookup_tier": 1,
+      "rule_tiers": []
+    },
+    {
+      "names": [
+        "darunavir",
+        "econazole"
+      ],
+      "lookup_tier": null,
+      "rule_tiers": [
+        3
+      ]
+    },
+    {
+      "names": [
+        "posaconazole",
+        "triazolam"
+      ],
+      "lookup_tier": 1,
+      "rule_tiers": [
+        2
+      ]
+    },
+    {
+      "names": [
+        "posaconazole",
+        "econazole"
+      ],
+      "lookup_tier": null,
+      "rule_tiers": []
+    },
+    {
+      "names": [
+        "triazolam",
+        "econazole"
+      ],
+      "lookup_tier": null,
+      "rule_tiers": [
+        3
+      ]
+    }
+  ]
+}

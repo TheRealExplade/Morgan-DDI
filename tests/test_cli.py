@@ -239,7 +239,9 @@ def test_property_sources_are_not_listed_as_interaction_sources(svc):
     assert "Interaction sources searched:" in head
     assert F.SOURCE_EXAMPLES not in head          # the whole point
     assert "DDInter2" in head
-    assert "document no pair" in rest and F.SOURCE_EXAMPLES in rest
+    assert "not a source of interaction records" in rest and F.SOURCE_EXAMPLES in rest
+    from ddi import phrases
+    assert phrases.forbidden_hits(line) == []      # the reworded line passes the guard
 
 
 def test_rendered_check_output_passes_the_phrase_guard(svc):

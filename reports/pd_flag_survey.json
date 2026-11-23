@@ -1,8 +1,8 @@
 {
   "map_version": "pd_flag_map.v1",
   "featurisable_drugs": 1528,
-  "identified_drugs": 2094,
-  "metabolic_population_drugs": 228,
+  "identified_drugs": 2099,
+  "metabolic_population_drugs": 304,
   "with_epc": 1091,
   "with_moa": 1441,
   "flag_populations": {
@@ -110,8 +110,8 @@
         ]
       },
       "metabolic_population": {
-        "pairs": 91,
-        "documented": 91,
+        "pairs": 136,
+        "documented": 136,
         "undocumented": 0,
         "undocumented_ddinter_covers_both": 0,
         "undocumented_ddinter_does_not_cover_both": 0,
@@ -237,8 +237,8 @@
         ]
       },
       "metabolic_population": {
-        "pairs": 15,
-        "documented": 15,
+        "pairs": 21,
+        "documented": 21,
         "undocumented": 0,
         "undocumented_ddinter_covers_both": 0,
         "undocumented_ddinter_does_not_cover_both": 0,
@@ -334,8 +334,8 @@
         ]
       },
       "metabolic_population": {
-        "pairs": 0,
-        "documented": 0,
+        "pairs": 3,
+        "documented": 3,
         "undocumented": 0,
         "undocumented_ddinter_covers_both": 0,
         "undocumented_ddinter_does_not_cover_both": 0,
@@ -495,8 +495,8 @@
         ]
       },
       "metabolic_population_only": {
-        "pairs": 3,
-        "documented": 3,
+        "pairs": 6,
+        "documented": 6,
         "undocumented": 0,
         "undocumented_ddinter_covers_both": 0,
         "undocumented_ddinter_does_not_cover_both": 0,

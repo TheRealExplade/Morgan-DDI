@@ -85,6 +85,19 @@ def rules_section(svc, a, b, prior):
     templates = list(_templates())
     fireable = [t for t in templates if t.can_fire]
     props_a, props_b = _properties(svc, a.drug_key), _properties(svc, b.drug_key)
+    extra_lines, extra_record = [], {}
+    predictor = getattr(svc, "property_predictor", None)
+    if predictor is not None and fireable:
+        doc = next((s for s in prior if s.route == "documented"), None)
+        status = ((doc.record or {}).get("documented_interaction") or {}).get("status") if doc else None
+        (props_a, props_b), assessments = predictor.rule_inputs(
+            status, (a, b), (props_a, props_b), svc.store)
+        if assessments:
+            from ddi.property_ml.runtime import assessment_lines
+            extra_lines = ["  " + line for line in assessment_lines(assessments)]
+            extra_record = {
+                "p1_assessments": assessments,
+                "rule_inputs": [p.model_dump(mode="json") for p in (props_a, props_b)]}
     have_properties = bool(props_a.claims or props_b.claims)
 
     if not fireable:
@@ -95,9 +108,10 @@ def rules_section(svc, a, b, prior):
     gaps = data_gap_lines(svc, (a, b), (props_a, props_b))
     if not have_properties:
         report = EngineReport()
-        return _Section("rules", [phrases.NO_MECHANISM, *gaps,
+        return _Section("rules", [phrases.NO_MECHANISM, *gaps, *extra_lines,
                                   *why_no_mechanism(report, [], (props_a, props_b))],
-                        record={"discarded_incomplete": {}, "property_claims": [0, 0]})
+                        record={"discarded_incomplete": {}, "property_claims": [0, 0],
+                                **extra_record})
 
     report = EngineReport()
     names = {a.drug_key: a.canonical_name, b.drug_key: b.canonical_name}
@@ -116,10 +130,10 @@ def rules_section(svc, a, b, prior):
     if not rule_claims:
         sub = [f for f in findings
                if below_rule_threshold(f.weakest_premise_kind, f.min_premise_confidence)]
-        return _Section("rules", rule_notes + gaps
+        return _Section("rules", rule_notes + gaps + extra_lines
                         + why_no_mechanism(report, sub, (props_a, props_b)),
                         record={"discarded_incomplete": dict(report.discarded_incomplete),
-                                "reconciled": result.model_dump(mode="json")})
+                                "reconciled": result.model_dump(mode="json"), **extra_record})
     k = len(rule_claims)
     lines = [f"Mechanism derived by the rule engine (R2): {k} finding{'s' if k > 1 else ''}"]
     for c in rule_claims:
@@ -129,6 +143,7 @@ def rules_section(svc, a, b, prior):
                   f"{c.confidence_band}{framing}]", f"    {X2.sourced(c)}"]
     lines += [f"  {n}" for n in result.notes]
     lines += gaps
+    lines += extra_lines
     for c in rule_claims:
         lines += [f"  grade conflict: {n}" for n in X2.grade_conflicts(c)]
     for f in findings:
@@ -147,7 +162,7 @@ def rules_section(svc, a, b, prior):
                   f": {e}" for e in f.exceptions]
     return _Section("rules", lines, tier=min(c.tier for c in rule_claims),
                     record={"findings": [f.model_dump(mode="json") for f in findings],
-                            "reconciled": result.model_dump(mode="json")})
+                            "reconciled": result.model_dump(mode="json"), **extra_record})
 
 
 def _Section(route, lines, tier=None, record=None):

@@ -2,7 +2,7 @@
 
 Map config/pd_flag_map.v1.yaml (pd_flag_map.v1), applied by the ingest's own loader. **Nothing is written to the store.** Flags nsaid, ssri, thrombolytic, thrombolytic_medrt_moa are outside the contract's pd_flag vocabulary: measured here, never ingested.
 
-Of 1,528 featurisable drugs, 1,091 have at least one EPC and 1,441 at least one MoA. Pharmacodynamic rules need no structure and no CYP/transporter data, so reach is measured over every identified drug (2,094: verified, not a mixture, biologics included).
+Of 1,528 featurisable drugs, 1,091 have at least one EPC and 1,441 at least one MoA. Pharmacodynamic rules need no structure and no CYP/transporter data, so reach is measured over every identified drug (2,099: verified, not a mixture, biologics included).
 
 ## Flag populations
 
@@ -33,7 +33,7 @@ Pairs in more than one rule count once on the 'any' row. The same counts restric
 |---|---:|---:|
 | R-020 | 90 / 0 | 12 / 0 |
 | R-021 | 36 / 3 | 3 / 0 |
-| R-022 | 188 / 4 | 3 / 0 |
+| R-022 | 188 / 4 | 6 / 0 |
 | R-023 | 72 / 11 | 18 / 1 |
 
 **Sensitivity — thrombolytics from MED-RT MoA** (adds alteplase, reteplase, tenecteplase, anistreplase, streptokinase, but also plasminogen and defibrotide; not clean): pairs / undocumented: R-021 136 / 18; R-022 356 / 7; R-023 136 / 27.
@@ -58,4 +58,4 @@ Undocumented cross-flag pairs:
 | R-017 | nephrotoxic | 0 | 0 | 0 | 0 | 0 |
 | R-018 | hyperkalaemic | 325 | 271 | 54 | 54 | 0 |
 
-On the metabolic population (`make reach`, 228 drugs), undocumented pairs with both drugs flagged: R-014 0, R-015 0, R-016 0, R-017 0, R-018 0.
+On the metabolic population (`make reach`, 304 drugs), undocumented pairs with both drugs flagged: R-014 0, R-015 0, R-016 0, R-017 0, R-018 0.

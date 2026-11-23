@@ -1,30 +1,65 @@
 {
-  "as_of": "2026-11-21",
+  "property_sources_counted": "all",
+  "property_sources": [
+    "FDA:dd_index",
+    "FDA:examples",
+    "Stockley2010"
+  ],
+  "evidence_populations": {
+    "metabolic": {
+      "drugs": 304,
+      "drugs_in_ddinter_graph": 285,
+      "pairs": 46056,
+      "documented": 22487,
+      "undocumented_ddinter_covers_both": 17983,
+      "undocumented_ddinter_does_not_cover_both": 5586
+    },
+    "pharmacodynamic": {
+      "drugs": 0,
+      "drugs_in_ddinter_graph": 0,
+      "pairs": 0,
+      "documented": 0,
+      "undocumented_ddinter_covers_both": 0,
+      "undocumented_ddinter_does_not_cover_both": 0
+    },
+    "intersection": {
+      "drugs": 0,
+      "drugs_in_ddinter_graph": 0,
+      "pairs": 0,
+      "documented": 0,
+      "undocumented_ddinter_covers_both": 0,
+      "undocumented_ddinter_does_not_cover_both": 0
+    }
+  },
+  "pharmacodynamic_reach": {
+    "active_rules": []
+  },
+  "as_of": "2026-11-23",
   "active_rules": [
     "R-004",
     "R-007",
     "R-008"
   ],
   "intended_entries": 8,
-  "characterised_drugs": 228,
-  "characterised_drugs_in_ddinter_graph": 214,
+  "characterised_drugs": 304,
+  "characterised_drugs_in_ddinter_graph": 285,
   "path_a_documented": {
-    "pairs": 13208,
-    "pairs_with_any_finding": 4078,
-    "pairs_with_risk_finding": 4077,
+    "pairs": 22487,
+    "pairs_with_any_finding": 7853,
+    "pairs_with_risk_finding": 7852,
     "pairs_with_intended_effect_finding": 1,
     "risk_pairs_by_rule": {
       "R-004": 195,
-      "R-007": 2568,
-      "R-008": 1367
+      "R-007": 5145,
+      "R-008": 2763
     },
     "intended_pairs_by_rule": {
       "R-007": 1
     },
     "risk_findings_by_rule": {
       "R-004": 265,
-      "R-007": 2610,
-      "R-008": 1371
+      "R-007": 5373,
+      "R-008": 2826
     },
     "intended_findings_by_rule": {
       "R-007": 1
@@ -33,106 +68,114 @@
       "dextromethorphan + quinidine"
     ],
     "risk_findings_by_rule_and_value": {
-      "R-007:CYP3A": 2072,
-      "R-008:CYP3A": 1255,
-      "R-007:CYP2D6": 318,
+      "R-007:CYP3A": 4133,
+      "R-008:CYP3A": 2550,
+      "R-007:CYP2D6": 708,
+      "R-007:CYP1A2": 232,
+      "R-007:CYP2C9": 134,
+      "R-008:CYP2C9": 108,
+      "R-007:CYP2C19": 95,
       "R-004:P-gp": 83,
-      "R-007:CYP1A2": 80,
       "R-004:OATP1B1": 75,
       "R-004:OATP1B3": 57,
       "R-007:CYP2C8": 57,
-      "R-007:CYP2C19": 44,
-      "R-008:CYP2C9": 39,
-      "R-007:CYP2C9": 35,
-      "R-008:CYP2C19": 33,
-      "R-008:CYP1A2": 25,
+      "R-008:CYP2C19": 56,
+      "R-008:CYP1A2": 47,
+      "R-008:CYP2B6": 38,
+      "R-008:CYP2D6": 21,
       "R-004:OAT3": 19,
       "R-004:BCRP": 18,
-      "R-008:CYP2B6": 13,
+      "R-007:CYP2B6": 14,
       "R-008:CYP2C8": 6,
       "R-004:MATE1": 4,
       "R-004:MATE2-K": 4,
-      "R-007:CYP2B6": 4,
       "R-004:OCT2": 3,
       "R-004:OAT1": 2
     }
   },
   "path_b_undocumented_ddinter_covers_both": {
-    "pairs": 9583,
-    "pairs_with_any_finding": 587,
-    "pairs_with_risk_finding": 586,
-    "pairs_with_intended_effect_finding": 1,
+    "pairs": 17983,
+    "pairs_with_any_finding": 1527,
+    "pairs_with_risk_finding": 1525,
+    "pairs_with_intended_effect_finding": 2,
     "risk_pairs_by_rule": {
       "R-004": 32,
-      "R-007": 342,
-      "R-008": 213
+      "R-007": 917,
+      "R-008": 587
     },
     "intended_pairs_by_rule": {
-      "R-007": 1
+      "R-007": 2
     },
     "risk_findings_by_rule": {
       "R-004": 36,
-      "R-007": 342,
-      "R-008": 215
+      "R-007": 919,
+      "R-008": 599
     },
     "intended_findings_by_rule": {
-      "R-007": 1
+      "R-007": 2
     },
     "intended_effect_pairs": [
+      "atazanavir + cobicistat",
       "cobicistat + darunavir"
     ],
     "risk_findings_by_rule_and_value": {
-      "R-007:CYP3A": 271,
-      "R-008:CYP3A": 198,
-      "R-007:CYP1A2": 20,
-      "R-007:CYP2D6": 17,
+      "R-007:CYP3A": 662,
+      "R-008:CYP3A": 546,
+      "R-007:CYP1A2": 97,
+      "R-007:CYP2D6": 70,
+      "R-007:CYP2C9": 47,
+      "R-007:CYP2C19": 23,
+      "R-008:CYP1A2": 19,
       "R-007:CYP2C8": 14,
+      "R-008:CYP2C19": 13,
       "R-004:P-gp": 12,
-      "R-007:CYP2C9": 10,
-      "R-008:CYP2C19": 9,
-      "R-007:CYP2C19": 8,
+      "R-008:CYP2D6": 9,
       "R-004:BCRP": 8,
       "R-004:OAT3": 8,
-      "R-008:CYP1A2": 5,
+      "R-007:CYP2B6": 6,
+      "R-008:CYP2B6": 6,
+      "R-008:CYP2C9": 4,
       "R-004:OATP1B1": 3,
       "R-004:OATP1B3": 3,
-      "R-007:CYP2B6": 2,
       "R-008:CYP2C8": 2,
-      "R-008:CYP2C9": 1,
       "R-004:MATE1": 1,
       "R-004:MATE2-K": 1
     }
   },
   "path_b_undocumented_ddinter_does_not_cover_both": {
-    "pairs": 3087,
-    "pairs_with_any_finding": 540,
-    "pairs_with_risk_finding": 540,
+    "pairs": 5586,
+    "pairs_with_any_finding": 949,
+    "pairs_with_risk_finding": 949,
     "pairs_with_intended_effect_finding": 0,
     "risk_pairs_by_rule": {
       "R-004": 34,
-      "R-007": 357,
-      "R-008": 165
+      "R-007": 644,
+      "R-008": 310
     },
     "intended_pairs_by_rule": {},
     "risk_findings_by_rule": {
       "R-004": 36,
-      "R-007": 375,
-      "R-008": 169
+      "R-007": 682,
+      "R-008": 318
     },
     "intended_findings_by_rule": {},
     "intended_effect_pairs": [],
     "risk_findings_by_rule_and_value": {
-      "R-007:CYP3A": 346,
-      "R-008:CYP3A": 163,
+      "R-007:CYP3A": 607,
+      "R-008:CYP3A": 286,
+      "R-007:CYP2C9": 26,
       "R-007:CYP2C8": 17,
+      "R-008:CYP2C9": 16,
+      "R-007:CYP1A2": 15,
       "R-004:OAT3": 13,
+      "R-007:CYP2C19": 12,
       "R-004:BCRP": 12,
-      "R-007:CYP1A2": 10,
+      "R-008:CYP2C19": 7,
+      "R-008:CYP2B6": 5,
+      "R-007:CYP2B6": 5,
       "R-004:P-gp": 5,
       "R-008:CYP1A2": 3,
       "R-004:OAT1": 2,
-      "R-008:CYP2B6": 2,
-      "R-007:CYP2B6": 2,
       "R-004:MATE1": 1,
       "R-004:MATE2-K": 1,
       "R-004:OCT2": 1,
@@ -147,135 +190,140 @@
         "metabolism": {
           "n": 66,
           "share": 0.338,
-          "base_share": 0.554
+          "base_share": 0.497
         },
         "absorption": {
           "n": 58,
           "share": 0.297,
-          "base_share": 0.039
+          "base_share": 0.03
         },
         "excretion": {
           "n": 36,
           "share": 0.185,
-          "base_share": 0.013
+          "base_share": 0.009
         },
         "synergy": {
           "n": 18,
           "share": 0.092,
-          "base_share": 0.205
+          "base_share": 0.245
         },
         "unknown": {
           "n": 12,
           "share": 0.062,
-          "base_share": 0.184
+          "base_share": 0.206
         },
         "others": {
           "n": 11,
           "share": 0.056,
-          "base_share": 0.019
+          "base_share": 0.017
         },
         "distribution": {
           "n": 6,
           "share": 0.031,
-          "base_share": 0.004
+          "base_share": 0.003
         }
       }
     },
     "R-007": {
-      "pairs": 2568,
+      "pairs": 5145,
       "actions": {
         "metabolism": {
-          "n": 2183,
-          "share": 0.85,
-          "base_share": 0.554
+          "n": 4097,
+          "share": 0.796,
+          "base_share": 0.497
         },
         "synergy": {
-          "n": 303,
-          "share": 0.118,
-          "base_share": 0.205
-        },
-        "absorption": {
-          "n": 87,
-          "share": 0.034,
-          "base_share": 0.039
+          "n": 748,
+          "share": 0.145,
+          "base_share": 0.245
         },
         "unknown": {
-          "n": 67,
-          "share": 0.026,
-          "base_share": 0.184
+          "n": 261,
+          "share": 0.051,
+          "base_share": 0.206
+        },
+        "absorption": {
+          "n": 122,
+          "share": 0.024,
+          "base_share": 0.03
         },
         "others": {
-          "n": 17,
-          "share": 0.007,
-          "base_share": 0.019
-        },
-        "excretion": {
-          "n": 12,
-          "share": 0.005,
-          "base_share": 0.013
+          "n": 50,
+          "share": 0.01,
+          "base_share": 0.017
         },
         "antagonism": {
-          "n": 2,
+          "n": 32,
+          "share": 0.006,
+          "base_share": 0.021
+        },
+        "excretion": {
+          "n": 30,
+          "share": 0.006,
+          "base_share": 0.009
+        },
+        "distribution": {
+          "n": 4,
           "share": 0.001,
-          "base_share": 0.013
+          "base_share": 0.003
         }
       }
     },
     "R-008": {
-      "pairs": 1367,
+      "pairs": 2763,
       "actions": {
         "metabolism": {
-          "n": 1215,
-          "share": 0.889,
-          "base_share": 0.554
+          "n": 2418,
+          "share": 0.875,
+          "base_share": 0.497
         },
         "synergy": {
-          "n": 108,
-          "share": 0.079,
-          "base_share": 0.205
-        },
-        "absorption": {
-          "n": 43,
-          "share": 0.031,
-          "base_share": 0.039
+          "n": 234,
+          "share": 0.085,
+          "base_share": 0.245
         },
         "unknown": {
-          "n": 29,
-          "share": 0.021,
-          "base_share": 0.184
+          "n": 74,
+          "share": 0.027,
+          "base_share": 0.206
         },
-        "distribution": {
-          "n": 14,
-          "share": 0.01,
-          "base_share": 0.004
+        "absorption": {
+          "n": 71,
+          "share": 0.026,
+          "base_share": 0.03
         },
         "others": {
-          "n": 9,
+          "n": 25,
+          "share": 0.009,
+          "base_share": 0.017
+        },
+        "distribution": {
+          "n": 18,
           "share": 0.007,
-          "base_share": 0.019
+          "base_share": 0.003
         },
         "antagonism": {
-          "n": 2,
-          "share": 0.001,
-          "base_share": 0.013
+          "n": 11,
+          "share": 0.004,
+          "base_share": 0.021
         },
         "excretion": {
-          "n": 1,
+          "n": 2,
           "share": 0.001,
-          "base_share": 0.013
+          "base_share": 0.009
         }
       }
     }
   },
   "documented_ddinter_action_base_rate": {
-    "metabolism": 0.554,
-    "synergy": 0.205,
-    "unknown": 0.184,
-    "absorption": 0.039,
-    "others": 0.019,
-    "antagonism": 0.013,
-    "excretion": 0.013,
-    "distribution": 0.004
+    "metabolism": 0.497,
+    "synergy": 0.245,
+    "unknown": 0.206,
+    "absorption": 0.03,
+    "antagonism": 0.021,
+    "others": 0.017,
+    "excretion": 0.009,
+    "distribution": 0.003
   },
-  "documented_pairs_in_set": 13208
+  "documented_pairs_in_set": 22487
 }

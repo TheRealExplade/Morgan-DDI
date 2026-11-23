@@ -333,8 +333,10 @@ class EngineReport:
 def _premise_sentence(spec: PremiseSpec, claim: PropertyClaim, drug_name: str,
                       also: list[str] = ()) -> str:
     extra = f"; also recorded by {', '.join(sorted(also))}" if also else ""
+    # A curated row awaiting expert sign-off says so wherever it is a premise.
+    review = " [source row awaiting pharmacologist review]" if claim.needs_review else ""
     return f"{drug_name}: {claim.field} = {claim.value}" + (
-        f" ({claim.strength})" if claim.strength != "unknown" else "") + extra
+        f" ({claim.strength})" if claim.strength != "unknown" else "") + review + extra
 
 
 def fire(props_a: DrugProperties, props_b: DrugProperties, *,

@@ -56,7 +56,7 @@ CASES = (
     Case("darunavir", "posaconazole",
          "★ THE CASE THE SYSTEM EXISTS FOR. No interaction record found in the sources "
          "searched (DDInter2), yet R-007 derives a CYP3A mechanism from the two drugs' "
-         "retrieved properties.",
+         "retrieved properties. Compare pair 6: same rule, same enzyme, same victim.",
          documented=False, fired=frozenset({("R-007", "CYP3A")}), framing="risk"),
     Case("posaconazole", "sildenafil",
          "★ Derived only, R-007 on CYP3A: a pair flagged during the R2 reach review "
@@ -69,8 +69,9 @@ CASES = (
          "★ Derived only, R-008: induction, so exposure FALLS — the other direction.",
          documented=False, fired=frozenset({("R-008", "CYP3A")}), framing="risk"),
     Case("cobicistat", "darunavir",
-         "A deliberate combination: the same CYP3A mechanism, framed as the INTENDED "
-         "EFFECT, with the curated rationale in place of the risk conclusion.",
+         "Pair 2's mechanism exactly (R-007, CYP3A, darunavir the victim) on a deliberate "
+         "combination: framed as the INTENDED EFFECT, the curated rationale in place of the "
+         "risk conclusion.",
          documented=False, fired=frozenset({("R-007", "CYP3A")}), framing="intended_effect"),
     Case("apixaban", "fluconazole",
          "LIMIT: a data gap. Documented, but apixaban has no property claims, so R-007 "
@@ -151,19 +152,163 @@ def verify(case: Case, rec: dict, text: str) -> None:
                          + "; ".join(problems))
 
 
-def main() -> None:
+FIELD_WORD = {"cyp_inhibitor": "inhibitor", "cyp_inducer": "inducer",
+              "cyp_substrate": "substrate", "transporter_inhibitor": "inhibitor",
+              "transporter_substrate": "substrate"}
+BRIEF_OUT = ROOT / "reports" / "demo_brief.txt"
+CATEGORIES = ("documented and derived", "derived only", "intended effect",
+              "documented, no mechanism derived", "nothing retrieved or derived")
+
+
+def run_all() -> list[dict]:
+    """ONE run: each pair through `ddi check --json` (verified) and `ddi check`.
+    Both renderings are built from this list, so they can never disagree."""
     runner = CliRunner()
-    out = [LEGEND]
+    out = []
     for i, case in enumerate(CASES, 1):
         rec = json.loads(_check(runner, case.a, case.b, "--json"))
         text = _check(runner, case.a, case.b)
         verify(case, rec, text)
-        out += ["", "-" * 78, f"Pair {i} of {len(CASES)}: {case.a} + {case.b}",
-                f"  {case.title}", "-" * 78, text.rstrip()]
-    doc = phrases.assert_no_forbidden("\n".join(out) + "\n")
-    OUT.write_text(doc, encoding="utf-8", newline="\n")
+        out.append({"i": i, "case": case, "rec": rec, "text": text})
+    return out
+
+
+def _sections(r: dict) -> dict:
+    return {s["route"]: s for s in r["rec"]["pairs"][0]["sections"]}
+
+
+def _findings(r: dict) -> list[dict]:
+    return ((_sections(r).get("rules") or {}).get("record") or {}).get("findings", [])
+
+
+def _names(r: dict) -> dict:
+    return {x["drug"]["drug_key"]: x["drug"]["canonical_name"] for x in r["rec"]["inputs"]}
+
+
+def contrast(results: list[dict]) -> str:
+    """Pairs 2 and 6: the same mechanism with opposite framings. Checked against
+    the data on every run, never asserted from the narration alone."""
+    def sig(r):
+        names = _names(r)
+        return {(f["rule_id"], f["premises"][0]["claim"]["value"], names[f["victim"]])
+                for f in _findings(r)}
+    s2, s6 = sig(results[1]), sig(results[5])
+    if s2 != s6 or len(s2) != 1:
+        raise SystemExit(f"pairs 2 and 6 no longer share one mechanism: {s2} vs {s6}")
+    (rule, enzyme, victim), = s2
+    return (f"Pairs 2 and 6 are the same mechanism with opposite framings: the same rule "
+            f"({rule}), the same enzyme ({enzyme}), the same victim ({victim}). In pair 2 it "
+            "is a risk; in pair 6 it is the therapy, because the combination is curated as "
+            "deliberate, with citations. The engine derives the mechanism both times and only "
+            "the cited framing differs: it is not naive pattern-matching.")
+
+
+def category(r: dict) -> str:
+    case = r["case"]
+    if case.framing == "intended_effect":
+        return "intended effect"
+    if case.fired:
+        return "documented and derived" if case.documented else "derived only"
+    return ("documented, no mechanism derived" if case.documented
+            else "nothing retrieved or derived")
+
+
+def render_full(results: list[dict]) -> str:
+    out = [LEGEND]
+    for r in results:
+        case = r["case"]
+        out += ["", "-" * 78, f"Pair {r['i']} of {len(CASES)}: {case.a} + {case.b}",
+                f"  {case.title}", "-" * 78, r["text"].rstrip()]
+    out += ["", "-" * 78, contrast(results)]
+    return phrases.assert_no_forbidden("\n".join(out) + "\n")
+
+
+def _sources_line(rec: dict) -> str:
+    def fmt(s):
+        version = s.get("version") if s.get("version") != s.get("as_of") else None
+        return (f"{s['source']} {version or ''}".strip()
+                + (f" (as of {s['as_of']})" if s.get("as_of") else ""))
+    inter = [fmt(s) for s in rec["sources"] if s.get("kind") == "interactions"]
+    props = [fmt(s) for s in rec["sources"] if s.get("kind") == "properties"]
+    return (f"Interaction records: {'; '.join(inter)}. Drug-property sources, which describe "
+            "individual drugs' properties only and are not a source of interaction records: "
+            f"{'; '.join(props)}.")
+
+
+def _premise(p: dict, name: str) -> str:
+    c = p["claim"]
+    grade = c["strength"] if c["strength"] != "unknown" else "ungraded"
+    review = ", needs review" if c.get("needs_review") else ""
+    return f"{name} {c['value']} {FIELD_WORD.get(c['field'], c['field'])} ({grade}{review})"
+
+
+def render_brief(results: list[dict]) -> str:
+    """About one screen: boilerplate once, about five lines per pair, a tally."""
+    from ddi.data.intended import load_intended
+    rationale = {tuple(sorted(e.pair_key)): e.rationale for e in load_intended()}
+    out = [cli.PROTOTYPE, _sources_line(results[0]["rec"]), ""]
+    for r in results:
+        case, pair = r["case"], r["rec"]["pairs"][0]
+        names, sec = _names(r), _sections(r)
+        doc, rules = sec["documented"], sec.get("rules") or {}
+        tiers = sorted({s["tier"] for s in pair["sections"] if s["tier"] is not None})
+        star = " ★" if case.fired and not case.documented else ""
+        out.append(f"{r['i']}. {case.a} + {case.b}{star}  "
+                   f"[{', '.join(f'tier {t}' for t in tiers) or 'no tier'}]")
+        out.append(f"   {case.title}")
+        d = doc["record"]["documented_interaction"]
+        if d["status"] == "documented":
+            cite = ", ".join(p["source"] for p in d["provenance"])
+            out.append(f"   record: {', '.join(d['sources_searched'])} {d['severity_text']}, "
+                       f"{d['mechanism_text']} [{cite}]")
+        else:
+            out.append(f"   record: {doc['lines'][0]}")
+        for f in _findings(r):
+            who = (names[f["perpetrator"]], names[f["victim"]])
+            prem = "; ".join(_premise(p, who[0] if i == 0 else who[1])
+                             for i, p in enumerate(f["premises"]))
+            if case.framing == "intended_effect":
+                concl = ("INTENDED EFFECT: " + rationale[tuple(pair["pair_key"])].rstrip(".")
+                         + "; the rule's risk conclusion does not apply")
+                tail = "risk exceptions withheld for an intended effect, see full output"
+            else:
+                n = sum(1 for e in f["exceptions"] if not e.startswith("Premise grades"))
+                concl, tail = f["direction"], f"{n} exceptions, see full output"
+            out.append(f"   {f['rule_id']} {who[0]} → {who[1]}: {prem}")
+            out.append(f"   ⇒ {concl}. [{f['citation']}] · {tail}")
+        if not _findings(r):
+            for ln in rules.get("lines", []):
+                if ln.strip().startswith("Data gap:"):
+                    name = ln.strip()[len("Data gap: "):].split(" has ")[0]
+                    out.append(f"   Data gap: {name} has 0 property claims; uncharacterised, "
+                               "not shown to lack the properties.")
+            partial = sorted((rules.get("record") or {}).get("discarded_incomplete", {}))
+            state = (f"matched in part, then discarded as incomplete ({', '.join(partial)})"
+                     if partial else "no rule matched any part of these drugs' properties")
+            out.append(f"   {phrases.NO_MECHANISM} State: {state}.")
+        out.append("")
+    tally = {}
+    for r in results:
+        tally[category(r)] = tally.get(category(r), 0) + 1
+    out += [contrast(results), "",
+            f"{len(results)} pairs: " + " · ".join(
+                f"{tally[k]} {k}" + (" ★" if k in ("derived only", "intended effect") else "")
+                for k in CATEGORIES if k in tally)
+            + ". Every exception and every source: make demo."]
+    return phrases.assert_no_forbidden("\n".join(out) + "\n")
+
+
+def build() -> tuple[str, str]:
+    results = run_all()
+    return render_full(results), render_brief(results)
+
+
+def main() -> None:
+    full, brief = build()
+    OUT.write_text(full, encoding="utf-8", newline="\n")
+    BRIEF_OUT.write_text(brief, encoding="utf-8", newline="\n")
     sys.stdout.reconfigure(encoding="utf-8")
-    sys.stdout.write(doc)
+    sys.stdout.write(brief if "--brief" in sys.argv[1:] else full)
 
 
 if __name__ == "__main__":

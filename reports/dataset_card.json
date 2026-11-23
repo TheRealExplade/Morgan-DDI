@@ -23,28 +23,37 @@
       "url": "https://www.fda.gov/drugs/drug-interactions-labeling/healthcare-professionals-fdas-examples-drugs-interact-cyp-enzymes-and-transporter-systems",
       "license": "Public domain (US federal government work)",
       "kind": "properties"
+    },
+    {
+      "source": "Stockley2010",
+      "version": "9th ed. (2010), ch.1 Tables 1.2-1.4",
+      "as_of": null,
+      "url": null,
+      "license": "All rights reserved; derived triples and page citations only",
+      "kind": "properties"
     }
   ],
   "drugs": {
-    "total": 2292,
+    "total": 2297,
     "by_identity_status": {
-      "verified": 2101,
+      "verified": 2106,
       "ambiguous": 121,
       "unresolved": 70
     },
     "verified_by_modality_structure": {
-      "small_molecule/available": 1552,
+      "small_molecule/available": 1557,
       "biologic/not_applicable": 249,
       "unknown/unavailable": 188,
       "small_molecule/unavailable": 105,
       "mixture/not_applicable": 7
     },
-    "featurisable": 1552,
+    "featurisable": 1557,
     "with_representation": 1528,
     "covered_by_source": {
       "DDInter2": 1984,
       "FDA:examples": 228,
-      "FDA:dd_index": 25
+      "FDA:dd_index": 25,
+      "Stockley2010": 174
     }
   },
   "pairs": {
@@ -273,11 +282,11 @@
             806
           ],
           [
-            "quetiapine",
+            "diltiazem",
             800
           ],
           [
-            "diltiazem",
+            "quetiapine",
             800
           ],
           [
@@ -287,10 +296,10 @@
         ],
         "base_rate_wider_denominator": {
           "universe_definition": "every structured drug in the store, including drugs appearing in no documented record",
-          "drugs": 1552,
-          "possible_pairs": 1203576,
-          "eligible_pairs": 1203576,
-          "base_rate": 0.169008
+          "drugs": 1557,
+          "possible_pairs": 1211346,
+          "eligible_pairs": 1211346,
+          "base_rate": 0.167924
         }
       }
     },
@@ -506,40 +515,43 @@
         ],
         "base_rate_wider_denominator": {
           "universe_definition": "every structured drug in the store, including drugs appearing in no documented record",
-          "drugs": 1552,
-          "possible_pairs": 1203576,
-          "eligible_pairs": 1156927,
-          "base_rate": 0.135501
+          "drugs": 1557,
+          "possible_pairs": 1211346,
+          "eligible_pairs": 1164697,
+          "base_rate": 0.134597
         }
       }
     }
   },
   "properties": {
-    "claims": 425,
+    "claims": 655,
     "claims_by_field": {
-      "cyp_inhibitor": 121,
-      "cyp_substrate": 120,
+      "cyp_substrate": 272,
+      "cyp_inhibitor": 181,
+      "cyp_inducer": 79,
       "transporter_inhibitor": 73,
-      "cyp_inducer": 61,
       "transporter_substrate": 50
     },
     "claims_by_source": {
       "FDA:examples": 394,
+      "Stockley2010": 230,
       "FDA:dd_index": 31
     },
-    "drugs_with_any_claim": 228,
+    "drugs_with_any_claim": 304,
+    "drugs_characterised_metabolic": 304,
+    "drugs_characterised_pharmacodynamic": 0,
     "coverage_by_family": {
       "cyp_substrate": {
-        "partial": 106,
-        "none": 122
+        "partial": 188,
+        "none": 104
       },
       "cyp_inhibitor": {
-        "none": 144,
-        "partial": 84
+        "none": 143,
+        "partial": 100
       },
       "cyp_inducer": {
         "none": 195,
-        "partial": 33
+        "partial": 34
       },
       "transporter_substrate": {
         "none": 196,
@@ -561,12 +573,12 @@
     },
     "reach": {
       "graph_drugs": 1977,
-      "graph_drugs_with_properties": 214,
-      "graph_drugs_featurisable_with_properties": 213,
+      "graph_drugs_with_properties": 285,
+      "graph_drugs_featurisable_with_properties": 283,
       "documented_pairs": 258946,
-      "pairs_both_endpoints": 13208,
-      "pairs_one_endpoint": 83196,
-      "pairs_neither_endpoint": 162542
+      "pairs_both_endpoints": 22487,
+      "pairs_one_endpoint": 100310,
+      "pairs_neither_endpoint": 136149
     },
     "label_support": {
       "cyp": {
@@ -574,20 +586,23 @@
           "by_field": {
             "cyp_substrate": {
               "strong": 8,
-              "moderate": 3
+              "moderate": 3,
+              "unknown": 19
             },
             "cyp_inhibitor": {
               "strong": 1,
               "moderate": 5,
-              "weak": 4
+              "weak": 4,
+              "unknown": 11
             },
             "cyp_inducer": {
-              "moderate": 3
+              "moderate": 3,
+              "unknown": 1
             }
           },
           "total_drugs": {
-            "cyp_substrate": 11,
-            "cyp_inhibitor": 10,
+            "cyp_substrate": 23,
+            "cyp_inhibitor": 15,
             "cyp_inducer": 3
           }
         },
@@ -595,36 +610,42 @@
           "by_field": {
             "cyp_substrate": {
               "strong": 1,
-              "moderate": 1
+              "moderate": 1,
+              "unknown": 4
             },
             "cyp_inhibitor": {
-              "weak": 4
+              "weak": 4,
+              "unknown": 3
             },
             "cyp_inducer": {
               "strong": 1,
               "moderate": 2,
-              "weak": 5
+              "weak": 5,
+              "unknown": 3
             }
           },
           "total_drugs": {
-            "cyp_substrate": 2,
-            "cyp_inhibitor": 4,
-            "cyp_inducer": 8
+            "cyp_substrate": 5,
+            "cyp_inhibitor": 5,
+            "cyp_inducer": 10
           }
         },
         "CYP2C8": {
           "by_field": {
             "cyp_substrate": {
               "strong": 2,
-              "moderate": 7
+              "moderate": 7,
+              "unknown": 3
             },
             "cyp_inhibitor": {
               "strong": 1,
               "moderate": 5,
-              "weak": 4
+              "weak": 4,
+              "unknown": 2
             },
             "cyp_inducer": {
-              "moderate": 1
+              "moderate": 1,
+              "unknown": 1
             }
           },
           "total_drugs": {
@@ -637,20 +658,23 @@
           "by_field": {
             "cyp_substrate": {
               "strong": 1,
-              "moderate": 4
+              "moderate": 4,
+              "unknown": 16
             },
             "cyp_inhibitor": {
               "moderate": 3,
-              "weak": 6
+              "weak": 6,
+              "unknown": 10
             },
             "cyp_inducer": {
               "moderate": 2,
-              "weak": 6
+              "weak": 6,
+              "unknown": 2
             }
           },
           "total_drugs": {
-            "cyp_substrate": 5,
-            "cyp_inhibitor": 9,
+            "cyp_substrate": 16,
+            "cyp_inhibitor": 13,
             "cyp_inducer": 8
           }
         },
@@ -658,12 +682,14 @@
           "by_field": {
             "cyp_substrate": {
               "strong": 2,
-              "moderate": 4
+              "moderate": 4,
+              "unknown": 7
             },
             "cyp_inhibitor": {
               "strong": 4,
               "moderate": 3,
-              "weak": 2
+              "weak": 2,
+              "unknown": 6
             },
             "cyp_inducer": {
               "strong": 1,
@@ -672,8 +698,8 @@
             }
           },
           "total_drugs": {
-            "cyp_substrate": 6,
-            "cyp_inhibitor": 9,
+            "cyp_substrate": 11,
+            "cyp_inhibitor": 12,
             "cyp_inducer": 7
           }
         },
@@ -681,40 +707,49 @@
           "by_field": {
             "cyp_substrate": {
               "strong": 8,
-              "moderate": 8
+              "moderate": 8,
+              "unknown": 24
             },
             "cyp_inhibitor": {
               "strong": 5,
               "moderate": 6,
-              "weak": 10
+              "weak": 10,
+              "unknown": 14
+            },
+            "cyp_inducer": {
+              "unknown": 1
             }
           },
           "total_drugs": {
-            "cyp_substrate": 16,
-            "cyp_inhibitor": 21
+            "cyp_substrate": 30,
+            "cyp_inhibitor": 26,
+            "cyp_inducer": 1
           }
         },
         "CYP3A": {
           "by_field": {
             "cyp_substrate": {
               "strong": 40,
-              "moderate": 20
+              "moderate": 20,
+              "unknown": 79
             },
             "cyp_inhibitor": {
               "strong": 14,
               "moderate": 11,
-              "weak": 20
+              "weak": 20,
+              "unknown": 14
             },
             "cyp_inducer": {
               "strong": 8,
               "moderate": 11,
-              "weak": 8
+              "weak": 8,
+              "unknown": 10
             }
           },
           "total_drugs": {
-            "cyp_substrate": 60,
-            "cyp_inhibitor": 45,
-            "cyp_inducer": 27
+            "cyp_substrate": 113,
+            "cyp_inhibitor": 48,
+            "cyp_inducer": 30
           }
         }
       },
@@ -866,6 +901,7 @@
         "drug": "apixaban",
         "in_store": true,
         "claims_now": 0,
+        "other_family_claims_now": 0,
         "reason": "Not in the FDA DDI tables. Its CYP3A / P-gp substrate status is stated in the Eliquis label, and extracting properties from label prose is a different problem from parsing the FDA tables; label parsing is out of scope. Accepted gap (2026-11-21)."
       }
     ]

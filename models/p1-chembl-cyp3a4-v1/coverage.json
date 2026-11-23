@@ -1,0 +1,43 @@
+{
+  "snapshot": "data\\ddi.sqlite",
+  "snapshot_sha256": "200e6327d327b5a9760332630b0a9a12dc06cc955388d81dc2ea3f6f014f6e24",
+  "model_version": "p1-chembl-cyp3a4-v1",
+  "verified_individual_drugs": 2099,
+  "retrieved_cyp3a_inhibitor": 48,
+  "independent_fda_substrate": 60,
+  "missing_cyp3a_inhibitor": 2051,
+  "eligible_for_similarity": 1389,
+  "scored_in_domain": 508,
+  "live_status": {
+    "below_threshold": 489,
+    "outside_domain": 878,
+    "seen_in_curated_export": 96,
+    "no_structure": 566,
+    "accepted": 19,
+    "near_training_duplicate": 3
+  },
+  "hypothesis_perpetrators": 19,
+  "withheld_or_abstained": 2032,
+  "undocumented_candidate_pairs": {
+    "DDInter covers both": {
+      "candidate_pairs": 82188,
+      "retrieved_rules_supported": 405,
+      "with_p1_rules_supported": 1076,
+      "pairs_with_p1_direction": 683,
+      "newly_supported": 671
+    },
+    "DDInter coverage incomplete": {
+      "candidate_pairs": 14433,
+      "retrieved_rules_supported": 421,
+      "with_p1_rules_supported": 487,
+      "pairs_with_p1_direction": 76,
+      "newly_supported": 66
+    }
+  },
+  "ddinter_action_cross_check": {
+    "eligible_records": 25164,
+    "metabolism_all": 9643,
+    "new_p1_hypotheses_if_record_held_back": 312,
+    "metabolism_among_new_p1_hypotheses": 212
+  }
+}
