@@ -18,6 +18,27 @@ ddi card                    # dataset statistics
 make test
 ```
 
+## Local research viewer
+
+From the repo root, with an existing `data/ddi.sqlite` (or after `make data`):
+
+```bash
+python -m pip install -r ui/requirements.txt
+make ui
+```
+
+Open [http://127.0.0.1:8000](http://127.0.0.1:8000). On Windows without Make,
+run `python -B -m ui.server`. Flask serves a single HTML page with a Pair view,
+eight demo presets and a List view for three to eight names. The page renders
+the same `ddi check --json` pipeline and shows the property and rule trace.
+
+The viewer opens SQLite read-only. It uses the same `DDI_DB`, `DDI_CACHE_DIR`
+and `DDI_OFFLINE=1` options as the CLI. New identity lookup responses stay in
+memory. The collapsed P2 panel loads saved research models on first use,
+which can take several seconds. It shows their scores independently of the
+interaction and mechanistic evidence. The requirements pin the RDKit and
+scikit-learn versions used by the saved feature and calibration artifacts.
+
 ## Limitations
 
 - **Identity resolution covers US clinical nomenclature.** Names are resolved

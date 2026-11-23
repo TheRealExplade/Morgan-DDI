@@ -67,3 +67,7 @@ pd-survey:
 # unaffected by construction (ddi.data.properties.EVIDENCE_FAMILIES).
 pd-flags:
 	$(PYTHON) -m ddi.data.pd_classes
+
+.PHONY: ui
+ui:
+	$(PYTHON) -B -m ui.server
