@@ -7,6 +7,8 @@ from ddi.drug_groups.data import CLASSES, vote
 from ddi.drug_groups.fit import accepted_threshold, bit_vector, chemical_groups
 from ddi.drug_groups.neighbour import STRATA, TanimotoNeighbours, band_metrics, ranked, strata, vote_score
 from ddi.drug_groups.runtime import ANCHORS, RULEBOOK, case_keys, rules_for
+from ddi.drug_groups.triage import flags_for, load
+from ddi.drug_groups.triage import run as triage_run
 
 
 def test_bounds_and_masked_labels_are_distinct():
@@ -101,6 +103,52 @@ def test_similarity_bands_split_rows_and_refuse_single_label_bands(tmp_path):
     # A row at .90 is outside every band: the domain stops at .85.
     assert sum(b["n"] for b in report["pooled"].values()) == len(rows) - 1
     assert report["pooled"]["[0.40,0.50)"]["released_minus_neighbour"] > 0
+
+
+def _candidate(pred_name, pred_group, ret_name=None, ret_group=None, rule="DG-002"):
+    premises = [{"kind": "predicted", "name": pred_name, "group": pred_group, "probability": .8}]
+    if ret_name:
+        premises.append({"kind": "retrieved", "name": ret_name, "group": ret_group})
+    return {"names": [pred_name, ret_name or "other"], "pair_key": ["a", "b"],
+            "both_DDInter_indexed": True,
+            "findings": [{"id": rule, "premises": premises}]}
+
+
+def test_triage_annotates_without_dropping_or_rewriting_any_candidate(tmp_path):
+    coverage = {"new_candidates": [
+        _candidate("benzalkonium", "herg", "cisapride", "herg"),       # excipient -> disqualified
+        _candidate("chlorpheniramine", "herg", "dofetilide", "herg"),  # contradicted -> disqualified
+        _candidate("meclizine", "herg", "ondansetron", "herg"),        # clean -> retained
+        _candidate("tamoxifen", "sert", "apixaban", "anticoagulant", rule="DG-004"),  # sert -> weakened
+    ]}
+    cov = tmp_path / "coverage.json"
+    cov.write_text(json.dumps(coverage), encoding="utf-8")
+    report = triage_run(cov, RULEBOOK.with_name("drug_group_triage.v1.json"), tmp_path / "t.json")
+
+    # Nothing is lost: every input candidate appears in the annotated output.
+    assert report["candidates_in"] == 4 == len(report["all_candidates_annotated"])
+    assert report["verdicts"] == {"disqualified": 2, "retained": 1, "weakened": 1}
+    assert report["retained_after_flagging"] == 1
+    assert report["retained_candidates"][0]["predicted_premises"] == [("meclizine", "herg")]
+    # A flagged candidate keeps its premises so a reviewer can overrule the flag.
+    flagged = [a for a in report["all_candidates_annotated"] if a["verdict"] == "disqualified"]
+    assert all(a["predicted_premises"] for a in flagged)
+    # The SERT route weakens but never disqualifies on its own.
+    sert = [a for a in report["all_candidates_annotated"] if a["predicted_premises"] == [("tamoxifen", "sert")]]
+    assert sert[0]["verdict"] == "weakened"
+    assert {m["kind"] for m in sert[0]["flags"]} == {"unreliable_premise_route"}
+
+
+def test_triage_flags_carry_a_basis_and_citation():
+    book, contradicted, exposure, routes = load(RULEBOOK.with_name("drug_group_triage.v1.json"))
+    assert book["needs_review"] is True
+    for entry in list(contradicted.values()) + list(exposure.values()):
+        assert entry["basis"].strip() and entry["url"].startswith("https://")
+    # Every exposure flag declares how strongly it bears on the candidate.
+    assert {e["severity"] for e in exposure.values()} <= {"disqualifying", "weakening"}
+    hits = flags_for({"premises": [{"kind": "predicted", "name": "benzalkonium", "group": "herg"}]},
+                     contradicted, exposure, routes)
+    assert any(h["severity"] == "disqualifying" for h in hits)
 
 
 def test_band_metrics_signs_follow_the_better_scorer():

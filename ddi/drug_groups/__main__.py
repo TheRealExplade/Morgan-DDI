@@ -5,7 +5,7 @@ import json
 from pathlib import Path
 
 from ddi.property_ml.train import write_json
-from . import data, fit, neighbour
+from . import data, fit, neighbour, triage
 from .runtime import Study
 
 
@@ -26,6 +26,10 @@ def main():
     bands = commands.add_parser("similarity-bands")
     bands.add_argument("--predictions", required=True, type=Path)
     bands.add_argument("--out", required=True, type=Path)
+    tri = commands.add_parser("triage")
+    tri.add_argument("--coverage", required=True, type=Path)
+    tri.add_argument("--flags", type=Path, default=Path("config/drug_group_triage.v1.json"))
+    tri.add_argument("--out", required=True, type=Path)
     for name in ("demo", "coverage"):
         command = commands.add_parser(name)
         command.add_argument("--db", required=True, type=Path)
@@ -44,6 +48,10 @@ def main():
         neighbour.run(args.snapshot, args.model_dir, args.out)
     elif args.command == "similarity-bands":
         neighbour.strata(args.predictions, args.out)
+    elif args.command == "triage":
+        report = triage.run(args.coverage, args.flags, args.out)
+        print(json.dumps({k: report[k] for k in
+                          ("candidates_in", "verdicts", "by_rule", "retained_after_flagging")}, indent=2))
     else:
         study = Study(args.db, args.model)
         if args.command == "demo":

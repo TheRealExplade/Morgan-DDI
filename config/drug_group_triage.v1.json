@@ -1,0 +1,104 @@
+{
+  "version": "drug-group-triage-v1",
+  "needs_review": true,
+  "note": "Curated annotations applied to candidate findings AFTER generation. They never delete, rewrite or renumber a finding: the 331 prediction-dependent candidates in coverage.json stay exactly as produced, and this file only marks which of them rest on a premise that independent evidence undercuts. Every entry carries its basis and citation. These are retrieved judgements about single-agent pharmacology and product context, not measurements of any pair, and they await expert sign-off.",
+  "generated_from": "reports/drug_group_v1/coverage.json",
+
+  "contradicted_premises": [
+    {
+      "drug": "chlorpheniramine",
+      "group": "herg",
+      "predicted_probability": 0.74747,
+      "basis": "A patch-clamp study of human hERG expressed in Xenopus oocytes reports IC50 15.6-25.5 uM across voltage conditions. This experiment calls a positive only at IC50 <=1 uM and low activity at >=10 uM, so the independent measurement falls on the low-activity side of the cutoff that defines the predicted class.",
+      "independent_of_training_source": true,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2766741/"
+    },
+    {
+      "drug": "hydroxyzine",
+      "group": "herg",
+      "predicted_probability": 0.83604,
+      "basis": "Direct hERG block is documented in Xenopus oocytes at IC50 about 5.9 uM, and pharmacovigilance review attributes 59 QT or torsade reports to hydroxyzine, almost all with contributing conditions or comedication. The channel activity is therefore real but about sixfold weaker than the <=1 uM bound this experiment's positive class asserts, so the prediction overstates potency even though the qualitative direction holds.",
+      "independent_of_training_source": true,
+      "url": "https://orbi.umons.ac.be/bitstream/20.500.12907/48853/1/Schlit%202017%20Hydroxyzine.pdf"
+    }
+  ],
+
+  "exposure_flags": [
+    {
+      "drug": "benzalkonium",
+      "category": "excipient_not_an_active_ingredient",
+      "severity": "disqualifying",
+      "basis": "Benzalkonium chloride is a preservative and antiseptic used as an excipient, principally in ophthalmic, nasal and topical products. There is no systemic therapeutic dose for which a coadministration hypothesis is meaningful, and the regulator's excipient review treats local tolerability rather than systemic exposure.",
+      "url": "https://www.ema.europa.eu/en/documents/scientific-guideline/questions-and-answers-benzalkonium-chloride-used-excipient-medicinal-products-human-use_en.pdf"
+    },
+    {
+      "drug": "ioflupane I-123",
+      "category": "diagnostic_microdose_no_pharmacologic_effect_expected",
+      "severity": "disqualifying",
+      "basis": "A single intravenous diagnostic tracer dose. The product label states that because it contains a very small quantity of ioflupane, no ioflupane pharmacologic effects are expected, and its reported pharmacokinetics are radioactivity rather than drug concentration. A pharmacodynamic interaction hypothesis has no dose to attach to.",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2011/022454sOrig1s000PharmR.pdf"
+    },
+    {
+      "drug": "naphazoline",
+      "category": "topical_route_systemic_exposure_unquantified",
+      "severity": "weakening",
+      "basis": "Marketed as ophthalmic and nasal decongestant products. Systemic absorption is possible but is not characterised in the reviewed material, so target engagement at a systemic site is unestablished rather than excluded.",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2025/218424Orig1s000MedR.pdf"
+    },
+    {
+      "drug": "cyclopentolate",
+      "category": "topical_route_systemic_exposure_unquantified",
+      "severity": "weakening",
+      "basis": "Topical ocular solution. The label does not exclude systemic exposure: it directs compression of the lacrimal sac to reduce excessive systemic absorption and warns of CNS and cardiopulmonary effects in infants. Systemic exposure is therefore acknowledged but unquantified, which weakens rather than disqualifies the hypothesis.",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1d008c76-7210-4ace-90fa-7cd22762e12e"
+    },
+    {
+      "drug": "tetracaine",
+      "category": "topical_route_systemic_exposure_unquantified",
+      "severity": "weakening",
+      "basis": "Used as a topical ocular and mucosal local anaesthetic. Systemic exposure from topical application is not characterised in the reviewed material.",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1d008c76-7210-4ace-90fa-7cd22762e12e"
+    },
+    {
+      "drug": "levonordefrin",
+      "category": "local_infiltration_route_systemic_exposure_limited",
+      "severity": "weakening",
+      "basis": "Supplied only as a vasoconstrictor in dental local-anaesthetic cartridges at 1:20,000, given by infiltration or nerve block, where the vasoconstriction itself slows absorption. Labels warn about inadvertent intravascular injection, so systemic exposure is possible but is neither routine nor quantified.",
+      "url": "https://www.drugs.com/pro/scandonest-l.html"
+    },
+    {
+      "drug": "revefenacin",
+      "category": "inhaled_route_low_systemic_exposure",
+      "severity": "weakening",
+      "basis": "Inhaled once-daily antimuscarinic. Oral absolute bioavailability is under 3 percent, plasma concentrations after inhalation are low and decline rapidly, and under 1 percent of an inhaled dose appears in urine. Systemic target engagement is measurable but low.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6790214"
+    }
+  ],
+
+  "premise_route_reliability": [
+    {
+      "group": "sert",
+      "verdict": "unreliable_for_candidate_generation",
+      "basis": "The released SERT model is the weakest specific predictor in the panel despite its headline numbers. Its test panel is 90.2 percent positive and its specificity is 17.4 percent, so average precision near .98 is close to what always-positive would score. The emitted premise list falsifies it directly: it calls serotonin-uptake inhibition for drug classes with no such pharmacology, including 5-HT1 receptor agonists that are not uptake inhibitors (sumatriptan .996, almotriptan .987, zolmitriptan .975, eletriptan .932, frovatriptan .888), ACE inhibitors (enalapril .647, ramipril .635, benazepril .727, trandolapril .769), benzodiazepines (lorazepam .906, clorazepate .850, flurazepam .758), a carbonic anhydrase inhibitor (dichlorphenamide .742), a peripherally restricted decarboxylase inhibitor whose design excludes CNS entry (carbidopa .634), and cytotoxic or targeted oncology agents (tamoxifen .968, sorafenib .966, dasatinib .723, ixazomib .635, momelotinib .718, mitotane .938). Of 108 distinct emitted SERT premise drugs only a handful, the tricyclics and close relatives, have independently documented transporter activity.",
+      "consequence": "Every candidate whose predicted premise is SERT is marked low credibility as a class, rather than adjudicated drug by drug. This is a statement about the classifier, not a claim that any individual drug lacks the activity."
+    },
+    {
+      "group": "herg",
+      "verdict": "usable_with_premise_level_checks",
+      "basis": "The released hERG model is the strongest of the six by AUROC (.908) on a 17.9 percent-positive panel, and its emitted premises are pharmacologically coherent: first-generation antihistamines and QT-associated antipsychotics, several of which have independently documented channel block. Two emitted premises are nevertheless over-called against independent measurement, recorded above.",
+      "consequence": "hERG candidates are retained for review, with the excipient and contradicted-premise flags applied."
+    },
+    {
+      "group": "maoa",
+      "verdict": "withheld_by_release_gate",
+      "basis": "MAO-A had no qualifying validation threshold and did not clear the research gate, so it never emits a predicted premise. Every DG-001 finding therefore pairs a retrieved MAO-A premise with a predicted SERT premise.",
+      "consequence": "DG-001 credibility is bounded by the SERT route above."
+    },
+    {
+      "group": "cox1",
+      "verdict": "withheld_by_release_gate",
+      "basis": "COX-1 had no qualifying validation threshold and did not clear the research gate. DG-003 consequently produced no candidates at all.",
+      "consequence": "No findings to triage."
+    }
+  ]
+}

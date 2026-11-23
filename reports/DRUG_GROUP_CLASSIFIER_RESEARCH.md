@@ -2,7 +2,7 @@
 
 Research branch `research/drug-group-classification` · 23 November 2026
 
-**Decision.** The classifier learned laboratory target-activity groups on held-out chemistry. Morgan random forest reached **0.821 macro AUPRC**, RBF SVM **0.813**, and descriptor logistic regression **0.619**. Four of six validation-selected assay models cleared the research gate. A parameter-free Tanimoto nearest-neighbour comparator, added after the fact and scored on the same frozen rows, reached **0.791** — so most of what the supervised families achieve is recoverable from structural similarity alone, and the supervised increment is demonstrable on only two of six classes. That increment is concentrated where it matters: **+0.038 AP over the neighbour baseline on the most distant chemistry and +0.001 on close analogues**. Applying the released scores in the separate group-rule prototype added **331 prediction-dependent candidate pairs** beyond frozen P1 plus rules. No exact clinical pair was independently validated in the reviewed cases. Development should stay isolated until exposure and pair-level outcomes can be checked.
+**Decision.** The classifier learned laboratory target-activity groups on held-out chemistry. Morgan random forest reached **0.821 macro AUPRC**, RBF SVM **0.813**, and descriptor logistic regression **0.619**. Four of six validation-selected assay models cleared the research gate. A parameter-free Tanimoto nearest-neighbour comparator, added after the fact and scored on the same frozen rows, reached **0.791** — so most of what the supervised families achieve is recoverable from structural similarity alone, and the supervised increment is demonstrable on only two of six classes. That increment is concentrated where it matters: **+0.038 AP over the neighbour baseline on the most distant chemistry and +0.001 on close analogues**. Applying the released scores in the separate group-rule prototype added **331 prediction-dependent candidate pairs** beyond frozen P1 plus rules. Curated triage then disqualified 31 and weakened 277, leaving **23 worth review** — all hERG pairs, resting on just **5 distinct premise claims**, with 281 of the original 331 depending on a SERT classifier whose own output falsifies it. No exact clinical pair was independently validated in the reviewed cases. Development should stay isolated until exposure and pair-level outcomes can be checked.
 
 ## Dataset and class design
 
@@ -64,6 +64,33 @@ There are **2,707** measured test label cells. Micro pooling gives weight to com
 | COX-1 | .50 diagnostic | .792 | .373 | .967 | .507 | 146/5/32/19 | .075/.137 | 172/202 | 0 / 100% |
 | COX-2 | .935349 | .920 | .183 | .974 | .306 | 148/4/205/46 | .047/.185 | 361/403 | 50 / 87.6% |
 | hERG | .652415 | .885 | .450 | .987 | .597 | 545/7/66/54 | .052/.072 | 568/672 | 61 / 90.9% |
+
+### All six labels at a glance
+
+One row per label, every figure from `evaluation.json` and `nn_baseline.json`. Thresholds are
+the calibrated probability cutoffs accepted on validation; MAO-A and COX-1 have none, so their
+operating figures are diagnostic at .5 and they emit nothing.
+
+| Label | Family | Gate | Test +/− | Prev. | AUROC | AUPRC [in-domain 95% CI] | Thresh. | Prec. | Rec. | Spec. | F1 | TN/FP/FN/TP | ECE/Brier | AD cover. | Emitted | Abst. | AP at Tanimoto <.50 | vs neighbour |
+| --- | --- | --- | --- | ---: | ---: | --- | --- | ---: | ---: | ---: | ---: | --- | --- | ---: | ---: | ---: | --- | --- |
+| **SERT** | random forest | pass | 211/23 | .902 | .850 | .978 [.950,.995] | .540714 | .914 | .957 | **.174** | .935 | 4/19/9/202 | .029/.076 | .949 | 209 | .107 | .913 (n=79) | +.032 [+.004,+.072] |
+| **MAO-A** | random forest | **fail** | 89/429 | .172 | .871 | .684 [.584,.830] | none | .838 | .348 | .986 | .492 | 423/6/58/31 | .045/.091 | .967 | **0** | 1.000 | .377 (n=202) | +.039 [−.108,+.198] |
+| **MAO-B** | RBF SVM | pass | 375/303 | .553 | .892 | .887 [.821,.935] | .505547 | .820 | .848 | .769 | .834 | 233/70/57/318 | .082/.136 | .966 | 378 | .442 | .802 (n=234) | **+.045 [+.009,+.086]** |
+| **COX-1** | RBF SVM | **fail** | 51/151 | .252 | .845 | .659 [.400,.842] | none | .792 | .373 | .967 | .507 | 146/5/32/19 | .075/.137 | .851 | **0** | 1.000 | .708 (n=95) | −.032 [−.143,+.137] |
+| **COX-2** | Morgan logistic | pass | 251/152 | .623 | .772 | .833 [.783,.933] | .935349 | .920 | .183 | .974 | .306 | 148/4/205/46 | .047/.185 | .896 | 50 | .876 | .840 (n=184) | −.026 [−.065,+.020] |
+| **hERG** | RBF SVM | pass | 120/552 | .179 | **.908** | .777 [.690,.902] | .652415 | .885 | .450 | .987 | .597 | 545/7/66/54 | .052/.072 | .845 | 61 | .909 | .645 (n=274) | +.016 [−.077,+.129] |
+
+Training support, for reference: SERT 623/79, MAO-A 373/1211, MAO-B 1309/1030, COX-1 140/428,
+COX-2 813/564, hERG 358/1543. Calibration and validation counts are in `evaluation.json`.
+
+Read this table by column, not by headline. **SERT's .978 AUPRC sits beside .174 specificity on
+a 90.2%-positive panel** — the two numbers together say the model rarely refuses anything, which
+is exactly what the candidate triage above then demonstrates in the wild. **hERG has the best
+AUROC (.908) and the most defensible operating point**, buying .885 precision at 90.9%
+abstention. **COX-2 trades almost all recall (.183) for precision (.920)** at a .935 cutoff, and
+is the one class a parameter-free similarity lookup scores higher on. **MAO-B is the only label
+whose supervised advantage over that lookup has an interval clear of zero.** Every class loses
+discrimination on distant chemistry, MAO-A catastrophically (.684 → .377).
 
 Confusion matrices apply cutoffs on all measured test rows for comparability. Emission also requires the applicability domain and release gate. MAO-A and COX-1 had no qualifying validation cutoff. In-domain selective precision for SERT, MAO-B, COX-2 and hERG was .919, .823, .920 and .885. SERT's test set was **90.2% positive** and its specificity was only **17.4%**. Its apparent precision is sensitive to the assay data's class mix. The broad candidate output below illustrates that limitation. At nearest training Tanimoto <.50, SERT AP fell to .913 (79 cases), MAO-A to .377 (202) and hERG to .645 (274). The other distant panels, thresholds, reliability bins and confidence intervals are in [evaluation.json](../models/drug-groups-v1/evaluation.json).
 
@@ -183,11 +210,115 @@ The fixed universe consists of 1,533 verified featurizable drugs in the frozen S
 
 The 331 additions reuse **123** predicted drug–group premises. **327** have both drugs indexed and lacked a documented pair in the frozen snapshot. Four lack joint DDInter indexing. **17** additions have two predicted premises. DG-004 accounts for 254 additions, DG-002 for 50, and DG-001 for 27. Benzalkonium alone contributes a premise to 23 of the additions, and all 27 DG-001 additions share phenelzine as their MAO-A premise. Those are dependence and clinical-relevance concerns. Neither the number of pairs nor an index gap estimates correctness or scientific novelty. [Full candidate and dependence trace](drug_group_v1/coverage.json)
 
+### Candidate triage — what survives scrutiny
+
+The 331 were counted, not vetted. Curated flags in
+[`config/drug_group_triage.v1.json`](../config/drug_group_triage.v1.json) are applied
+afterwards by a separate pass that **annotates and never deletes**: every candidate keeps its
+original premises and probabilities in
+[candidate_triage.json](drug_group_v1/candidate_triage.json), so a reviewer who rejects a flag
+recovers the original claim, and a test asserts no candidate is dropped or rewritten. Each flag
+is a retrieved judgement about single-agent pharmacology or product context with its own
+citation, marked `needs_review`. None is a measurement of any pair.
+
+| Verdict | Candidates | DG-001 | DG-002 | DG-004 |
+| --- | ---: | ---: | ---: | ---: |
+| Disqualified — a premise the evidence removes | 31 | 1 | 27 | 3 |
+| Weakened — a premise the evidence undercuts | 277 | 26 | 0 | 251 |
+| **Retained for review** | **23** | 0 | 23 | 0 |
+
+**Which premises produce the candidates.** 123 distinct predicted premises generate all 331,
+and dependence is extreme: **281 of 331 (85%) rest on a predicted SERT premise**, all 254
+DG-004 findings and all 27 DG-001 findings. Every DG-001 candidate pairs a predicted SERT
+premise with the *same* retrieved MAO-A premise — phenelzine — because MAO-A never clears the
+release gate. DG-004's retrieved side is rivaroxaban (97), apixaban (96) or warfarin (61). The
+remaining 50 are DG-002 hERG pairs.
+
+**The SERT route is the dominant finding here, and it is negative.** The class is scored as
+unreliable for candidate generation, not adjudicated drug by drug, because its own emitted
+premise list falsifies it: 5-HT₁ receptor *agonists* that are not uptake inhibitors
+(sumatriptan .996, almotriptan .987, zolmitriptan .975), ACE inhibitors (enalapril .647,
+ramipril .635), benzodiazepines (lorazepam .906, clorazepate .850), a carbonic anhydrase
+inhibitor (dichlorphenamide .742), carbidopa (.634) whose peripheral restriction is the point
+of the molecule, and oncology agents (tamoxifen .968, sorafenib .966, mitotane .938). Of 108
+distinct emitted SERT premise drugs, only the tricyclics and close relatives — imipramine
+(.906), desipramine (.899), nortriptyline (.923), doxepin (.907), trimipramine (.962),
+amoxapine (.973) — have independently documented transporter activity. This is the predicted
+consequence of a 90.2%-positive panel at 17.4% specificity, and it means the headline .978 AP
+describes the panel's class balance more than the model's discrimination.
+
+**The contradicted hERG premise.** Chlorpheniramine (predicted .747) touches **5** candidates;
+published oocyte patch-clamp puts its IC50 at 15.6–25.5 µM, on the low-activity side of the
+≤1 µM bound the positive class asserts. Review surfaced a **second** over-called premise the
+first pass missed: hydroxyzine (predicted .836) has well-documented hERG block but at about
+5.9 µM — real activity, roughly sixfold weaker than the predicted class claims — touching 1
+candidate. Both are disqualifying for the affected candidates.
+
+**Topical, excipient and microdose premises.** 31 candidates are disqualified or weakened on
+product context. Benzalkonium is the single largest dependence in the whole audit, supplying a
+premise to **23** candidates while being a preservative excipient with no systemic therapeutic
+dose for a coadministration hypothesis to attach to. Ioflupane I-123 (4) is a diagnostic
+microdose whose label states no pharmacologic effects are expected. Weakened rather than
+disqualified, because systemic exposure is unquantified rather than absent: tetracaine (4),
+cyclopentolate (4) — whose label directs lacrimal compression precisely *because* systemic
+absorption occurs — naphazoline (3), levonordefrin (3) and revefenacin (4), inhaled with under
+3% oral bioavailability.
+
+**What remains.** **23 candidates**, every one a DG-002 hERG pair, all with both drugs
+DDInter-indexed and no documented record in the frozen snapshot. They reduce to **5 distinct
+predicted premises** — phenyltoloxamine (6), meclizine (6), chlorcyclizine (6), cyclizine (5),
+nefazodone (3) — against five retrieved hERG partners, each appearing exactly four times:
+cisapride, ondansetron, astemizole, dofetilide and verapamil. That concentration is itself the
+finding: **23 candidates are 5 premise claims**, and refuting one antihistamine premise removes
+five or six candidates at once.
+
 ### Independent checks and failure analysis
 
 - **Imipramine plus apixaban** has supportive group-level evidence. Imipramine was held out and scored .90614 for functional SERT inhibition. Primary human-transporter uptake work supports that premise. The FDA establishes apixaban's anticoagulant role. An independent human DOAC/antidepressant study included imipramine in its cohort and reports drug-class results. It does not supply a separately identifiable imipramine–apixaban bleeding effect. This is a mechanistically plausible candidate with no verified exact-pair outcome. [Human SERT experiment](https://pmc.ncbi.nlm.nih.gov/articles/PMC2832986/) · [Clinical cohort](https://pmc.ncbi.nlm.nih.gov/articles/PMC8855103/)
 - **Cisapride plus chlorpheniramine** shows a challenged premise. The model emitted chlorpheniramine hERG probability .74747, while a published experiment on human hERG expressed in oocytes reported IC50 of 15.6–25.5 µM across its voltage conditions. Those values are on the low-activity side of this experiment's cutoffs. Assay conditions affect potency, so this is concrete conflicting laboratory data, with no proof of pair-level noninteraction. Five candidate pairs reuse this hERG premise. [Primary current-block study](https://pmc.ncbi.nlm.nih.gov/articles/PMC2766741/)
 - **Naphazoline with an anticoagulant** and **benzalkonium hERG combinations** show the missing exposure gate. The reviewed products are ophthalmic or commonly local formulations, and the classifier does not establish systemic target engagement. The three naphazoline and 23 benzalkonium outputs remain in the coverage count as unsupported clinical extrapolations. The source product context is specific; it does not disprove every possible route. [FDA naphazoline review](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2025/218424Orig1s000MedR.pdf) · [EMA benzalkonium excipient review](https://www.ema.europa.eu/en/documents/scientific-guideline/questions-and-answers-benzalkonium-chloride-used-excipient-medicinal-products-human-use_en.pdf)
+
+### The five candidates most worth validating
+
+Drawn from the 23 retained, ranked by how much independent evidence stands behind them and how
+plausible coadministration is. **Evidence type is separated deliberately**, because the three
+kinds are not interchangeable:
+
+- *Independent* — a primary measurement or regulatory action from outside this experiment's
+  training source.
+- *Shared-source* — a ChEMBL assay row from the same corpus family the model was fitted on.
+  It corroborates nothing on its own.
+- *Rule-derived / class-level* — a label or guidance statement about **classes**, which is what
+  DG-002 already declares as `class_level_hypothesis`. It is not pair evidence.
+
+| # | Pair | Predicted premise | Partner premise | Independent support for the premises | Pair-specific outcome evidence |
+| --- | --- | --- | --- | --- | --- |
+| 1 | **ondansetron + meclizine** | meclizine hERG .810 | ondansetron, shared-source ChEMBL | **Partner: independent.** FDA safety communication documents dose-dependent QT, mean +20 msec at 32 mg IV; that dose was withdrawn in Dec 2012 and single IV doses capped at 16 mg. **Predicted side: none found.** | none |
+| 2 | **ondansetron + cyclizine** | cyclizine hERG .699 | as above | Same partner evidence. Predicted side: a cardiotoxicity review tabulates cyclizine and meclizine with "?" and no reported cases — absence of evidence, not evidence of absence. | none |
+| 3 | **dofetilide + meclizine** | meclizine hERG .810 | dofetilide, shared-source | **Partner: independent.** A licensed pure IKr blocker with a boxed torsade risk; its label says concomitant use with QT-prolonging drugs "has not been studied and is not recommended". That example list names phenothiazines, cisapride, TCAs and macrolides — **not antihistamines**, so this is class-level guidance that does not reach this pair. | none |
+| 4 | **nefazodone + meclizine** | **both predicted**: nefazodone .794, meclizine .810 | — | **Predicted side: independent and strong.** Primary patch-clamp in HEK-293 puts nefazodone hERG IC50 at **45.3 nM**, comfortably inside the ≤1 µM positive class, from a study outside the model's inputs; hiPSC-cardiomyocyte work adds multi-channel effects. This is the **only** independently corroborated predicted premise in the whole candidate set. | none |
+| 5 | **astemizole + chlorcyclizine** | chlorcyclizine hERG .803 | astemizole, shared-source | **Partner: independent.** Astemizole was withdrawn from market over QT and torsade — regulatory action, not an assay row. Predicted side: none found. | none |
+
+Three honest qualifications. **Clinical relevance is inverse to evidence strength here:**
+candidate 4 has the best-corroborated premise but nefazodone was withdrawn in the US in 2004,
+and candidates 3 and 5 involve a specialist-monitored antiarrhythmic and a withdrawn drug.
+Candidates 1 and 2 are the ones that matter, because ondansetron and the piperazine
+antiemetics are both marketed and are plausibly co-prescribed for nausea and vertigo.
+
+**One retained candidate class is mechanistically weak despite a valid premise.** The four
+verapamil pairs rest on genuine hERG block, but verapamil is the textbook "balanced blocker":
+concurrent L-type calcium and sodium current block offsets the hERG effect, it does not alter
+T-wave morphology where pure block does, and CiPA classifies it as low torsade risk. DG-002's
+own caveats — that individual hERG block does not establish QT prolongation, and that
+concurrent ion-channel effects matter — are vindicated by one of its own outputs. Those four
+should be read as true-premise, low-consequence.
+
+**No pair in the retained set has both premises independently corroborated.** For the 20
+antihistamine pairs the partner side is independently supported and the predicted side is not;
+for the 3 nefazodone pairs the reverse holds. That asymmetry, not the pair count, is what the
+next experiment has to close.
+
+[Sources: FDA ondansetron QT communication](https://www.fda.gov/drugs/drug-safety-and-availability/fda-drug-safety-communication-updated-information-32-mg-intravenous-ondansetron-zofran-dose-and-pre) · [Tikosyn label](https://www.accessdata.fda.gov/drugsatfda_docs/label/2016/020931s013lbl.pdf) · [Nefazodone hERG electrophysiology](https://www.osti.gov/biblio/22285588) · [Hydroxyzine hERG and pharmacovigilance](https://orbi.umons.ac.be/bitstream/20.500.12907/48853/1/Schlit%202017%20Hydroxyzine.pdf) · [Verapamil balanced block](https://pmc.ncbi.nlm.nih.gov/articles/PMC4579946) · [H1-antihistamine cardiotoxicity review](https://medcraveonline.com/JAPLR/cardiotoxicity-of-h1-antihistamines.html)
 
 These purposive checks found **zero verified exact positive pair outcomes and zero verified exact negative pair outcomes**. There is one directly challenged predicted class premise and there are formulation/exposure gaps as above. No new candidate pair overlaps an exact v1 or v2 human PK reference pair. Those frozen references target AUC, whereas the new hypotheses are mostly pharmacodynamic. The result supports added coverage and selected group-level effects only. Pair precision, pair recall and a confidence interval for either cannot be estimated.
 
@@ -219,6 +350,7 @@ python -X utf8 -m ddi.drug_groups.external --db ../../data/ddi.sqlite --model .c
 
 python -X utf8 -m ddi.drug_groups neighbour-baseline --snapshot .cache/dg-data-replay --model-dir models/drug-groups-v1 --out .cache/dg-nn-replay.json
 python -X utf8 -m ddi.drug_groups similarity-bands --predictions .cache/dg-nn-replay_test_predictions.csv --out .cache/dg-bands-replay.json
+python -X utf8 -m ddi.drug_groups triage --coverage reports/drug_group_v1/coverage.json --out .cache/dg-triage-replay.json
 
 $common = @('--db','../../data/ddi.sqlite','--model','models/drug-groups-v1/model.joblib')
 python -X utf8 -m ddi.drug_groups demo @common fluoxetine
