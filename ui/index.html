@@ -1,0 +1,791 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DDI Evidence Viewer</title>
+<style>
+:root {
+  color-scheme: light;
+  --ink: #172744;
+  --muted: #4a6077;
+  --line: #d3dde9;
+  --base: #f3f6fb;
+  --paper: #fff;
+  --accent: #254e8d;
+  --soft: #eaf1fc;
+  --mono: ui-monospace, "Cascadia Code", Consolas, monospace;
+  font: 100%/1.55 "Segoe UI", system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; color: var(--ink); background: var(--base); }
+button, input, textarea { font: inherit; }
+button { cursor: pointer; }
+button:disabled { cursor: wait; opacity: .72; }
+:focus-visible { outline: 3px solid #437ad1; outline-offset: 3px; }
+[hidden] { display: none !important; }
+p, ul, ol { margin: 0; }
+h1, h2, h3, h4 { margin: 0; line-height: 1.16; }
+code, .mono { font-family: var(--mono); font-size: .875rem; overflow-wrap: anywhere; }
+p, li, td { overflow-wrap: anywhere; }
+.muted { color: var(--muted); }
+.small { font-size: .875rem; }
+.shell { width: min(72rem, calc(100% - 3rem)); margin-inline: auto; }
+.prototype { position: sticky; top: 0; z-index: 3; background: #142746; color: #fff; }
+.prototype .shell { min-height: 3.25rem; display: flex; align-items: center; gap: .75rem; }
+.prototype-mark { width: 1.25rem; height: 1rem; display: grid; align-content: space-between; }
+.prototype-mark i { height: 2px; background: #a4c6ff; border-radius: 1px; }
+.prototype-mark i:nth-child(2) { width: 75%; }
+.prototype-mark i:nth-child(3) { width: 50%; }
+main { padding-block: 2.75rem 5rem; }
+h1 { font-size: clamp(2.35rem, 5vw, 3.7rem); font-weight: 700; letter-spacing: -.055em; }
+.intro p { margin-top: .7rem; color: var(--muted); max-width: 60ch; }
+.controls { display: grid; grid-template-columns: .88fr 1.12fr; gap: 1.15rem; margin-top: 1.8rem; }
+.panel { background: var(--paper); border: 1px solid var(--line); border-radius: 1rem; }
+.form-panel, .demos { padding: 1.25rem; }
+.switch { display: flex; gap: .2rem; padding: .24rem; background: var(--base); border-radius: .65rem; width: fit-content; }
+.switch button { padding: .45rem 1rem; background: transparent; border: 1px solid transparent; border-radius: .46rem; color: var(--muted); white-space: nowrap; font-weight: 600; }
+.switch button[aria-pressed="true"] { border-color: var(--line); background: var(--paper); color: var(--accent); }
+.form-fields { display: grid; gap: .85rem; margin: 1.05rem 0; }
+#pair-fields { grid-template-columns: 1fr 1fr; }
+label { display: grid; gap: .37rem; font-weight: 600; font-size: .9rem; min-width: 0; }
+input, textarea { border: 1px solid #a8bad1; color: var(--ink); background: #fcfdff; border-radius: .52rem; width: 100%; padding: .65rem .75rem; min-width: 0; }
+textarea { resize: vertical; min-height: 5.75rem; }
+.primary { border: 1px solid var(--accent); border-radius: .55rem; padding: .58rem 1.02rem; color: #fff; background: var(--accent); font-weight: 650; }
+.primary:hover { background: #163e77; }
+.list-hint { margin-top: .4rem; }
+.demos h2 { font-size: 1.1rem; }
+.compare-copy { margin: .55rem 0 .7rem; }
+.compare, .preset-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .45rem; }
+.preset-grid { margin-top: .55rem; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.preset { text-align: left; display: flex; gap: .5rem; align-items: baseline; border: 1px solid var(--line); border-radius: .55rem; color: var(--ink); background: var(--paper); padding: .44rem .58rem; line-height: 1.25; min-width: 0; }
+.preset:hover, .preset[aria-pressed="true"] { background: var(--soft); border-color: #8faadc; }
+.compare .preset { padding-block: .58rem; background: #f4f8ff; border-color: #b7c9e4; }
+.compare .preset[aria-pressed="true"], .compare .preset:hover { background: #e3edff; border-color: #7497ce; }
+.preset-number { color: var(--accent); font-family: var(--mono); font-size: .82rem; }
+.preset-name { font-size: .875rem; font-weight: 650; display: block; overflow-wrap: anywhere; }
+.preset-label { color: var(--muted); font-size: .82rem; display: block; margin-top: .2rem; }
+.status { margin-top: 1rem; color: var(--muted); min-height: 1.6rem; }
+.status.error { padding: .72rem .9rem; background: var(--soft); color: var(--ink); border-radius: .55rem; }
+#result { margin-top: .4rem; }
+.pair-heading { display: flex; gap: .75rem; align-items: center; flex-wrap: wrap; }
+.pair-heading h2 { font-size: clamp(1.75rem, 4vw, 2.55rem); letter-spacing: -.035em; }
+.pair-summary { margin: .65rem 0 1.25rem; color: var(--muted); }
+.badges { display: flex; gap: .4rem; flex-wrap: wrap; }
+.badge { color: #37495e; background: #edf1f6; font-size: .82rem; font-weight: 700; border-radius: 999px; padding: .22rem .64rem; display: inline-block; width: fit-content; white-space: nowrap; }
+.tier1 { color: #234a83; background: #e2edff; }
+.tier2 { color: #15594f; background: #dcf2ec; }
+.tier3 { color: #513d78; background: #eee7fc; }
+.tier4 { color: #664d1a; background: #f4ebd4; }
+.pair-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(14rem, 100%), 1fr)); gap: .7rem; margin: .85rem 0 1.45rem; }
+.pair-cell { display: grid; gap: .45rem; justify-items: start; text-align: left; padding: .83rem; background: var(--paper); border: 1px solid var(--line); border-radius: .7rem; color: var(--ink); }
+.pair-cell:hover, .pair-cell[aria-pressed="true"] { border-color: #7497ce; background: var(--soft); }
+.list-heading { margin: 1rem 0 .4rem; font-size: 1.45rem; }
+.list-resolution { margin-bottom: 1rem; }
+.ladder { display: grid; gap: .75rem; margin: 0; padding: 0; list-style: none; }
+.step { padding: 1.15rem 1.2rem 1.3rem; display: grid; grid-template-columns: 2.3rem minmax(0, 1fr); gap: .8rem; }
+.step-number { display: grid; place-items: center; width: 2.05rem; height: 2.05rem; border: 1px solid #b9cbe3; border-radius: .55rem; background: #edf3fc; font: 600 .95rem var(--mono); color: #244a80; }
+.step h3 { font-size: 1.18rem; margin: .28rem 0 .85rem; }
+.step.properties { border-color: #a8cfc6; background: #fbfefd; }
+.properties .step-number { background: #e0f4ed; border-color: #b6dbd2; color: #175b51; }
+.columns { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .85rem; }
+.identity, .record, .claim, .direction, .state { border: 1px solid var(--line); padding: .78rem .86rem; border-radius: .65rem; background: var(--paper); }
+.identity h4, .record h4, .claim h4 { font-size: 1.02rem; margin-bottom: .3rem; }
+.identity p + p, .record p + p { margin-top: .4rem; }
+.sources { padding: 0; list-style: none; margin-top: .6rem; display: grid; gap: .24rem; }
+.meta { color: var(--muted); font-size: .875rem; }
+table { border-collapse: collapse; width: 100%; text-align: left; }
+caption { text-align: left; font-weight: 700; margin-bottom: .4rem; }
+th, td { border-bottom: 1px solid var(--line); vertical-align: top; padding: .47rem .4rem; }
+th { font-size: .82rem; color: var(--muted); }
+td { font-size: .875rem; }
+.table-scroll { overflow: auto; }
+.table-scroll td code { font-size: .82rem; word-break: normal; }
+.gap { border-left: 3px solid #75aa9d; background: #eaf6f1; padding: .75rem; margin-top: .5rem; border-radius: .15rem .5rem .5rem .15rem; }
+details > summary { cursor: pointer; font-weight: 650; color: var(--accent); padding: .52rem 0; }
+details > summary::marker { color: #5f7eaa; }
+.rule { border-top: 1px solid var(--line); margin-top: .32rem; padding-top: .12rem; }
+.rule:last-child { border-bottom: 1px solid var(--line); margin-bottom: .3rem; }
+.rule summary span { margin-left: .5rem; }
+.rule .columns { padding-bottom: .7rem; }
+.direction { display: grid; gap: .5rem; background: #f7f9fc; }
+.premises { display: grid; gap: .5rem; list-style: none; padding: 0; }
+.premises li { border-top: 1px solid var(--line); padding-top: .4rem; }
+.premises li p { margin-top: .22rem; }
+.inline-list { padding-left: 1.2rem; margin-block: .5rem; }
+.group-summary { display: flex; flex-wrap: wrap; column-gap: 1.1rem; row-gap: .24rem; margin-bottom: .55rem; }
+.claim + .claim, .record + .record, .state + .state { margin-top: .6rem; }
+.claim .claim-text { margin-top: .65rem; }
+.claim > code { display: block; margin-top: .45rem; }
+.review-evidence { border-left: 3px solid #748b9e; background: #f1f5f8; padding: .65rem .8rem; margin-block: .6rem; border-radius: .2rem; }
+.review-evidence p { margin-block: .3rem; }
+.review-evidence a { color: var(--accent); }
+.state.applies { background: #eaf1fb; border-color: #a6bbdb; }
+.state strong { display: block; font-size: .875rem; margin-bottom: .2rem; }
+.state-list { margin-top: .6rem; padding: 0; list-style: none; }
+.model { margin-top: 1rem; padding: .25rem 1.2rem .65rem; border-style: dashed; }
+.model > summary { color: var(--muted); }
+.model > p { margin-bottom: .5rem; }
+.model-rows { padding-block: .65rem .25rem; }
+.experiment { margin-top: 1rem; padding: 1.1rem 1.25rem; background: #fbfaff; border-color: #d1c7e6; }
+.experiment h2 { font-size: 1.12rem; }
+.experiment-actions { display: flex; flex-wrap: wrap; gap: .45rem; margin-block: .7rem; }
+.experiment-actions button { padding: .44rem .63rem; align-items: center; }
+.p1-panel { margin-top: .9rem; padding: .75rem .85rem; border: 1px solid #d1c7e6; background: #fbfaff; border-radius: .65rem; }
+.p1-panel article { padding-top: .5rem; }
+.p1-panel article + article { margin-top: .45rem; border-top: 1px solid var(--line); }
+@media (max-width: 62rem) {
+  .controls { grid-template-columns: 1fr; }
+}
+@media (max-width: 42rem) {
+  .shell { width: calc(100% - 1.5rem); }
+  main { padding-top: 1.8rem; }
+  .form-panel, .demos { padding: .9rem; }
+  .columns, .compare, #pair-fields { grid-template-columns: 1fr; }
+  .preset-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .step { padding: .8rem; grid-template-columns: 1.7rem minmax(0, 1fr); gap: .55rem; }
+  .step-number { width: 1.65rem; height: 1.65rem; }
+}
+</style>
+</head>
+<body>
+<header class="prototype">
+  <div class="shell">
+    <span class="prototype-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+    <strong>Research prototype — not for clinical use.</strong>
+  </div>
+</header>
+<main class="shell">
+  <div class="intro">
+    <h1>DDI Evidence Viewer</h1>
+    <p>Follow a drug pair from identity and source records through the properties and premises behind each finding.</p>
+  </div>
+  <div class="controls">
+    <section class="panel form-panel" aria-label="Check drugs">
+      <div class="switch" role="group" aria-label="Analysis mode">
+        <button type="button" data-mode="pair" aria-pressed="true">Pair mode</button>
+        <button type="button" data-mode="list" aria-pressed="false">List mode</button>
+      </div>
+      <form id="check-form">
+        <div class="form-fields" id="pair-fields">
+          <label>First drug<input id="first" name="first" maxlength="200" autocomplete="off" required></label>
+          <label>Second drug<input id="second" name="second" maxlength="200" autocomplete="off" required></label>
+        </div>
+        <div class="form-fields" id="list-fields" hidden>
+          <label>Drug names<textarea id="list" rows="3" maxlength="1608" autocomplete="off" aria-describedby="list-hint" disabled></textarea></label>
+          <p id="list-hint" class="muted small">Enter three to eight names, separated by new lines or commas. Each pair is assessed on its own.</p>
+        </div>
+        <button class="primary" type="submit" id="submit">Check pair</button>
+      </form>
+    </section>
+    <section class="panel demos" aria-labelledby="demo-title">
+      <h2 id="demo-title">Demo pairs</h2>
+      <p class="compare-copy muted small">In the baseline demo, pairs 2 and 6 both bind <code>R-007</code> on <code>CYP3A</code> with darunavir as the victim. Pair 2 is framed as risk and pair 6 as intended therapy.</p>
+      <div class="compare" id="contrast"></div>
+      <div class="preset-grid" id="presets"></div>
+    </section>
+  </div>
+  <section id="p1-experiment" class="panel experiment" aria-label="Experimental property model" hidden></section>
+  <p id="status" class="status" role="status" aria-live="polite"></p>
+  <section id="result" aria-label="Analysis results"></section>
+</main>
+<script>
+"use strict";
+
+const byId = (id) => document.getElementById(id);
+const form = byId("check-form");
+const status = byId("status");
+const result = byId("result");
+const first = byId("first");
+const second = byId("second");
+const list = byId("list");
+const submit = byId("submit");
+const modeButtons = Array.from(document.querySelectorAll("[data-mode]"));
+const presetButtons = new Map();
+let mode = "pair";
+let activeRequest;
+let modelContext;
+
+function element(tag, text, className) {
+  const node = document.createElement(tag);
+  if (text != null) node.textContent = text;
+  if (className) node.className = className;
+  return node;
+}
+
+function markStatus(message, error = false) {
+  status.textContent = message;
+  status.classList.toggle("error", error);
+}
+
+function chooseMode(next) {
+  if (mode === next) return;
+  mode = next;
+  activeRequest?.abort();
+  const pair = mode === "pair";
+  byId("pair-fields").hidden = !pair;
+  byId("list-fields").hidden = pair;
+  first.disabled = second.disabled = !pair;
+  list.disabled = pair;
+  submit.disabled = false;
+  submit.textContent = pair ? "Check pair" : "Check list";
+  modeButtons.forEach(button => button.setAttribute("aria-pressed", button.dataset.mode === mode));
+  markStatus("");
+  result.replaceChildren();
+  selectPreset();
+}
+
+function selectPreset(id) {
+  for (const [key, button] of presetButtons) button.setAttribute("aria-pressed", key === id);
+}
+
+async function api(path, data, signal) {
+  const options = {signal};
+  if (data) Object.assign(options, {
+    method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify(data),
+  });
+  const response = await fetch(path, options);
+  const body = await response.json();
+  if (!response.ok) throw new Error(body.error || "The server could not complete the request.");
+  return body;
+}
+
+function tier(value) {
+  return element("span", value == null ? "No tier assigned" : "Tier " + value,
+    value == null ? "badge" : "badge tier" + value);
+}
+
+function dateLabel(value) {
+  return value ? "As of " + value : "As-of date unavailable";
+}
+
+function sources(rows) {
+  const ul = element("ul", null, "sources");
+  for (const row of rows) {
+    const li = element("li", null, "meta");
+    li.append(element("code", row.source), document.createTextNode(" · " + dateLabel(row.as_of)));
+    ul.append(li);
+  }
+  return ul;
+}
+
+function notes(parent, lines) {
+  for (const line of lines) parent.append(element("p", line, "small muted"));
+}
+
+function identities(rows) {
+  const grid = element("div", null, "columns");
+  for (const i of rows) {
+    const card = element("article", null, "identity");
+    card.append(element("h4", i.name || i.typed),
+      element("p", "Input “" + i.typed + "” · " + i.status, "meta"),
+      element("code", i.drug_key),
+      element("p", i.structure + " · " + i.modality, "small"));
+    if (i.merged_into) card.append(element("p", "Counted with “" + i.merged_into + "”.", "meta"));
+    for (const [label, value] of i.ids) {
+      const id = element("p", label + " ", "meta");
+      id.append(element("code", value));
+      card.append(id);
+    }
+    if (i.ingredients.length) {
+      const items = element("ul", null, "inline-list small");
+      for (const [name, key] of i.ingredients) {
+        const li = element("li", name + " ");
+        li.append(element("code", key));
+        items.append(li);
+      }
+      card.append(items);
+    }
+    notes(card, i.refusal);
+    if (i.warning) notes(card, [i.warning]);
+    card.append(sources(i.provenance));
+    grid.append(card);
+  }
+  return grid;
+}
+
+function lookup(data) {
+  const panel = element("div");
+  const records = data.status === "documented" ? [data] : data.ingredient_pairs;
+  if (data.tier != null) panel.append(tier(data.tier));
+  const lookedUp = data.sources_searched.length ? data.sources_searched.join(", ") : "None recorded";
+  const context = element("p", "Interaction sources searched · ", "meta");
+  context.append(element("code", lookedUp));
+  panel.append(context);
+  if (data.status !== "documented") notes(panel, data.lines);
+  if (data.status !== "documented" && data.searched.length) panel.append(sources(data.searched));
+  for (const record of records) {
+    if (record.status !== "documented") continue;
+    const card = element("article", null, "record");
+    if (record.pair_key) card.append(element("code", record.pair_key.join(" + ")));
+    card.append(element("h4", "Documented interaction"));
+    const severity = element("p");
+    severity.append(element("strong", "Source severity · "),
+      document.createTextNode(record.severity_text ?? "Severity not stated by source"));
+    card.append(severity);
+    if (record.mechanism_text) card.append(element("p", "Source mechanism · " + record.mechanism_text));
+    if (record.management_text) {
+      const fold = element("details");
+      fold.append(element("summary", "Source management text"), element("p", record.management_text));
+      card.append(fold);
+    }
+    card.append(sources(record.records));
+    panel.append(card);
+  }
+  return panel;
+}
+
+function table(columns) {
+  const frame = element("div", null, "table-scroll");
+  const grid = element("table");
+  const heading = grid.createTHead().insertRow();
+  for (const label of columns) {
+    const th = element("th", label);
+    th.scope = "col";
+    heading.append(th);
+  }
+  const rows = grid.createTBody();
+  frame.append(grid);
+  return {frame, rows, grid};
+}
+
+function propertyTables(drugs) {
+  const cols = element("div", null, "columns");
+  for (const drug of drugs) {
+    const section = element("section");
+    if (drug.gap) {
+      section.append(element("h4", drug.name), element("p", drug.gap, "gap"));
+    } else {
+      const t = table(["Field", "Value", "Grade", "Source", "As-of date"]);
+      t.grid.createCaption().textContent = drug.name;
+      for (const property of drug.rows) {
+        const row = t.rows.insertRow();
+        row.insertCell().append(element("code", property.field));
+        row.insertCell().textContent = property.value;
+        const grade = row.insertCell();
+        grade.textContent = property.strength;
+        if (property.grade_conflict) grade.append(element("p", property.grade_conflict, "meta"));
+        if (property.needs_review) grade.append(element("p", "Awaiting pharmacologist review", "meta"));
+        row.insertCell().append(element("code", property.source));
+        row.insertCell().textContent = property.as_of || "Unavailable";
+      }
+      section.append(t.frame);
+    }
+    cols.append(section);
+  }
+  return cols;
+}
+
+const p1Status = {
+  retrieved_property: "Retrieved evidence took priority.",
+  missing_independent_substrate: "The partner lacks an independently retrieved FDA substrate premise.",
+  seen_in_curated_export: "This structure family occurs in the curated activity export.",
+  near_training_duplicate: "The fingerprint falls in the reserved near-duplicate region.",
+  experimental_only: "The release gate withheld this experimental premise.",
+  accepted: "Accepted as an ungraded experimental premise.",
+};
+
+function propertySection(ladder) {
+  const box = element("div");
+  box.append(propertyTables(ladder.drugs));
+  if (!ladder.p1?.length) return box;
+  const panel = element("section", null, "p1-panel");
+  panel.append(element("h4", "Experimental P1 property assessment"),
+    element("p", "The model estimates a laboratory CYP inhibition property. Clinical interaction probability and severity remain unvalidated.", "small muted"));
+  for (const row of ladder.p1) {
+    const article = element("article");
+    article.append(element("strong", row.drug), element("p",
+      row.property + " · IC50 ≤ " + (row.ic50_cutoff_nm / 1000) + " µM", "small"),
+      element("p", row.phrase || p1Status[row.status], "small muted"));
+    if (row.probability != null) article.append(element("p",
+      "Calibrated property probability " + row.probability.toFixed(4) +
+      " · reporting threshold " + (row.threshold?.toFixed(4) ?? "unavailable"), "small"));
+    if (row.max_train_tanimoto != null) article.append(element("p",
+      "Nearest training Tanimoto " + row.max_train_tanimoto.toFixed(4) +
+      " · domain floor " + row.domain_floor.toFixed(2) +
+      (row.in_domain ? " · in domain" : " · outside the inference domain"), "small"));
+    article.append(sources([{source: row.model_version + " · " + row.training_source, as_of: row.as_of}]));
+    panel.append(article);
+  }
+  box.append(panel);
+  return box;
+}
+
+const outcomes = {
+  matched: "Matched fully", partial: "Matched in part · discarded",
+  none: "No matching premises", ineligible: "Outside the active rule set",
+};
+
+function premiseEvidence(heading, rows) {
+  const list = element("ul", null, "sources");
+  for (const claim of rows) {
+    const li = element("li", heading + " · " + claim.value + " · " + claim.strength, "small");
+    li.append(sources([claim]));
+    list.append(li);
+  }
+  return list;
+}
+
+function directionDetail(direction) {
+  const box = element("section", null, "direction");
+  box.append(element("strong", direction.perpetrator + " → " + direction.victim),
+    element("p", outcomes[direction.outcome], "meta"));
+  const list = element("ol", null, "premises");
+  for (const p of direction.premises) {
+    const row = element("li");
+    row.append(element("strong", p.index + ". " + p.drug), element("p", p.wants, "mono"));
+    if (p.bound.length) row.append(premiseEvidence("Bound", p.bound));
+    else if (p.candidates.length) row.append(premiseEvidence("Candidate left unbound", p.candidates));
+    else row.append(element("p", "Premise unsatisfied", "small muted"));
+    if (p.below_strength.length) row.append(premiseEvidence("Below required grade", p.below_strength));
+    list.append(row);
+  }
+  box.append(list);
+  for (const conflict of direction.conflicts) {
+    const values = conflict.offers.map(([i, v]) => "premise " + i + ": " + v.join(", "));
+    box.append(element("p", "No shared binding for " + conflict.var + " · " + values.join(" / "), "meta"));
+  }
+  return box;
+}
+
+function ruleDetail(rule) {
+  const row = element("details", null, "rule");
+  const heading = element("summary");
+  heading.append(element("code", rule.rule_id), element("span", outcomes[rule.group], "small"));
+  row.append(heading);
+  if (rule.citation) row.append(element("p", rule.citation, "mono muted"));
+  if (rule.directions.length) {
+    row.open = rule.directions.some(d => d.outcome !== "none");
+    const directions = element("div", null, "columns");
+    directions.append(...rule.directions.map(directionDetail));
+    row.append(directions);
+  } else {
+    row.append(element("p", rule.reason, "meta"));
+    notes(row, rule.premise_specs);
+  }
+  return row;
+}
+
+function ruleTrace(trace) {
+  const box = element("div");
+  const group = element("div", null, "group-summary");
+  for (const kind of ["matched", "partial", "none"]) {
+    const ids = trace.groups[kind];
+    if (!ids.length) continue;
+    const label = element("p", outcomes[kind] + " · ", "small");
+    label.append(element("code", ids.join(", ")));
+    group.append(label);
+  }
+  box.append(element("p", trace.considered + " active rules considered in both directions.", "meta"),
+    group);
+  const inactive = element("details");
+  const available = trace.rules.filter(rule => rule.group === "ineligible");
+  inactive.append(element("summary", "Inactive templates (" + available.length + ")"));
+  for (const rule of trace.rules) {
+    if (rule.group === "ineligible") inactive.append(ruleDetail(rule));
+    else box.append(ruleDetail(rule));
+  }
+  if (available.length) box.append(inactive);
+  return box;
+}
+
+function mechanismLabel(finding) {
+  if (finding.premises.some(premise => premise.kind === "predicted")) return "ML-predicted premise";
+  return finding.tier === 2 ? "Retrieved properties" : "Class-level premise";
+}
+
+function reviewEvidence(evidence) {
+  const panel = element("aside", null, "review-evidence");
+  const link = element("a", evidence.source);
+  link.href = evidence.url;
+  link.target = "_blank";
+  link.rel = "noopener noreferrer";
+  const source = element("p", null, "meta");
+  source.append(link, document.createTextNode(" · " + dateLabel(evidence.as_of)));
+  panel.append(element("strong", evidence.label), element("p", evidence.text, "small"), source);
+  return panel;
+}
+
+function findingCards(ladder) {
+  const box = element("div");
+  for (const finding of ladder.findings) {
+    if (!finding.claim_sentence) continue;
+    const card = element("article", null, "claim");
+    card.append(element("h4", finding.perpetrator + " → " + finding.victim));
+    const badge = element("div", null, "badges");
+    badge.append(tier(finding.tier), element("span", mechanismLabel(finding), "badge"));
+    if (finding.framing === "intended_effect") badge.append(element("span", "Intended effect", "badge"));
+    card.append(badge);
+    const sentence = element("p", null, "claim-text");
+    const cite = finding.claim_sentence.indexOf(finding.citation);
+    if (cite !== -1) {
+      sentence.append(document.createTextNode(finding.claim_sentence.slice(0, cite)),
+        element("code", finding.citation),
+        document.createTextNode(finding.claim_sentence.slice(cite + finding.citation.length)));
+    } else sentence.textContent = finding.claim_sentence;
+    card.append(sentence, sources(finding.claim_provenance));
+    for (const evidence of finding.review_evidence ?? []) card.append(reviewEvidence(evidence));
+    notes(card, finding.grades);
+    if (finding.exceptions.length) {
+      const fold = element("details");
+      fold.append(element("summary", "Source exceptions (" + finding.exceptions.length + ")"));
+      const exceptions = element("ul", null, "inline-list");
+      for (const text of finding.exceptions) exceptions.append(element("li", text));
+      fold.append(exceptions);
+      card.append(fold);
+    }
+    if (finding.exceptions_withheld_line) notes(card, [finding.exceptions_withheld_line]);
+    box.append(card);
+  }
+  if (ladder.three_states) notes(box, ladder.three_states.lead);
+  else notes(box, ladder.notes.length ? ladder.notes : (box.children.length ? [] : ladder.rule_lines));
+  notes(box, ladder.disagreements);
+  return box;
+}
+
+function silentStates(explanation) {
+  const list = element("ol", null, "state-list");
+  for (const state of explanation.states) {
+    const item = element("li", null, state.applies ? "state applies" : "state");
+    item.append(element("strong", "State " + state.n + " · " + (state.applies ? "Applies" : "Not applicable")),
+      element("p", state.text));
+    if (state.reason) item.append(element("p", state.reason, "meta"));
+    list.append(item);
+  }
+  return list;
+}
+
+function step(number, title, content, className = "") {
+  const item = element("li", null, "panel step " + className);
+  const label = element("span", number, "step-number");
+  label.setAttribute("aria-hidden", "true");
+  const body = element("div");
+  body.append(element("h3", title), content);
+  item.append(label, body);
+  return item;
+}
+
+function scoreRows(target, data, modelOnly) {
+  const t = table(["Grouping", "Calibrated score", "Validation threshold", "S0 fold", "Model"]);
+  for (const row of data.rows) {
+    const tr = t.rows.insertRow();
+    const p = row.prediction;
+    tr.insertCell().append(element("code", row.grouping));
+    const value = tr.insertCell();
+    value.textContent = p?.calibrated_probability?.toFixed(4) ?? "—";
+    if (modelOnly && row.experimental_tier) {
+      value.append(document.createTextNode(" "), tier(row.experimental_tier));
+    }
+    if (row.phrase || row.unscorable) value.append(element("p", row.phrase || row.unscorable, "meta"));
+    tr.insertCell().textContent = row.threshold.toFixed(4);
+    tr.insertCell().textContent = row.s0_fold ?? (p ? "Outside S0 folds" : "—");
+    tr.insertCell().append(element("code", p?.model_version || row.model),
+      element("p", dateLabel(null), "meta"));
+  }
+  target.replaceChildren(t.frame);
+}
+
+function modelPanel(pairKey, modelOnly) {
+  const details = element("details", null, "panel model");
+  const body = element("div", null, "model-rows");
+  body.setAttribute("role", "status");
+  details.append(element("summary", "Statistical model score (research only)"));
+  if (modelContext) {
+    details.append(element("p", modelContext.result, "small"),
+      element("p", modelContext.source, "mono muted"));
+  }
+  details.append(element("p", "Shown as a built research component. B1 uses the two drugs’ training degrees. The score is separate from the evidence ladder.", "meta"), body);
+  let started = false;
+  details.addEventListener("toggle", async () => {
+    if (!details.open || started) return;
+    started = true;
+    body.textContent = "Loading saved models and validation thresholds…";
+    try {
+      scoreRows(body, await api("/api/score", {pair_key: pairKey}), modelOnly);
+    } catch (error) {
+      body.textContent = error.message;
+      started = false;
+    }
+  });
+  return details;
+}
+
+function showLadder(parent, ladder, focus = false) {
+  const heading = element("div", null, "pair-heading");
+  const title = element("h2", ladder.names.join(" + "));
+  title.tabIndex = -1;
+  const badges = element("div", null, "badges");
+  badges.append(...(ladder.tiers.length ? ladder.tiers : [null]).map(tier));
+  if (ladder.findings.some(finding => finding.review_evidence?.length)) {
+    badges.append(element("span", "Evidence conflict", "badge"));
+  } else if (ladder.three_states) {
+    badges.append(element("span", "Inconclusive mechanism", "badge"));
+  }
+  heading.append(title, badges);
+  const steps = element("ol", null, "ladder");
+  steps.append(step(1, "Resolution", identities(ladder.identities)),
+    step(2, "Interaction lookup", lookup(ladder.lookup)),
+    step(3, "Drug properties", propertySection(ladder), "properties"),
+    step(4, "Rule evaluation", ruleTrace(ladder.trace)),
+    step(5, "Findings", findingCards(ladder)));
+  if (ladder.three_states) steps.append(step(6, "Why the mechanism stayed silent",
+    silentStates(ladder.three_states)));
+  parent.replaceChildren(heading, element("p", ladder.summary, "pair-summary"),
+    steps, modelPanel(ladder.pair_key, ladder.tiers.length === 0));
+  if (focus) title.focus();
+}
+
+function showPairs(data, requestMode) {
+  const {coverage, pairs} = data;
+  modelContext = data.model;
+  const noun = coverage.pairs_total === 1 ? " pair" : " pairs";
+  const label = coverage.pairs_analysed + " of " + coverage.pairs_total + noun + " analysed.";
+  markStatus(coverage.not_identified
+    ? label + " Pairs involving unidentified inputs were skipped."
+    : label);
+  if (requestMode === "pair" && pairs.length) {
+    showLadder(result, pairs[0].ladder);
+    return;
+  }
+  const heading = element("h2", pairs.length ? "Pair grid" : "Resolution", "list-heading");
+  result.replaceChildren(heading);
+  const resolution = element("details", null, "list-resolution");
+  resolution.open = !pairs.length || Boolean(coverage.not_identified || data.exit_code);
+  resolution.append(element("summary", "Resolved inputs"), identities(data.identities));
+  result.append(resolution);
+  if (!pairs.length) return;
+
+  const grid = element("div", null, "pair-grid");
+  const selection = element("div");
+  const cells = pairs.map(({cell, ladder}) => {
+    const button = element("button", null, "pair-cell");
+    button.type = "button";
+    button.setAttribute("aria-pressed", "false");
+    button.append(element("strong", cell.names.join(" + ")), tier(cell.best_tier));
+    const findings = ladder.findings.filter(finding => finding.claim_sentence);
+    if (cell.documented) button.append(element("span", "Documented interaction", "meta"));
+    for (const text of new Set(findings.map(f => mechanismLabel(f) + " · " + f.rule_id))) {
+      button.append(element("span", text, "meta"));
+    }
+    if (findings.some(finding => finding.review_evidence?.length)) {
+      button.append(element("span", "Evidence conflict", "meta"));
+    } else if (ladder.three_states) {
+      button.append(element("span", "Inconclusive mechanism", "meta"));
+    }
+    button.addEventListener("click", () => {
+      cells.forEach(other => other.setAttribute("aria-pressed", other === button));
+      showLadder(selection, ladder, true);
+    });
+    return button;
+  });
+  grid.append(...cells);
+  result.append(grid, selection);
+}
+
+async function run(names, requestMode) {
+  activeRequest?.abort();
+  const controller = new AbortController();
+  activeRequest = controller;
+  markStatus("Checking drug names and pair evidence…");
+  result.replaceChildren();
+  submit.disabled = true;
+  try {
+    const data = await api("/api/check", {names, mode: requestMode}, controller.signal);
+    if (activeRequest === controller && !controller.signal.aborted) showPairs(data, requestMode);
+  } catch (error) {
+    if (!controller.signal.aborted) markStatus(error.message, true);
+  } finally {
+    if (activeRequest === controller) submit.disabled = false;
+  }
+}
+
+async function init() {
+  try {
+    const config = await api("/api/demo");
+    for (const preset of config.presets) {
+      const button = element("button", null, "preset");
+      button.type = "button";
+      button.setAttribute("aria-pressed", "false");
+      button.append(element("span", preset.id, "preset-number"));
+      const body = element("span");
+      body.append(element("span", preset.names.join(" + "), "preset-name"),
+        element("span", preset.label, "preset-label"));
+      button.append(body);
+      button.addEventListener("click", () => {
+        chooseMode("pair");
+        [first.value, second.value] = preset.names;
+        selectPreset(preset.id);
+        run(preset.names, "pair");
+      });
+      presetButtons.set(preset.id, button);
+      byId(preset.id === 2 || preset.id === 6 ? "contrast" : "presets").append(button);
+    }
+    if (!first.value && !second.value && mode === "pair" && !activeRequest) {
+      presetButtons.get(2)?.click();
+    }
+  } catch {
+    markStatus("The demo presets could not be loaded. You can still enter drug names.", true);
+  }
+}
+
+async function initExperiment() {
+  if (!document.querySelector('meta[name="ddi-p1"]')) return;
+  const target = byId("p1-experiment");
+  target.hidden = false;
+  try {
+    const data = await api("/api/experiment");
+    target.append(element("h2", "CYP3A4 property-model review"),
+      element("p", "Saved " + data.model_family.replaceAll("_", " ") + " benchmark and snapshot-verified examples.", "small muted"),
+      element("p", data.model_version + " · " + dateLabel(data.as_of), "mono muted"));
+    const actions = element("div", null, "experiment-actions");
+    for (const item of data.cases) {
+      const button = element("button", item.label + " · " + item.names.join(" + "), "preset");
+      button.type = "button";
+      button.addEventListener("click", () => {
+        chooseMode("pair");
+        [first.value, second.value] = item.names;
+        selectPreset();
+        run(item.names, "pair");
+      });
+      actions.append(button);
+    }
+    if (data.regimen.length) {
+      const button = element("button", "Check the six-drug demo", "preset");
+      button.type = "button";
+      button.addEventListener("click", () => {
+        chooseMode("list");
+        list.value = data.regimen.join("\n");
+        run(data.regimen, "list");
+      });
+      actions.append(button);
+    }
+    target.append(actions);
+    const results = element("details");
+    results.append(element("summary", "Held-out property-model metrics"));
+    const t = table(["Split", "Model", "Test N", "Prevalence", "AUROC", "AUPRC", "Brier", "Domain coverage"]);
+    for (const row of data.rows) {
+      const tr = t.rows.insertRow();
+      for (const value of [row.split, row.model, row.n, row.prevalence, row.auroc, row.auprc, row.brier, row.coverage]) {
+        tr.insertCell().textContent = typeof value === "number" && !Number.isInteger(value)
+          ? value.toFixed(3) : value;
+      }
+    }
+    results.append(element("p", "These metrics evaluate laboratory CYP3A4 labels on held-out compounds.", "small muted"), t.frame);
+    target.append(results);
+  } catch {
+    target.append(element("p", "The experiment metadata could not be loaded.", "small muted"));
+  }
+}
+
+modeButtons.forEach(button => button.addEventListener("click", () => chooseMode(button.dataset.mode)));
+form.addEventListener("submit", event => {
+  event.preventDefault();
+  const names = mode === "pair" ? [first.value, second.value] : list.value.split(/[,\n]+/);
+  selectPreset();
+  run(names.map(name => name.trim()).filter(Boolean), mode);
+});
+init();
+initExperiment();
+</script>
+</body>
+</html>
