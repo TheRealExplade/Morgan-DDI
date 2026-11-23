@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unified DDI Research Dashboard</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='app.css') }}">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>Unified DDI research dashboard</h1>
+    <p class="tagline">Identity resolution → Morgan fingerprints → molecular property models →
+      source-backed interaction rules → evidence-qualified pairwise findings</p>
+    <div class="banner">Research prototype — not for clinical use.
+      <span>No number here is an interaction probability, a severity grade or a patient risk.
+      Model scores are laboratory property predictions for single molecules. Subsystem outputs
+      are never combined into one score.</span></div>
+  </div>
+</header>
+
+<nav>
+  <div class="wrap" role="tablist">
+    <button role="tab" data-tab="overview" aria-selected="true">Input &amp; overview</button>
+    <button role="tab" data-tab="molecules" aria-selected="false">Molecular processing</button>
+    <button role="tab" data-tab="models" aria-selected="false">Model inference</button>
+    <button role="tab" data-tab="pairs" aria-selected="false">Pairwise findings</button>
+    <button role="tab" data-tab="trace" aria-selected="false">Pipeline trace</button>
+    <button role="tab" data-tab="sources" aria-selected="false">Evidence &amp; conflicts</button>
+    <button role="tab" data-tab="evaluation" aria-selected="false">Research evaluation</button>
+  </div>
+</nav>
+
+<div class="wrap">
+
+  <section id="tab-overview" role="tabpanel">
+    <div class="panel">
+      <h2>Enter drug names</h2>
+      <p class="sub">Two or more, up to {{ config.max_drugs }}. Identity resolution uses the
+        project's cached offline registry{% if config.offline %} (network lookups are
+        disabled){% endif %}; an unknown name is reported, never guessed. Each Analyze click runs
+        the real models — nothing on this page is a stored result.</p>
+      <div class="row">
+        <input type="text" id="drug-input" placeholder="e.g. midazolam — type a name and press Enter"
+               autocomplete="off" spellcheck="false">
+        <button class="btn ghost" id="add-btn" type="button">Add</button>
+      </div>
+      <div class="chips" id="chips" aria-live="polite"></div>
+      <div class="row">
+        <button class="btn" id="analyse-btn" type="button">Analyze</button>
+        <button class="btn ghost" id="clear-btn" type="button">Clear</button>
+        <span class="quiet" id="pair-hint"></span>
+      </div>
+      <div id="input-error"></div>
+      <h3>Verified examples</h3>
+      <p class="sub">Each was run and confirmed to behave as described. Selecting one fills the
+        input box; the analysis is still live.</p>
+      <div class="presets">
+        {% for p in presets %}
+        <button class="btn ghost preset" type="button" data-drugs="{{ p.drugs|join(',') }}"
+                title="{{ p.shows }}">{{ p.title }}</button>
+        {% endfor %}
+      </div>
+      <details class="raw"><summary>What each example demonstrates</summary>
+        <ul class="plain quiet">
+          {% for p in presets %}
+          <li><b>{{ p.title }}</b> — {{ p.drugs|join(' + ') }}: {{ p.shows }}</li>
+          {% endfor %}
+        </ul>
+      </details>
+    </div>
+    <div id="overview-out"></div>
+  </section>
+
+  <section id="tab-molecules" role="tabpanel" hidden><div id="molecules-out"></div></section>
+  <section id="tab-models" role="tabpanel" hidden><div id="models-out"></div></section>
+  <section id="tab-pairs" role="tabpanel" hidden><div id="pairs-out"></div></section>
+  <section id="tab-trace" role="tabpanel" hidden><div id="trace-out"></div></section>
+  <section id="tab-sources" role="tabpanel" hidden><div id="sources-out"></div></section>
+  <section id="tab-evaluation" role="tabpanel" hidden><div id="evaluation-out"></div></section>
+
+</div>
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
