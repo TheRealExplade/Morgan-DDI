@@ -66,3 +66,21 @@ PRESETS = [
         "expect": [],
     },
 ]
+
+PUBLIC_PRESETS = [
+    {
+        "id": "p1-hypothesis",
+        "title": "ML-supported CYP3A4 hypothesis",
+        "drugs": ["econazole", "triazolam"],
+        "shows": "CYP3A4 P1 supplies the inhibitor premise, with FDA substrate evidence for triazolam.",
+        "expect": ["mechanism_predicted"],
+    },
+    *[preset for preset in PRESETS if preset["id"] in {"group-hypothesis", "withheld", "abstention"}],
+    {
+        "id": "multi",
+        "title": "Four drugs, six pairs",
+        "drugs": ["fluoxetine", "imipramine", "apixaban", "caffeine"],
+        "shows": "Four resolved identities produce six unique pairwise checks.",
+        "expect": [],
+    },
+]

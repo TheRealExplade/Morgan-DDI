@@ -6,16 +6,15 @@
 <title>Unified DDI Research Dashboard</title>
 <link rel="stylesheet" href="{{ url_for('static', filename='app.css') }}">
 </head>
-<body>
+<body data-public-demo="{{ 'yes' if config.public_demo else 'no' }}" data-max-drugs="{{ config.max_drugs }}">
 <header>
   <div class="wrap">
     <h1>Unified DDI research dashboard</h1>
     <p class="tagline">Identity resolution → Morgan fingerprints → molecular property models →
       source-backed interaction rules → evidence-qualified pairwise findings</p>
     <div class="banner">Research prototype — not for clinical use.
-      <span>No number here is an interaction probability, a severity grade or a patient risk.
-      Model scores are laboratory property predictions for single molecules. Subsystem outputs
-      are never combined into one score.</span></div>
+      <span>P1 and drug-group scores estimate laboratory properties. Direct P2 is an experimental
+      benchmark-label score. Subsystem outputs are never combined into one score.</span></div>
   </div>
 </header>
 
@@ -36,13 +35,26 @@
   <section id="tab-overview" role="tabpanel">
     <div class="panel">
       <h2>Enter drug names</h2>
-      <p class="sub">Two or more, up to {{ config.max_drugs }}. Identity resolution uses the
-        project's cached offline registry{% if config.offline %} (network lookups are
-        disabled){% endif %}; an unknown name is reported, never guessed. Each Analyze click runs
-        the real models — nothing on this page is a stored result.</p>
+      <p class="sub">Enter two to {{ config.max_drugs }} drug names.
+        {% if config.public_demo %}Use canonical drug names from the offline RxNorm/PubChem snapshot.
+        The first page load after inactivity can take about a minute on Render Free.
+        {% else %}Identity resolution uses the project's registry{% if config.offline %} with
+        network lookups disabled{% endif %}.{% endif %} Analysis runs when you click Analyze.</p>
+      {% if config.public_demo %}
+      <p class="quiet">Public deployment: FDA property evidence, P1, R2 and drug-group inference
+        are available. DDInter pair retrieval and live P2 scoring are unavailable. Frozen P2
+        results are in Research evaluation.</p>
+      <p class="quiet">Sources include
+        <a href="https://lhncbc.nlm.nih.gov/RxNav/APIs/RxNormAPIs.html">RxNorm</a>,
+        <a href="https://pubchem.ncbi.nlm.nih.gov/">PubChem</a>,
+        <a href="https://www.fda.gov/drugs/development-resources/drug-interactions-labeling">FDA</a>
+        and <a href="https://www.ebi.ac.uk/chembldb/">ChEMBL</a>
+        (<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>).
+        Frozen P2 used <a href="https://ddinter2.scbdd.com/terms/">DDInter 2.0</a>.</p>
+      {% endif %}
       <div class="row">
         <input type="text" id="drug-input" placeholder="e.g. midazolam — type a name and press Enter"
-               autocomplete="off" spellcheck="false">
+               autocomplete="off" spellcheck="false" maxlength="100">
         <button class="btn ghost" id="add-btn" type="button">Add</button>
       </div>
       <div class="chips" id="chips" aria-live="polite"></div>
@@ -51,7 +63,7 @@
         <button class="btn ghost" id="clear-btn" type="button">Clear</button>
         <span class="quiet" id="pair-hint"></span>
       </div>
-      <div id="input-error"></div>
+      <div id="input-error" role="alert"></div>
       <h3>Verified examples</h3>
       <p class="sub">Each was run and confirmed to behave as described. Selecting one fills the
         input box; the analysis is still live.</p>
@@ -69,7 +81,7 @@
         </ul>
       </details>
     </div>
-    <div id="overview-out"></div>
+    <div id="overview-out" aria-live="polite"></div>
   </section>
 
   <section id="tab-molecules" role="tabpanel" hidden><div id="molecules-out"></div></section>

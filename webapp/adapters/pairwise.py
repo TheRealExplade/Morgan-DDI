@@ -34,7 +34,10 @@ class PairwiseAdapter:
         self.config = config
         self._services_provider = services_provider
         self._scorer = None
-        self._error: str | None = None
+        self._error: str | None = (
+            "Live P2 requires the frozen DDInter-dependent benchmark inputs and is "
+            "unavailable in the public demo." if config.public_demo else None
+        )
         self._load_seconds: float | None = None
 
     def _ensure(self):
@@ -62,6 +65,8 @@ class PairwiseAdapter:
         return self._load_seconds
 
     def version(self) -> str | None:
+        if self.config.public_demo:
+            return None
         try:
             from ddi.direct_ddi.runtime import VERSION
             return VERSION

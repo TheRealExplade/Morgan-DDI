@@ -154,6 +154,8 @@ class Engine:
                            % (" (source severity: %s)" % severity if severity else ""))
             if source:
                 summary.append("Record: %s." % source)
+        elif self.config.public_demo:
+            summary.append("Documented pair retrieval is unavailable in this deployment.")
         else:
             searched = ", ".join((view.documented or {}).get("sources_searched") or []) or "none"
             summary.append("No interaction record found in the sources searched (%s). That is a "
@@ -439,6 +441,14 @@ class Engine:
                 pair, group_doc, p2_docs.get(key), drug_by_key, statuses))
 
         analysis.subsystems = self._statuses(statuses, timings, group_error)
+        if self.config.public_demo:
+            analysis.notices.append(
+                "Public evidence coverage includes FDA property tables and cited group evidence. "
+                "DDInter pair retrieval, Stockley-derived claims and live direct P2 are unavailable."
+            )
+            for drug in analysis.unresolved:
+                if drug["status"] == "resolution_failed":
+                    drug["note"] = "Identity resolution failed for this input."
         analysis.counts = self._counts(analysis, check)
         analysis.raw["elapsed_s"] = round(time.perf_counter() - started, 3)
         return analysis
@@ -451,20 +461,24 @@ class Engine:
                             "Runs the real `ddi check --json` command in-process, including the "
                             "CLI's own forbidden-phrase guard.",
                             elapsed_s=timings.get(baseline.NAME),
-                            artifact=str(self.config.p1_model)),
+                            artifact=None if self.config.public_demo else str(self.config.p1_model)),
             SubsystemStatus(groups.NAME,
                             self.groups.version() if statuses.get(groups.NAME) == AVAILABLE else None,
                             statuses.get(groups.NAME), groups.ROLE,
                             "Both modes are run: v1 unfiltered and v1.1 with the evidence gate. "
                             "Predicted SERT premises are withheld from candidate generation.",
-                            error=group_error, elapsed_s=timings.get(groups.NAME),
-                            artifact=str(self.config.group_model)),
+                            error=("Drug-group artifacts could not be loaded." if group_error
+                                   and self.config.public_demo else group_error),
+                            elapsed_s=timings.get(groups.NAME),
+                            artifact=None if self.config.public_demo else str(self.config.group_model)),
             SubsystemStatus(pairwise.NAME, self.pairwise.version(),
                             statuses.get(pairwise.NAME), pairwise.ROLE,
-                            "Experimental and isolated. Never combined with the mechanistic "
-                            "routes. First load reads the frozen benchmark split.",
+                            ("Frozen evaluation is available in the Research evaluation tab."
+                             if self.config.public_demo else
+                             "Experimental and isolated. First load reads the frozen benchmark split."),
                             error=self.pairwise.error, elapsed_s=timings.get(pairwise.NAME),
-                            artifact=str(self.config.worktree / "models" / "direct-ddi-followup")),
+                            artifact=None if self.config.public_demo else
+                            str(self.config.worktree / "models" / "direct-ddi-followup")),
             SubsystemStatus("drug-groups-sert", self.groups.version()
                             if statuses.get(groups.NAME) == AVAILABLE else None,
                             DISABLED_FOR_CANDIDATES,

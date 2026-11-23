@@ -11,6 +11,10 @@ const pct = (v) => (v === null || v === undefined) ? "—" : (Number(v) * 100).t
 
 let drugs = [];
 let current = null;
+let running = false;
+const publicDemo = document.body.dataset.publicDemo === "yes";
+const maxDrugs = Number(document.body.dataset.maxDrugs);
+const httpUrl = (url) => /^https?:\/\//i.test(url || "") ? esc(url) : "#";
 
 /* ---------- evidence-kind styling ---------- */
 const KIND_CLASS = {
@@ -40,12 +44,16 @@ function renderChips() {
   $("#pair-hint").textContent = n >= 2
     ? `${n} drugs → ${(n * (n - 1)) / 2} unique pairs`
     : "Add at least two drugs.";
-  $("#analyse-btn").disabled = n < 2;
+  $("#analyse-btn").disabled = running || n < 2;
 }
 
 function addDrug(raw) {
   const name = (raw || "").trim();
   if (!name) return;
+  if (drugs.length >= maxDrugs) {
+    showError(`Enter at most ${maxDrugs} drug names per analysis.`);
+    return;
+  }
   if (drugs.some((d) => d.toLowerCase() === name.toLowerCase())) {
     showError(`"${name}" is already in the list. Each drug is analysed once.`);
     return;
@@ -75,7 +83,8 @@ function renderOverview(a) {
   const c = a.counts.values, labels = a.counts.labels;
   const order = ["pairs_total", "documented", "mechanism_retrieved", "mechanism_predicted",
     "group_candidates", "group_withheld", "p2_signal", "insufficient"];
-  const kpis = order.map((k) => `<div class="kpi"><div class="v">${c[k]}</div>
+  const kpis = order.map((k) => `<div class="kpi"><div class="v">${publicDemo &&
+      ["documented", "p2_signal"].includes(k) ? "Unavailable" : c[k]}</div>
       <div class="l">${esc(labels[k])}</div></div>`).join("");
   const subs = a.subsystems.map((s) => {
     const cls = { available: "k-retrieved", unavailable: "k-bad",
@@ -319,7 +328,7 @@ function groupBlock(p) {
       <details class="raw"><summary>Source, evidence strength and caveats</summary>
         <p class="quiet">${esc(c.evidence_strength || "")}</p>
         <ul class="plain quiet">${(c.qualifiers || []).map((q) => `<li>${esc(q)}</li>`).join("")}</ul>
-        <p class="quiet">${esc(c.source)}${c.url ? ` — <a href="${esc(c.url)}" target="_blank"
+        <p class="quiet">${esc(c.source)}${c.url ? ` — <a href="${httpUrl(c.url)}" target="_blank"
           rel="noopener">source</a>` : ""}</p></details>
     </div>`).join("");
   const gate = p.group_gate || {};
@@ -399,7 +408,7 @@ function pairCard(p, i) {
         <ul class="plain">${p.contradictions.map((c) => `<li>${tag("contradicted", "k-bad")}
           <b>${esc(c.drug)}</b> <span class="mono">${esc(c.group)}</span> predicted
           <span class="mono">${num(c.predicted_probability, 5)}</span> — ${esc(c.reason)}
-          ${c.url ? `<br><a href="${esc(c.url)}" target="_blank" rel="noopener">independent source</a>` : ""}
+          ${c.url ? `<br><a href="${httpUrl(c.url)}" target="_blank" rel="noopener">independent source</a>` : ""}
           </li>`).join("")}</ul></div>` : ""}
 
       <div class="stage"><h4>${p.contradictions.length ? "6" : "5"} · Research summary</h4>
@@ -459,7 +468,7 @@ function renderSources(a) {
   const sources = (a.raw.check.output.sources || []).map((s) =>
     `<tr><td><b>${esc(s.source)}</b></td><td>${esc(s.kind)}</td><td class="mono">${esc(s.version || "")}</td>
       <td>${esc(s.as_of || "—")}</td><td class="quiet">${esc(s.license)}</td>
-      <td>${s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">link</a>` : "—"}</td></tr>`).join("");
+      <td>${s.url ? `<a href="${httpUrl(s.url)}" target="_blank" rel="noopener">link</a>` : "—"}</td></tr>`).join("");
   const contradictions = a.pairs.flatMap((p) => p.contradictions.map((c) => ({ ...c, pair: p.names })));
   const limits = a.pairs.flatMap((p) => p.limitations.map((l) => ({ pair: p.names.join(" + "), l })));
   $("#sources-out").innerHTML = `<h2>Evidence sources and conflicts</h2>
@@ -473,7 +482,7 @@ function renderSources(a) {
         `<li>${tag("contradicted", "k-bad")} <b>${esc(c.drug)}</b>
           <span class="mono">${esc(c.group)}</span> in ${esc(c.pair.join(" + "))} —
           ${esc(c.basis || c.reason)}
-          ${c.url ? `<a href="${esc(c.url)}" target="_blank" rel="noopener">source</a>` : ""}</li>`).join("")}
+          ${c.url ? `<a href="${httpUrl(c.url)}" target="_blank" rel="noopener">source</a>` : ""}</li>`).join("")}
         </ul>` : `<p class="quiet">No predicted premise in this run is contradicted by the curated
         independent-evidence file.</p>`}</div>
     <div class="panel"><h3>Why predictions were withheld, and what is missing</h3>
@@ -524,10 +533,10 @@ async function loadEvaluation() {
       <td><details class="raw"><summary>source &amp; limits</summary>
         <p class="quiet">${esc(r.evidence_strength)}</p>
         <ul class="plain quiet">${(r.qualifiers || []).map((q) => `<li>${esc(q)}</li>`).join("")}</ul>
-        <a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.source)}</a></details></td></tr>`).join("");
+        <a href="${httpUrl(r.url)}" target="_blank" rel="noopener">${esc(r.source)}</a></details></td></tr>`).join("");
     const v = c.triage_verdicts || {};
     out.innerHTML = `<h2>Research evaluation — frozen figures</h2>
-      <div class="banner" style="margin:0 0 14px">Every metric below measures
+      <div class="banner" style="margin:0 0 14px">P1 and drug-group metrics measure
         ${esc(g.task)}.<span>${esc(g.not_ddi)}</span></div>
 
       <div class="panel"><h3>Drug-group classification, six labels</h3>
@@ -554,6 +563,8 @@ async function loadEvaluation() {
         <p class="quiet">Task: ${esc(e.p1.task)}. Artifact
           <span class="mono">${esc((e.p1.metadata || {}).version || "—")}</span>.
           ${esc(e.p1.not_ddi)}</p>
+        ${e.p1.headline ? `<p class="quiet">Scaffold-held-out test · AUROC ${num(e.p1.headline.auroc)}
+          · AUPRC ${num(e.p1.headline.auprc)} · n = ${esc(e.p1.headline.n)}.</p>` : ""}
         <details class="raw"><summary>artifact metadata</summary>
           <pre>${esc(JSON.stringify(e.p1.metadata, null, 1))}</pre></details></div>
 
@@ -598,18 +609,26 @@ async function loadEvaluation() {
 
 /* ---------- run ---------- */
 async function analyse() {
+  if (running || drugs.length < 2) return;
+  running = true;
   const btn = $("#analyse-btn");
   btn.disabled = true;
   clearError();
   $("#overview-out").innerHTML = `<div class="panel"><span class="spin"></span>
-    Running identity resolution, fingerprints, P1, drug groups and P2…
-    <span class="quiet">The first P2 call loads its frozen benchmark and can take ten
-    seconds.</span></div>`;
+    Running identity resolution, fingerprints, P1 and drug groups${publicDemo ? "" : " and P2"}…
+    <span class="quiet">${publicDemo ? "The first analysis can take longer while models load."
+      : "The first P2 call loads its frozen benchmark and can take longer."}</span></div>`;
+  const controller = new AbortController();
+  const deadline = publicDemo ? setTimeout(() => controller.abort(), 55000) : null;
   try {
     const res = await fetch("/api/analyse", {
       method: "POST", headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ drugs }),
+      signal: controller.signal,
     });
+    if (!(res.headers.get("content-type") || "").includes("application/json")) {
+      throw new Error("The service may be starting or busy. Wait briefly and try again.");
+    }
     const data = await res.json();
     if (!res.ok) {
       $("#overview-out").innerHTML = "";
@@ -625,8 +644,10 @@ async function analyse() {
     renderSources(data);
   } catch (err) {
     $("#overview-out").innerHTML = "";
-    showError("Request failed: " + err);
+    showError(err.name === "AbortError" ? "Analysis timed out. Try again with fewer drugs." : err.message);
   } finally {
+    clearTimeout(deadline);
+    running = false;
     btn.disabled = drugs.length < 2;
   }
 }

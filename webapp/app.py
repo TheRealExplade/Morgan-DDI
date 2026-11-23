@@ -9,13 +9,16 @@ from __future__ import annotations
 
 import logging
 import threading
+import time
+import unicodedata
+from collections import deque
 
 from flask import Flask, jsonify, render_template, request
 
 from .adapters import evaluation as evaluation_adapter
 from .analysis import Engine, InputError
 from .config import CONFIG, Config
-from .presets import PRESETS
+from .presets import PRESETS, PUBLIC_PRESETS
 
 log = logging.getLogger("unified-ddi")
 
@@ -28,20 +31,43 @@ def create_app(config: Config | None = None) -> Flask:
     config = config or CONFIG
     config.apply_environment()
     app = Flask(__name__)
+    app.config.update(DEBUG=False, MAX_CONTENT_LENGTH=4096)
     app.config["DDI"] = config
     engine = Engine(config)
     app.config["ENGINE"] = engine
     evaluation = evaluation_adapter.EvaluationAdapter(config)
+    examples = PUBLIC_PRESETS if config.public_demo else PRESETS
+    recent_runs: deque[float] = deque()
+
+    @app.after_request
+    def security_headers(response):
+        response.headers["X-Content-Type-Options"] = "nosniff"
+        response.headers["X-Frame-Options"] = "DENY"
+        response.headers["Referrer-Policy"] = "no-referrer"
+        response.headers["Content-Security-Policy"] = (
+            "default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; "
+            "img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'self'; "
+            "frame-ancestors 'none'"
+        )
+        if request.path.startswith("/api/"):
+            response.headers["Cache-Control"] = "no-store"
+        return response
+
+    @app.errorhandler(413)
+    def too_large(_error):
+        return jsonify(error="Analysis payload exceeds 4096 bytes."), 413
 
     @app.get("/")
     def index():
-        return render_template("index.html", presets=PRESETS, config={
+        return render_template("index.html", presets=examples, config={
             "max_drugs": config.max_drugs, "offline": config.offline,
-            "store": str(config.store), "worktree": str(config.worktree)})
+            "public_demo": config.public_demo})
 
     @app.get("/api/health")
     def health():
         missing = config.missing()
+        if config.public_demo:
+            return jsonify(ok=not missing), (200 if not missing else 503)
         return jsonify({
             "ok": not missing, "missing_artifacts": missing,
             "store": str(config.store), "store_mode": "read-only (sqlite mode=ro)",
@@ -51,7 +77,7 @@ def create_app(config: Config | None = None) -> Flask:
 
     @app.get("/api/presets")
     def presets():
-        return jsonify(PRESETS)
+        return jsonify(examples)
 
     @app.get("/api/evaluation")
     def evaluation_view():
@@ -59,19 +85,39 @@ def create_app(config: Config | None = None) -> Flask:
 
     @app.post("/api/analyse")
     def analyse():
-        payload = request.get_json(silent=True) or {}
-        names = payload.get("drugs")
+        payload = request.get_json(silent=True)
+        names = payload.get("drugs") if isinstance(payload, dict) else None
         if not isinstance(names, list) or not all(isinstance(n, str) for n in names):
             return jsonify({"error": "Send {\"drugs\": [\"name\", ...]} with string names."}), 400
-        if not _RUN_LOCK.acquire(timeout=config.subsystem_timeout_s):
-            return jsonify({"error": "Another analysis is still running. Try again shortly."}), 429
+        if config.public_demo and (
+            len(names) > config.max_drugs
+            or any(len(name) > 100 or any(unicodedata.category(c) in {"Cc", "Cs"} for c in name)
+                   for name in names)
+        ):
+            return jsonify(error=f"Enter up to {config.max_drugs} names of at most 100 characters "
+                                 "each, without control characters."), 400
+        lock_timeout = 0 if config.public_demo else config.subsystem_timeout_s
+        if not _RUN_LOCK.acquire(timeout=lock_timeout):
+            return jsonify(error="Another analysis is running. Try again shortly."), 429, {"Retry-After": "5"}
         try:
+            if config.public_demo:
+                now = time.monotonic()
+                while recent_runs and now - recent_runs[0] >= 60:
+                    recent_runs.popleft()
+                if len(recent_runs) >= 30:
+                    return jsonify(error="Analysis limit reached. Try again in a minute."), 429, {
+                        "Retry-After": str(max(1, 60 - int(now - recent_runs[0])))}
+                recent_runs.append(now)
             result = engine.analyse(names)
         except InputError as exc:
             return jsonify({"error": str(exc), "kind": "input"}), 400
         except FileNotFoundError as exc:
-            return jsonify({"error": str(exc), "kind": "artifact"}), 503
+            message = "A required inference artifact is unavailable." if config.public_demo else str(exc)
+            return jsonify({"error": message, "kind": "artifact"}), 503
         except Exception as exc:                               # noqa: BLE001
+            if config.public_demo:
+                log.error("Analysis failed (%s)", type(exc).__name__)
+                return jsonify(error="Analysis failed. Try again shortly.", kind="internal"), 500
             log.exception("analysis failed")
             return jsonify({"error": "%s: %s" % (type(exc).__name__, exc),
                             "kind": "internal"}), 500

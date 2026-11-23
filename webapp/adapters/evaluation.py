@@ -42,8 +42,16 @@ class EvaluationAdapter:
         out = {"subsystem": "CYP3A4 P1", "task": PROPERTY_TASK, "not_ddi": NOT_DDI,
                "available": evaluation is not None, "metadata": metadata}
         if evaluation:
-            out["headline"] = {k: evaluation.get(k) for k in
-                               ("version", "selected", "research_gate") if k in evaluation}
+            split = (metadata or {}).get("selection_split")
+            selection = evaluation.get(split, {})
+            family = selection.get("selection")
+            test = selection.get("models", {}).get(family, {}).get("test", {})
+            if test:
+                out["headline"] = {
+                    "split": split, "model": family,
+                    **{k: test["all"][k] for k in ("n", "auroc", "auprc")},
+                    **{k: test[k] for k in ("domain_coverage", "emitted", "accepted_precision")},
+                }
             out["raw_keys"] = sorted(evaluation)
         return out
 
@@ -126,7 +134,7 @@ class EvaluationAdapter:
     def substrate_experiment(self) -> dict:
         """Evaluation-only: the CYP3A substrate experiment lives in another worktree."""
         other = self.config.worktree.parent / "direct-ddi-generalization"
-        present = (other / "ddi" / "substrate_ml").is_dir()
+        present = not self.config.public_demo and (other / "ddi" / "substrate_ml").is_dir()
         return {
             "subsystem": "CYP3A substrate model", "status": "evaluation_only",
             "live_inference": False, "code_present_in_this_worktree": False,

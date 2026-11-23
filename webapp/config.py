@@ -40,6 +40,7 @@ class Config:
     max_drugs: int = int(os.environ.get("DDI_UNIFIED_MAX_DRUGS", "8"))
     subsystem_timeout_s: float = float(os.environ.get("DDI_UNIFIED_TIMEOUT", "180"))
     offline: bool = os.environ.get("DDI_UNIFIED_OFFLINE", "1") == "1"
+    public_demo: bool = False
 
     @property
     def reports(self) -> Path:
@@ -58,7 +59,10 @@ class Config:
 
     def missing(self) -> list[str]:
         """Which configured artifacts are absent. Checked before a run, never auto-created."""
-        return [str(p) for p in (self.store, self.p1_model, self.group_model) if not p.is_file()]
+        required = (self.store, self.p1_model)
+        if not self.public_demo:
+            required += (self.group_model,)
+        return [str(p) for p in required if not p.is_file()]
 
     def apply_environment(self) -> None:
         """Export the variables the underlying packages read, without inventing defaults.
