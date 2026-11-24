@@ -1,0 +1,78 @@
+{
+  "version": "drug-group-gate-v1",
+  "mode_name": "filtered",
+  "applies_to": "The filtered research inference mode only. The v1 unfiltered mode is unchanged and remains reproducible; nothing here edits a v1 artifact.",
+  "evidence_file": "config/drug_group_triage.v1.json",
+
+  "outcomes": {
+    "eligible": "The premise may be used to match a group-interaction rule at research level. It is not a clinical conclusion and carries no severity.",
+    "uncertain": "The premise is retained and reported, but is marked as requiring review before any mechanism built on it is relied upon. Unknown exposure lands here. Unknown is not evidence of absence, so these are never silently dropped and never counted as excluded.",
+    "excluded": "A named criterion removed the premise from rule matching in this mode. The premise, its probability and the criterion are all still reported, and the v1 record retains the original finding."
+  },
+
+  "checks": [
+    {
+      "id": "GATE-1",
+      "question": "Does the premise's model have a validated reporting threshold, and did the release gate pass?",
+      "applies_to": "predicted",
+      "outcome_when_failing": "excluded",
+      "basis": "A class with no qualifying validation threshold has no defensible operating point. MAO-A and COX-1 never clear this check, which is why DG-003 produced no candidates at all. Enforced upstream by the model artifact's own gate flag, and re-asserted here so the reason is recorded rather than implicit."
+    },
+    {
+      "id": "GATE-2",
+      "question": "Is the molecule inside the model's applicability domain, with nearest training Tanimoto in [.30,.85)?",
+      "applies_to": "predicted",
+      "outcome_when_failing": "excluded",
+      "basis": "Outside the domain the model produces no probability at all. Recorded as a distinct reason from a below-threshold score, because the two mean different things."
+    },
+    {
+      "id": "GATE-3",
+      "question": "Is the premise's group route reliable enough to generate interaction candidates?",
+      "applies_to": "predicted",
+      "outcome_when_failing": "excluded",
+      "excluded_routes": ["sert"],
+      "basis": "Improvement A. The SERT class is excluded from candidate generation in this mode. Its test panel is 90.2 percent positive and its specificity is 17.4 percent, so its .978 average precision is close to what an always-positive rule would score, and its own emitted premise list falsifies it: 5-HT1 receptor agonists that are not uptake inhibitors, ACE inhibitors, benzodiazepines, a peripherally restricted decarboxylase inhibitor and several oncology agents all score as positive. Of 108 distinct emitted SERT premise drugs only the tricyclics and close relatives have independently documented transporter activity. The model, its thresholds and its evaluation are unchanged and its scores are still reported as diagnostics; only its authority to raise a mechanism alert is withdrawn.",
+      "retrieved_side_note": "Retrieved SERT evidence is NOT excluded by this check. A documented assay positive remains a valid premise, so DG-004 can still fire on retrieved pharmacology."
+    },
+    {
+      "id": "GATE-4",
+      "question": "Does independent direct assay evidence contradict the predicted class?",
+      "applies_to": "predicted",
+      "outcome_when_failing": "excluded",
+      "basis": "Where a primary measurement places a compound on the low-activity side of the cutoff that defines the predicted positive class, the prediction is wrong about that compound and must not carry a mechanism. Evidence entries live in the triage file with their citations."
+    },
+    {
+      "id": "GATE-5",
+      "question": "Is the product an excipient, a diagnostic microdose, or otherwise a context in which no systemic therapeutic dose exists?",
+      "applies_to": "both",
+      "outcome_when_failing": "excluded",
+      "exposure_categories": ["excipient_not_an_active_ingredient",
+                              "diagnostic_microdose_no_pharmacologic_effect_expected"],
+      "basis": "These are not statements about absorption but about whether a coadministration hypothesis has any dose to attach to. A preservative excipient and a single imaging tracer dose have none. Applied to retrieved premises too, because it is a fact about the product rather than about the model."
+    },
+    {
+      "id": "GATE-6",
+      "question": "Is route, formulation or systemic exposure context unknown or only partly known?",
+      "applies_to": "both",
+      "outcome_when_failing": "uncertain",
+      "exposure_categories": ["topical_route_systemic_exposure_unquantified",
+                              "local_infiltration_route_systemic_exposure_limited",
+                              "inhaled_route_low_systemic_exposure"],
+      "basis": "Topical, local and inhaled products are NOT excluded. Several have real systemic absorption; one label in this set directs lacrimal compression precisely because absorption occurs. Unknown exposure is a gap in what the sources state, never a finding about the pair's pharmacology, so the premise is kept and flagged for review."
+    },
+    {
+      "id": "GATE-7",
+      "question": "Does the matched rule's own cited evidence support the group relationship at the level being claimed?",
+      "applies_to": "rule",
+      "outcome_when_failing": "uncertain",
+      "basis": "Every rule in this table declares evidence_scope class_level_hypothesis and none carries pair-specific evidence, so no matched rule may be presented as a pair-level finding. A rule whose predicted side depends on a class that failed GATE-1 is reported as structurally unavailable rather than silent. hERG block in particular does not establish QT prolongation: concurrent ion-channel effects, unbound exposure and patient factors all intervene, and one retained partner, verapamil, is the textbook balanced blocker whose calcium block offsets its hERG effect."
+    }
+  ],
+
+  "non_goals": [
+    "Reducing the alert count is not a goal and is not evidence of improved precision.",
+    "No check infers a dose, a concentration or an exposure that a source did not state.",
+    "No check treats absence from DDInter as a negative outcome.",
+    "No check converts a class-level mechanism into a pair-level claim."
+  ]
+}

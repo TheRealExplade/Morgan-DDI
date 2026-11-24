@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DDI Research Workbench</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='app.css') }}">
+</head>
+<body data-public-demo="{{ 'yes' if config.public_demo else 'no' }}" data-max-drugs="{{ config.max_drugs }}">
+<header>
+  <div class="wrap">
+    <div class="masthead">
+      <div><p class="workspace-label">DRUG–DRUG INTERACTION RESEARCH</p>
+        <h1>DDI Research Workbench</h1>
+        <p class="tagline">Compare drug structures, model predictions and interaction evidence.</p>
+      </div>
+      <div class="workspace-status"><span id="workspace-health" class="status-dot">Checking local data</span>
+        <span>{{ 'Offline registry' if config.offline else 'Online lookup permitted' }}</span></div>
+    </div>
+    <div class="banner">Research prototype — not for clinical use.
+      <span>Scores describe their specific assay or benchmark. Subsystem outputs are never combined into one score.</span>
+    </div>
+  </div>
+</header>
+
+<nav>
+  <div class="wrap" role="tablist">
+    <button role="tab" data-tab="overview" aria-selected="true">Input &amp; overview</button>
+    <button role="tab" data-tab="molecules" aria-selected="false">Molecular processing</button>
+    <button role="tab" data-tab="models" aria-selected="false">Model inference</button>
+    <button role="tab" data-tab="pairs" aria-selected="false">Pairwise findings</button>
+    <button role="tab" data-tab="trace" aria-selected="false">Pipeline trace</button>
+    <button role="tab" data-tab="sources" aria-selected="false">Evidence &amp; conflicts</button>
+    <button role="tab" data-tab="evaluation" aria-selected="false">Research evaluation</button>
+    {% if not config.public_demo %}
+    <button role="tab" data-tab="architecture" aria-selected="false">Architecture &amp; subsystems</button>
+    {% endif %}
+  </div>
+</nav>
+
+<div class="wrap">
+
+  <section id="tab-overview" role="tabpanel">
+    <div class="panel">
+      <h2>Enter drug names</h2>
+      <p class="sub">Enter two to {{ config.max_drugs }} drug names.
+        {% if config.public_demo %}Use canonical drug names from the offline RxNorm/PubChem snapshot.
+        The first page load after inactivity can take about a minute on Render Free.
+        {% else %}Identity resolution uses the project's registry{% if config.offline %} with
+        network lookups disabled{% endif %}.{% endif %} Analysis runs when you click Analyze.</p>
+      {% if config.public_demo %}
+      <p class="quiet">Public deployment: FDA property evidence, P1, R2 and drug-group inference
+        are available. DDInter pair retrieval and live P2 scoring are unavailable. Frozen P2
+        results are in Research evaluation.</p>
+      <p class="quiet">Sources include
+        <a href="https://lhncbc.nlm.nih.gov/RxNav/APIs/RxNormAPIs.html">RxNorm</a>,
+        <a href="https://pubchem.ncbi.nlm.nih.gov/">PubChem</a>,
+        <a href="https://www.fda.gov/drugs/development-resources/drug-interactions-labeling">FDA</a>
+        and <a href="https://www.ebi.ac.uk/chembldb/">ChEMBL</a>
+        (<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>).
+        Frozen P2 used <a href="https://ddinter2.scbdd.com/terms/">DDInter 2.0</a>.</p>
+      {% endif %}
+      <div class="row">
+        <input type="text" id="drug-input" aria-label="Drug name" placeholder="Enter a drug name, e.g. midazolam"
+               autocomplete="off" spellcheck="false" maxlength="100">
+        <button class="btn ghost" id="add-btn" type="button">Add</button>
+      </div>
+      <div class="chips" id="chips" aria-live="polite"></div>
+      <div class="row">
+        <button class="btn" id="analyse-btn" type="button">Analyze</button>
+        <button class="btn ghost" id="clear-btn" type="button">Clear</button>
+        <span class="quiet" id="pair-hint"></span>
+      </div>
+      <div id="input-error" role="alert"></div>
+      <h3>Guided demo</h3>
+      <p class="sub">Load a verified example, then select Analyze to run it on the local models.</p>
+      <div class="presets">
+        {% for p in presets %}
+        <button class="btn ghost preset" type="button" data-drugs="{{ p.drugs|join(',') }}" data-preset="{{ p.id }}"
+                title="{{ p.shows }}">{{ p.title }}</button>
+        {% endfor %}
+      </div>
+      <p class="demo-hint" id="demo-hint" hidden></p>
+      <details class="raw"><summary>What each example demonstrates</summary>
+        <ul class="plain quiet">
+          {% for p in presets %}
+          <li><b>{{ p.title }}</b> — {{ p.drugs|join(' + ') }}: {{ p.shows }}</li>
+          {% endfor %}
+        </ul>
+      </details>
+    </div>
+    <details class="panel learn-panel"><summary>How to read the evidence</summary>
+      <dl class="explainer">
+        <dt>Drug–drug interaction</dt><dd>One drug can change another drug's exposure or effects.
+          This workbench compares several kinds of evidence for that possibility.</dd>
+        <dt>CYP substrate and inhibitor</dt><dd>A substrate is processed by an enzyme. An inhibitor can
+          slow that enzyme down, so the substrate's exposure may rise. R2 needs evidence for both
+          roles on the same enzyme. P1 estimates one laboratory CYP3A4 inhibition property.</dd>
+        <dt>Morgan fingerprint</dt><dd>A set of bits summarizing local atom neighborhoods.
+          Tanimoto measures the proportion of shared active bits among all active bits.</dd>
+        <dt>Documented record</dt><dd>DDInter lists a source record for the pair. Missing coverage, a
+          withheld model score and an unreported pair are different forms of uncertainty.</dd>
+        <dt>Group hypothesis</dt><dd>Each group describes a laboratory property. A rule combines
+          eligible premises from two drugs, with checks for contradictory evidence and exposure context.</dd>
+        <dt>Model domain and score</dt><dd>The domain marks where a model accepts structural support.
+          A threshold governs reporting. P2 scores a learned benchmark label, while P1 and group
+          models score individual properties. None estimates a patient's probability of harm.</dd>
+      </dl>
+    </details>
+    <div id="overview-out" aria-live="polite"></div>
+  </section>
+
+  <section id="tab-molecules" role="tabpanel" hidden><div id="molecules-out"></div></section>
+  <section id="tab-models" role="tabpanel" hidden><div id="models-out"></div></section>
+  <section id="tab-pairs" role="tabpanel" hidden><div id="pairs-out"></div></section>
+  <section id="tab-trace" role="tabpanel" hidden><div id="trace-out"></div></section>
+  <section id="tab-sources" role="tabpanel" hidden><div id="sources-out"></div></section>
+  <section id="tab-evaluation" role="tabpanel" hidden><div id="evaluation-out"></div></section>
+  {% if not config.public_demo %}
+  <section id="tab-architecture" role="tabpanel" hidden><div id="architecture-out"></div></section>
+  {% endif %}
+
+</div>
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+{% if not config.public_demo %}<script src="{{ url_for('static', filename='workbench.js') }}"></script>{% endif %}
+</body>
+</html>

@@ -1,0 +1,104 @@
+{
+  "source_api": "https://www.ebi.ac.uk/chembl/api/data",
+  "raw_hashes": {
+    "CHEMBL1951-activity-0.json": "a2fe66c42dcf0d65e2728e36c069841e9f7be0abea85973b6f093ad3b589972c",
+    "CHEMBL2039-activity-0.json": "8b2f72d735fe4a69948aa29c9a9076b1d9388f16754f8ebd56ca3a6c6009126c",
+    "CHEMBL221-activity-0.json": "eedada705d3bcb8c1955edffb2c01dba65840957134d766c07b6fc85ee287766",
+    "CHEMBL228-activity-0.json": "8b605000a05df0ea73de09fe222ea9d55c8eb232a63a34cea11b1207c390d6b4",
+    "CHEMBL230-activity-0.json": "25170f9fdf0abc700a8baa09f76373c20fffc5ae66cffd006c4c7e69683f86df",
+    "CHEMBL240-activity-0.json": "a10660433b03a27e9996f424deec36b41724e75c460705d3119e308603d81ed1",
+    "source.json": "e92692ce13dc057674787706d3403a89d4d4d4f7d48721c93fa880914f6dbe41"
+  },
+  "positive_nm_max": 1000.0,
+  "negative_nm_min": 10000.0,
+  "audit": {
+    "sert": {
+      "tag": "sert",
+      "raw_rows": 3820,
+      "rejected": {
+        "assay_context": 2042
+      }
+    },
+    "maoa": {
+      "tag": "maoa",
+      "raw_rows": 4830,
+      "rejected": {
+        "assay_context": 937
+      }
+    },
+    "maob": {
+      "tag": "maob",
+      "raw_rows": 6669,
+      "rejected": {
+        "assay_context": 927
+      }
+    },
+    "cox1": {
+      "tag": "cox1",
+      "raw_rows": 2974,
+      "rejected": {
+        "assay_context": 1601,
+        "measurement_or_structure": 1
+      }
+    },
+    "cox2": {
+      "tag": "cox2",
+      "raw_rows": 6104,
+      "rejected": {
+        "assay_context": 2572
+      }
+    },
+    "herg": {
+      "tag": "herg",
+      "raw_rows": 15185,
+      "rejected": {
+        "assay_context": 10016
+      }
+    }
+  },
+  "counts": {
+    "sert": {
+      "positive": 948,
+      "unmeasured": 13772,
+      "negative": 127,
+      "ambiguous": 435,
+      "conflict": 5
+    },
+    "maoa": {
+      "unmeasured": 11762,
+      "ambiguous": 914,
+      "negative": 2049,
+      "positive": 548,
+      "conflict": 14
+    },
+    "maob": {
+      "unmeasured": 10010,
+      "negative": 1663,
+      "positive": 2093,
+      "ambiguous": 1505,
+      "conflict": 16
+    },
+    "cox1": {
+      "unmeasured": 14085,
+      "negative": 684,
+      "positive": 228,
+      "ambiguous": 272,
+      "conflict": 18
+    },
+    "cox2": {
+      "unmeasured": 12076,
+      "negative": 949,
+      "ambiguous": 903,
+      "positive": 1339,
+      "conflict": 20
+    },
+    "herg": {
+      "unmeasured": 10391,
+      "negative": 2584,
+      "positive": 611,
+      "ambiguous": 1666,
+      "conflict": 35
+    }
+  },
+  "distinct": 15287
+}

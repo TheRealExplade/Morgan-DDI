@@ -1,0 +1,211 @@
+{
+  "held_out_signal": {
+    "input": [
+      "methsuximide",
+      "clomipramine"
+    ],
+    "prediction": {
+      "drugs": [
+        {
+          "name": "methsuximide",
+          "drug_key": "dk_AJXPJJZHWIXJCJ-UHFFFAOYSA-N",
+          "structure_status": "available",
+          "identity_status": "verified",
+          "inchikey": "AJXPJJZHWIXJCJ-UHFFFAOYSA-N"
+        },
+        {
+          "name": "clomipramine",
+          "drug_key": "dk_GDLIGKIOYRNHDA-UHFFFAOYSA-N",
+          "structure_status": "available",
+          "identity_status": "verified",
+          "inchikey": "GDLIGKIOYRNHDA-UHFFFAOYSA-N"
+        }
+      ],
+      "pair_key": [
+        "dk_AJXPJJZHWIXJCJ-UHFFFAOYSA-N",
+        "dk_GDLIGKIOYRNHDA-UHFFFAOYSA-N"
+      ],
+      "score": 1.0,
+      "domain": {
+        "floor": 0.3,
+        "min_similarity": 0.4000000059604645,
+        "endpoint_similarity": [
+          0.4000000059604645,
+          1.0
+        ],
+        "inside": true
+      },
+      "benchmark": "Experimental direct DDI signal. The score represents recorded Moderate/Major DDInter label discrimination on the frozen benchmark. Unrecorded pairs are unlabelled.",
+      "benchmark_result": "P2 did not establish a gain over degree in S0 or S1. In S2 training degree is constant, and superiority over chemical analogy was unestablished on the controlled stratum.",
+      "model_version": "p2-v1",
+      "setting": "S1",
+      "frozen_fold": "test",
+      "grouping": "butina",
+      "threshold": 0.2,
+      "status": "experimental_signal",
+      "description": "Above the benchmark reporting threshold."
+    },
+    "lookup": {
+      "pair_key": [
+        "dk_AJXPJJZHWIXJCJ-UHFFFAOYSA-N",
+        "dk_GDLIGKIOYRNHDA-UHFFFAOYSA-N"
+      ],
+      "status": "documented",
+      "description": null,
+      "mechanism_text": "DDInter actions: synergy",
+      "severity_text": "Moderate",
+      "management_text": null,
+      "sources_searched": [
+        "DDInter2"
+      ],
+      "provenance": [
+        {
+          "kind": "retrieved",
+          "source": "DDInter2:DDInter1181-DDInter410:json",
+          "confidence": null,
+          "as_of": "2026-11-20",
+          "model_version": null
+        }
+      ]
+    }
+  },
+  "held_out_miss": {
+    "input": [
+      "dacomitinib",
+      "chlorpheniramine"
+    ],
+    "prediction": {
+      "drugs": [
+        {
+          "name": "dacomitinib",
+          "drug_key": "dk_LVXJQMNHJWSHET-AATRIKPKSA-N",
+          "structure_status": "available",
+          "identity_status": "verified",
+          "inchikey": "LVXJQMNHJWSHET-AATRIKPKSA-N"
+        },
+        {
+          "name": "chlorpheniramine",
+          "drug_key": "dk_SOYKEARSMXGVTM-UHFFFAOYSA-N",
+          "structure_status": "available",
+          "identity_status": "verified",
+          "inchikey": "SOYKEARSMXGVTM-UHFFFAOYSA-N"
+        }
+      ],
+      "pair_key": [
+        "dk_LVXJQMNHJWSHET-AATRIKPKSA-N",
+        "dk_SOYKEARSMXGVTM-UHFFFAOYSA-N"
+      ],
+      "score": 0.014184397163120567,
+      "domain": {
+        "floor": 0.3,
+        "min_similarity": 0.40229883790016174,
+        "endpoint_similarity": [
+          0.40229883790016174,
+          1.0
+        ],
+        "inside": true
+      },
+      "benchmark": "Experimental direct DDI signal. The score represents recorded Moderate/Major DDInter label discrimination on the frozen benchmark. Unrecorded pairs are unlabelled.",
+      "benchmark_result": "P2 did not establish a gain over degree in S0 or S1. In S2 training degree is constant, and superiority over chemical analogy was unestablished on the controlled stratum.",
+      "model_version": "p2-v1",
+      "setting": "S1",
+      "frozen_fold": "test",
+      "grouping": "butina",
+      "threshold": 0.2,
+      "status": "below_threshold",
+      "description": "Below the model's reporting threshold."
+    },
+    "lookup": {
+      "pair_key": [
+        "dk_LVXJQMNHJWSHET-AATRIKPKSA-N",
+        "dk_SOYKEARSMXGVTM-UHFFFAOYSA-N"
+      ],
+      "status": "documented",
+      "description": null,
+      "mechanism_text": "DDInter actions: metabolism",
+      "severity_text": "Moderate",
+      "management_text": null,
+      "sources_searched": [
+        "DDInter2"
+      ],
+      "provenance": [
+        {
+          "kind": "retrieved",
+          "source": "DDInter2:DDInter362-DDInter465:csv+json",
+          "confidence": null,
+          "as_of": "2026-11-20",
+          "model_version": null
+        }
+      ]
+    }
+  },
+  "held_out_domain_abstention": {
+    "input": [
+      "omacetaxine mepesuccinate",
+      "acetohydroxamic acid"
+    ],
+    "prediction": {
+      "drugs": [
+        {
+          "name": "omacetaxine mepesuccinate",
+          "drug_key": "dk_HYFHYPWGAURHIV-JFIAXGOJSA-N",
+          "structure_status": "available",
+          "identity_status": "verified",
+          "inchikey": "HYFHYPWGAURHIV-JFIAXGOJSA-N"
+        },
+        {
+          "name": "acetohydroxamic acid",
+          "drug_key": "dk_RRUDCFGSUDOHDG-UHFFFAOYSA-N",
+          "structure_status": "available",
+          "identity_status": "verified",
+          "inchikey": "RRUDCFGSUDOHDG-UHFFFAOYSA-N"
+        }
+      ],
+      "pair_key": [
+        "dk_HYFHYPWGAURHIV-JFIAXGOJSA-N",
+        "dk_RRUDCFGSUDOHDG-UHFFFAOYSA-N"
+      ],
+      "score": null,
+      "domain": {
+        "floor": 0.3,
+        "min_similarity": 0.1764705926179886,
+        "endpoint_similarity": [
+          1.0,
+          0.1764705926179886
+        ],
+        "inside": false
+      },
+      "benchmark": "Experimental direct DDI signal. The score represents recorded Moderate/Major DDInter label discrimination on the frozen benchmark. Unrecorded pairs are unlabelled.",
+      "benchmark_result": "P2 did not establish a gain over degree in S0 or S1. In S2 training degree is constant, and superiority over chemical analogy was unestablished on the controlled stratum.",
+      "model_version": "p2-v1",
+      "setting": "S1",
+      "frozen_fold": "test",
+      "grouping": "butina",
+      "status": "outside_domain",
+      "description": "Outside the model's applicability domain \u2014 not assessed."
+    },
+    "lookup": {
+      "pair_key": [
+        "dk_HYFHYPWGAURHIV-JFIAXGOJSA-N",
+        "dk_RRUDCFGSUDOHDG-UHFFFAOYSA-N"
+      ],
+      "status": "documented",
+      "description": null,
+      "mechanism_text": "DDInter actions: synergy",
+      "severity_text": "Moderate",
+      "management_text": null,
+      "sources_searched": [
+        "DDInter2"
+      ],
+      "provenance": [
+        {
+          "kind": "retrieved",
+          "source": "DDInter2:DDInter1335-DDInter17:csv+json",
+          "confidence": null,
+          "as_of": "2026-11-20",
+          "model_version": null
+        }
+      ]
+    }
+  }
+}

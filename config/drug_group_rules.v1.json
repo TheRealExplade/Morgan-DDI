@@ -1,0 +1,66 @@
+{
+  "version": "drug-group-rules-v1",
+  "schema": {
+    "required": ["id", "groups", "direction", "relationship", "mechanism", "hypothesis",
+                 "evidence_scope", "evidence_strength", "qualifiers", "source", "url"],
+    "evidence_scope": {
+      "class_level_hypothesis": "The source documents a relationship between therapeutic or mechanistic classes. It does not establish the outcome for any specific pair of molecules, and it never establishes it for a membership this experiment predicted rather than retrieved.",
+      "pair_specific_evidence": "The source reports an outcome measured for this exact pair. No rule in this table carries this scope."
+    },
+    "note": "Relationship entries state a mechanism and a potential consequence. They assign no severity grade, do not quantify magnitude, and give no probability of a clinical event."
+  },
+  "rules": [
+    {
+      "id": "DG-001",
+      "groups": ["sert", "maoa"],
+      "direction": "symmetric",
+      "relationship": "pharmacodynamic_overlap",
+      "mechanism": "Serotonin reuptake inhibition plus reduced monoamine breakdown",
+      "hypothesis": "Serotonergic effects could increase when both target activities occur at relevant systemic and central exposures.",
+      "evidence_scope": "class_level_hypothesis",
+      "evidence_strength": "A regulatory label documents the interaction between the therapeutic reuptake-inhibitor and MAO-inhibitor classes, including a contraindication and a washout interval. The label speaks about established therapeutic agents. Nothing in it establishes the same consequence for a molecule whose SERT or MAO-A membership was predicted from structure, and the two target activities here are separate in vitro measurements rather than a studied combination.",
+      "qualifiers": ["Brain exposure, MAO-A selectivity, reversibility, dose and timing affect relevance.", "An in vitro transporter hit does not establish SSRI treatment or serotonin toxicity."],
+      "source": "FDA Zoloft prescribing information (2023), sections 5.2 and 7.1",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/019839s102%2C020990s059lbl.pdf"
+    },
+    {
+      "id": "DG-002",
+      "groups": ["herg", "herg"],
+      "direction": "symmetric",
+      "relationship": "shared_ion_channel_target",
+      "mechanism": "Shared inhibition of the hERG-mediated repolarizing potassium current",
+      "hypothesis": "Concurrent channel block could reduce repolarization reserve at relevant unbound exposures.",
+      "evidence_scope": "class_level_hypothesis",
+      "evidence_strength": "Regulatory guidance establishes hERG current block as a mechanistic signal that must be interpreted against unbound exposure and integrated clinical data. It is the weakest rule in this table for pair-level purposes: it states a channel-level mechanism only, and the additivity of two blockers is an assumption this experiment does not test. No source here reports a measured outcome for a pair of hERG-active molecules.",
+      "qualifiers": ["Individual hERG block does not establish QT prolongation or arrhythmia.", "Exposure, concurrent ion-channel effects, electrolytes and patient susceptibility matter.", "The evidence supports a channel-level hypothesis; additivity for this pair requires testing."],
+      "source": "ICH E14/S7B questions and answers (2022), integrated nonclinical and clinical risk assessment",
+      "url": "https://database.ich.org/sites/default/files/E14-S7B_QAs_Step4_2022_0221.pdf"
+    },
+    {
+      "id": "DG-003",
+      "groups": ["cox1", "anticoagulant"],
+      "direction": "symmetric",
+      "relationship": "pharmacodynamic_overlap",
+      "mechanism": "Possible platelet or gastric prostaglandin effects alongside anticoagulation",
+      "hypothesis": "Bleeding propensity could increase if the COX-1 activity translates to clinically relevant platelet or mucosal effects.",
+      "evidence_scope": "class_level_hypothesis",
+      "evidence_strength": "An anticoagulant label documents increased bleeding risk with concurrent antiplatelet agents and NSAIDs as therapeutic classes. The gap this rule cannot close is the step from a COX-1 enzyme inhibition value to a clinically relevant platelet or mucosal effect, which depends on isoform selectivity, exposure and route. The COX-1 classifier additionally failed this experiment's release gate, so the predicted side of this rule is withheld in practice.",
+      "qualifiers": ["COX-1 assay inhibition alone does not establish clinically significant platelet effects, gastrointestinal injury or a specific risk grade.", "Dose, nonselectivity, route, treatment duration and concomitant medicines matter."],
+      "source": "FDA Eliquis prescribing information, section 7.3",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fd383ae7-1e34-44ef-b8f1-ca6906dfbcef"
+    },
+    {
+      "id": "DG-004",
+      "groups": ["sert", "anticoagulant"],
+      "direction": "symmetric",
+      "relationship": "pharmacodynamic_overlap",
+      "mechanism": "Possible platelet serotonin uptake inhibition alongside anticoagulation",
+      "hypothesis": "Bleeding propensity could increase if the measured transporter activity translates to platelet effects.",
+      "evidence_scope": "class_level_hypothesis",
+      "evidence_strength": "Labels for both classes document the bleeding-risk relationship for established therapeutic reuptake inhibitors given with anticoagulants. The extrapolation this rule makes, from any measured SERT uptake-inhibition hit to platelet serotonin depletion in a treated patient, is a research extrapolation and is the single largest source of candidates in the coverage audit. Several of its outputs involve topical or excipient-context molecules with no established systemic exposure.",
+      "qualifiers": ["Therapeutic class evidence applies to established reuptake inhibitors. Applying it to assay predictions is a research extrapolation.", "Exposure and patient factors matter."],
+      "source": "FDA Eliquis prescribing information, section 7.3, and Zoloft prescribing information, section 5.3",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fd383ae7-1e34-44ef-b8f1-ca6906dfbcef"
+    }
+  ]
+}

@@ -77,3 +77,7 @@ stockley:
 # The same run as `make demo`, rendered in about one screen (reports/demo_brief.txt).
 demo-brief:
 	$(PYTHON) scripts/demo.py --brief
+
+.PHONY: ui
+ui:
+	$(PYTHON) -B -m ui.server

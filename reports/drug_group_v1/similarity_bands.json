@@ -1,0 +1,317 @@
+{
+  "version": "drug-groups-nn-v1",
+  "bands": [
+    [
+      0.3,
+      0.4
+    ],
+    [
+      0.4,
+      0.5
+    ],
+    [
+      0.5,
+      0.7
+    ],
+    [
+      0.7,
+      0.85
+    ]
+  ],
+  "per_class": {
+    "cox1": {
+      "[0.30,0.40)": {
+        "n": 17,
+        "positive": 7,
+        "ap_released_selection": 0.665530303030303,
+        "ap_neighbour": 0.6821228491396558,
+        "ap_descriptor": 0.566149536737772,
+        "released_minus_neighbour": -0.01659254610935279,
+        "released_minus_descriptor": 0.09938076629253101,
+        "prevalence": 0.4117647058823529
+      },
+      "[0.40,0.50)": {
+        "n": 48,
+        "positive": 14,
+        "ap_released_selection": 0.7193508442024152,
+        "ap_neighbour": 0.7756489025122566,
+        "ap_descriptor": 0.40391328231965573,
+        "released_minus_neighbour": -0.05629805830984136,
+        "released_minus_descriptor": 0.3154375618827595,
+        "prevalence": 0.2916666666666667
+      },
+      "[0.50,0.70)": {
+        "n": 86,
+        "positive": 9,
+        "ap_released_selection": 0.46517145536132887,
+        "ap_neighbour": 0.6700150732127477,
+        "ap_descriptor": 0.4822692739359406,
+        "released_minus_neighbour": -0.2048436178514188,
+        "released_minus_descriptor": -0.017097818574611734,
+        "prevalence": 0.10465116279069768
+      },
+      "[0.70,0.85)": {
+        "n": 21,
+        "positive": 4,
+        "ap_released_selection": 0.8409090909090909,
+        "ap_neighbour": 0.7976190476190477,
+        "ap_descriptor": 0.5996732026143791,
+        "released_minus_neighbour": 0.04329004329004327,
+        "released_minus_descriptor": 0.24123588829471188,
+        "prevalence": 0.19047619047619047
+      }
+    },
+    "cox2": {
+      "[0.30,0.40)": {
+        "n": 67,
+        "positive": 36,
+        "ap_released_selection": 0.7035704166032007,
+        "ap_neighbour": 0.7187810771835487,
+        "ap_descriptor": 0.7474858307042931,
+        "released_minus_neighbour": -0.015210660580347923,
+        "released_minus_descriptor": -0.04391541410109234,
+        "prevalence": 0.5373134328358209
+      },
+      "[0.40,0.50)": {
+        "n": 75,
+        "positive": 64,
+        "ap_released_selection": 0.9532292051635309,
+        "ap_neighbour": 0.9703713741609385,
+        "ap_descriptor": 0.900670598290949,
+        "released_minus_neighbour": -0.017142168997407614,
+        "released_minus_descriptor": 0.05255860687258196,
+        "prevalence": 0.8533333333333334
+      },
+      "[0.50,0.70)": {
+        "n": 153,
+        "positive": 88,
+        "ap_released_selection": 0.7922905597580004,
+        "ap_neighbour": 0.8183266241831454,
+        "ap_descriptor": 0.6645477055813375,
+        "released_minus_neighbour": -0.026036064425144945,
+        "released_minus_descriptor": 0.12774285417666298,
+        "prevalence": 0.5751633986928104
+      },
+      "[0.70,0.85)": {
+        "n": 66,
+        "positive": 35,
+        "ap_released_selection": 0.9620951093084225,
+        "ap_neighbour": 0.9738109099278446,
+        "ap_descriptor": 0.6993817632262158,
+        "released_minus_neighbour": -0.011715800619422123,
+        "released_minus_descriptor": 0.26271334608220664,
+        "prevalence": 0.5303030303030303
+      }
+    },
+    "herg": {
+      "[0.30,0.40)": {
+        "n": 85,
+        "positive": 15,
+        "ap_released_selection": 0.575655044325257,
+        "ap_neighbour": 0.48663022200072437,
+        "ap_descriptor": 0.5498695773397356,
+        "released_minus_neighbour": 0.08902482232453268,
+        "released_minus_descriptor": 0.02578546698552142,
+        "prevalence": 0.17647058823529413
+      },
+      "[0.40,0.50)": {
+        "n": 85,
+        "positive": 12,
+        "ap_released_selection": 0.8294131794131795,
+        "ap_neighbour": 0.7431805297876726,
+        "ap_descriptor": 0.5636266552027422,
+        "released_minus_neighbour": 0.08623264962550692,
+        "released_minus_descriptor": 0.26578652421043725,
+        "prevalence": 0.1411764705882353
+      },
+      "[0.50,0.70)": {
+        "n": 215,
+        "positive": 38,
+        "ap_released_selection": 0.7660914110961781,
+        "ap_neighbour": 0.7362689549087755,
+        "ap_descriptor": 0.59593158279756,
+        "released_minus_neighbour": 0.029822456187402535,
+        "released_minus_descriptor": 0.1701598282986181,
+        "prevalence": 0.17674418604651163
+      },
+      "[0.70,0.85)": {
+        "n": 183,
+        "positive": 47,
+        "ap_released_selection": 0.8844126100459061,
+        "ap_neighbour": 0.9141977997916277,
+        "ap_descriptor": 0.7081926516464232,
+        "released_minus_neighbour": -0.02978518974572164,
+        "released_minus_descriptor": 0.1762199583994829,
+        "prevalence": 0.2568306010928962
+      }
+    },
+    "maoa": {
+      "[0.30,0.40)": {
+        "n": 65,
+        "positive": 8,
+        "ap_released_selection": 0.5442154099130843,
+        "ap_neighbour": 0.7097756410256411,
+        "ap_descriptor": 0.22345671972425457,
+        "released_minus_neighbour": -0.1655602311125568,
+        "released_minus_descriptor": 0.3207586901888297,
+        "prevalence": 0.12307692307692308
+      },
+      "[0.40,0.50)": {
+        "n": 120,
+        "positive": 9,
+        "ap_released_selection": 0.4632716049382716,
+        "ap_neighbour": 0.352665544332211,
+        "ap_descriptor": 0.09535059165355922,
+        "released_minus_neighbour": 0.1106060606060606,
+        "released_minus_descriptor": 0.3679210132847124,
+        "prevalence": 0.075
+      },
+      "[0.50,0.70)": {
+        "n": 227,
+        "positive": 45,
+        "ap_released_selection": 0.7529935343150266,
+        "ap_neighbour": 0.737092453407145,
+        "ap_descriptor": 0.29838682564218166,
+        "released_minus_neighbour": 0.01590108090788156,
+        "released_minus_descriptor": 0.4546067086728449,
+        "prevalence": 0.19823788546255505
+      },
+      "[0.70,0.85)": {
+        "n": 89,
+        "positive": 19,
+        "ap_released_selection": 0.894879071736657,
+        "ap_neighbour": 0.910305998586057,
+        "ap_descriptor": 0.5238689700513359,
+        "released_minus_neighbour": -0.015426926849399947,
+        "released_minus_descriptor": 0.3710101016853211,
+        "prevalence": 0.21348314606741572
+      }
+    },
+    "maob": {
+      "[0.30,0.40)": {
+        "n": 72,
+        "positive": 31,
+        "ap_released_selection": 0.7986432850974913,
+        "ap_neighbour": 0.6460378533626029,
+        "ap_descriptor": 0.6671604507787188,
+        "released_minus_neighbour": 0.15260543173488839,
+        "released_minus_descriptor": 0.1314828343187725,
+        "prevalence": 0.4305555555555556
+      },
+      "[0.40,0.50)": {
+        "n": 139,
+        "positive": 73,
+        "ap_released_selection": 0.8276506146068411,
+        "ap_neighbour": 0.7709683883254714,
+        "ap_descriptor": 0.660220773623309,
+        "released_minus_neighbour": 0.05668222628136965,
+        "released_minus_descriptor": 0.16742984098353209,
+        "prevalence": 0.5251798561151079
+      },
+      "[0.50,0.70)": {
+        "n": 313,
+        "positive": 182,
+        "ap_released_selection": 0.8949136056378884,
+        "ap_neighbour": 0.8439721098965733,
+        "ap_descriptor": 0.7745493654218172,
+        "released_minus_neighbour": 0.05094149574131501,
+        "released_minus_descriptor": 0.12036424021607117,
+        "prevalence": 0.5814696485623003
+      },
+      "[0.70,0.85)": {
+        "n": 131,
+        "positive": 76,
+        "ap_released_selection": 0.9780520991796937,
+        "ap_neighbour": 0.9653024910946951,
+        "ap_descriptor": 0.8807392333910418,
+        "released_minus_neighbour": 0.012749608084998587,
+        "released_minus_descriptor": 0.09731286578865195,
+        "prevalence": 0.5801526717557252
+      }
+    },
+    "sert": {
+      "[0.30,0.40)": {
+        "n": 36,
+        "positive": 31,
+        "ap_released_selection": 0.9705784077206572,
+        "ap_neighbour": 0.8838345984907735,
+        "ap_descriptor": 0.8453351519566985,
+        "released_minus_neighbour": 0.08674380922988367,
+        "released_minus_descriptor": 0.12524325576395867,
+        "prevalence": 0.8611111111111112
+      },
+      "[0.40,0.50)": {
+        "n": 31,
+        "positive": 28,
+        "ap_released_selection": 0.8918896808157099,
+        "ap_neighbour": 0.9513827656608569,
+        "ap_descriptor": 0.8798851853678376,
+        "released_minus_neighbour": -0.05949308484514704,
+        "released_minus_descriptor": 0.012004495447872299,
+        "prevalence": 0.9032258064516129
+      },
+      "[0.50,0.70)": {
+        "n": 130,
+        "positive": 118,
+        "ap_released_selection": 0.9898006077467074,
+        "ap_neighbour": 0.954634217500731,
+        "ap_descriptor": 0.9014469426655699,
+        "released_minus_neighbour": 0.03516639024597645,
+        "released_minus_descriptor": 0.08835366508113751,
+        "prevalence": 0.9076923076923077
+      },
+      "[0.70,0.85)": {
+        "n": 25,
+        "positive": 24,
+        "ap_released_selection": 0.9999999999999999,
+        "ap_neighbour": 1.0,
+        "ap_descriptor": 0.9195210242378855,
+        "released_minus_neighbour": -1.1102230246251565e-16,
+        "released_minus_descriptor": 0.08047897576211438,
+        "prevalence": 0.96
+      }
+    }
+  },
+  "pooled": {
+    "[0.30,0.40)": {
+      "n": 342,
+      "positive": 128,
+      "ap_released_selection": 0.7858127490184615,
+      "ap_neighbour": 0.7482575350579405,
+      "ap_descriptor": 0.736582444687079,
+      "released_minus_neighbour": 0.03755521396052108,
+      "released_minus_descriptor": 0.049230304331382535,
+      "prevalence": 0.3742690058479532
+    },
+    "[0.40,0.50)": {
+      "n": 498,
+      "positive": 200,
+      "ap_released_selection": 0.8726820723046456,
+      "ap_neighbour": 0.8601194223700059,
+      "ap_descriptor": 0.744224046874213,
+      "released_minus_neighbour": 0.012562649934639625,
+      "released_minus_descriptor": 0.1284580254304326,
+      "prevalence": 0.40160642570281124
+    },
+    "[0.50,0.70)": {
+      "n": 1124,
+      "positive": 480,
+      "ap_released_selection": 0.8912089243556122,
+      "ap_neighbour": 0.8618852250986843,
+      "ap_descriptor": 0.7795864164927602,
+      "released_minus_neighbour": 0.029323699256927904,
+      "released_minus_descriptor": 0.111622507862852,
+      "prevalence": 0.42704626334519574
+    },
+    "[0.70,0.85)": {
+      "n": 515,
+      "positive": 205,
+      "ap_released_selection": 0.9521063685546735,
+      "ap_neighbour": 0.9514729857202329,
+      "ap_descriptor": 0.7799458017119922,
+      "released_minus_neighbour": 0.0006333828344405878,
+      "released_minus_descriptor": 0.17216056684268122,
+      "prevalence": 0.39805825242718446
+    }
+  }
+}

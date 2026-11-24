@@ -1,0 +1,1572 @@
+{
+  "verified_small_molecules": 1533,
+  "pairs_screened": 1174278,
+  "mode": "filtered",
+  "coverage": {
+    "documented_or_partial_excluded": 200562,
+    "eligible_unordered_pairs": 973716,
+    "both_DDInter_indexed": 910233,
+    "both_have_in_domain_group_scores": 144517,
+    "A_retrieved": 2426,
+    "B_P1_retrieved": 3163,
+    "C_all_group": 35,
+    "C_group_with_prediction": 23,
+    "D_B_or_group": 3197,
+    "D_B_or_predicted_group": 3186,
+    "new_prediction_dependent_beyond_B": 23
+  },
+  "class_assessment_status": {
+    "outside_domain": 7285,
+    "release_gate_withheld": 369,
+    "accepted": 188,
+    "below_threshold": 750
+  },
+  "molecule_scoring_status": {
+    "seen_in_development": 101,
+    "scored": 1432
+  },
+  "unique_predicted_premises": 5,
+  "premise_dependence": [
+    {
+      "drug": "phenyltoloxamine",
+      "group": "herg",
+      "findings": 6
+    },
+    {
+      "drug": "meclizine",
+      "group": "herg",
+      "findings": 6
+    },
+    {
+      "drug": "chlorcyclizine",
+      "group": "herg",
+      "findings": 6
+    },
+    {
+      "drug": "cyclizine",
+      "group": "herg",
+      "findings": 5
+    },
+    {
+      "drug": "nefazodone",
+      "group": "herg",
+      "findings": 3
+    }
+  ],
+  "new_candidates": [
+    {
+      "names": [
+        "cisapride",
+        "phenyltoloxamine"
+      ],
+      "pair_key": [
+        "dk_DCSUBABJRXZOMT-IRLDBZIGSA-N",
+        "dk_IZRPKIZLIFYYKR-UHFFFAOYSA-N"
+      ],
+      "both_DDInter_indexed": true,
+      "findings": [
+        {
+          "id": "DG-002",
+          "groups": [
+            "herg",
+            "herg"
+          ],
+          "direction": "symmetric",
+          "relationship": "shared_ion_channel_target",
+          "mechanism": "Shared inhibition of the hERG-mediated repolarizing potassium current",
+          "hypothesis": "Concurrent channel block could reduce repolarization reserve at relevant unbound exposures.",
+          "evidence_scope": "class_level_hypothesis",
+          "evidence_strength": "Regulatory guidance establishes hERG current block as a mechanistic signal that must be interpreted against unbound exposure and integrated clinical data. It is the weakest rule in this table for pair-level purposes: it states a channel-level mechanism only, and the additivity of two blockers is an assumption this experiment does not test. No source here reports a measured outcome for a pair of hERG-active molecules.",
+          "qualifiers": [
+            "Individual hERG block does not establish QT prolongation or arrhythmia.",
+            "Exposure, concurrent ion-channel effects, electrolytes and patient susceptibility matter.",
+            "The evidence supports a channel-level hypothesis; additivity for this pair requires testing."
+          ],
+          "source": "ICH E14/S7B questions and answers (2022), integrated nonclinical and clinical risk assessment",
+          "url": "https://database.ich.org/sites/default/files/E14-S7B_QAs_Step4_2022_0221.pdf",
+          "premises": [
+            {
+              "kind": "retrieved",
+              "drug_key": "dk_DCSUBABJRXZOMT-IRLDBZIGSA-N",
+              "name": "cisapride",
+              "group": "herg",
+              "source": "ChEMBL:CHEMBL240",
+              "as_of": "ChEMBL v37",
+              "evidence": {
+                "activity": 28956116,
+                "assay": "CHEMBL5739084",
+                "document": "CHEMBL5729608",
+                "pubmed_id": null,
+                "relation": "=",
+                "nm": 150.0
+              }
+            },
+            {
+              "kind": "predicted",
+              "drug_key": "dk_IZRPKIZLIFYYKR-UHFFFAOYSA-N",
+              "name": "phenyltoloxamine",
+              "group": "herg",
+              "probability": 0.6904221945182094,
+              "similarity": 0.3114754098360656,
+              "status": "accepted",
+              "model": "drug-groups-v1",
+              "threshold": 0.6524152848469061,
+              "training_target": "CHEMBL240",
+              "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+            }
+          ],
+          "both_predicted": false
+        }
+      ]
+    },
+    {
+      "names": [
+        "cisapride",
+        "meclizine"
+      ],
+      "pair_key": [
+        "dk_DCSUBABJRXZOMT-IRLDBZIGSA-N",
+        "dk_OCJYIGYOJCODJL-UHFFFAOYSA-N"
+      ],
+      "both_DDInter_indexed": true,
+      "findings": [
+        {
+          "id": "DG-002",
+          "groups": [
+            "herg",
+            "herg"
+          ],
+          "direction": "symmetric",
+          "relationship": "shared_ion_channel_target",
+          "mechanism": "Shared inhibition of the hERG-mediated repolarizing potassium current",
+          "hypothesis": "Concurrent channel block could reduce repolarization reserve at relevant unbound exposures.",
+          "evidence_scope": "class_level_hypothesis",
+          "evidence_strength": "Regulatory guidance establishes hERG current block as a mechanistic signal that must be interpreted against unbound exposure and integrated clinical data. It is the weakest rule in this table for pair-level purposes: it states a channel-level mechanism only, and the additivity of two blockers is an assumption this experiment does not test. No source here reports a measured outcome for a pair of hERG-active molecules.",
+          "qualifiers": [
+            "Individual hERG block does not establish QT prolongation or arrhythmia.",
+            "Exposure, concurrent ion-channel effects, electrolytes and patient susceptibility matter.",
+            "The evidence supports a channel-level hypothesis; additivity for this pair requires testing."
+          ],
+          "source": "ICH E14/S7B questions and answers (2022), integrated nonclinical and clinical risk assessment",
+          "url": "https://database.ich.org/sites/default/files/E14-S7B_QAs_Step4_2022_0221.pdf",
+          "premises": [
+            {
+              "kind": "retrieved",
+              "drug_key": "dk_DCSUBABJRXZOMT-IRLDBZIGSA-N",
+              "name": "cisapride",
+              "group": "herg",
+              "source": "ChEMBL:CHEMBL240",
+              "as_of": "ChEMBL v37",
+              "evidence": {
+                "activity": 28956116,
+                "assay": "CHEMBL5739084",
+                "document": "CHEMBL5729608",
+                "pubmed_id": null,
+                "relation": "=",
+                "nm": 150.0
+              }
+            },
+            {
+              "kind": "predicted",
+              "drug_key": "dk_OCJYIGYOJCODJL-UHFFFAOYSA-N",
+              "name": "meclizine",
+              "group": "herg",
+              "probability": 0.8102675135189906,
+              "similarity": 0.4909090909090909,
+              "status": "accepted",
+              "model": "drug-groups-v1",
+              "threshold": 0.6524152848469061,
+              "training_target": "CHEMBL240",
+              "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+            }
+          ],
+          "both_predicted": false
+        }
+      ]
+    },
+    {
+      "names": [
+        "cisapride",
+        "cyclizine"
+      ],
+      "pair_key": [
+        "dk_DCSUBABJRXZOMT-IRLDBZIGSA-N",
+        "dk_UVKZSORBKUEBAZ-UHFFFAOYSA-N"
+      ],
+      "both_DDInter_indexed": true,
+      "findings": [
+        {
+          "id": "DG-002",
+          "groups": [
+            "herg",
+            "herg"
+          ],
+          "direction": "symmetric",
+          "relationship": "shared_ion_channel_target",
+          "mechanism": "Shared inhibition of the hERG-mediated repolarizing potassium current",
+          "hypothesis": "Concurrent channel block could reduce repolarization reserve at relevant unbound exposures.",
+          "evidence_scope": "class_level_hypothesis",
+          "evidence_strength": "Regulatory guidance establishes hERG current block as a mechanistic signal that must be interpreted against unbound exposure and integrated clinical data. It is the weakest rule in this table for pair-level purposes: it states a channel-level mechanism only, and the additivity of two blockers is an assumption this experiment does not test. No source here reports a measured outcome for a pair of hERG-active molecules.",
+          "qualifiers": [
+            "Individual hERG block does not establish QT prolongation or arrhythmia.",
+            "Exposure, concurrent ion-channel effects, electrolytes and patient susceptibility matter.",
+            "The evidence supports a channel-level hypothesis; additivity for this pair requires testing."
+          ],
+          "source": "ICH E14/S7B questions and answers (2022), integrated nonclinical and clinical risk assessment",
+          "url": "https://database.ich.org/sites/default/files/E14-S7B_QAs_Step4_2022_0221.pdf",
+          "premises": [
+            {
+              "kind": "retrieved",
+              "drug_key": "dk_DCSUBABJRXZOMT-IRLDBZIGSA-N",
+              "name": "cisapride",
+              "group": "herg",
+              "source": "ChEMBL:CHEMBL240",
+              "as_of": "ChEMBL v37",
+              "evidence": {
+                "activity": 28956116,
+                "assay": "CHEMBL5739084",
+                "document": "CHEMBL5729608",
+                "pubmed_id": null,
+                "relation": "=",
+                "nm": 150.0
+              }
+            },
+            {
+              "kind": "predicted",
+              "drug_key": "dk_UVKZSORBKUEBAZ-UHFFFAOYSA-N",
+              "name": "cyclizine",
+              "group": "herg",
+              "probability": 0.69939375910253,
+              "similarity": 0.41304347826086957,
+              "status": "accepted",
+              "model": "drug-groups-v1",
+              "threshold": 0.6524152848469061,
+              "training_target": "CHEMBL240",
+              "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+            }
+          ],
+          "both_predicted": false
+        }
+      ]
+    },
+    {
+      "names": [
+        "cisapride",
+        "chlorcyclizine"
+      ],
+      "pair_key": [
+        "dk_DCSUBABJRXZOMT-IRLDBZIGSA-N",
+        "dk_WFNAKBGANONZEQ-UHFFFAOYSA-N"
+      ],
+      "both_DDInter_indexed": true,
+      "findings": [
+        {
+          "id": "DG-002",
+          "groups": [
+            "herg",
+            "herg"
+          ],
+          "direction": "symmetric",
+          "relationship": "shared_ion_channel_target",
+          "mechanism": "Shared inhibition of the hERG-mediated repolarizing potassium current",
+          "hypothesis": "Concurrent channel block could reduce repolarization reserve at relevant unbound exposures.",
+          "evidence_scope": "class_level_hypothesis",
+          "evidence_strength": "Regulatory guidance establishes hERG current block as a mechanistic signal that must be interpreted against unbound exposure and integrated clinical data. It is the weakest rule in this table for pair-level purposes: it states a channel-level mechanism only, and the additivity of two blockers is an assumption this experiment does not test. No source here reports a measured outcome for a pair of hERG-active molecules.",
+          "qualifiers": [
+            "Individual hERG block does not establish QT prolongation or arrhythmia.",
+            "Exposure, concurrent ion-channel effects, electrolytes and patient susceptibility matter.",
+            "The evidence supports a channel-level hypothesis; additivity for this pair requires testing."
+          ],
+          "source": "ICH E14/S7B questions and answers (2022), integrated nonclinical and clinical risk assessment",
+          "url": "https://database.ich.org/sites/default/files/E14-S7B_QAs_Step4_2022_0221.pdf",
+          "premises": [
+            {
+              "kind": "retrieved",
+              "drug_key": "dk_DCSUBABJRXZOMT-IRLDBZIGSA-N",
+              "name": "cisapride",
+              "group": "herg",
+              "source": "ChEMBL:CHEMBL240",
+              "as_of": "ChEMBL v37",
+              "evidence": {
+                "activity": 28956116,
+                "assay": "CHEMBL5739084",
+                "document": "CHEMBL5729608",
+                "pubmed_id": null,
+                "relation": "=",
+                "nm": 150.0
+              }
+            },
+            {
+              "kind": "predicted",
+              "drug_key": "dk_WFNAKBGANONZEQ-UHFFFAOYSA-N",
+              "name": "chlorcyclizine",
+              "group": "herg",
+              "probability": 0.8027240835652152,
+              "similarity": 0.5434782608695652,
+              "status": "accepted",
+              "model": "drug-groups-v1",
+              "threshold": 0.6524152848469061,
+              "training_target": "CHEMBL240",
+              "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+            }
+          ],
+          "both_predicted": false
+        }
+      ]
+    },
+    {
+      "names": [
+        "ondansetron",
+        "phenyltoloxamine"
+      ],
+      "pair_key": [
+        "dk_FELGMEQIXOGIFQ-UHFFFAOYSA-N",
+        "dk_IZRPKIZLIFYYKR-UHFFFAOYSA-N"
+      ],
+      "both_DDInter_indexed": true,
+      "findings": [
+        {
+          "id": "DG-002",
+          "groups": [
+            "herg",
+            "herg"
+          ],
+          "direction": "symmetric",
+          "relationship": "shared_ion_channel_target",
+          "mechanism": "Shared inhibition of the hERG-mediated repolarizing potassium current",
+          "hypothesis": "Concurrent channel block could reduce repolarization reserve at relevant unbound exposures.",
+          "evidence_scope": "class_level_hypothesis",
+          "evidence_strength": "Regulatory guidance establishes hERG current block as a mechanistic signal that must be interpreted against unbound exposure and integrated clinical data. It is the weakest rule in this table for pair-level purposes: it states a channel-level mechanism only, and the additivity of two blockers is an assumption this experiment does not test. No source here reports a measured outcome for a pair of hERG-active molecules.",
+          "qualifiers": [
+            "Individual hERG block does not establish QT prolongation or arrhythmia.",
+            "Exposure, concurrent ion-channel effects, electrolytes and patient susceptibility matter.",
+            "The evidence supports a channel-level hypothesis; additivity for this pair requires testing."
+          ],
+          "source": "ICH E14/S7B questions and answers (2022), integrated nonclinical and clinical risk assessment",
+          "url": "https://database.ich.org/sites/default/files/E14-S7B_QAs_Step4_2022_0221.pdf",
+          "premises": [
+            {
+              "kind": "retrieved",
+              "drug_key": "dk_FELGMEQIXOGIFQ-UHFFFAOYSA-N",
+              "name": "ondansetron",
+              "group": "herg",
+              "source": "ChEMBL:CHEMBL240",
+              "as_of": "ChEMBL v37",
+              "evidence": {
+                "activity": 3523762,
+                "assay": "CHEMBL1274536",
+                "document": "CHEMBL1268946",
+                "pubmed_id": 20889341,
+                "relation": "=",
+                "nm": 400.0
+              }
+            },
+            {
+              "kind": "predicted",
+              "drug_key": "dk_IZRPKIZLIFYYKR-UHFFFAOYSA-N",
+              "name": "phenyltoloxamine",
+              "group": "herg",
+              "probability": 0.6904221945182094,
+              "similarity": 0.3114754098360656,
+              "status": "accepted",
+              "model": "drug-groups-v1",
+              "threshold": 0.6524152848469061,
+              "training_target": "CHEMBL240",
+              "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+            }
+          ],
+          "both_predicted": false
+        }
+      ]
+    },
+    {
+      "names": [
+        "ondansetron",
+        "meclizine"
+      ],
+      "pair_key": [
+        "dk_FELGMEQIXOGIFQ-UHFFFAOYSA-N",
+        "dk_OCJYIGYOJCODJL-UHFFFAOYSA-N"
+      ],
+      "both_DDInter_indexed": true,
+      "findings": [
+        {
+          "id": "DG-002",
+          "groups": [
+            "herg",
+            "herg"
+          ],
+          "direction": "symmetric",
+          "relationship": "shared_ion_channel_target",
+          "mechanism": "Shared inhibition of the hERG-mediated repolarizing potassium current",
+          "hypothesis": "Concurrent channel block could reduce repolarization reserve at relevant unbound exposures.",
+          "evidence_scope": "class_level_hypothesis",
+          "evidence_strength": "Regulatory guidance establishes hERG current block as a mechanistic signal that must be interpreted against unbound exposure and integrated clinical data. It is the weakest rule in this table for pair-level purposes: it states a channel-level mechanism only, and the additivity of two blockers is an assumption this experiment does not test. No source here reports a measured outcome for a pair of hERG-active molecules.",
+          "qualifiers": [
+            "Individual hERG block does not establish QT prolongation or arrhythmia.",
+            "Exposure, concurrent ion-channel effects, electrolytes and patient susceptibility matter.",
+            "The evidence supports a channel-level hypothesis; additivity for this pair requires testing."
+          ],
+          "source": "ICH E14/S7B questions and answers (2022), integrated nonclinical and clinical risk assessment",
+          "url": "https://database.ich.org/sites/default/files/E14-S7B_QAs_Step4_2022_0221.pdf",
+          "premises": [
+            {
+              "kind": "retrieved",
+              "drug_key": "dk_FELGMEQIXOGIFQ-UHFFFAOYSA-N",
+              "name": "ondansetron",
+              "group": "herg",
+              "source": "ChEMBL:CHEMBL240",
+              "as_of": "ChEMBL v37",
+              "evidence": {
+                "activity": 3523762,
+                "assay": "CHEMBL1274536",
+                "document": "CHEMBL1268946",
+                "pubmed_id": 20889341,
+                "relation": "=",
+                "nm": 400.0
+              }
+            },
+            {
+              "kind": "predicted",
+              "drug_key": "dk_OCJYIGYOJCODJL-UHFFFAOYSA-N",
+              "name": "meclizine",
+              "group": "herg",
+              "probability": 0.8102675135189906,
+              "similarity": 0.4909090909090909,
+              "status": "accepted",
+              "model": "drug-groups-v1",
+              "threshold": 0.6524152848469061,
+              "training_target": "CHEMBL240",
+              "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+            }
+          ],
+          "both_predicted": false
+        }
+      ]
+    },
+    {
+      "names": [
+        "ondansetron",
+        "cyclizine"
+      ],
+      "pair_key": [
+        "dk_FELGMEQIXOGIFQ-UHFFFAOYSA-N",
+        "dk_UVKZSORBKUEBAZ-UHFFFAOYSA-N"
+      ],
+      "both_DDInter_indexed": true,
+      "findings": [
+        {
+          "id": "DG-002",
+          "groups": [
+            "herg",
+            "herg"
+          ],
+          "direction": "symmetric",
+          "relationship": "shared_ion_channel_target",
+          "mechanism": "Shared inhibition of the hERG-mediated repolarizing potassium current",
+          "hypothesis": "Concurrent channel block could reduce repolarization reserve at relevant unbound exposures.",
+          "evidence_scope": "class_level_hypothesis",
+          "evidence_strength": "Regulatory guidance establishes hERG current block as a mechanistic signal that must be interpreted against unbound exposure and integrated clinical data. It is the weakest rule in this table for pair-level purposes: it states a channel-level mechanism only, and the additivity of two blockers is an assumption this experiment does not test. No source here reports a measured outcome for a pair of hERG-active molecules.",
+          "qualifiers": [
+            "Individual hERG block does not establish QT prolongation or arrhythmia.",
+            "Exposure, concurrent ion-channel effects, electrolytes and patient susceptibility matter.",
+            "The evidence supports a channel-level hypothesis; additivity for this pair requires testing."
+          ],
+          "source": "ICH E14/S7B questions and answers (2022), integrated nonclinical and clinical risk assessment",
+          "url": "https://database.ich.org/sites/default/files/E14-S7B_QAs_Step4_2022_0221.pdf",
+          "premises": [
+            {
+              "kind": "retrieved",
+              "drug_key": "dk_FELGMEQIXOGIFQ-UHFFFAOYSA-N",
+              "name": "ondansetron",
+              "group": "herg",
+              "source": "ChEMBL:CHEMBL240",
+              "as_of": "ChEMBL v37",
+              "evidence": {
+                "activity": 3523762,
+                "assay": "CHEMBL1274536",
+                "document": "CHEMBL1268946",
+                "pubmed_id": 20889341,
+                "relation": "=",
+                "nm": 400.0
+              }
+            },
+            {
+              "kind": "predicted",
+              "drug_key": "dk_UVKZSORBKUEBAZ-UHFFFAOYSA-N",
+              "name": "cyclizine",
+              "group": "herg",
+              "probability": 0.69939375910253,
+              "similarity": 0.41304347826086957,
+              "status": "accepted",
+              "model": "drug-groups-v1",
+              "threshold": 0.6524152848469061,
+              "training_target": "CHEMBL240",
+              "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+            }
+          ],
+          "both_predicted": false
+        }
+      ]
+    },
+    {
+      "names": [
+        "ondansetron",
+        "chlorcyclizine"
+      ],
+      "pair_key": [
+        "dk_FELGMEQIXOGIFQ-UHFFFAOYSA-N",
+        "dk_WFNAKBGANONZEQ-UHFFFAOYSA-N"
+      ],
+      "both_DDInter_indexed": true,
+      "findings": [
+        {
+          "id": "DG-002",
+          "groups": [
+            "herg",
+            "herg"
+          ],
+          "direction": "symmetric",
+          "relationship": "shared_ion_channel_target",
+          "mechanism": "Shared inhibition of the hERG-mediated repolarizing potassium current",
+          "hypothesis": "Concurrent channel block could reduce repolarization reserve at relevant unbound exposures.",
+          "evidence_scope": "class_level_hypothesis",
+          "evidence_strength": "Regulatory guidance establishes hERG current block as a mechanistic signal that must be interpreted against unbound exposure and integrated clinical data. It is the weakest rule in this table for pair-level purposes: it states a channel-level mechanism only, and the additivity of two blockers is an assumption this experiment does not test. No source here reports a measured outcome for a pair of hERG-active molecules.",
+          "qualifiers": [
+            "Individual hERG block does not establish QT prolongation or arrhythmia.",
+            "Exposure, concurrent ion-channel effects, electrolytes and patient susceptibility matter.",
+            "The evidence supports a channel-level hypothesis; additivity for this pair requires testing."
+          ],
+          "source": "ICH E14/S7B questions and answers (2022), integrated nonclinical and clinical risk assessment",
+          "url": "https://database.ich.org/sites/default/files/E14-S7B_QAs_Step4_2022_0221.pdf",
+          "premises": [
+            {
+              "kind": "retrieved",
+              "drug_key": "dk_FELGMEQIXOGIFQ-UHFFFAOYSA-N",
+              "name": "ondansetron",
+              "group": "herg",
+              "source": "ChEMBL:CHEMBL240",
+              "as_of": "ChEMBL v37",
+              "evidence": {
+                "activity": 3523762,
+                "assay": "CHEMBL1274536",
+                "document": "CHEMBL1268946",
+                "pubmed_id": 20889341,
+                "relation": "=",
+                "nm": 400.0
+              }
+            },
+            {
+              "kind": "predicted",
+              "drug_key": "dk_WFNAKBGANONZEQ-UHFFFAOYSA-N",
+              "name": "chlorcyclizine",
+              "group": "herg",
+              "probability": 0.8027240835652152,
+              "similarity": 0.5434782608695652,
+              "status": "accepted",
+              "model": "drug-groups-v1",
+              "threshold": 0.6524152848469061,
+              "training_target": "CHEMBL240",
+              "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+            }
+          ],
+          "both_predicted": false
+        }
+      ]
+    },
+    {
+      "names": [
+        "astemizole",
+        "phenyltoloxamine"
+      ],
+      "pair_key": [
+        "dk_GXDALQBWZGODGZ-UHFFFAOYSA-N",
+        "dk_IZRPKIZLIFYYKR-UHFFFAOYSA-N"
+      ],
+      "both_DDInter_indexed": true,
+      "findings": [
+        {
+          "id": "DG-002",
+          "groups": [
+            "herg",
+            "herg"
+          ],
+          "direction": "symmetric",
+          "relationship": "shared_ion_channel_target",
+          "mechanism": "Shared inhibition of the hERG-mediated repolarizing potassium current",
+          "hypothesis": "Concurrent channel block could reduce repolarization reserve at relevant unbound exposures.",
+          "evidence_scope": "class_level_hypothesis",
+          "evidence_strength": "Regulatory guidance establishes hERG current block as a mechanistic signal that must be interpreted against unbound exposure and integrated clinical data. It is the weakest rule in this table for pair-level purposes: it states a channel-level mechanism only, and the additivity of two blockers is an assumption this experiment does not test. No source here reports a measured outcome for a pair of hERG-active molecules.",
+          "qualifiers": [
+            "Individual hERG block does not establish QT prolongation or arrhythmia.",
+            "Exposure, concurrent ion-channel effects, electrolytes and patient susceptibility matter.",
+            "The evidence supports a channel-level hypothesis; additivity for this pair requires testing."
+          ],
+          "source": "ICH E14/S7B questions and answers (2022), integrated nonclinical and clinical risk assessment",
+          "url": "https://database.ich.org/sites/default/files/E14-S7B_QAs_Step4_2022_0221.pdf",
+          "premises": [
+            {
+              "kind": "retrieved",
+              "drug_key": "dk_GXDALQBWZGODGZ-UHFFFAOYSA-N",
+              "name": "astemizole",
+              "group": "herg",
+              "source": "ChEMBL:CHEMBL240",
+              "as_of": "ChEMBL v37",
+              "evidence": {
+                "activity": 16575559,
+                "assay": "CHEMBL3803792",
+                "document": "CHEMBL3797052",
+                "pubmed_id": 27017549,
+                "relation": "=",
+                "nm": 3.31
+              }
+            },
+            {
+              "kind": "predicted",
+              "drug_key": "dk_IZRPKIZLIFYYKR-UHFFFAOYSA-N",
+              "name": "phenyltoloxamine",
+              "group": "herg",
+              "probability": 0.6904221945182094,
+              "similarity": 0.3114754098360656,
+              "status": "accepted",
+              "model": "drug-groups-v1",
+              "threshold": 0.6524152848469061,
+              "training_target": "CHEMBL240",
+              "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+            }
+          ],
+          "both_predicted": false
+        }
+      ]
+    },
+    {
+      "names": [
+        "astemizole",
+        "meclizine"
+      ],
+      "pair_key": [
+        "dk_GXDALQBWZGODGZ-UHFFFAOYSA-N",
+        "dk_OCJYIGYOJCODJL-UHFFFAOYSA-N"
+      ],
+      "both_DDInter_indexed": true,
+      "findings": [
+        {
+          "id": "DG-002",
+          "groups": [
+            "herg",
+            "herg"
+          ],
+          "direction": "symmetric",
+          "relationship": "shared_ion_channel_target",
+          "mechanism": "Shared inhibition of the hERG-mediated repolarizing potassium current",
+          "hypothesis": "Concurrent channel block could reduce repolarization reserve at relevant unbound exposures.",
+          "evidence_scope": "class_level_hypothesis",
+          "evidence_strength": "Regulatory guidance establishes hERG current block as a mechanistic signal that must be interpreted against unbound exposure and integrated clinical data. It is the weakest rule in this table for pair-level purposes: it states a channel-level mechanism only, and the additivity of two blockers is an assumption this experiment does not test. No source here reports a measured outcome for a pair of hERG-active molecules.",
+          "qualifiers": [
+            "Individual hERG block does not establish QT prolongation or arrhythmia.",
+            "Exposure, concurrent ion-channel effects, electrolytes and patient susceptibility matter.",
+            "The evidence supports a channel-level hypothesis; additivity for this pair requires testing."
+          ],
+          "source": "ICH E14/S7B questions and answers (2022), integrated nonclinical and clinical risk assessment",
+          "url": "https://database.ich.org/sites/default/files/E14-S7B_QAs_Step4_2022_0221.pdf",
+          "premises": [
+            {
+              "kind": "retrieved",
+              "drug_key": "dk_GXDALQBWZGODGZ-UHFFFAOYSA-N",
+              "name": "astemizole",
+              "group": "herg",
+              "source": "ChEMBL:CHEMBL240",
+              "as_of": "ChEMBL v37",
+              "evidence": {
+                "activity": 16575559,
+                "assay": "CHEMBL3803792",
+                "document": "CHEMBL3797052",
+                "pubmed_id": 27017549,
+                "relation": "=",
+                "nm": 3.31
+              }
+            },
+            {
+              "kind": "predicted",
+              "drug_key": "dk_OCJYIGYOJCODJL-UHFFFAOYSA-N",
+              "name": "meclizine",
+              "group": "herg",
+              "probability": 0.8102675135189906,
+              "similarity": 0.4909090909090909,
+              "status": "accepted",
+              "model": "drug-groups-v1",
+              "threshold": 0.6524152848469061,
+              "training_target": "CHEMBL240",
+              "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+            }
+          ],
+          "both_predicted": false
+        }
+      ]
+    },
+    {
+      "names": [
+        "astemizole",
+        "cyclizine"
+      ],
+      "pair_key": [
+        "dk_GXDALQBWZGODGZ-UHFFFAOYSA-N",
+        "dk_UVKZSORBKUEBAZ-UHFFFAOYSA-N"
+      ],
+      "both_DDInter_indexed": true,
+      "findings": [
+        {
+          "id": "DG-002",
+          "groups": [
+            "herg",
+            "herg"
+          ],
+          "direction": "symmetric",
+          "relationship": "shared_ion_channel_target",
+          "mechanism": "Shared inhibition of the hERG-mediated repolarizing potassium current",
+          "hypothesis": "Concurrent channel block could reduce repolarization reserve at relevant unbound exposures.",
+          "evidence_scope": "class_level_hypothesis",
+          "evidence_strength": "Regulatory guidance establishes hERG current block as a mechanistic signal that must be interpreted against unbound exposure and integrated clinical data. It is the weakest rule in this table for pair-level purposes: it states a channel-level mechanism only, and the additivity of two blockers is an assumption this experiment does not test. No source here reports a measured outcome for a pair of hERG-active molecules.",
+          "qualifiers": [
+            "Individual hERG block does not establish QT prolongation or arrhythmia.",
+            "Exposure, concurrent ion-channel effects, electrolytes and patient susceptibility matter.",
+            "The evidence supports a channel-level hypothesis; additivity for this pair requires testing."
+          ],
+          "source": "ICH E14/S7B questions and answers (2022), integrated nonclinical and clinical risk assessment",
+          "url": "https://database.ich.org/sites/default/files/E14-S7B_QAs_Step4_2022_0221.pdf",
+          "premises": [
+            {
+              "kind": "retrieved",
+              "drug_key": "dk_GXDALQBWZGODGZ-UHFFFAOYSA-N",
+              "name": "astemizole",
+              "group": "herg",
+              "source": "ChEMBL:CHEMBL240",
+              "as_of": "ChEMBL v37",
+              "evidence": {
+                "activity": 16575559,
+                "assay": "CHEMBL3803792",
+                "document": "CHEMBL3797052",
+                "pubmed_id": 27017549,
+                "relation": "=",
+                "nm": 3.31
+              }
+            },
+            {
+              "kind": "predicted",
+              "drug_key": "dk_UVKZSORBKUEBAZ-UHFFFAOYSA-N",
+              "name": "cyclizine",
+              "group": "herg",
+              "probability": 0.69939375910253,
+              "similarity": 0.41304347826086957,
+              "status": "accepted",
+              "model": "drug-groups-v1",
+              "threshold": 0.6524152848469061,
+              "training_target": "CHEMBL240",
+              "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+            }
+          ],
+          "both_predicted": false
+        }
+      ]
+    },
+    {
+      "names": [
+        "astemizole",
+        "chlorcyclizine"
+      ],
+      "pair_key": [
+        "dk_GXDALQBWZGODGZ-UHFFFAOYSA-N",
+        "dk_WFNAKBGANONZEQ-UHFFFAOYSA-N"
+      ],
+      "both_DDInter_indexed": true,
+      "findings": [
+        {
+          "id": "DG-002",
+          "groups": [
+            "herg",
+            "herg"
+          ],
+          "direction": "symmetric",
+          "relationship": "shared_ion_channel_target",
+          "mechanism": "Shared inhibition of the hERG-mediated repolarizing potassium current",
+          "hypothesis": "Concurrent channel block could reduce repolarization reserve at relevant unbound exposures.",
+          "evidence_scope": "class_level_hypothesis",
+          "evidence_strength": "Regulatory guidance establishes hERG current block as a mechanistic signal that must be interpreted against unbound exposure and integrated clinical data. It is the weakest rule in this table for pair-level purposes: it states a channel-level mechanism only, and the additivity of two blockers is an assumption this experiment does not test. No source here reports a measured outcome for a pair of hERG-active molecules.",
+          "qualifiers": [
+            "Individual hERG block does not establish QT prolongation or arrhythmia.",
+            "Exposure, concurrent ion-channel effects, electrolytes and patient susceptibility matter.",
+            "The evidence supports a channel-level hypothesis; additivity for this pair requires testing."
+          ],
+          "source": "ICH E14/S7B questions and answers (2022), integrated nonclinical and clinical risk assessment",
+          "url": "https://database.ich.org/sites/default/files/E14-S7B_QAs_Step4_2022_0221.pdf",
+          "premises": [
+            {
+              "kind": "retrieved",
+              "drug_key": "dk_GXDALQBWZGODGZ-UHFFFAOYSA-N",
+              "name": "astemizole",
+              "group": "herg",
+              "source": "ChEMBL:CHEMBL240",
+              "as_of": "ChEMBL v37",
+              "evidence": {
+                "activity": 16575559,
+                "assay": "CHEMBL3803792",
+                "document": "CHEMBL3797052",
+                "pubmed_id": 27017549,
+                "relation": "=",
+                "nm": 3.31
+              }
+            },
+            {
+              "kind": "predicted",
+              "drug_key": "dk_WFNAKBGANONZEQ-UHFFFAOYSA-N",
+              "name": "chlorcyclizine",
+              "group": "herg",
+              "probability": 0.8027240835652152,
+              "similarity": 0.5434782608695652,
+              "status": "accepted",
+              "model": "drug-groups-v1",
+              "threshold": 0.6524152848469061,
+              "training_target": "CHEMBL240",
+              "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+            }
+          ],
+          "both_predicted": false
+        }
+      ]
+    },
+    {
+      "names": [
+        "dofetilide",
+        "phenyltoloxamine"
+      ],
+      "pair_key": [
+        "dk_IXTMWRCNAAVVAI-UHFFFAOYSA-N",
+        "dk_IZRPKIZLIFYYKR-UHFFFAOYSA-N"
+      ],
+      "both_DDInter_indexed": true,
+      "findings": [
+        {
+          "id": "DG-002",
+          "groups": [
+            "herg",
+            "herg"
+          ],
+          "direction": "symmetric",
+          "relationship": "shared_ion_channel_target",
+          "mechanism": "Shared inhibition of the hERG-mediated repolarizing potassium current",
+          "hypothesis": "Concurrent channel block could reduce repolarization reserve at relevant unbound exposures.",
+          "evidence_scope": "class_level_hypothesis",
+          "evidence_strength": "Regulatory guidance establishes hERG current block as a mechanistic signal that must be interpreted against unbound exposure and integrated clinical data. It is the weakest rule in this table for pair-level purposes: it states a channel-level mechanism only, and the additivity of two blockers is an assumption this experiment does not test. No source here reports a measured outcome for a pair of hERG-active molecules.",
+          "qualifiers": [
+            "Individual hERG block does not establish QT prolongation or arrhythmia.",
+            "Exposure, concurrent ion-channel effects, electrolytes and patient susceptibility matter.",
+            "The evidence supports a channel-level hypothesis; additivity for this pair requires testing."
+          ],
+          "source": "ICH E14/S7B questions and answers (2022), integrated nonclinical and clinical risk assessment",
+          "url": "https://database.ich.org/sites/default/files/E14-S7B_QAs_Step4_2022_0221.pdf",
+          "premises": [
+            {
+              "kind": "retrieved",
+              "drug_key": "dk_IXTMWRCNAAVVAI-UHFFFAOYSA-N",
+              "name": "dofetilide",
+              "group": "herg",
+              "source": "ChEMBL:CHEMBL240",
+              "as_of": "ChEMBL v37",
+              "evidence": {
+                "activity": 1901350,
+                "assay": "CHEMBL889312",
+                "document": "CHEMBL1145378",
+                "pubmed_id": 17536794,
+                "relation": "=",
+                "nm": 9.2
+              }
+            },
+            {
+              "kind": "predicted",
+              "drug_key": "dk_IZRPKIZLIFYYKR-UHFFFAOYSA-N",
+              "name": "phenyltoloxamine",
+              "group": "herg",
+              "probability": 0.6904221945182094,
+              "similarity": 0.3114754098360656,
+              "status": "accepted",
+              "model": "drug-groups-v1",
+              "threshold": 0.6524152848469061,
+              "training_target": "CHEMBL240",
+              "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+            }
+          ],
+          "both_predicted": false
+        }
+      ]
+    },
+    {
+      "names": [
+        "dofetilide",
+        "meclizine"
+      ],
+      "pair_key": [
+        "dk_IXTMWRCNAAVVAI-UHFFFAOYSA-N",
+        "dk_OCJYIGYOJCODJL-UHFFFAOYSA-N"
+      ],
+      "both_DDInter_indexed": true,
+      "findings": [
+        {
+          "id": "DG-002",
+          "groups": [
+            "herg",
+            "herg"
+          ],
+          "direction": "symmetric",
+          "relationship": "shared_ion_channel_target",
+          "mechanism": "Shared inhibition of the hERG-mediated repolarizing potassium current",
+          "hypothesis": "Concurrent channel block could reduce repolarization reserve at relevant unbound exposures.",
+          "evidence_scope": "class_level_hypothesis",
+          "evidence_strength": "Regulatory guidance establishes hERG current block as a mechanistic signal that must be interpreted against unbound exposure and integrated clinical data. It is the weakest rule in this table for pair-level purposes: it states a channel-level mechanism only, and the additivity of two blockers is an assumption this experiment does not test. No source here reports a measured outcome for a pair of hERG-active molecules.",
+          "qualifiers": [
+            "Individual hERG block does not establish QT prolongation or arrhythmia.",
+            "Exposure, concurrent ion-channel effects, electrolytes and patient susceptibility matter.",
+            "The evidence supports a channel-level hypothesis; additivity for this pair requires testing."
+          ],
+          "source": "ICH E14/S7B questions and answers (2022), integrated nonclinical and clinical risk assessment",
+          "url": "https://database.ich.org/sites/default/files/E14-S7B_QAs_Step4_2022_0221.pdf",
+          "premises": [
+            {
+              "kind": "retrieved",
+              "drug_key": "dk_IXTMWRCNAAVVAI-UHFFFAOYSA-N",
+              "name": "dofetilide",
+              "group": "herg",
+              "source": "ChEMBL:CHEMBL240",
+              "as_of": "ChEMBL v37",
+              "evidence": {
+                "activity": 1901350,
+                "assay": "CHEMBL889312",
+                "document": "CHEMBL1145378",
+                "pubmed_id": 17536794,
+                "relation": "=",
+                "nm": 9.2
+              }
+            },
+            {
+              "kind": "predicted",
+              "drug_key": "dk_OCJYIGYOJCODJL-UHFFFAOYSA-N",
+              "name": "meclizine",
+              "group": "herg",
+              "probability": 0.8102675135189906,
+              "similarity": 0.4909090909090909,
+              "status": "accepted",
+              "model": "drug-groups-v1",
+              "threshold": 0.6524152848469061,
+              "training_target": "CHEMBL240",
+              "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+            }
+          ],
+          "both_predicted": false
+        }
+      ]
+    },
+    {
+      "names": [
+        "dofetilide",
+        "cyclizine"
+      ],
+      "pair_key": [
+        "dk_IXTMWRCNAAVVAI-UHFFFAOYSA-N",
+        "dk_UVKZSORBKUEBAZ-UHFFFAOYSA-N"
+      ],
+      "both_DDInter_indexed": true,
+      "findings": [
+        {
+          "id": "DG-002",
+          "groups": [
+            "herg",
+            "herg"
+          ],
+          "direction": "symmetric",
+          "relationship": "shared_ion_channel_target",
+          "mechanism": "Shared inhibition of the hERG-mediated repolarizing potassium current",
+          "hypothesis": "Concurrent channel block could reduce repolarization reserve at relevant unbound exposures.",
+          "evidence_scope": "class_level_hypothesis",
+          "evidence_strength": "Regulatory guidance establishes hERG current block as a mechanistic signal that must be interpreted against unbound exposure and integrated clinical data. It is the weakest rule in this table for pair-level purposes: it states a channel-level mechanism only, and the additivity of two blockers is an assumption this experiment does not test. No source here reports a measured outcome for a pair of hERG-active molecules.",
+          "qualifiers": [
+            "Individual hERG block does not establish QT prolongation or arrhythmia.",
+            "Exposure, concurrent ion-channel effects, electrolytes and patient susceptibility matter.",
+            "The evidence supports a channel-level hypothesis; additivity for this pair requires testing."
+          ],
+          "source": "ICH E14/S7B questions and answers (2022), integrated nonclinical and clinical risk assessment",
+          "url": "https://database.ich.org/sites/default/files/E14-S7B_QAs_Step4_2022_0221.pdf",
+          "premises": [
+            {
+              "kind": "retrieved",
+              "drug_key": "dk_IXTMWRCNAAVVAI-UHFFFAOYSA-N",
+              "name": "dofetilide",
+              "group": "herg",
+              "source": "ChEMBL:CHEMBL240",
+              "as_of": "ChEMBL v37",
+              "evidence": {
+                "activity": 1901350,
+                "assay": "CHEMBL889312",
+                "document": "CHEMBL1145378",
+                "pubmed_id": 17536794,
+                "relation": "=",
+                "nm": 9.2
+              }
+            },
+            {
+              "kind": "predicted",
+              "drug_key": "dk_UVKZSORBKUEBAZ-UHFFFAOYSA-N",
+              "name": "cyclizine",
+              "group": "herg",
+              "probability": 0.69939375910253,
+              "similarity": 0.41304347826086957,
+              "status": "accepted",
+              "model": "drug-groups-v1",
+              "threshold": 0.6524152848469061,
+              "training_target": "CHEMBL240",
+              "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+            }
+          ],
+          "both_predicted": false
+        }
+      ]
+    },
+    {
+      "names": [
+        "dofetilide",
+        "chlorcyclizine"
+      ],
+      "pair_key": [
+        "dk_IXTMWRCNAAVVAI-UHFFFAOYSA-N",
+        "dk_WFNAKBGANONZEQ-UHFFFAOYSA-N"
+      ],
+      "both_DDInter_indexed": true,
+      "findings": [
+        {
+          "id": "DG-002",
+          "groups": [
+            "herg",
+            "herg"
+          ],
+          "direction": "symmetric",
+          "relationship": "shared_ion_channel_target",
+          "mechanism": "Shared inhibition of the hERG-mediated repolarizing potassium current",
+          "hypothesis": "Concurrent channel block could reduce repolarization reserve at relevant unbound exposures.",
+          "evidence_scope": "class_level_hypothesis",
+          "evidence_strength": "Regulatory guidance establishes hERG current block as a mechanistic signal that must be interpreted against unbound exposure and integrated clinical data. It is the weakest rule in this table for pair-level purposes: it states a channel-level mechanism only, and the additivity of two blockers is an assumption this experiment does not test. No source here reports a measured outcome for a pair of hERG-active molecules.",
+          "qualifiers": [
+            "Individual hERG block does not establish QT prolongation or arrhythmia.",
+            "Exposure, concurrent ion-channel effects, electrolytes and patient susceptibility matter.",
+            "The evidence supports a channel-level hypothesis; additivity for this pair requires testing."
+          ],
+          "source": "ICH E14/S7B questions and answers (2022), integrated nonclinical and clinical risk assessment",
+          "url": "https://database.ich.org/sites/default/files/E14-S7B_QAs_Step4_2022_0221.pdf",
+          "premises": [
+            {
+              "kind": "retrieved",
+              "drug_key": "dk_IXTMWRCNAAVVAI-UHFFFAOYSA-N",
+              "name": "dofetilide",
+              "group": "herg",
+              "source": "ChEMBL:CHEMBL240",
+              "as_of": "ChEMBL v37",
+              "evidence": {
+                "activity": 1901350,
+                "assay": "CHEMBL889312",
+                "document": "CHEMBL1145378",
+                "pubmed_id": 17536794,
+                "relation": "=",
+                "nm": 9.2
+              }
+            },
+            {
+              "kind": "predicted",
+              "drug_key": "dk_WFNAKBGANONZEQ-UHFFFAOYSA-N",
+              "name": "chlorcyclizine",
+              "group": "herg",
+              "probability": 0.8027240835652152,
+              "similarity": 0.5434782608695652,
+              "status": "accepted",
+              "model": "drug-groups-v1",
+              "threshold": 0.6524152848469061,
+              "training_target": "CHEMBL240",
+              "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+            }
+          ],
+          "both_predicted": false
+        }
+      ]
+    },
+    {
+      "names": [
+        "phenyltoloxamine",
+        "verapamil"
+      ],
+      "pair_key": [
+        "dk_IZRPKIZLIFYYKR-UHFFFAOYSA-N",
+        "dk_SGTNSNPWRIOYBX-UHFFFAOYSA-N"
+      ],
+      "both_DDInter_indexed": true,
+      "findings": [
+        {
+          "id": "DG-002",
+          "groups": [
+            "herg",
+            "herg"
+          ],
+          "direction": "symmetric",
+          "relationship": "shared_ion_channel_target",
+          "mechanism": "Shared inhibition of the hERG-mediated repolarizing potassium current",
+          "hypothesis": "Concurrent channel block could reduce repolarization reserve at relevant unbound exposures.",
+          "evidence_scope": "class_level_hypothesis",
+          "evidence_strength": "Regulatory guidance establishes hERG current block as a mechanistic signal that must be interpreted against unbound exposure and integrated clinical data. It is the weakest rule in this table for pair-level purposes: it states a channel-level mechanism only, and the additivity of two blockers is an assumption this experiment does not test. No source here reports a measured outcome for a pair of hERG-active molecules.",
+          "qualifiers": [
+            "Individual hERG block does not establish QT prolongation or arrhythmia.",
+            "Exposure, concurrent ion-channel effects, electrolytes and patient susceptibility matter.",
+            "The evidence supports a channel-level hypothesis; additivity for this pair requires testing."
+          ],
+          "source": "ICH E14/S7B questions and answers (2022), integrated nonclinical and clinical risk assessment",
+          "url": "https://database.ich.org/sites/default/files/E14-S7B_QAs_Step4_2022_0221.pdf",
+          "premises": [
+            {
+              "kind": "predicted",
+              "drug_key": "dk_IZRPKIZLIFYYKR-UHFFFAOYSA-N",
+              "name": "phenyltoloxamine",
+              "group": "herg",
+              "probability": 0.6904221945182094,
+              "similarity": 0.3114754098360656,
+              "status": "accepted",
+              "model": "drug-groups-v1",
+              "threshold": 0.6524152848469061,
+              "training_target": "CHEMBL240",
+              "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+            },
+            {
+              "kind": "retrieved",
+              "drug_key": "dk_SGTNSNPWRIOYBX-UHFFFAOYSA-N",
+              "name": "verapamil",
+              "group": "herg",
+              "source": "ChEMBL:CHEMBL240",
+              "as_of": "ChEMBL v37",
+              "evidence": {
+                "activity": 19449072,
+                "assay": "CHEMBL4433285",
+                "document": "CHEMBL4433195",
+                "pubmed_id": 28797771,
+                "relation": "=",
+                "nm": 530.0
+              }
+            }
+          ],
+          "both_predicted": false
+        }
+      ]
+    },
+    {
+      "names": [
+        "phenyltoloxamine",
+        "nefazodone"
+      ],
+      "pair_key": [
+        "dk_IZRPKIZLIFYYKR-UHFFFAOYSA-N",
+        "dk_VRBKIVRKKCLPHA-UHFFFAOYSA-N"
+      ],
+      "both_DDInter_indexed": true,
+      "findings": [
+        {
+          "id": "DG-002",
+          "groups": [
+            "herg",
+            "herg"
+          ],
+          "direction": "symmetric",
+          "relationship": "shared_ion_channel_target",
+          "mechanism": "Shared inhibition of the hERG-mediated repolarizing potassium current",
+          "hypothesis": "Concurrent channel block could reduce repolarization reserve at relevant unbound exposures.",
+          "evidence_scope": "class_level_hypothesis",
+          "evidence_strength": "Regulatory guidance establishes hERG current block as a mechanistic signal that must be interpreted against unbound exposure and integrated clinical data. It is the weakest rule in this table for pair-level purposes: it states a channel-level mechanism only, and the additivity of two blockers is an assumption this experiment does not test. No source here reports a measured outcome for a pair of hERG-active molecules.",
+          "qualifiers": [
+            "Individual hERG block does not establish QT prolongation or arrhythmia.",
+            "Exposure, concurrent ion-channel effects, electrolytes and patient susceptibility matter.",
+            "The evidence supports a channel-level hypothesis; additivity for this pair requires testing."
+          ],
+          "source": "ICH E14/S7B questions and answers (2022), integrated nonclinical and clinical risk assessment",
+          "url": "https://database.ich.org/sites/default/files/E14-S7B_QAs_Step4_2022_0221.pdf",
+          "premises": [
+            {
+              "kind": "predicted",
+              "drug_key": "dk_IZRPKIZLIFYYKR-UHFFFAOYSA-N",
+              "name": "phenyltoloxamine",
+              "group": "herg",
+              "probability": 0.6904221945182094,
+              "similarity": 0.3114754098360656,
+              "status": "accepted",
+              "model": "drug-groups-v1",
+              "threshold": 0.6524152848469061,
+              "training_target": "CHEMBL240",
+              "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+            },
+            {
+              "kind": "predicted",
+              "drug_key": "dk_VRBKIVRKKCLPHA-UHFFFAOYSA-N",
+              "name": "nefazodone",
+              "group": "herg",
+              "probability": 0.7941008227070177,
+              "similarity": 0.325,
+              "status": "accepted",
+              "model": "drug-groups-v1",
+              "threshold": 0.6524152848469061,
+              "training_target": "CHEMBL240",
+              "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+            }
+          ],
+          "both_predicted": true
+        }
+      ]
+    },
+    {
+      "names": [
+        "meclizine",
+        "verapamil"
+      ],
+      "pair_key": [
+        "dk_OCJYIGYOJCODJL-UHFFFAOYSA-N",
+        "dk_SGTNSNPWRIOYBX-UHFFFAOYSA-N"
+      ],
+      "both_DDInter_indexed": true,
+      "findings": [
+        {
+          "id": "DG-002",
+          "groups": [
+            "herg",
+            "herg"
+          ],
+          "direction": "symmetric",
+          "relationship": "shared_ion_channel_target",
+          "mechanism": "Shared inhibition of the hERG-mediated repolarizing potassium current",
+          "hypothesis": "Concurrent channel block could reduce repolarization reserve at relevant unbound exposures.",
+          "evidence_scope": "class_level_hypothesis",
+          "evidence_strength": "Regulatory guidance establishes hERG current block as a mechanistic signal that must be interpreted against unbound exposure and integrated clinical data. It is the weakest rule in this table for pair-level purposes: it states a channel-level mechanism only, and the additivity of two blockers is an assumption this experiment does not test. No source here reports a measured outcome for a pair of hERG-active molecules.",
+          "qualifiers": [
+            "Individual hERG block does not establish QT prolongation or arrhythmia.",
+            "Exposure, concurrent ion-channel effects, electrolytes and patient susceptibility matter.",
+            "The evidence supports a channel-level hypothesis; additivity for this pair requires testing."
+          ],
+          "source": "ICH E14/S7B questions and answers (2022), integrated nonclinical and clinical risk assessment",
+          "url": "https://database.ich.org/sites/default/files/E14-S7B_QAs_Step4_2022_0221.pdf",
+          "premises": [
+            {
+              "kind": "predicted",
+              "drug_key": "dk_OCJYIGYOJCODJL-UHFFFAOYSA-N",
+              "name": "meclizine",
+              "group": "herg",
+              "probability": 0.8102675135189906,
+              "similarity": 0.4909090909090909,
+              "status": "accepted",
+              "model": "drug-groups-v1",
+              "threshold": 0.6524152848469061,
+              "training_target": "CHEMBL240",
+              "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+            },
+            {
+              "kind": "retrieved",
+              "drug_key": "dk_SGTNSNPWRIOYBX-UHFFFAOYSA-N",
+              "name": "verapamil",
+              "group": "herg",
+              "source": "ChEMBL:CHEMBL240",
+              "as_of": "ChEMBL v37",
+              "evidence": {
+                "activity": 19449072,
+                "assay": "CHEMBL4433285",
+                "document": "CHEMBL4433195",
+                "pubmed_id": 28797771,
+                "relation": "=",
+                "nm": 530.0
+              }
+            }
+          ],
+          "both_predicted": false
+        }
+      ]
+    },
+    {
+      "names": [
+        "meclizine",
+        "nefazodone"
+      ],
+      "pair_key": [
+        "dk_OCJYIGYOJCODJL-UHFFFAOYSA-N",
+        "dk_VRBKIVRKKCLPHA-UHFFFAOYSA-N"
+      ],
+      "both_DDInter_indexed": true,
+      "findings": [
+        {
+          "id": "DG-002",
+          "groups": [
+            "herg",
+            "herg"
+          ],
+          "direction": "symmetric",
+          "relationship": "shared_ion_channel_target",
+          "mechanism": "Shared inhibition of the hERG-mediated repolarizing potassium current",
+          "hypothesis": "Concurrent channel block could reduce repolarization reserve at relevant unbound exposures.",
+          "evidence_scope": "class_level_hypothesis",
+          "evidence_strength": "Regulatory guidance establishes hERG current block as a mechanistic signal that must be interpreted against unbound exposure and integrated clinical data. It is the weakest rule in this table for pair-level purposes: it states a channel-level mechanism only, and the additivity of two blockers is an assumption this experiment does not test. No source here reports a measured outcome for a pair of hERG-active molecules.",
+          "qualifiers": [
+            "Individual hERG block does not establish QT prolongation or arrhythmia.",
+            "Exposure, concurrent ion-channel effects, electrolytes and patient susceptibility matter.",
+            "The evidence supports a channel-level hypothesis; additivity for this pair requires testing."
+          ],
+          "source": "ICH E14/S7B questions and answers (2022), integrated nonclinical and clinical risk assessment",
+          "url": "https://database.ich.org/sites/default/files/E14-S7B_QAs_Step4_2022_0221.pdf",
+          "premises": [
+            {
+              "kind": "predicted",
+              "drug_key": "dk_OCJYIGYOJCODJL-UHFFFAOYSA-N",
+              "name": "meclizine",
+              "group": "herg",
+              "probability": 0.8102675135189906,
+              "similarity": 0.4909090909090909,
+              "status": "accepted",
+              "model": "drug-groups-v1",
+              "threshold": 0.6524152848469061,
+              "training_target": "CHEMBL240",
+              "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+            },
+            {
+              "kind": "predicted",
+              "drug_key": "dk_VRBKIVRKKCLPHA-UHFFFAOYSA-N",
+              "name": "nefazodone",
+              "group": "herg",
+              "probability": 0.7941008227070177,
+              "similarity": 0.325,
+              "status": "accepted",
+              "model": "drug-groups-v1",
+              "threshold": 0.6524152848469061,
+              "training_target": "CHEMBL240",
+              "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+            }
+          ],
+          "both_predicted": true
+        }
+      ]
+    },
+    {
+      "names": [
+        "verapamil",
+        "cyclizine"
+      ],
+      "pair_key": [
+        "dk_SGTNSNPWRIOYBX-UHFFFAOYSA-N",
+        "dk_UVKZSORBKUEBAZ-UHFFFAOYSA-N"
+      ],
+      "both_DDInter_indexed": true,
+      "findings": [
+        {
+          "id": "DG-002",
+          "groups": [
+            "herg",
+            "herg"
+          ],
+          "direction": "symmetric",
+          "relationship": "shared_ion_channel_target",
+          "mechanism": "Shared inhibition of the hERG-mediated repolarizing potassium current",
+          "hypothesis": "Concurrent channel block could reduce repolarization reserve at relevant unbound exposures.",
+          "evidence_scope": "class_level_hypothesis",
+          "evidence_strength": "Regulatory guidance establishes hERG current block as a mechanistic signal that must be interpreted against unbound exposure and integrated clinical data. It is the weakest rule in this table for pair-level purposes: it states a channel-level mechanism only, and the additivity of two blockers is an assumption this experiment does not test. No source here reports a measured outcome for a pair of hERG-active molecules.",
+          "qualifiers": [
+            "Individual hERG block does not establish QT prolongation or arrhythmia.",
+            "Exposure, concurrent ion-channel effects, electrolytes and patient susceptibility matter.",
+            "The evidence supports a channel-level hypothesis; additivity for this pair requires testing."
+          ],
+          "source": "ICH E14/S7B questions and answers (2022), integrated nonclinical and clinical risk assessment",
+          "url": "https://database.ich.org/sites/default/files/E14-S7B_QAs_Step4_2022_0221.pdf",
+          "premises": [
+            {
+              "kind": "retrieved",
+              "drug_key": "dk_SGTNSNPWRIOYBX-UHFFFAOYSA-N",
+              "name": "verapamil",
+              "group": "herg",
+              "source": "ChEMBL:CHEMBL240",
+              "as_of": "ChEMBL v37",
+              "evidence": {
+                "activity": 19449072,
+                "assay": "CHEMBL4433285",
+                "document": "CHEMBL4433195",
+                "pubmed_id": 28797771,
+                "relation": "=",
+                "nm": 530.0
+              }
+            },
+            {
+              "kind": "predicted",
+              "drug_key": "dk_UVKZSORBKUEBAZ-UHFFFAOYSA-N",
+              "name": "cyclizine",
+              "group": "herg",
+              "probability": 0.69939375910253,
+              "similarity": 0.41304347826086957,
+              "status": "accepted",
+              "model": "drug-groups-v1",
+              "threshold": 0.6524152848469061,
+              "training_target": "CHEMBL240",
+              "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+            }
+          ],
+          "both_predicted": false
+        }
+      ]
+    },
+    {
+      "names": [
+        "verapamil",
+        "chlorcyclizine"
+      ],
+      "pair_key": [
+        "dk_SGTNSNPWRIOYBX-UHFFFAOYSA-N",
+        "dk_WFNAKBGANONZEQ-UHFFFAOYSA-N"
+      ],
+      "both_DDInter_indexed": true,
+      "findings": [
+        {
+          "id": "DG-002",
+          "groups": [
+            "herg",
+            "herg"
+          ],
+          "direction": "symmetric",
+          "relationship": "shared_ion_channel_target",
+          "mechanism": "Shared inhibition of the hERG-mediated repolarizing potassium current",
+          "hypothesis": "Concurrent channel block could reduce repolarization reserve at relevant unbound exposures.",
+          "evidence_scope": "class_level_hypothesis",
+          "evidence_strength": "Regulatory guidance establishes hERG current block as a mechanistic signal that must be interpreted against unbound exposure and integrated clinical data. It is the weakest rule in this table for pair-level purposes: it states a channel-level mechanism only, and the additivity of two blockers is an assumption this experiment does not test. No source here reports a measured outcome for a pair of hERG-active molecules.",
+          "qualifiers": [
+            "Individual hERG block does not establish QT prolongation or arrhythmia.",
+            "Exposure, concurrent ion-channel effects, electrolytes and patient susceptibility matter.",
+            "The evidence supports a channel-level hypothesis; additivity for this pair requires testing."
+          ],
+          "source": "ICH E14/S7B questions and answers (2022), integrated nonclinical and clinical risk assessment",
+          "url": "https://database.ich.org/sites/default/files/E14-S7B_QAs_Step4_2022_0221.pdf",
+          "premises": [
+            {
+              "kind": "retrieved",
+              "drug_key": "dk_SGTNSNPWRIOYBX-UHFFFAOYSA-N",
+              "name": "verapamil",
+              "group": "herg",
+              "source": "ChEMBL:CHEMBL240",
+              "as_of": "ChEMBL v37",
+              "evidence": {
+                "activity": 19449072,
+                "assay": "CHEMBL4433285",
+                "document": "CHEMBL4433195",
+                "pubmed_id": 28797771,
+                "relation": "=",
+                "nm": 530.0
+              }
+            },
+            {
+              "kind": "predicted",
+              "drug_key": "dk_WFNAKBGANONZEQ-UHFFFAOYSA-N",
+              "name": "chlorcyclizine",
+              "group": "herg",
+              "probability": 0.8027240835652152,
+              "similarity": 0.5434782608695652,
+              "status": "accepted",
+              "model": "drug-groups-v1",
+              "threshold": 0.6524152848469061,
+              "training_target": "CHEMBL240",
+              "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+            }
+          ],
+          "both_predicted": false
+        }
+      ]
+    },
+    {
+      "names": [
+        "nefazodone",
+        "chlorcyclizine"
+      ],
+      "pair_key": [
+        "dk_VRBKIVRKKCLPHA-UHFFFAOYSA-N",
+        "dk_WFNAKBGANONZEQ-UHFFFAOYSA-N"
+      ],
+      "both_DDInter_indexed": true,
+      "findings": [
+        {
+          "id": "DG-002",
+          "groups": [
+            "herg",
+            "herg"
+          ],
+          "direction": "symmetric",
+          "relationship": "shared_ion_channel_target",
+          "mechanism": "Shared inhibition of the hERG-mediated repolarizing potassium current",
+          "hypothesis": "Concurrent channel block could reduce repolarization reserve at relevant unbound exposures.",
+          "evidence_scope": "class_level_hypothesis",
+          "evidence_strength": "Regulatory guidance establishes hERG current block as a mechanistic signal that must be interpreted against unbound exposure and integrated clinical data. It is the weakest rule in this table for pair-level purposes: it states a channel-level mechanism only, and the additivity of two blockers is an assumption this experiment does not test. No source here reports a measured outcome for a pair of hERG-active molecules.",
+          "qualifiers": [
+            "Individual hERG block does not establish QT prolongation or arrhythmia.",
+            "Exposure, concurrent ion-channel effects, electrolytes and patient susceptibility matter.",
+            "The evidence supports a channel-level hypothesis; additivity for this pair requires testing."
+          ],
+          "source": "ICH E14/S7B questions and answers (2022), integrated nonclinical and clinical risk assessment",
+          "url": "https://database.ich.org/sites/default/files/E14-S7B_QAs_Step4_2022_0221.pdf",
+          "premises": [
+            {
+              "kind": "predicted",
+              "drug_key": "dk_VRBKIVRKKCLPHA-UHFFFAOYSA-N",
+              "name": "nefazodone",
+              "group": "herg",
+              "probability": 0.7941008227070177,
+              "similarity": 0.325,
+              "status": "accepted",
+              "model": "drug-groups-v1",
+              "threshold": 0.6524152848469061,
+              "training_target": "CHEMBL240",
+              "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+            },
+            {
+              "kind": "predicted",
+              "drug_key": "dk_WFNAKBGANONZEQ-UHFFFAOYSA-N",
+              "name": "chlorcyclizine",
+              "group": "herg",
+              "probability": 0.8027240835652152,
+              "similarity": 0.5434782608695652,
+              "status": "accepted",
+              "model": "drug-groups-v1",
+              "threshold": 0.6524152848469061,
+              "training_target": "CHEMBL240",
+              "source": "1fbf5e27dccbf03db7ea32e4872c2ad6b194d4bc2dd8e01aa0af243d0ec955c9"
+            }
+          ],
+          "both_predicted": true
+        }
+      ]
+    }
+  ],
+  "pair_level_precision": null,
+  "pair_validation_status": "Separate independent pair-level endpoints required",
+  "gate": {
+    "policy": "drug-group-gate-v1",
+    "premise_level": {
+      "outcomes_non_overlapping": {
+        "eligible": 116,
+        "excluded": 117
+      },
+      "check_flags_overlapping": {
+        "GATE-3": 114,
+        "GATE-6": 5,
+        "GATE-5": 2,
+        "GATE-4": 2
+      }
+    },
+    "premises_excluded_by_check": {
+      "GATE-3": 114,
+      "GATE-5": 2,
+      "GATE-4": 2
+    },
+    "premises_uncertain_by_check": {
+      "GATE-6": 5
+    },
+    "molecules_with_an_uncertain_premise": 0,
+    "molecules_with_an_excluded_premise": 115,
+    "note": "Premise-level counts. A premise can trip several checks, so the per-check tallies overlap while the outcome tallies do not. Fewer candidates is not evidence of better pair-level precision."
+  }
+}
