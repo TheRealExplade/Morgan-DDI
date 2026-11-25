@@ -42,6 +42,37 @@ def test_assay_policy_uses_target_and_description_with_adme_rows():
         "Time-dependent inhibition of human CYP3A4"}, CYP3A4) == "time_dependent_endpoint"
 
 
+RAW_CYP3A4 = Path("data/raw/chembl/cyp3a4_activities_raw.csv")
+
+
+def _as_written(report):
+    """Serialise exactly as train.write_json does, so the compare is byte-level."""
+    return json.dumps(report, indent=2, allow_nan=False) + "\n"
+
+
+@pytest.mark.skipif(
+    not RAW_CYP3A4.is_file(),
+    reason=f"{RAW_CYP3A4} is absent (gitignored). Restore the frozen ChEMBL CYP3A4 "
+           "export to prove curation is unchanged; see reports/P1_VALIDATION_AUDIT.md.")
+def test_recurating_cyp3a4_matches_the_frozen_curation_report():
+    """Guards every CYP3A4 curation output against endpoint generalisation."""
+    from ddi.property_ml.curate import curate
+
+    committed = json.loads((ART / "curation.json").read_text(encoding="utf-8"))
+    digest = hashlib.sha256(RAW_CYP3A4.read_bytes()).hexdigest()
+    assert digest == committed["sha256"], (
+        f"{RAW_CYP3A4} is not the frozen export: sha256 {digest} != {committed['sha256']}. "
+        "This test can only compare against the exact input the artifact was built from.")
+    _, _, report = curate(RAW_CYP3A4, CYP3A4)
+    # train() pops structures_seen into the model artifact before writing the report.
+    report.pop("structures_seen")
+    # The frozen artifact was written on Windows, so its "input" holds backslashes.
+    # Compare the filename, then every remaining key byte for byte, order included.
+    assert (report.pop("input").replace("\\", "/").rsplit("/", 1)[-1]
+            == committed.pop("input").replace("\\", "/").rsplit("/", 1)[-1])
+    assert _as_written(report) == _as_written(committed)
+
+
 def test_d4_features_deterministic_and_stereoisomers_preserved():
     a = structure("C[C@H](O)c1ccccc1")
     b = structure("C[C@@H](O)c1ccccc1")

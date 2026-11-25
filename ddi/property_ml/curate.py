@@ -33,6 +33,12 @@ class Endpoint:
 CYP3A4 = Endpoint("CHEMBL340", "experimental CYP3A4 inhibition", "CYP3A",
                    "cyp_inhibitor", r"\b(?:cyp\s*3a4|(?:cytochrome\s+)?p\s*450\s*3a4)\b",
                    "IC50", 10_000.0)
+# rule_value is "CYP2D6", not folded: config/property_rules.v1.yaml lists CYP2D6
+# in `cyp` and `cyp_aliases` collapses only CYP3A4/3A5 onto CYP3A.
+CYP2D6 = Endpoint("CHEMBL289", "experimental CYP2D6 inhibition", "CYP2D6",
+                   "cyp_inhibitor", r"\b(?:cyp\s*2d6|(?:cytochrome\s+)?p\s*450\s*2d6)\b",
+                   "IC50", 10_000.0)
+ENDPOINTS = {"cyp3a4": CYP3A4, "cyp2d6": CYP2D6}
 FIELDS = ("Molecule ChEMBL ID", "Smiles", "Standard Type", "Standard Relation",
           "Standard Value", "Standard Units", "Data Validity Comment", "Potential Duplicate",
           "Assay ChEMBL ID", "Assay Description", "Assay Type", "BAO Label", "Assay Organism",
@@ -44,8 +50,22 @@ TDI = re.compile(r"\b(?:time[ -]*dependent|mechanism[ -]*based|irreversible)\s+"
                  r"(?:cyp\w*\s+)?inhib|\bic50\s*(?:fold[ -]*)?shift|\btdi\b", re.I)
 SPECIES = re.compile(r"\b(?:pig|porcine|swine|canine|dog|rat|mouse|murine|rhesus|monkey|"
                      r"rabbit|guinea pig|beagle)s?\s+(?:liver|microsomes?|cyp\w*)\b", re.I)
-EXCLUDED_CONTEXT = re.compile(r"\b(?:cocktail|combined|total)\s+(?:cyp\w*|p450)\s+"
-                              r"(?:activity|inhibition)\b|\bcyp3a4\s*/\s*3a5\b", re.I)
+# A multiplexed readout names no single isoform, so it is excluded for every
+# endpoint. Kept as the literal prefix of the pre-generalisation regex.
+SHARED_EXCLUDED_CONTEXT = (r"\b(?:cocktail|combined|total)\s+(?:cyp\w*|p450)\s+"
+                           r"(?:activity|inhibition)\b")
+# Isoforms a source routinely co-assays and reports as one number, so the row
+# cannot be attributed to this target. CYP3A4/3A5 are the documented case; no
+# equivalent pairing is claimed for CYP2D6, which therefore adds no clause.
+# Keyed by target_id so Endpoint keeps its seven fields and asdict(endpoint) --
+# written verbatim into curation.json and metadata.json -- is unchanged.
+COASSAYED_ISOFORMS = {"CHEMBL340": r"\bcyp3a4\s*/\s*3a5\b"}
+
+
+@cache
+def excluded_context(target_id: str) -> re.Pattern:
+    extra = COASSAYED_ISOFORMS.get(target_id)
+    return re.compile(SHARED_EXCLUDED_CONTEXT + (f"|{extra}" if extra else ""), re.I)
 FORMATS = {"single protein format", "microsome format", "assay format"}
 
 
@@ -82,7 +102,7 @@ def assay_exclusion(row: dict, endpoint: Endpoint) -> str | None:
         return "variant"
     if (row["Assay Type"] not in {"A", "B"} or row["BAO Label"].lower() not in FORMATS
             or not re.search(endpoint.assay_target, desc, re.I) or not INHIBITION.search(desc)
-            or EXCLUDED_CONTEXT.search(desc)):
+            or excluded_context(endpoint.target_id).search(desc)):
         return "endpoint_not_explicit"
     if TDI.search(desc):
         return "time_dependent_endpoint"
