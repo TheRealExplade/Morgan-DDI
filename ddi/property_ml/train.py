@@ -33,6 +33,18 @@ DEFAULT_OUT = Path("models") / MODEL_VERSION
 RUN_CACHE = Path(".cache/p1-chembl")
 
 
+def pip_freeze() -> list[str]:
+    """Pinned versions of the interpreter that produced this artifact."""
+    import subprocess
+    import sys
+    try:
+        out = subprocess.run([sys.executable, "-m", "pip", "freeze"],
+                             capture_output=True, text=True, timeout=180, check=True)
+        return [line for line in out.stdout.splitlines() if line.strip()]
+    except Exception as exc:                       # noqa: BLE001 - never fail a run over this
+        return [f"pip freeze unavailable: {exc}"]
+
+
 def write_json(path, value):
     path.write_text(json.dumps(value, indent=2, allow_nan=False) + "\n", encoding="utf-8")
 
@@ -236,6 +248,9 @@ def train(path: Path, out: Path, *, endpoint: Endpoint = CYP3A4,
                 "dependencies": {"rdkit": rdBase.rdkitVersion, "numpy": np.__version__,
                                  "scipy": scipy.__version__, "sklearn": sklearn.__version__,
                                  "xgboost": xgboost.__version__, "joblib": joblib.__version__},
+                # Full environment pin: the six versions above do not capture a
+                # transitive change (e.g. a numpy major) that can move metrics.
+                "pip_freeze": pip_freeze(),
                 "seed": E.SEED, "min_tanimoto": MIN_TANIMOTO, "near_duplicate_tanimoto": E.NEAR,
                 "validation_precision_floor": E.MIN_PRECISION, "min_emitted": E.MIN_EMITTED,
                 "bootstrap_draws": E.BOOTSTRAPS, "selection_split": "scaffold",
