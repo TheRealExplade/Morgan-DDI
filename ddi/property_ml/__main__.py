@@ -15,6 +15,10 @@ def main():
     fit.add_argument("--csv", type=Path, default=None,
                      help="defaults to data/raw/chembl/<endpoint>_activities_raw.csv")
     fit.add_argument("--out", type=Path, required=True)
+    fit.add_argument("--families", default=None,
+                     help="comma-separated families; default is the committed grid "
+                          "(descriptor,random_forest,xgboost). 'rbf_svm' is the opt-in "
+                          "comparison family and is OFF unless named here.")
     fit.add_argument("--version", default=None,
                      help="artifact version string; defaults to p1-chembl-<endpoint>-v1. "
                           "Set it for a re-run so the identity cannot collide with a "
@@ -37,8 +41,12 @@ def main():
         from .train import train
         endpoint = ENDPOINTS[args.endpoint]
         csv_path = args.csv or Path(f"data/raw/chembl/{args.endpoint}_activities_raw.csv")
+        from .train import DEFAULT_FAMILIES
+        families = (tuple(f.strip() for f in args.families.split(",") if f.strip())
+                    if args.families else DEFAULT_FAMILIES)
         train(csv_path, args.out, endpoint=endpoint,
-              version=args.version or f"p1-chembl-{args.endpoint}-v1")
+              version=args.version or f"p1-chembl-{args.endpoint}-v1",
+              families=families)
         return
     os.environ.setdefault("DDI_OFFLINE", "1")
     if args.mode == "web":
