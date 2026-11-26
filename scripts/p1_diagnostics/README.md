@@ -50,12 +50,18 @@ so a default run's metadata is unchanged.
 
 ## Reproducibility bound, measured
 
-With the flag off, CYP3A4 regenerates **byte-identical** to the committed
-artifact. CYP2D6 does not, and that is pre-existing: three runs of the
-unmodified default grid produced three different `model_comparison.csv` byte
-streams, differing only in the last one or two significant figures of ECE,
-Brier and the reliability curve's `mean_predicted` (order ~1e-17, from
-float accumulation order). Every gate-relevant value -- winner, threshold,
-emitted, accepted precision, AUROC, AUPRC, bootstrap precision lower bound --
-was identical to the last digit across all three. Treat ECE/Brier/reliability
-as reproducible to about 1e-15, and everything the gate reads as exact.
+CYP3A4 artifacts (primary and `-svm`) regenerate **byte-identical** to the
+committed ones, apart from `metadata.json` (`as_of` and the git commit inside
+`pip_freeze`) and `model.joblib` (which embeds that metadata; the fitted
+estimator predicts identically).
+
+CYP2D6 artifacts (primary and `-svm`) reproduce every decision and metric to
+floating-point rounding, not byte-for-byte. The maximum difference seen is
+about 2e-16 (float accumulation order), including a one-ulp shift in the
+classification and emission thresholds of the primary run. Winner, emitted
+counts, accepted precision, AUROC, AUPRC and the bootstrap precision lower
+bound are identical to the printed digits, and no compound changes side of a
+threshold. This was observed in the latest regeneration; an earlier set of
+three default-grid runs also differed from each other only at the ~1e-17 level
+in ECE, Brier and the reliability curve's `mean_predicted`. Treat every CYP2D6
+number as reproducible to about 1e-15, not as exact.
