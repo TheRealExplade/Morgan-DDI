@@ -1,0 +1,814 @@
+name_a,name_b,monograph,page,outcome,documented_tier,rules_tier,rule_ids,mechanisms,enzymes,tag_match_result,premise_sources,lithium_alias
+Cetuximab,Irinotecan,stockleys_01674,Stockley9thEd:p.719,C,,,,,,,,False
+Etanercept,Digoxin,stockleys_02604,Stockley9thEd:p.1108,C,,,,,,,,False
+Etanercept,Methotrexate,stockleys_03008,Stockley9thEd:p.1282,A,1,,,,,,,False
+Etanercept,Isoniazid,stockleys_00855,Stockley9thEd:p.355,A,1,,,,,,,False
+Desmopressin,Erythromycin,stockleys_03633,Stockley9thEd:p.1539,A,1,,,,,,,False
+Desmopressin,Loperamide,stockleys_03635,Stockley9thEd:p.1539,A,1,,,,,,,False
+Infliximab,Leflunomide,stockleys_03018,Stockley9thEd:p.1286,A,1,,,,,,,False
+Vasopressin,Nicotine,stockleys_03302,Stockley9thEd:p.1417,C,,,,,,,,False
+Basiliximab,Cyclosporine,stockleys_02900,Stockley9thEd:p.1237,C,,,,,,,,False
+Basiliximab,Tacrolimus,stockleys_03068,Stockley9thEd:p.1307,C,,,,,,,,False
+Cyclosporine,Bortezomib,stockleys_01665,Stockley9thEd:p.717,A,1,,,,,,,False
+Cyclosporine,Ticlopidine,stockleys_02968,Stockley9thEd:p.1264,A,1,,,,,,,False
+Cyclosporine,Disopyramide,stockleys_02920,Stockley9thEd:p.1246,D,1,2,R-007,cyp_inhibition,CYP3A,not checkable,FDA;Stockley2010,False
+Cyclosporine,Chlorambucil,stockleys_02908,Stockley9thEd:p.1242,C,,,,,,,,False
+Cyclosporine,Acetaminophen,stockleys_02943,Stockley9thEd:p.1254,A,1,,,,,,,False
+Cyclosporine,Pyrazinamide,stockleys_02955,Stockley9thEd:p.1259,A,1,,,,,,,False
+Cyclosporine,Minoxidil,stockleys_02938,Stockley9thEd:p.1253,A,1,,,,,,,False
+Cyclosporine,Digoxin,stockleys_02582,Stockley9thEd:p.1101,D,1,2,R-004,transporter_inhibition,P-gp,match,FDA,False
+Cyclosporine,Griseofulvin,stockleys_02929,Stockley9thEd:p.1250,A,1,,,,,,,False
+Cyclosporine,Methylphenidate,stockleys_02936,Stockley9thEd:p.1253,A,1,,,,,,,False
+Cyclosporine,Allopurinol,stockleys_02879,Stockley9thEd:p.1222,A,1,,,,,,,False
+Cyclosporine,Prazosin,stockleys_02950,Stockley9thEd:p.1257,C,,,,,,,,False
+Cyclosporine,Quinine,stockleys_02956,Stockley9thEd:p.1259,A,1,,,,,,,False
+Cyclosporine,Foscarnet,stockleys_02926,Stockley9thEd:p.1249,A,1,,,,,,,False
+Cyclosporine,Cyclophosphamide,stockleys_02918,Stockley9thEd:p.1245,D,1,2,R-007,cyp_inhibition,CYP3A,not checkable,FDA;Stockley2010,False
+Cyclosporine,Methoxsalen,stockleys_02935,Stockley9thEd:p.1253,C,,,,,,,,False
+Cyclosporine,Methotrexate,stockleys_02934,Stockley9thEd:p.1252,A,1,,,,,,,False
+Cyclosporine,Clonidine,stockleys_02912,Stockley9thEd:p.1243,A,1,,,,,,,False
+Cyclosporine,Sevelamer,stockleys_02959,Stockley9thEd:p.1260,A,1,,,,,,,False
+Cyclosporine,Amphotericin B,stockleys_02881,Stockley9thEd:p.1223,A,1,,,,,,,False
+Cyclosporine,Lamivudine,stockleys_02932,Stockley9thEd:p.1252,A,1,,,,,,,False
+Cyclosporine,Modafinil,stockleys_02939,Stockley9thEd:p.1253,D,1,2,R-008,cyp_induction,CYP3A,match,FDA;Stockley2010,False
+Cyclosporine,Irinotecan,stockleys_01760,Stockley9thEd:p.747,D,1,2,R-007,cyp_inhibition,CYP3A,not checkable,FDA;Stockley2010,False
+Cyclosporine,Etoposide,stockleys_01714,Stockley9thEd:p.733,A,1,,,,,,,False
+Cyclosporine,Sulfasalazine,stockleys_02965,Stockley9thEd:p.1263,D,1,2,R-004,transporter_inhibition,BCRP,not checkable,FDA,False
+Cyclosporine,Acetazolamide,stockleys_02875,Stockley9thEd:p.1221,A,1,,,,,,,False
+Cyclosporine,Terbinafine,stockleys_02967,Stockley9thEd:p.1263,A,1,,,,,,,False
+Cyclosporine,Tacrolimus,stockleys_03071,Stockley9thEd:p.1308,D,1,2,R-007,cyp_inhibition,CYP3A,not checkable,FDA,False
+Cyclosporine,Sirolimus,stockleys_03054,Stockley9thEd:p.1300,D,1,2,R-007,cyp_inhibition,CYP3A,match,FDA,False
+Cyclosporine,Ethanol,stockleys_02877,Stockley9thEd:p.1222,C,,,,,,,,False
+Cyclosporine,Ezetimibe,stockleys_03110,Stockley9thEd:p.1324,A,1,,,,,,,False
+Cyclosporine,Cinacalcet,stockleys_02910,Stockley9thEd:p.1242,A,1,,,,,,,False
+Cyclosporine,Melphalan,stockleys_02933,Stockley9thEd:p.1252,A,1,,,,,,,False
+Cyclosporine,Oxybutynin,stockleys_02946,Stockley9thEd:p.1257,A,1,,,,,,,False
+Cyclosporine,Orlistat,stockleys_02945,Stockley9thEd:p.1256,A,1,,,,,,,False
+Cyclosporine,Sibutramine,stockleys_02960,Stockley9thEd:p.1261,B,,2,R-007,cyp_inhibition,CYP3A,match,FDA;Stockley2010,False
+Cyclosporine,Amiodarone,stockleys_02880,Stockley9thEd:p.1223,D,1,2,R-007,cyp_inhibition,CYP3A,mismatch,FDA;Stockley2010,False
+Cyclosporine,Sulfinpyrazone,stockleys_02966,Stockley9thEd:p.1263,A,1,,,,,,,False
+Cyclosporine,Nefazodone,stockleys_02941,Stockley9thEd:p.1254,D,1,2,R-007,cyp_inhibition,CYP3A,match,FDA;Stockley2010,False
+Cyclosporine,Bupropion,stockleys_02906,Stockley9thEd:p.1239,A,1,,,,,,,False
+Cyclosporine,Propafenone,stockleys_02952,Stockley9thEd:p.1258,D,1,2,R-007,cyp_inhibition,CYP3A,not checkable,FDA;Stockley2010,False
+Cyclosporine,Metoclopramide,stockleys_02937,Stockley9thEd:p.1253,A,1,,,,,,,False
+Cyclosporine,St. John's Wort,stockleys_02963,Stockley9thEd:p.1262,D,1,2,R-008,cyp_induction,CYP3A,match,FDA;Stockley2010,False
+Cyclosporine,Colchicine,stockleys_02914,Stockley9thEd:p.1243,D,1,2,R-007,cyp_inhibition,CYP3A,mismatch,FDA,False
+Cyclosporine,Danazol,stockleys_02919,Stockley9thEd:p.1245,A,1,,,,,,,False
+Cyclosporine,Cholestyramine,stockleys_02915,Stockley9thEd:p.1244,C,,,,,,,,False
+Cyclosporine,Ursodeoxycholic acid,stockleys_02905,Stockley9thEd:p.1238,A,1,,,,,,,False
+Cyclosporine,Everolimus,stockleys_03011,Stockley9thEd:p.1282,D,1,2,R-007,cyp_inhibition,CYP3A,match,FDA,False
+Cyclosporine,Probucol,stockleys_02951,Stockley9thEd:p.1257,A,1,,,,,,,False
+Cyclosporine,Ubidecarenone,stockleys_02913,Stockley9thEd:p.1243,C,,,,,,,,False
+Octreotide,Bromocriptine,stockleys_01928,Stockley9thEd:p.802,A,1,,,,,,,False
+Enfuvirtide,Rifampin,stockleys_02233,Stockley9thEd:p.927,A,1,,,,,,,False
+Ascorbic acid,Methotrexate,stockleys_01797,Stockley9thEd:p.758,C,,,,,,,,False
+Ascorbic acid,Levodopa,stockleys_01941,Stockley9thEd:p.806,C,,,,,,,,False
+Tryptophan,Trazodone,stockleys_03551,Stockley9thEd:p.1506,A,1,,,,,,,False
+Folic acid,Fluorouracil,stockleys_01731,Stockley9thEd:p.737,A,1,,,,,,,False
+Folic acid,Sulfasalazine,stockleys_03285,Stockley9thEd:p.1412,A,1,,,,,,,False
+Vitamin A,Ethanol,stockleys_00182,Stockley9thEd:p.99,C,,,,,,,,False
+Vitamin A,Neomycin,stockleys_03309,Stockley9thEd:p.1419,C,,,,,,,,False
+Pyridoxine,Altretamine,stockleys_01632,Stockley9thEd:p.705,A,1,,,,,,,False
+Pyridoxine,Nitrofurantoin,stockleys_00916,Stockley9thEd:p.371,C,,,,,,,,False
+Pyridoxine,Levodopa,stockleys_01962,Stockley9thEd:p.813,A,1,,,,,,,False
+Fluvoxamine,Lidocaine,stockleys_00693,Stockley9thEd:p.308,D,1,2,R-007,cyp_inhibition,CYP3A,match,FDA;Stockley2010,False
+Fluvoxamine,Quinine,stockleys_00601,Stockley9thEd:p.279,A,1,,,,,,,False
+Fluvoxamine,Quinidine,stockleys_00759,Stockley9thEd:p.326,D,1,2,R-007,cyp_inhibition,CYP3A,match,FDA;Stockley2010,False
+Fluvoxamine,Melatonin,stockleys_03296,Stockley9thEd:p.1416,D,1,2,R-007,cyp_inhibition,CYP1A2,match,FDA,False
+Fluvoxamine,Proguanil,stockleys_00593,Stockley9thEd:p.276,B,,2,R-007,cyp_inhibition,CYP2C19,match,FDA;Stockley2010,False
+Baclofen,Tizanidine,stockleys_03679,Stockley9thEd:p.1557,A,1,,,,,,,False
+Baclofen,Ibuprofen,stockleys_03677,Stockley9thEd:p.1556,A,1,,,,,,,False
+Baclofen,Levodopa,stockleys_01942,Stockley9thEd:p.806,A,1,,,,,,,False
+Baclofen,Lithium cation,stockleys_03191,Stockley9thEd:p.1361,A,1,,,,,,,True
+Nicotine,Caffeine,stockleys_03335,Stockley9thEd:p.1430,A,1,,,,,,,False
+Nicotine,Niacin,stockleys_03128,Stockley9thEd:p.1328,A,1,,,,,,,False
+Nicotine,Adenosine,stockleys_00615,Stockley9thEd:p.283,A,1,,,,,,,False
+Nicotine,Tranylcypromine,stockleys_03301,Stockley9thEd:p.1417,C,,,,,,,,False
+Nicotine,Ethanol,stockleys_00144,Stockley9thEd:p.86,C,,,,,,,,False
+Tramadol,Digoxin,stockleys_02663,Stockley9thEd:p.1127,A,1,,,,,,,False
+Fluconazole,Dapsone,stockleys_00834,Stockley9thEd:p.351,A,1,,,,,,,False
+Fluconazole,Mexiletine,stockleys_00709,Stockley9thEd:p.312,A,1,,,,,,,False
+Fluconazole,Lamotrigine,stockleys_01456,Stockley9thEd:p.628,A,1,,,,,,,False
+Fluconazole,Isoniazid,stockleys_00857,Stockley9thEd:p.356,A,1,,,,,,,False
+Erythromycin,Lidocaine,stockleys_00692,Stockley9thEd:p.307,D,1,2,R-007,cyp_inhibition,CYP3A,match,FDA;Stockley2010,False
+Erythromycin,Valproic acid,stockleys_01559,Stockley9thEd:p.667,A,1,,,,,,,False
+Erythromycin,Acetaminophen,stockleys_00439,Stockley9thEd:p.222,A,1,,,,,,,False
+Erythromycin,Oxcarbazepine,stockleys_01467,Stockley9thEd:p.632,A,1,,,,,,,False
+Erythromycin,Phenelzine,stockleys_03273,Stockley9thEd:p.1408,C,,,,,,,,False
+Erythromycin,Ethanol,stockleys_00113,Stockley9thEd:p.76,A,1,,,,,,,False
+Erythromycin,Quinidine,stockleys_00758,Stockley9thEd:p.325,D,1,2,R-007,cyp_inhibition,CYP3A,match,FDA;Stockley2010,False
+Erythromycin,Felbamate,stockleys_01443,Stockley9thEd:p.625,C,,,,,,,,False
+Erythromycin,Propafenone,stockleys_00740,Stockley9thEd:p.319,D,1,2,R-007,cyp_inhibition,CYP3A,match,FDA;Stockley2010,False
+Caffeine,Theophylline,stockleys_03372,Stockley9thEd:p.1443,A,1,,,,,,,False
+Caffeine,Venlafaxine,stockleys_03341,Stockley9thEd:p.1433,C,,,,,,,,False
+Caffeine,Acetaminophen,stockleys_00434,Stockley9thEd:p.220,A,1,,,,,,,False
+Caffeine,Clozapine,stockleys_02105,Stockley9thEd:p.883,A,1,,,,,,,False
+Caffeine,Allopurinol,stockleys_03321,Stockley9thEd:p.1427,B,,2,R-007,cyp_inhibition,CYP1A2,match,FDA,False
+Caffeine,Cimetidine,stockleys_03326,Stockley9thEd:p.1428,D,1,2,R-007,cyp_inhibition,CYP1A2,not checkable,FDA,False
+Caffeine,Methotrexate,stockleys_01798,Stockley9thEd:p.758,A,1,,,,,,,False
+Caffeine,Verapamil,stockleys_03342,Stockley9thEd:p.1433,C,,,,,,,,False
+Caffeine,Thiabendazole,stockleys_03339,Stockley9thEd:p.1433,D,1,2,R-007,cyp_inhibition,CYP1A2,match,FDA;Stockley2010,False
+Caffeine,Disulfiram,stockleys_03328,Stockley9thEd:p.1428,A,1,,,,,,,False
+Caffeine,Ethanol,stockleys_00094,Stockley9thEd:p.68,C,,,,,,,,False
+Caffeine,Melatonin,stockleys_03295,Stockley9thEd:p.1415,A,1,,,,,,,False
+Caffeine,Levodopa,stockleys_01946,Stockley9thEd:p.808,C,,,,,,,,False
+Caffeine,Kava,stockleys_03333,Stockley9thEd:p.1430,C,,,,,,,,False
+Caffeine,Lithium cation,stockleys_03193,Stockley9thEd:p.1361,A,1,,,,,,,True
+Caffeine,Armodafinil,stockleys_03324,Stockley9thEd:p.1428,C,,,,,,,,False
+Dofetilide,Phenytoin,stockleys_00660,Stockley9thEd:p.297,A,1,,,,,,,False
+Dofetilide,Theophylline,stockleys_00661,Stockley9thEd:p.297,C,,,,,,,,False
+Dofetilide,Omeprazole,stockleys_00659,Stockley9thEd:p.297,A,1,,,,,,,False
+Dofetilide,Digoxin,stockleys_02598,Stockley9thEd:p.1107,A,1,,,,,,,False
+Dofetilide,Trimethoprim,stockleys_00662,Stockley9thEd:p.297,A,1,,,,,,,False
+Dofetilide,Verapamil,stockleys_00663,Stockley9thEd:p.297,A,1,,,,,,,False
+Dofetilide,Ketoconazole,stockleys_00657,Stockley9thEd:p.296,A,1,,,,,,,False
+Pyrimethamine,Dapsone,stockleys_00837,Stockley9thEd:p.351,C,,,,,,,,False
+Ticlopidine,Phenytoin,stockleys_01522,Stockley9thEd:p.654,D,1,2,R-007,cyp_inhibition,CYP2C19;CYP2C9,match,FDA;Stockley2010,False
+Ticlopidine,Digoxin,stockleys_02660,Stockley9thEd:p.1126,A,1,,,,,,,False
+Ticlopidine,Carbamazepine,stockleys_01433,Stockley9thEd:p.621,A,1,,,,,,,False
+Ticlopidine,Ergoloid mesylate,stockleys_02009,Stockley9thEd:p.837,C,,,,,,,,False
+Trospium,Digoxin,stockleys_02668,Stockley9thEd:p.1128,A,1,,,,,,,False
+Pantoprazole,Glyburide,stockleys_01372,Stockley9thEd:p.597,A,1,,,,,,,False
+Indinavir,Phenylpropanolamine,stockleys_03734,Stockley9thEd:p.1573,C,,,,,,,,False
+Indinavir,Levodopa,stockleys_01951,Stockley9thEd:p.810,C,,,,,,,,False
+Guanadrel,Digoxin,stockleys_02613,Stockley9thEd:p.1110,C,,,,,,,,False
+Aminosalicylic acid,Digoxin,stockleys_02556,Stockley9thEd:p.1090,A,1,,,,,,,False
+Aminosalicylic acid,Ethanol,stockleys_00075,Stockley9thEd:p.58,C,,,,,,,,False
+Aminosalicylic acid,Isoniazid,stockleys_00851,Stockley9thEd:p.354,A,1,,,,,,,False
+Aminosalicylic acid,Probenecid,stockleys_00792,Stockley9thEd:p.337,C,,,,,,,,False
+Aminosalicylic acid,Rifampin,stockleys_00968,Stockley9thEd:p.395,A,1,,,,,,,False
+Aminosalicylic acid,Diphenhydramine,stockleys_00790,Stockley9thEd:p.337,C,,,,,,,,False
+Reboxetine,Dextromethorphan,stockleys_03482,Stockley9thEd:p.1482,C,,,,,,,,False
+Reboxetine,Risperidone,stockleys_02204,Stockley9thEd:p.915,C,,,,,,,,False
+Reboxetine,Ethanol,stockleys_00162,Stockley9thEd:p.93,C,,,,,,,,False
+Reboxetine,Quinidine,stockleys_03484,Stockley9thEd:p.1483,C,,,,,,,,False
+Ziprasidone,Carbamazepine,stockleys_02217,Stockley9thEd:p.920,A,1,,,,,,,False
+Ziprasidone,Ketoconazole,stockleys_02218,Stockley9thEd:p.920,A,1,,,,,,,False
+Ziprasidone,Lithium cation,stockleys_03227,Stockley9thEd:p.1378,A,1,,,,,,,True
+Dapsone,Trimethoprim,stockleys_00839,Stockley9thEd:p.352,A,1,,,,,,,False
+Dapsone,Chloramphenicol,stockleys_00812,Stockley9thEd:p.345,A,1,,,,,,,False
+Dapsone,Clofazimine,stockleys_00832,Stockley9thEd:p.350,C,,,,,,,,False
+Dapsone,Acetylsalicylic acid,stockleys_00302,Stockley9thEd:p.161,A,1,,,,,,,False
+Dapsone,Probenecid,stockleys_00835,Stockley9thEd:p.351,A,1,,,,,,,False
+Dapsone,Proguanil,stockleys_00836,Stockley9thEd:p.351,C,,,,,,,,False
+Dapsone,Clarithromycin,stockleys_00831,Stockley9thEd:p.350,A,1,,,,,,,False
+Dapsone,Ursodeoxycholic acid,stockleys_00840,Stockley9thEd:p.352,A,1,,,,,,,False
+Phenytoin,Topiramate,stockleys_01550,Stockley9thEd:p.664,A,1,,,,,,,False
+Phenytoin,Theophylline,stockleys_03417,Stockley9thEd:p.1459,D,1,2,R-008,cyp_induction,CYP1A2,match,FDA,False
+Phenytoin,Disopyramide,stockleys_00649,Stockley9thEd:p.294,D,1,2,R-008,cyp_induction,CYP3A,match,FDA;Stockley2010,False
+Phenytoin,Lidocaine,stockleys_00699,Stockley9thEd:p.309,D,1,2,R-008,cyp_induction,CYP3A,match,FDA;Stockley2010,False
+Phenytoin,Valproic acid,stockleys_01526,Stockley9thEd:p.655,A,1,,,,,,,False
+Phenytoin,Terfenadine,stockleys_01521,Stockley9thEd:p.654,B,,2,R-008,cyp_induction,CYP3A,not checkable,FDA;Stockley2010,False
+Phenytoin,Clozapine,stockleys_02114,Stockley9thEd:p.887,D,1,2,R-008,cyp_induction,CYP1A2,match,FDA,False
+Phenytoin,Sucralfate,stockleys_01516,Stockley9thEd:p.653,A,1,,,,,,,False
+Phenytoin,Mexiletine,stockleys_00713,Stockley9thEd:p.312,A,1,,,,,,,False
+Phenytoin,Loxapine,stockleys_01502,Stockley9thEd:p.648,A,1,,,,,,,False
+Phenytoin,Methylphenidate,stockleys_01504,Stockley9thEd:p.648,A,1,,,,,,,False
+Phenytoin,Streptozocin,stockleys_01842,Stockley9thEd:p.774,C,,,,,,,,False
+Phenytoin,Allopurinol,stockleys_01478,Stockley9thEd:p.635,A,1,,,,,,,False
+Phenytoin,Chloramphenicol,stockleys_01489,Stockley9thEd:p.642,A,1,,,,,,,False
+Phenytoin,Zidovudine,stockleys_01529,Stockley9thEd:p.657,A,1,,,,,,,False
+Phenytoin,Dextromethorphan,stockleys_01492,Stockley9thEd:p.644,A,1,,,,,,,False
+Phenytoin,Lamotrigine,stockleys_01459,Stockley9thEd:p.628,A,1,,,,,,,False
+Phenytoin,Carbamazepine,stockleys_01488,Stockley9thEd:p.641,D,1,2,R-008,cyp_induction,CYP2C9;CYP3A,mismatch,FDA;Stockley2010,False
+Phenytoin,Dextropropoxyphene,stockleys_01493,Stockley9thEd:p.644,A,1,,,,,,,False
+Phenytoin,Trazodone,stockleys_01524,Stockley9thEd:p.655,A,1,,,,,,,False
+Phenytoin,Tamoxifen,stockleys_01520,Stockley9thEd:p.654,D,1,2,R-008,cyp_induction,CYP3A,not checkable,FDA;Stockley2010,False
+Phenytoin,Tizanidine,stockleys_01523,Stockley9thEd:p.655,D,1,2,R-008,cyp_induction,CYP1A2,not checkable,FDA,False
+Phenytoin,Nitrofurantoin,stockleys_01507,Stockley9thEd:p.649,A,1,,,,,,,False
+Phenytoin,Risperidone,stockleys_02201,Stockley9thEd:p.914,A,1,,,,,,,False
+Phenytoin,Zileuton,stockleys_01530,Stockley9thEd:p.657,C,,,,,,,,False
+Phenytoin,Primidone,stockleys_01535,Stockley9thEd:p.658,A,1,,,,,,,False
+Phenytoin,Sirolimus,stockleys_03060,Stockley9thEd:p.1303,D,1,2,R-008,cyp_induction,CYP3A,match,FDA,False
+Phenytoin,Ethanol,stockleys_00156,Stockley9thEd:p.91,A,1,,,,,,,False
+Phenytoin,Metronidazole,stockleys_01505,Stockley9thEd:p.648,A,1,,,,,,,False
+Phenytoin,Felbamate,stockleys_01496,Stockley9thEd:p.645,D,1,2,R-007,cyp_inhibition,CYP2C19,not checkable,FDA;Stockley2010,False
+Phenytoin,Isotretinoin,stockleys_01501,Stockley9thEd:p.648,A,1,,,,,,,False
+Phenytoin,Busulfan,stockleys_01672,Stockley9thEd:p.719,A,1,,,,,,,False
+Phenytoin,Topotecan,stockleys_01881,Stockley9thEd:p.786,C,,,,,,,,False
+Phenytoin,Vigabatrin,stockleys_01527,Stockley9thEd:p.656,A,1,,,,,,,False
+Phenytoin,Orlistat,stockleys_01508,Stockley9thEd:p.649,A,1,,,,,,,False
+Phenytoin,Chlorpheniramine,stockleys_01490,Stockley9thEd:p.642,A,1,,,,,,,False
+Phenytoin,Atovaquone,stockleys_01484,Stockley9thEd:p.639,C,,,,,,,,False
+Phenytoin,Amiodarone,stockleys_01479,Stockley9thEd:p.635,D,1,2,R-007;R-008,cyp_induction;cyp_inhibition,CYP2C9;CYP3A,match,FDA;Stockley2010,False
+Phenytoin,Diazoxide,stockleys_01494,Stockley9thEd:p.644,A,1,,,,,,,False
+Phenytoin,Sulfinpyrazone,stockleys_01517,Stockley9thEd:p.653,D,1,2,R-007,cyp_inhibition,CYP2C9,match,FDA;Stockley2010,False
+Phenytoin,Nefazodone,stockleys_01506,Stockley9thEd:p.649,C,,,,,,,,False
+Phenytoin,Phenobarbital,stockleys_01511,Stockley9thEd:p.649,A,1,,,,,,,False
+Phenytoin,Levodopa,stockleys_01961,Stockley9thEd:p.813,A,1,,,,,,,False
+Phenytoin,Lithium cation,stockleys_03215,Stockley9thEd:p.1372,A,1,,,,,,,True
+Phenytoin,Dichloralphenazone,stockleys_01495,Stockley9thEd:p.645,A,1,,,,,,,False
+Phenytoin,Thiotepa,stockleys_01877,Stockley9thEd:p.785,A,1,,,,,,,False
+Phenytoin,Viloxazine,stockleys_01528,Stockley9thEd:p.657,C,,,,,,,,False
+Cycloserine,Ethionamide,stockleys_00827,Stockley9thEd:p.349,A,1,,,,,,,False
+Cycloserine,Isoniazid,stockleys_00828,Stockley9thEd:p.349,A,1,,,,,,,False
+Sulfisoxazole,Phenelzine,stockleys_03274,Stockley9thEd:p.1408,A,1,,,,,,,False
+Ropinirole,Theophylline,stockleys_03433,Stockley9thEd:p.1466,C,,,,,,,,False
+Ropinirole,Digoxin,stockleys_02650,Stockley9thEd:p.1123,A,1,,,,,,,False
+Topiramate,Valproic acid,stockleys_01551,Stockley9thEd:p.664,A,1,,,,,,,False
+Topiramate,Olanzapine,stockleys_02157,Stockley9thEd:p.901,A,1,,,,,,,False
+Topiramate,Clozapine,stockleys_02121,Stockley9thEd:p.891,A,1,,,,,,,False
+Topiramate,Haloperidol,stockleys_02144,Stockley9thEd:p.897,A,1,,,,,,,False
+Topiramate,Lamotrigine,stockleys_01461,Stockley9thEd:p.629,A,1,,,,,,,False
+Topiramate,Carbamazepine,stockleys_01548,Stockley9thEd:p.663,A,1,,,,,,,False
+Topiramate,Risperidone,stockleys_02208,Stockley9thEd:p.917,A,1,,,,,,,False
+Topiramate,Quetiapine,stockleys_02188,Stockley9thEd:p.911,A,1,,,,,,,False
+Topiramate,Lithium cation,stockleys_03222,Stockley9thEd:p.1376,A,1,,,,,,,True
+Theophylline,Valproic acid,stockleys_01567,Stockley9thEd:p.669,A,1,,,,,,,False
+Theophylline,Codeine,stockleys_03378,Stockley9thEd:p.1445,C,,,,,,,,False
+Theophylline,Olanzapine,stockleys_03412,Stockley9thEd:p.1458,A,1,,,,,,,False
+Theophylline,Aminoglutethimide,stockleys_03361,Stockley9thEd:p.1438,A,1,,,,,,,False
+Theophylline,Sucralfate,stockleys_03437,Stockley9thEd:p.1468,A,1,,,,,,,False
+Theophylline,Phenylpropanolamine,stockleys_03416,Stockley9thEd:p.1458,C,,,,,,,,False
+Theophylline,Griseofulvin,stockleys_03393,Stockley9thEd:p.1449,C,,,,,,,,False
+Theophylline,Allopurinol,stockleys_03359,Stockley9thEd:p.1437,D,1,2,R-007,cyp_inhibition,CYP1A2,not checkable,FDA,False
+Theophylline,Duloxetine,stockleys_03386,Stockley9thEd:p.1447,C,,,,,,,,False
+Theophylline,Flutamide,stockleys_03389,Stockley9thEd:p.1448,A,1,,,,,,,False
+Theophylline,Vancomycin,stockleys_00999,Stockley9thEd:p.404,C,,,,,,,,False
+Theophylline,Methoxsalen,stockleys_03405,Stockley9thEd:p.1456,B,,2,R-007,cyp_inhibition,CYP1A2,match,FDA,False
+Theophylline,Doxapram,stockleys_03385,Stockley9thEd:p.1447,C,,,,,,,,False
+Theophylline,Methotrexate,stockleys_01818,Stockley9thEd:p.766,A,1,,,,,,,False
+Theophylline,Carbamazepine,stockleys_03375,Stockley9thEd:p.1444,A,1,,,,,,,False
+Theophylline,Succimer,stockleys_03436,Stockley9thEd:p.1468,C,,,,,,,,False
+Theophylline,Dextropropoxyphene,stockleys_03381,Stockley9thEd:p.1446,C,,,,,,,,False
+Theophylline,Moricizine,stockleys_03409,Stockley9thEd:p.1457,A,1,,,,,,,False
+Theophylline,Tamsulosin,stockleys_03440,Stockley9thEd:p.1468,A,1,,,,,,,False
+Theophylline,Zileuton,stockleys_03450,Stockley9thEd:p.1471,D,1,2,R-007,cyp_inhibition,CYP1A2,match,FDA,False
+Theophylline,Propantheline,stockleys_03422,Stockley9thEd:p.1460,C,,,,,,,,False
+Theophylline,Acyclovir,stockleys_03358,Stockley9thEd:p.1437,D,1,2,R-007,cyp_inhibition,CYP1A2,not checkable,FDA,False
+Theophylline,Pentoxifylline,stockleys_03415,Stockley9thEd:p.1458,A,1,,,,,,,False
+Theophylline,Ribavirin,stockleys_03431,Stockley9thEd:p.1465,C,,,,,,,,False
+Theophylline,Tadalafil,stockleys_03439,Stockley9thEd:p.1468,C,,,,,,,,False
+Theophylline,Disulfiram,stockleys_03382,Stockley9thEd:p.1446,A,1,,,,,,,False
+Theophylline,Loperamide,stockleys_03402,Stockley9thEd:p.1454,C,,,,,,,,False
+Theophylline,Dobutamine,stockleys_03384,Stockley9thEd:p.1447,C,,,,,,,,False
+Theophylline,Terbinafine,stockleys_03443,Stockley9thEd:p.1469,A,1,,,,,,,False
+Theophylline,Tacrolimus,stockleys_03101,Stockley9thEd:p.1319,A,1,,,,,,,False
+Theophylline,Repaglinide,stockleys_03430,Stockley9thEd:p.1465,C,,,,,,,,False
+Theophylline,Metronidazole,stockleys_03407,Stockley9thEd:p.1456,A,1,,,,,,,False
+Theophylline,Alosetron,stockleys_03360,Stockley9thEd:p.1438,C,,,,,,,,False
+Theophylline,Ramelteon,stockleys_03428,Stockley9thEd:p.1465,C,,,,,,,,False
+Theophylline,Tegaserod,stockleys_03441,Stockley9thEd:p.1469,C,,,,,,,,False
+Theophylline,Amiodarone,stockleys_03362,Stockley9thEd:p.1438,A,1,,,,,,,False
+Theophylline,Sulfinpyrazone,stockleys_03438,Stockley9thEd:p.1468,A,1,,,,,,,False
+Theophylline,Nefazodone,stockleys_03410,Stockley9thEd:p.1457,A,1,,,,,,,False
+Theophylline,Propafenone,stockleys_03421,Stockley9thEd:p.1460,A,1,,,,,,,False
+Theophylline,Metoclopramide,stockleys_03406,Stockley9thEd:p.1456,A,1,,,,,,,False
+Theophylline,St. John's Wort,stockleys_03435,Stockley9thEd:p.1467,A,1,,,,,,,False
+Theophylline,Lithium cation,stockleys_03221,Stockley9thEd:p.1375,A,1,,,,,,,True
+Theophylline,Ephedrine,stockleys_03388,Stockley9thEd:p.1448,A,1,,,,,,,False
+Theophylline,Rasagiline,stockleys_03429,Stockley9thEd:p.1465,C,,,,,,,,False
+Theophylline,Imipenem,stockleys_03397,Stockley9thEd:p.1452,A,1,,,,,,,False
+Theophylline,Viloxazine,stockleys_03449,Stockley9thEd:p.1471,A,1,,,,,,,False
+Theophylline,Pyrantel,stockleys_03425,Stockley9thEd:p.1461,C,,,,,,,,False
+Argatroban,Digoxin,stockleys_02565,Stockley9thEd:p.1094,C,,,,,,,,False
+Disopyramide,Lidocaine,stockleys_00691,Stockley9thEd:p.307,A,1,,,,,,,False
+Disopyramide,Verapamil,stockleys_00653,Stockley9thEd:p.295,D,1,2,R-007,cyp_inhibition,CYP3A,not checkable,FDA;Stockley2010,False
+Disopyramide,Ethanol,stockleys_00110,Stockley9thEd:p.75,A,1,,,,,,,False
+Disopyramide,Quinidine,stockleys_00651,Stockley9thEd:p.295,A,1,,,,,,,False
+Disopyramide,Rifampin,stockleys_00652,Stockley9thEd:p.295,D,1,2,R-008,cyp_induction,CYP3A,match,FDA;Stockley2010,False
+Disopyramide,Amiodarone,stockleys_00625,Stockley9thEd:p.287,D,1,2,R-007,cyp_inhibition,CYP3A,not checkable,FDA;Stockley2010,False
+Disopyramide,Phenobarbital,stockleys_00648,Stockley9thEd:p.294,D,1,2,R-008,cyp_induction,CYP3A,match,FDA;Stockley2010,False
+Lidocaine,Omeprazole,stockleys_00697,Stockley9thEd:p.309,A,1,,,,,,,False
+Lidocaine,Mexiletine,stockleys_00696,Stockley9thEd:p.309,A,1,,,,,,,False
+Lidocaine,Dextromethorphan,stockleys_00690,Stockley9thEd:p.307,C,,,,,,,,False
+Lidocaine,Atropine,stockleys_00686,Stockley9thEd:p.305,A,1,,,,,,,False
+Lidocaine,Cocaine,stockleys_00689,Stockley9thEd:p.307,A,1,,,,,,,False
+Lidocaine,Quinidine,stockleys_00764,Stockley9thEd:p.327,A,1,,,,,,,False
+Lidocaine,Procainamide,stockleys_00700,Stockley9thEd:p.310,A,1,,,,,,,False
+Lidocaine,Rifampin,stockleys_00703,Stockley9thEd:p.311,D,1,2,R-008,cyp_induction,CYP3A,match,FDA;Stockley2010,False
+Lidocaine,Tocainide,stockleys_00705,Stockley9thEd:p.311,A,1,,,,,,,False
+Lidocaine,Amiodarone,stockleys_00685,Stockley9thEd:p.305,D,1,2,R-007,cyp_inhibition,CYP3A,match,FDA;Stockley2010,False
+Lidocaine,Itraconazole,stockleys_00695,Stockley9thEd:p.309,D,1,2,R-007,cyp_inhibition,CYP3A,match,FDA;Stockley2010,False
+Lidocaine,Propafenone,stockleys_00701,Stockley9thEd:p.310,A,1,,,,,,,False
+Acarbose,Valproic acid,stockleys_01552,Stockley9thEd:p.665,A,1,,,,,,,False
+Venlafaxine,Haloperidol,stockleys_02146,Stockley9thEd:p.897,A,1,,,,,,,False
+Venlafaxine,Carbamazepine,stockleys_01437,Stockley9thEd:p.623,A,1,,,,,,,False
+Venlafaxine,Risperidone,stockleys_02211,Stockley9thEd:p.918,A,1,,,,,,,False
+Venlafaxine,Trifluoperazine,stockleys_02216,Stockley9thEd:p.920,A,1,,,,,,,False
+Venlafaxine,Lithium cation,stockleys_03226,Stockley9thEd:p.1377,A,1,,,,,,,True
+Bleomycin,Cisplatin,stockleys_01662,Stockley9thEd:p.716,A,1,,,,,,,False
+Bleomycin,Oxygen,stockleys_01664,Stockley9thEd:p.717,A,1,,,,,,,False
+Chlorambucil,Prednisone,stockleys_01675,Stockley9thEd:p.720,A,1,,,,,,,False
+Mitomycin,Fluorouracil,stockleys_01821,Stockley9thEd:p.767,A,1,,,,,,,False
+Mitomycin,Tamoxifen,stockleys_01823,Stockley9thEd:p.768,A,1,,,,,,,False
+Mitomycin,Furosemide,stockleys_01822,Stockley9thEd:p.768,C,,,,,,,,False
+Mitomycin,Doxorubicin,stockleys_01820,Stockley9thEd:p.767,A,1,,,,,,,False
+Ibutilide,Amiodarone,stockleys_00681,Stockley9thEd:p.304,A,1,,,,,,,False
+Valproic acid,Olanzapine,stockleys_02159,Stockley9thEd:p.901,A,1,,,,,,,False
+Valproic acid,Clozapine,stockleys_02122,Stockley9thEd:p.891,A,1,,,,,,,False
+Valproic acid,Methylphenidate,stockleys_01565,Stockley9thEd:p.669,A,1,,,,,,,False
+Valproic acid,Allopurinol,stockleys_01553,Stockley9thEd:p.665,A,1,,,,,,,False
+Valproic acid,Fluoxetine,stockleys_01561,Stockley9thEd:p.668,A,1,,,,,,,False
+Valproic acid,Chlorpromazine,stockleys_01558,Stockley9thEd:p.667,A,1,,,,,,,False
+Valproic acid,Haloperidol,stockleys_02145,Stockley9thEd:p.897,A,1,,,,,,,False
+Valproic acid,Lamotrigine,stockleys_01462,Stockley9thEd:p.629,A,1,,,,,,,False
+Valproic acid,Carbamazepine,stockleys_01436,Stockley9thEd:p.622,A,1,,,,,,,False
+Valproic acid,Propranolol,stockleys_01566,Stockley9thEd:p.669,A,1,,,,,,,False
+Valproic acid,Risperidone,stockleys_02210,Stockley9thEd:p.917,A,1,,,,,,,False
+Valproic acid,Primidone,stockleys_01536,Stockley9thEd:p.658,A,1,,,,,,,False
+Valproic acid,Felbamate,stockleys_01560,Stockley9thEd:p.667,A,1,,,,,,,False
+Valproic acid,Isoniazid,stockleys_01564,Stockley9thEd:p.669,A,1,,,,,,,False
+Valproic acid,Vigabatrin,stockleys_01571,Stockley9thEd:p.670,A,1,,,,,,,False
+Valproic acid,Bupropion,stockleys_03472,Stockley9thEd:p.1479,A,1,,,,,,,False
+Valproic acid,Phenobarbital,stockleys_01477,Stockley9thEd:p.634,A,1,,,,,,,False
+Valproic acid,Quetiapine,stockleys_02190,Stockley9thEd:p.912,A,1,,,,,,,False
+Valproic acid,Aripiprazole,stockleys_02021,Stockley9thEd:p.846,A,1,,,,,,,False
+Valproic acid,Lithium cation,stockleys_03225,Stockley9thEd:p.1377,A,1,,,,,,,True
+Acetaminophen,Sucralfate,stockleys_00453,Stockley9thEd:p.227,A,1,,,,,,,False
+Acetaminophen,Chloramphenicol,stockleys_00814,Stockley9thEd:p.346,A,1,,,,,,,False
+Acetaminophen,Rimantadine,stockleys_02349,Stockley9thEd:p.1001,C,,,,,,,,False
+Acetaminophen,Methotrexate,stockleys_01811,Stockley9thEd:p.764,A,1,,,,,,,False
+Acetaminophen,Propranolol,stockleys_00449,Stockley9thEd:p.226,A,1,,,,,,,False
+Acetaminophen,Chloroquine,stockleys_00435,Stockley9thEd:p.221,A,1,,,,,,,False
+Acetaminophen,Disulfiram,stockleys_00437,Stockley9thEd:p.221,C,,,,,,,,False
+Acetaminophen,Ethanol,stockleys_00153,Stockley9thEd:p.89,A,1,,,,,,,False
+Acetaminophen,Amantadine,stockleys_00431,Stockley9thEd:p.219,A,1,,,,,,,False
+Acetaminophen,Isoniazid,stockleys_00446,Stockley9thEd:p.224,A,1,,,,,,,False
+Acetaminophen,Busulfan,stockleys_01671,Stockley9thEd:p.719,A,1,,,,,,,False
+Acetaminophen,Probenecid,stockleys_00448,Stockley9thEd:p.225,A,1,,,,,,,False
+Acetaminophen,Rifampin,stockleys_00451,Stockley9thEd:p.226,A,1,,,,,,,False
+Acetaminophen,Sulfinpyrazone,stockleys_00454,Stockley9thEd:p.227,A,1,,,,,,,False
+Acetaminophen,Lithium cation,stockleys_03214,Stockley9thEd:p.1372,C,,,,,,,,True
+Acetaminophen,Cholestyramine,stockleys_00436,Stockley9thEd:p.221,A,1,,,,,,,False
+Indomethacin,Phenylpropanolamine,stockleys_03735,Stockley9thEd:p.1573,A,1,,,,,,,False
+Indomethacin,Haloperidol,stockleys_02135,Stockley9thEd:p.894,A,1,,,,,,,False
+Indomethacin,Vancomycin,stockleys_00997,Stockley9thEd:p.403,A,1,,,,,,,False
+Indomethacin,Cyclophosphamide,stockleys_01693,Stockley9thEd:p.726,A,1,,,,,,,False
+Ethambutol,Rifabutin,stockleys_00845,Stockley9thEd:p.354,C,,,,,,,,False
+Ethambutol,Isoniazid,stockleys_00856,Stockley9thEd:p.356,A,1,,,,,,,False
+Metformin,Cephalexin,stockleys_01356,Stockley9thEd:p.593,A,1,,,,,,,False
+Metformin,Ginkgo biloba,stockleys_01358,Stockley9thEd:p.593,C,,,,,,,,False
+Metformin,Aliskiren,stockleys_01355,Stockley9thEd:p.593,A,1,,,,,,,False
+Metformin,Eslicarbazepine,stockleys_01357,Stockley9thEd:p.593,C,,,,,,,,False
+Olanzapine,Ritonavir,stockleys_02154,Stockley9thEd:p.899,A,1,,,,,,,False
+Olanzapine,Lamotrigine,stockleys_02150,Stockley9thEd:p.898,A,1,,,,,,,False
+Olanzapine,Ethanol,stockleys_00149,Stockley9thEd:p.88,A,1,,,,,,,False
+Olanzapine,Probenecid,stockleys_02152,Stockley9thEd:p.899,A,1,,,,,,,False
+Olanzapine,Lithium cation,stockleys_03213,Stockley9thEd:p.1372,A,1,,,,,,,True
+Omeprazole,Mexiletine,stockleys_00711,Stockley9thEd:p.312,A,1,,,,,,,False
+Omeprazole,Quinidine,stockleys_00766,Stockley9thEd:p.327,A,1,,,,,,,False
+Omeprazole,Paricalcitol,stockleys_03304,Stockley9thEd:p.1418,A,1,,,,,,,False
+Omeprazole,Moclobemide,stockleys_03271,Stockley9thEd:p.1407,B,,2,R-007,cyp_inhibition,CYP2C19,match,FDA;Stockley2010,False
+Pyrazinamide,Isoniazid,stockleys_00865,Stockley9thEd:p.357,A,1,,,,,,,False
+Terfenadine,Carbamazepine,stockleys_01432,Stockley9thEd:p.621,D,1,2,R-008,cyp_induction,CYP3A,not checkable,FDA;Stockley2010,False
+Diltiazem,Moricizine,stockleys_00723,Stockley9thEd:p.315,A,1,,,,,,,False
+Minoxidil,Glyburide,stockleys_02529,Stockley9thEd:p.1080,A,1,,,,,,,False
+Tioguanine,Busulfan,stockleys_01673,Stockley9thEd:p.719,A,1,,,,,,,False
+Aztreonam,Linezolid,stockleys_00871,Stockley9thEd:p.359,A,1,,,,,,,False
+Chlorzoxazone,Disulfiram,stockleys_03689,Stockley9thEd:p.1561,A,1,,,,,,,False
+Chlorzoxazone,Isoniazid,stockleys_03690,Stockley9thEd:p.1561,A,1,,,,,,,False
+Aminoglutethimide,Danazol,stockleys_01634,Stockley9thEd:p.705,C,,,,,,,,False
+Mefloquine,Ampicillin,stockleys_00564,Stockley9thEd:p.269,A,1,,,,,,,False
+Mefloquine,Cimetidine,stockleys_00567,Stockley9thEd:p.270,C,,,,,,,,False
+Mefloquine,Tetracycline,stockleys_00575,Stockley9thEd:p.272,A,1,,,,,,,False
+Mefloquine,Ethanol,stockleys_00133,Stockley9thEd:p.83,C,,,,,,,,False
+Mefloquine,Rifampin,stockleys_00574,Stockley9thEd:p.272,A,1,,,,,,,False
+Mefloquine,Primaquine,stockleys_00570,Stockley9thEd:p.271,A,1,,,,,,,False
+Mefloquine,Metoclopramide,stockleys_00568,Stockley9thEd:p.270,A,1,,,,,,,False
+Clozapine,Lamotrigine,stockleys_02110,Stockley9thEd:p.885,A,1,,,,,,,False
+Clozapine,Risperidone,stockleys_02118,Stockley9thEd:p.888,A,1,,,,,,,False
+Clozapine,Rifampin,stockleys_02117,Stockley9thEd:p.888,D,1,2,R-008,cyp_induction,CYP1A2;CYP2D6,match,FDA;Stockley2010,False
+Clozapine,Phenobarbital,stockleys_02113,Stockley9thEd:p.887,A,1,,,,,,,False
+Clozapine,Lithium cation,stockleys_03198,Stockley9thEd:p.1364,A,1,,,,,,,True
+Sucralfate,Digoxin,stockleys_02655,Stockley9thEd:p.1125,A,1,,,,,,,False
+Sucralfate,Colistin,stockleys_00819,Stockley9thEd:p.347,C,,,,,,,,False
+Sucralfate,Quinidine,stockleys_00770,Stockley9thEd:p.328,A,1,,,,,,,False
+Sucralfate,Metronidazole,stockleys_00910,Stockley9thEd:p.370,A,1,,,,,,,False
+Sucralfate,Procainamide,stockleys_00735,Stockley9thEd:p.318,C,,,,,,,,False
+Cidofovir,Probenecid,stockleys_02230,Stockley9thEd:p.926,C,,,,,,,,False
+Mirtazapine,Cimetidine,stockleys_03475,Stockley9thEd:p.1480,A,1,,,,,,,False
+Mirtazapine,Linezolid,stockleys_00875,Stockley9thEd:p.360,A,1,,,,,,,False
+Mirtazapine,Ethanol,stockleys_00140,Stockley9thEd:p.86,A,1,,,,,,,False
+Mirtazapine,Levodopa,stockleys_01957,Stockley9thEd:p.812,A,1,,,,,,,False
+Mirtazapine,Lithium cation,stockleys_03210,Stockley9thEd:p.1369,A,1,,,,,,,True
+Meprobamate,Ethanol,stockleys_00134,Stockley9thEd:p.83,A,1,,,,,,,False
+Timolol,Acetazolamide,stockleys_02680,Stockley9thEd:p.1131,A,1,,,,,,,False
+Mexiletine,Digoxin,stockleys_02626,Stockley9thEd:p.1115,A,1,,,,,,,False
+Mexiletine,Quinidine,stockleys_00716,Stockley9thEd:p.313,D,1,2,R-007,cyp_inhibition,CYP2D6,match,FDA;Stockley2010,False
+Mexiletine,Rifampin,stockleys_00718,Stockley9thEd:p.314,D,1,2,R-008,cyp_induction,CYP2D6,match,Stockley2010,False
+Mexiletine,Amiodarone,stockleys_00706,Stockley9thEd:p.311,D,1,2,R-007,cyp_inhibition,CYP2D6,not checkable,FDA;Stockley2010,False
+Mexiletine,Propafenone,stockleys_00714,Stockley9thEd:p.313,B,,2,R-007,cyp_inhibition,CYP2D6,match,Stockley2010,False
+Tacrine,Ibuprofen,stockleys_01017,Stockley9thEd:p.412,A,1,,,,,,,False
+Digoxin,Allopurinol,stockleys_02549,Stockley9thEd:p.1088,A,1,,,,,,,False
+Digoxin,Trimethoprim,stockleys_02666,Stockley9thEd:p.1127,A,1,,,,,,,False
+Digoxin,Quinine,stockleys_02646,Stockley9thEd:p.1121,A,1,,,,,,,False
+Digoxin,Montelukast,stockleys_02629,Stockley9thEd:p.1115,A,1,,,,,,,False
+Digoxin,Vancomycin,stockleys_02673,Stockley9thEd:p.1128,A,1,,,,,,,False
+Digoxin,Fondaparinux,stockleys_02609,Stockley9thEd:p.1109,C,,,,,,,,False
+Digoxin,Valaciclovir,stockleys_02671,Stockley9thEd:p.1128,A,1,,,,,,,False
+Digoxin,Dexmedetomidine,stockleys_02589,Stockley9thEd:p.1103,A,1,,,,,,,False
+Digoxin,Trazodone,stockleys_02665,Stockley9thEd:p.1127,A,1,,,,,,,False
+Digoxin,Sevelamer,stockleys_02651,Stockley9thEd:p.1123,A,1,,,,,,,False
+Digoxin,Aprepitant,stockleys_02564,Stockley9thEd:p.1093,A,1,,,,,,,False
+Digoxin,Moricizine,stockleys_02630,Stockley9thEd:p.1115,A,1,,,,,,,False
+Digoxin,Zileuton,stockleys_02677,Stockley9thEd:p.1129,C,,,,,,,,False
+Digoxin,Tetracycline,stockleys_02658,Stockley9thEd:p.1126,A,1,,,,,,,False
+Digoxin,Propantheline,stockleys_02641,Stockley9thEd:p.1119,A,1,,,,,,,False
+Digoxin,Fenoldopam,stockleys_02607,Stockley9thEd:p.1109,C,,,,,,,,False
+Digoxin,Penicillamine,stockleys_02636,Stockley9thEd:p.1117,A,1,,,,,,,False
+Digoxin,Vardenafil,stockleys_02674,Stockley9thEd:p.1128,A,1,,,,,,,False
+Digoxin,Colesevelam,stockleys_02583,Stockley9thEd:p.1102,C,,,,,,,,False
+Digoxin,Acetylsalicylic acid,stockleys_02566,Stockley9thEd:p.1094,A,1,,,,,,,False
+Digoxin,Methyldopa,stockleys_02624,Stockley9thEd:p.1114,A,1,,,,,,,False
+Digoxin,Ezetimibe,stockleys_02606,Stockley9thEd:p.1109,A,1,,,,,,,False
+Digoxin,Dipyridamole,stockleys_02594,Stockley9thEd:p.1105,A,1,,,,,,,False
+Digoxin,Probenecid,stockleys_02639,Stockley9thEd:p.1118,A,1,,,,,,,False
+Digoxin,Tegaserod,stockleys_02657,Stockley9thEd:p.1125,A,1,,,,,,,False
+Digoxin,Orlistat,stockleys_02635,Stockley9thEd:p.1117,A,1,,,,,,,False
+Digoxin,Tiludronic acid,stockleys_02661,Stockley9thEd:p.1126,C,,,,,,,,False
+Digoxin,Nefazodone,stockleys_02632,Stockley9thEd:p.1116,A,1,,,,,,,False
+Digoxin,Propafenone,stockleys_02640,Stockley9thEd:p.1118,D,1,2,R-004,transporter_inhibition,P-gp,match,FDA,False
+Digoxin,Flecainide,stockleys_02608,Stockley9thEd:p.1109,A,1,,,,,,,False
+Digoxin,Metoclopramide,stockleys_02625,Stockley9thEd:p.1114,A,1,,,,,,,False
+Digoxin,Exenatide,stockleys_02605,Stockley9thEd:p.1109,A,1,,,,,,,False
+Digoxin,Kava,stockleys_02617,Stockley9thEd:p.1111,C,,,,,,,,False
+Digoxin,St. John's Wort,stockleys_02653,Stockley9thEd:p.1124,A,1,,,,,,,False
+Digoxin,Lithium cation,stockleys_02621,Stockley9thEd:p.1112,C,,,,,,,,True
+Digoxin,Ginkgo biloba,stockleys_02610,Stockley9thEd:p.1109,C,,,,,,,,False
+Digoxin,Ginseng,stockleys_02611,Stockley9thEd:p.1110,A,1,,,,,,,False
+Digoxin,Ursodeoxycholic acid,stockleys_02670,Stockley9thEd:p.1128,A,1,,,,,,,False
+Digoxin,Tolvaptan,stockleys_02662,Stockley9thEd:p.1127,A,1,,,,,,,False
+Digoxin,Danaparoid,stockleys_02586,Stockley9thEd:p.1103,C,,,,,,,,False
+Digoxin,Lanthanum carbonate,stockleys_02619,Stockley9thEd:p.1111,A,1,,,,,,,False
+Digoxin,Licorice,stockleys_02620,Stockley9thEd:p.1112,A,1,,,,,,,False
+Phenylpropanolamine,Amantadine,stockleys_01908,Stockley9thEd:p.794,C,,,,,,,,False
+Sorafenib,Irinotecan,stockleys_01774,Stockley9thEd:p.750,A,1,,,,,,,False
+Griseofulvin,Ethanol,stockleys_00120,Stockley9thEd:p.78,C,,,,,,,,False
+Griseofulvin,Acetylsalicylic acid,stockleys_00304,Stockley9thEd:p.162,A,1,,,,,,,False
+Griseofulvin,Phenobarbital,stockleys_00555,Stockley9thEd:p.266,A,1,,,,,,,False
+Griseofulvin,Bromocriptine,stockleys_01926,Stockley9thEd:p.801,A,1,,,,,,,False
+Loxapine,Carbamazepine,stockleys_01421,Stockley9thEd:p.615,A,1,,,,,,,False
+Spironolactone,Mitotane,stockleys_01825,Stockley9thEd:p.768,A,1,,,,,,,False
+Methylphenidate,Carbamazepine,stockleys_00476,Stockley9thEd:p.236,A,1,,,,,,,False
+Methylphenidate,Clonidine,stockleys_00477,Stockley9thEd:p.236,A,1,,,,,,,False
+Methylphenidate,Risperidone,stockleys_00480,Stockley9thEd:p.237,A,1,,,,,,,False
+Methylphenidate,Modafinil,stockleys_00484,Stockley9thEd:p.238,A,1,,,,,,,False
+Methylphenidate,Disulfiram,stockleys_00479,Stockley9thEd:p.237,C,,,,,,,,False
+Methylphenidate,Ethanol,stockleys_00137,Stockley9thEd:p.84,A,1,,,,,,,False
+Methylphenidate,Cocaine,stockleys_00478,Stockley9thEd:p.237,A,1,,,,,,,False
+Methylphenidate,Bupropion,stockleys_03466,Stockley9thEd:p.1477,A,1,,,,,,,False
+Methylphenidate,Levodopa,stockleys_01956,Stockley9thEd:p.812,C,,,,,,,,False
+Methylphenidate,St. John's Wort,stockleys_00481,Stockley9thEd:p.238,C,,,,,,,,False
+Prochlorperazine,Metoclopramide,stockleys_02754,Stockley9thEd:p.1166,A,1,,,,,,,False
+Allopurinol,Cyclophosphamide,stockleys_01681,Stockley9thEd:p.722,A,1,,,,,,,False
+Allopurinol,Fluorouracil,stockleys_01727,Stockley9thEd:p.736,A,1,,,,,,,False
+Allopurinol,Carbamazepine,stockleys_01403,Stockley9thEd:p.609,A,1,,,,,,,False
+Allopurinol,Tamoxifen,stockleys_03674,Stockley9thEd:p.1555,A,1,,,,,,,False
+Allopurinol,Mycophenolic acid,stockleys_03032,Stockley9thEd:p.1292,A,1,,,,,,,False
+Allopurinol,Aluminum hydroxide,stockleys_03672,Stockley9thEd:p.1555,A,1,,,,,,,False
+Trimethoprim,Ganciclovir,stockleys_02241,Stockley9thEd:p.929,A,1,,,,,,,False
+Trimethoprim,Procainamide,stockleys_00736,Stockley9thEd:p.318,A,1,,,,,,,False
+Gemcitabine,Fluorouracil,stockleys_01732,Stockley9thEd:p.738,A,1,,,,,,,False
+Gemcitabine,Pemetrexed,stockleys_01832,Stockley9thEd:p.771,A,1,,,,,,,False
+Gemcitabine,Irinotecan,stockleys_01765,Stockley9thEd:p.748,A,1,,,,,,,False
+Chloramphenicol,Cimetidine,stockleys_00811,Stockley9thEd:p.345,C,,,,,,,,False
+Chloramphenicol,Cyclophosphamide,stockleys_01688,Stockley9thEd:p.724,A,1,,,,,,,False
+Chloramphenicol,Tacrolimus,stockleys_03070,Stockley9thEd:p.1308,A,1,,,,,,,False
+Chloramphenicol,Phenobarbital,stockleys_00815,Stockley9thEd:p.346,A,1,,,,,,,False
+Loracarbef,Probenecid,stockleys_00886,Stockley9thEd:p.363,A,1,,,,,,,False
+Loracarbef,Acetylcysteine,stockleys_00884,Stockley9thEd:p.363,C,,,,,,,,False
+Meperidine,Linezolid,stockleys_00878,Stockley9thEd:p.361,A,1,,,,,,,False
+Meperidine,Acyclovir,stockleys_00429,Stockley9thEd:p.219,A,1,,,,,,,False
+Meperidine,Isoniazid,stockleys_00862,Stockley9thEd:p.357,A,1,,,,,,,False
+Prazosin,Clonidine,stockleys_02468,Stockley9thEd:p.1063,A,1,,,,,,,False
+Imipramine,Chloroquine,stockleys_00538,Stockley9thEd:p.262,A,1,,,,,,,False
+Acitretin,Tamoxifen,stockleys_01845,Stockley9thEd:p.774,A,1,,,,,,,False
+Quinine,Isoniazid,stockleys_00605,Stockley9thEd:p.279,C,,,,,,,,False
+Quinine,Ketoconazole,stockleys_00606,Stockley9thEd:p.279,A,1,,,,,,,False
+Quinine,Rifampin,stockleys_00608,Stockley9thEd:p.280,A,1,,,,,,,False
+Quinine,Primaquine,stockleys_00589,Stockley9thEd:p.275,A,1,,,,,,,False
+Quinine,Cholestyramine,stockleys_00600,Stockley9thEd:p.278,C,,,,,,,,False
+Montelukast,Repaglinide,stockleys_01363,Stockley9thEd:p.594,A,1,,,,,,,False
+Montelukast,Rifampin,stockleys_03348,Stockley9thEd:p.1435,D,1,2,R-008,cyp_induction,CYP2C8,mismatch,FDA,False
+Chlorpromazine,Haloperidol,stockleys_02131,Stockley9thEd:p.894,A,1,,,,,,,False
+Chlorpromazine,Piperazine,stockleys_00577,Stockley9thEd:p.272,A,1,,,,,,,False
+Chlorpromazine,Isoniazid,stockleys_00853,Stockley9thEd:p.355,A,1,,,,,,,False
+Rimantadine,Cimetidine,stockleys_02350,Stockley9thEd:p.1001,A,1,,,,,,,False
+Celecoxib,Dextromethorphan,stockleys_03706,Stockley9thEd:p.1565,D,1,2,R-007,cyp_inhibition,CYP2D6,match,FDA,False
+Celecoxib,Irinotecan,stockleys_01759,Stockley9thEd:p.747,A,1,,,,,,,False
+Celecoxib,Disulfiram,stockleys_03710,Stockley9thEd:p.1567,D,1,2,R-007,cyp_inhibition,CYP2C9,not checkable,FDA,False
+Buspirone,Haloperidol,stockleys_02129,Stockley9thEd:p.892,A,1,,,,,,,False
+Buspirone,Trazodone,stockleys_02095,Stockley9thEd:p.881,A,1,,,,,,,False
+Buspirone,Disulfiram,stockleys_02087,Stockley9thEd:p.878,C,,,,,,,,False
+Buspirone,Ethanol,stockleys_00092,Stockley9thEd:p.68,A,1,,,,,,,False
+Buspirone,Rifampin,stockleys_02092,Stockley9thEd:p.879,D,1,2,R-008,cyp_induction,CYP3A,match,FDA,False
+Buspirone,St. John's Wort,stockleys_02094,Stockley9thEd:p.880,D,1,2,R-008,cyp_induction,CYP3A,not checkable,FDA,False
+Cimetidine,Lamotrigine,stockleys_01454,Stockley9thEd:p.627,C,,,,,,,,False
+Cimetidine,Moricizine,stockleys_00722,Stockley9thEd:p.314,A,1,,,,,,,False
+Cimetidine,Sulfasalazine,stockleys_02777,Stockley9thEd:p.1173,A,1,,,,,,,False
+Cimetidine,Pentoxifylline,stockleys_02536,Stockley9thEd:p.1081,A,1,,,,,,,False
+Cimetidine,Fosfomycin,stockleys_00848,Stockley9thEd:p.354,C,,,,,,,,False
+Cimetidine,Ezetimibe,stockleys_03111,Stockley9thEd:p.1325,A,1,,,,,,,False
+Cimetidine,Gabapentin,stockleys_01447,Stockley9thEd:p.625,A,1,,,,,,,False
+Cimetidine,Letrozole,stockleys_01783,Stockley9thEd:p.753,C,,,,,,,,False
+Cimetidine,Melphalan,stockleys_01784,Stockley9thEd:p.753,A,1,,,,,,,False
+Cimetidine,Praziquantel,stockleys_00581,Stockley9thEd:p.274,A,1,,,,,,,False
+Cimetidine,Amiodarone,stockleys_00622,Stockley9thEd:p.286,D,1,2,R-007,cyp_inhibition,CYP3A,not checkable,FDA;Stockley2010,False
+Cimetidine,Nefazodone,stockleys_03480,Stockley9thEd:p.1482,C,,,,,,,,False
+Cimetidine,Bupropion,stockleys_03460,Stockley9thEd:p.1476,A,1,,,,,,,False
+Cimetidine,Moclobemide,stockleys_03270,Stockley9thEd:p.1407,C,,,,,,,,False
+Cimetidine,Propafenone,stockleys_00739,Stockley9thEd:p.319,D,1,2,R-007,cyp_inhibition,CYP2D6;CYP3A,not checkable,FDA;Stockley2010,False
+Cimetidine,Flecainide,stockleys_00671,Stockley9thEd:p.301,D,1,2,R-007,cyp_inhibition,CYP1A2;CYP2D6,not checkable,FDA;Stockley2010,False
+Cimetidine,St. John's Wort,stockleys_03305,Stockley9thEd:p.1418,C,,,,,,,,False
+Haloperidol,Ritonavir,stockleys_02141,Stockley9thEd:p.895,A,1,,,,,,,False
+Haloperidol,Trazodone,stockleys_03545,Stockley9thEd:p.1504,A,1,,,,,,,False
+Haloperidol,Risperidone,stockleys_02140,Stockley9thEd:p.895,A,1,,,,,,,False
+Haloperidol,Granisetron,stockleys_02132,Stockley9thEd:p.894,A,1,,,,,,,False
+Haloperidol,Quinidine,stockleys_02138,Stockley9thEd:p.895,A,1,,,,,,,False
+Haloperidol,Methyldopa,stockleys_02522,Stockley9thEd:p.1078,A,1,,,,,,,False
+Haloperidol,Alosetron,stockleys_02125,Stockley9thEd:p.891,C,,,,,,,,False
+Haloperidol,Amiodarone,stockleys_00627,Stockley9thEd:p.288,A,1,,,,,,,False
+Haloperidol,Nefazodone,stockleys_02136,Stockley9thEd:p.894,A,1,,,,,,,False
+Haloperidol,Imipenem,stockleys_02134,Stockley9thEd:p.894,C,,,,,,,,False
+Vancomycin,Cholestyramine,stockleys_00996,Stockley9thEd:p.403,A,1,,,,,,,False
+Dextromethorphan,Carbamazepine,stockleys_01411,Stockley9thEd:p.612,A,1,,,,,,,False
+Dextromethorphan,Linezolid,stockleys_00872,Stockley9thEd:p.359,A,1,,,,,,,False
+Dextromethorphan,Quinidine,stockleys_03709,Stockley9thEd:p.1566,D,1,2,R-007,cyp_inhibition,CYP2D6,match,FDA,False
+Dextromethorphan,Ramelteon,stockleys_02192,Stockley9thEd:p.912,A,1,,,,,,,False
+Dextromethorphan,Cinacalcet,stockleys_03707,Stockley9thEd:p.1566,D,1,2,R-007,cyp_inhibition,CYP2D6,match,FDA,False
+Dextromethorphan,Amiodarone,stockleys_03704,Stockley9thEd:p.1565,D,1,2,R-007,cyp_inhibition,CYP2D6,match,FDA,False
+Dextromethorphan,Bupropion,stockleys_03705,Stockley9thEd:p.1565,D,1,2,R-007,cyp_inhibition,CYP2D6,match,FDA,False
+Cisplatin,Methotrexate,stockleys_01800,Stockley9thEd:p.759,A,1,,,,,,,False
+Cisplatin,Probenecid,stockleys_01680,Stockley9thEd:p.722,C,,,,,,,,False
+Cisplatin,Lithium cation,stockleys_03197,Stockley9thEd:p.1363,A,1,,,,,,,True
+Albendazole,Ivermectin,stockleys_00501,Stockley9thEd:p.245,C,,,,,,,,False
+Albendazole,Levamisole,stockleys_00502,Stockley9thEd:p.246,C,,,,,,,,False
+Albendazole,Praziquantel,stockleys_00503,Stockley9thEd:p.246,A,1,,,,,,,False
+Oxaliplatin,Irinotecan,stockleys_01769,Stockley9thEd:p.749,A,1,,,,,,,False
+Foscarnet,Pentamidine,stockleys_02237,Stockley9thEd:p.928,A,1,,,,,,,False
+Foscarnet,Probenecid,stockleys_02238,Stockley9thEd:p.928,C,,,,,,,,False
+Cyclophosphamide,Pentostatin,stockleys_01695,Stockley9thEd:p.727,A,1,,,,,,,False
+Cyclophosphamide,Metronidazole,stockleys_01694,Stockley9thEd:p.726,A,1,,,,,,,False
+Cyclophosphamide,Azathioprine,stockleys_01683,Stockley9thEd:p.723,A,1,,,,,,,False
+Cyclophosphamide,Busulfan,stockleys_01687,Stockley9thEd:p.724,A,1,,,,,,,False
+Cyclophosphamide,Amiodarone,stockleys_01682,Stockley9thEd:p.722,D,1,2,R-007,cyp_inhibition,CYP3A,not checkable,FDA;Stockley2010,False
+Cyclophosphamide,Thiotepa,stockleys_01700,Stockley9thEd:p.728,D,1,2,R-007,cyp_inhibition,CYP2B6,match,Stockley2010,False
+Ciprofloxacin,Pentoxifylline,stockleys_02537,Stockley9thEd:p.1082,A,1,,,,,,,False
+Ciprofloxacin,Ethanol,stockleys_00101,Stockley9thEd:p.72,C,,,,,,,,False
+Toremifene,Rifampin,stockleys_01886,Stockley9thEd:p.787,D,1,2,R-008,cyp_induction,CYP3A,not checkable,FDA;Stockley2010,False
+Fluorouracil,Methotrexate,stockleys_01804,Stockley9thEd:p.760,A,1,,,,,,,False
+Fluorouracil,Irinotecan,stockleys_01762,Stockley9thEd:p.747,A,1,,,,,,,False
+Fluorouracil,Metronidazole,stockleys_01735,Stockley9thEd:p.738,A,1,,,,,,,False
+Fluorouracil,Dipyridamole,stockleys_01730,Stockley9thEd:p.737,A,1,,,,,,,False
+Zafirlukast,Acetylsalicylic acid,stockleys_03451,Stockley9thEd:p.1472,A,1,,,,,,,False
+Pentostatin,Fludarabine,stockleys_01725,Stockley9thEd:p.736,A,1,,,,,,,False
+Lamotrigine,Carbamazepine,stockleys_01420,Stockley9thEd:p.615,A,1,,,,,,,False
+Lamotrigine,Risperidone,stockleys_02198,Stockley9thEd:p.914,A,1,,,,,,,False
+Lamotrigine,Felbamate,stockleys_01455,Stockley9thEd:p.628,A,1,,,,,,,False
+Lamotrigine,Orlistat,stockleys_01457,Stockley9thEd:p.628,A,1,,,,,,,False
+Lamotrigine,Sertraline,stockleys_01460,Stockley9thEd:p.628,A,1,,,,,,,False
+Lamotrigine,Bupropion,stockleys_03464,Stockley9thEd:p.1477,A,1,,,,,,,False
+Lamotrigine,Lithium cation,stockleys_03207,Stockley9thEd:p.1368,A,1,,,,,,,True
+Methotrexate,Sulfasalazine,stockleys_01815,Stockley9thEd:p.766,A,1,,,,,,,False
+Methotrexate,Tacrolimus,stockleys_01816,Stockley9thEd:p.766,A,1,,,,,,,False
+Methotrexate,Ethanol,stockleys_00136,Stockley9thEd:p.84,A,1,,,,,,,False
+Methotrexate,Isoniazid,stockleys_01807,Stockley9thEd:p.760,A,1,,,,,,,False
+Methotrexate,Mycophenolic acid,stockleys_03041,Stockley9thEd:p.1296,A,1,,,,,,,False
+Methotrexate,Probenecid,stockleys_01812,Stockley9thEd:p.764,D,1,2,R-004,transporter_inhibition,OAT3,not checkable,FDA,False
+Methotrexate,Leflunomide,stockleys_03020,Stockley9thEd:p.1286,A,1,,,,,,,False
+Methotrexate,Amiodarone,stockleys_01787,Stockley9thEd:p.753,A,1,,,,,,,False
+Methotrexate,Cholestyramine,stockleys_01801,Stockley9thEd:p.759,C,,,,,,,,False
+Methotrexate,Nitrous oxide,stockleys_01809,Stockley9thEd:p.761,A,1,,,,,,,False
+Carbamazepine,Trazodone,stockleys_01434,Stockley9thEd:p.621,A,1,,,,,,,False
+Carbamazepine,Primidone,stockleys_01427,Stockley9thEd:p.618,D,1,2,R-008,cyp_induction,CYP3A,match,FDA;Stockley2010,False
+Carbamazepine,Ethanol,stockleys_00098,Stockley9thEd:p.70,A,1,,,,,,,False
+Carbamazepine,Metronidazole,stockleys_01424,Stockley9thEd:p.617,A,1,,,,,,,False
+Carbamazepine,Felbamate,stockleys_01414,Stockley9thEd:p.612,A,1,,,,,,,False
+Carbamazepine,Probenecid,stockleys_01428,Stockley9thEd:p.619,A,1,,,,,,,False
+Carbamazepine,Rifampin,stockleys_01419,Stockley9thEd:p.614,D,1,2,R-008,cyp_induction,CYP3A,match,FDA;Stockley2010,False
+Carbamazepine,Vigabatrin,stockleys_01438,Stockley9thEd:p.623,A,1,,,,,,,False
+Carbamazepine,Amiodarone,stockleys_01404,Stockley9thEd:p.609,D,1,2,R-007;R-008,cyp_induction;cyp_inhibition,CYP3A,match,FDA;Stockley2010,False
+Carbamazepine,Nefazodone,stockleys_01425,Stockley9thEd:p.618,D,1,2,R-007,cyp_inhibition,CYP3A,match,FDA;Stockley2010,False
+Carbamazepine,Phenobarbital,stockleys_01426,Stockley9thEd:p.618,D,1,2,R-008,cyp_induction,CYP3A,match,FDA;Stockley2010,False
+Carbamazepine,Gemfibrozil,stockleys_01415,Stockley9thEd:p.613,A,1,,,,,,,False
+Carbamazepine,Lithium cation,stockleys_03196,Stockley9thEd:p.1363,A,1,,,,,,,True
+Carbamazepine,Danazol,stockleys_01409,Stockley9thEd:p.611,A,1,,,,,,,False
+Propranolol,Moricizine,stockleys_00724,Stockley9thEd:p.315,C,,,,,,,,False
+Propranolol,Isoniazid,stockleys_00864,Stockley9thEd:p.357,A,1,,,,,,,False
+Propranolol,Lithium cation,stockleys_03216,Stockley9thEd:p.1373,A,1,,,,,,,True
+Clonidine,Rifampin,stockleys_02469,Stockley9thEd:p.1063,A,1,,,,,,,False
+Clonidine,Bupropion,stockleys_02464,Stockley9thEd:p.1063,A,1,,,,,,,False
+Clonidine,Naloxone,stockleys_02467,Stockley9thEd:p.1063,C,,,,,,,,False
+Clonidine,Levodopa,stockleys_01947,Stockley9thEd:p.808,A,1,,,,,,,False
+Mazindol,Lithium cation,stockleys_03208,Stockley9thEd:p.1368,A,1,,,,,,,True
+Voriconazole,Mycophenolic acid,stockleys_03049,Stockley9thEd:p.1297,C,,,,,,,,False
+Diclofenac,Quinidine,stockleys_00756,Stockley9thEd:p.325,A,1,,,,,,,False
+Piperazine,Pyrantel,stockleys_00594,Stockley9thEd:p.277,C,,,,,,,,False
+Ethosuximide,Isoniazid,stockleys_01440,Stockley9thEd:p.624,C,,,,,,,,False
+Amiloride,Quinidine,stockleys_00746,Stockley9thEd:p.321,A,1,,,,,,,False
+Linezolid,Rifampin,stockleys_00879,Stockley9thEd:p.361,A,1,,,,,,,False
+Linezolid,Diphenhydramine,stockleys_00873,Stockley9thEd:p.359,A,1,,,,,,,False
+Linezolid,Bupropion,stockleys_03465,Stockley9thEd:p.1477,A,1,,,,,,,False
+Ivermectin,Levamisole,stockleys_00560,Stockley9thEd:p.268,C,,,,,,,,False
+Ivermectin,Ethanol,stockleys_00125,Stockley9thEd:p.81,A,1,,,,,,,False
+Ivermectin,Praziquantel,stockleys_00562,Stockley9thEd:p.268,C,,,,,,,,False
+Medroxyprogesterone acetate,Tamoxifen,stockleys_01848,Stockley9thEd:p.775,A,1,,,,,,,False
+Chloroquine,Metronidazole,stockleys_00902,Stockley9thEd:p.368,A,1,,,,,,,False
+Chloroquine,Praziquantel,stockleys_00580,Stockley9thEd:p.273,A,1,,,,,,,False
+Chloroquine,Amiodarone,stockleys_00621,Stockley9thEd:p.286,A,1,,,,,,,False
+Chloroquine,Proguanil,stockleys_00591,Stockley9thEd:p.276,C,,,,,,,,False
+Chloroquine,Cholestyramine,stockleys_00536,Stockley9thEd:p.261,C,,,,,,,,False
+Chloroquine,Methylene blue,stockleys_00539,Stockley9thEd:p.262,A,1,,,,,,,False
+Ethionamide,Isoniazid,stockleys_00846,Stockley9thEd:p.354,A,1,,,,,,,False
+Furazolidone,Ethanol,stockleys_00116,Stockley9thEd:p.77,A,1,,,,,,,False
+Niacin,Ethanol,stockleys_00145,Stockley9thEd:p.87,A,1,,,,,,,False
+Niacin,Acetylsalicylic acid,stockleys_03127,Stockley9thEd:p.1328,A,1,,,,,,,False
+Prednisone,Metronidazole,stockleys_00908,Stockley9thEd:p.370,A,1,,,,,,,False
+Adenosine,Dipyridamole,stockleys_00614,Stockley9thEd:p.283,A,1,,,,,,,False
+Pemetrexed,Irinotecan,stockleys_01833,Stockley9thEd:p.771,C,,,,,,,,False
+Mebendazole,Metronidazole,stockleys_00906,Stockley9thEd:p.369,A,1,,,,,,,False
+Nystatin,Tacrolimus,stockleys_03086,Stockley9thEd:p.1314,A,1,,,,,,,False
+Dextropropoxyphene,Orphenadrine,stockleys_00423,Stockley9thEd:p.218,A,1,,,,,,,False
+Dextropropoxyphene,Phenobarbital,stockleys_01473,Stockley9thEd:p.634,A,1,,,,,,,False
+Pentazocine,Acetylsalicylic acid,stockleys_00308,Stockley9thEd:p.162,C,,,,,,,,False
+Magnesium sulfate,Terbutaline,stockleys_03357,Stockley9thEd:p.1437,C,,,,,,,,False
+Trazodone,Pseudoephedrine,stockleys_03549,Stockley9thEd:p.1505,C,,,,,,,,False
+Trazodone,Ethanol,stockleys_00177,Stockley9thEd:p.97,A,1,,,,,,,False
+Trazodone,Amiodarone,stockleys_00638,Stockley9thEd:p.290,A,1,,,,,,,False
+Trazodone,Ginkgo biloba,stockleys_03544,Stockley9thEd:p.1504,A,1,,,,,,,False
+Mecamylamine,Ethanol,stockleys_00132,Stockley9thEd:p.83,C,,,,,,,,False
+Sevelamer,Tacrolimus,stockleys_03097,Stockley9thEd:p.1318,A,1,,,,,,,False
+Sevelamer,Mycophenolic acid,stockleys_03046,Stockley9thEd:p.1297,A,1,,,,,,,False
+Verapamil,Flecainide,stockleys_00680,Stockley9thEd:p.303,A,1,,,,,,,False
+Verapamil,Colchicine,stockleys_03696,Stockley9thEd:p.1563,D,1,2,R-007,cyp_inhibition,CYP3A,match,FDA,False
+Epinephrine,Hydralazine,stockleys_02488,Stockley9thEd:p.1070,C,,,,,,,,False
+Tamoxifen,Rifampin,stockleys_01849,Stockley9thEd:p.775,D,1,2,R-008,cyp_induction,CYP2D6;CYP3A,match,FDA;Stockley2010,False
+Amphotericin B,Pentamidine,stockleys_00507,Stockley9thEd:p.248,A,1,,,,,,,False
+Amphotericin B,Flucytosine,stockleys_00549,Stockley9thEd:p.265,A,1,,,,,,,False
+Tizanidine,Rifampin,stockleys_03762,Stockley9thEd:p.1583,B,,2,R-008,cyp_induction,CYP1A2,match,FDA,False
+Nitrofurantoin,Ethanol,stockleys_00146,Stockley9thEd:p.87,C,,,,,,,,False
+Nitrofurantoin,Metoclopramide,stockleys_00915,Stockley9thEd:p.371,A,1,,,,,,,False
+Apomorphine,Ethanol,stockleys_00084,Stockley9thEd:p.63,A,1,,,,,,,False
+Nitroglycerin,Ethanol,stockleys_00119,Stockley9thEd:p.78,A,1,,,,,,,False
+Nitroglycerin,Acetylsalicylic acid,stockleys_02478,Stockley9thEd:p.1066,A,1,,,,,,,False
+Nitroglycerin,Nifedipine,stockleys_02479,Stockley9thEd:p.1067,A,1,,,,,,,False
+Nitroglycerin,Yohimbine,stockleys_03670,Stockley9thEd:p.1554,C,,,,,,,,False
+Risperidone,Tetracycline,stockleys_02207,Stockley9thEd:p.917,A,1,,,,,,,False
+Risperidone,Probenecid,stockleys_02202,Stockley9thEd:p.915,C,,,,,,,,False
+Risperidone,Rifampin,stockleys_02205,Stockley9thEd:p.915,D,1,2,R-008,cyp_induction,CYP2D6,mismatch,Stockley2010,False
+Risperidone,Itraconazole,stockleys_02197,Stockley9thEd:p.913,A,1,,,,,,,False
+Risperidone,Lithium cation,stockleys_03218,Stockley9thEd:p.1373,A,1,,,,,,,True
+Risperidone,Ginkgo biloba,stockleys_02196,Stockley9thEd:p.913,A,1,,,,,,,False
+Risperidone,Methotrimeprazine,stockleys_02199,Stockley9thEd:p.914,A,1,,,,,,,False
+Zileuton,Sulfasalazine,stockleys_02780,Stockley9thEd:p.1173,C,,,,,,,,False
+Modafinil,Cocaine,stockleys_00482,Stockley9thEd:p.238,A,1,,,,,,,False
+Modafinil,Dextroamphetamine,stockleys_00483,Stockley9thEd:p.238,A,1,,,,,,,False
+Clopidogrel,Cilostazol,stockleys_01996,Stockley9thEd:p.827,A,1,,,,,,,False
+Irinotecan,Temozolomide,stockleys_01776,Stockley9thEd:p.751,A,1,,,,,,,False
+Irinotecan,Thalidomide,stockleys_01777,Stockley9thEd:p.751,A,1,,,,,,,False
+Irinotecan,Rifampin,stockleys_01771,Stockley9thEd:p.749,D,1,2,R-008,cyp_induction,CYP3A,match,FDA;Stockley2010,False
+Irinotecan,Ifosfamide,stockleys_01766,Stockley9thEd:p.748,A,1,,,,,,,False
+Irinotecan,Dexamethasone,stockleys_01761,Stockley9thEd:p.747,A,1,,,,,,,False
+Irinotecan,St. John's Wort,stockleys_01775,Stockley9thEd:p.750,D,1,2,R-008,cyp_induction,CYP3A,match,FDA;Stockley2010,False
+Irinotecan,Sodium bicarbonate,stockleys_01773,Stockley9thEd:p.750,C,,,,,,,,False
+Irinotecan,Selenium,stockleys_01772,Stockley9thEd:p.750,C,,,,,,,,False
+Etoposide,Levamisole,stockleys_01718,Stockley9thEd:p.735,C,,,,,,,,False
+Etoposide,Atovaquone,stockleys_01713,Stockley9thEd:p.733,A,1,,,,,,,False
+Oxcarbazepine,Felbamate,stockleys_01468,Stockley9thEd:p.632,A,1,,,,,,,False
+Oxcarbazepine,Aripiprazole,stockleys_02019,Stockley9thEd:p.846,A,1,,,,,,,False
+Acyclovir,Cytarabine,stockleys_02225,Stockley9thEd:p.924,A,1,,,,,,,False
+Acyclovir,Lithium cation,stockleys_03179,Stockley9thEd:p.1358,A,1,,,,,,,True
+Primidone,Isoniazid,stockleys_01533,Stockley9thEd:p.658,A,1,,,,,,,False
+Sulfasalazine,Cholestyramine,stockleys_02778,Stockley9thEd:p.1173,C,,,,,,,,False
+Tolazoline,Ethanol,stockleys_00176,Stockley9thEd:p.97,C,,,,,,,,False
+Phenylbutazone,Acetylsalicylic acid,stockleys_00309,Stockley9thEd:p.162,A,1,,,,,,,False
+Phenylbutazone,Levodopa,stockleys_01960,Stockley9thEd:p.813,C,,,,,,,,False
+Acetazolamide,Lithium cation,stockleys_03178,Stockley9thEd:p.1357,A,1,,,,,,,True
+Acetazolamide,Sodium bicarbonate,stockleys_02679,Stockley9thEd:p.1131,A,1,,,,,,,False
+Disulfiram,Ethanol,stockleys_00111,Stockley9thEd:p.75,A,1,,,,,,,False
+Disulfiram,Quinidine,stockleys_00757,Stockley9thEd:p.325,C,,,,,,,,False
+Disulfiram,Metronidazole,stockleys_00905,Stockley9thEd:p.369,A,1,,,,,,,False
+Disulfiram,Isoniazid,stockleys_00854,Stockley9thEd:p.355,A,1,,,,,,,False
+Disulfiram,Methyldopa,stockleys_02521,Stockley9thEd:p.1078,C,,,,,,,,False
+Disulfiram,Paraldehyde,stockleys_01470,Stockley9thEd:p.633,A,1,,,,,,,False
+Fosfomycin,Metoclopramide,stockleys_00849,Stockley9thEd:p.354,A,1,,,,,,,False
+Diazepam,Quinidine,stockleys_00755,Stockley9thEd:p.325,A,1,,,,,,,False
+Diazepam,Papaverine,stockleys_03639,Stockley9thEd:p.1540,C,,,,,,,,False
+Loperamide,Quinidine,stockleys_02750,Stockley9thEd:p.1164,D,1,2,R-004,transporter_inhibition,P-gp,match,FDA,False
+Loperamide,St. John's Wort,stockleys_03306,Stockley9thEd:p.1418,B,,2,R-008,cyp_induction,CYP3A,not checkable,FDA,False
+Loperamide,Cholestyramine,stockleys_02746,Stockley9thEd:p.1163,A,1,,,,,,,False
+Oxazepam,Methyldopa,stockleys_02525,Stockley9thEd:p.1079,A,1,,,,,,,False
+Donepezil,Ginkgo biloba,stockleys_01016,Stockley9thEd:p.412,A,1,,,,,,,False
+Clofazimine,Rifampin,stockleys_00971,Stockley9thEd:p.396,C,,,,,,,,False
+Levamisole,Ethanol,stockleys_00128,Stockley9thEd:p.82,A,1,,,,,,,False
+Levamisole,Acetylsalicylic acid,stockleys_00307,Stockley9thEd:p.162,C,,,,,,,,False
+Dacarbazine,Levodopa,stockleys_01949,Stockley9thEd:p.809,C,,,,,,,,False
+Pseudoephedrine,Bupropion,stockleys_03468,Stockley9thEd:p.1478,A,1,,,,,,,False
+Terbinafine,Rifampin,stockleys_00613,Stockley9thEd:p.281,A,1,,,,,,,False
+Penicillamine,Levodopa,stockleys_01959,Stockley9thEd:p.813,C,,,,,,,,False
+Prednisolone,Isoniazid,stockleys_00863,Stockley9thEd:p.357,A,1,,,,,,,False
+Ranitidine,Topotecan,stockleys_01883,Stockley9thEd:p.787,A,1,,,,,,,False
+Tacrolimus,Sirolimus,stockleys_03098,Stockley9thEd:p.1318,A,1,,,,,,,False
+Tacrolimus,Repaglinide,stockleys_03094,Stockley9thEd:p.1317,A,1,,,,,,,False
+Tacrolimus,Metronidazole,stockleys_03082,Stockley9thEd:p.1312,A,1,,,,,,,False
+Tacrolimus,Cinacalcet,stockleys_03072,Stockley9thEd:p.1308,A,1,,,,,,,False
+Tacrolimus,Orlistat,stockleys_03087,Stockley9thEd:p.1314,C,,,,,,,,False
+Tacrolimus,Metoclopramide,stockleys_03081,Stockley9thEd:p.1312,A,1,,,,,,,False
+Tacrolimus,St. John's Wort,stockleys_03100,Stockley9thEd:p.1319,D,1,2,R-008,cyp_induction,CYP3A,match,FDA,False
+Tacrolimus,Danazol,stockleys_03074,Stockley9thEd:p.1309,A,1,,,,,,,False
+Tacrolimus,Everolimus,stockleys_03016,Stockley9thEd:p.1284,C,,,,,,,,False
+Sirolimus,Repaglinide,stockleys_03062,Stockley9thEd:p.1303,A,1,,,,,,,False
+Sirolimus,Mycophenolic acid,stockleys_03047,Stockley9thEd:p.1297,A,1,,,,,,,False
+Mechlorethamine,Procarbazine,stockleys_01836,Stockley9thEd:p.772,C,,,,,,,,False
+Ethanol,Ondansetron,stockleys_00150,Stockley9thEd:p.88,C,,,,,,,,False
+Ethanol,Cocaine,stockleys_00104,Stockley9thEd:p.73,C,,,,,,,,False
+Ethanol,Albuterol,stockleys_00164,Stockley9thEd:p.93,C,,,,,,,,False
+Ethanol,Ketoconazole,stockleys_00127,Stockley9thEd:p.82,A,1,,,,,,,False
+Ethanol,Procainamide,stockleys_00158,Stockley9thEd:p.92,A,1,,,,,,,False
+Ethanol,Ergoloid mesylate,stockleys_00105,Stockley9thEd:p.73,C,,,,,,,,False
+Ethanol,Orlistat,stockleys_00152,Stockley9thEd:p.89,C,,,,,,,,False
+Ethanol,Dimethyl sulfoxide,stockleys_00109,Stockley9thEd:p.74,C,,,,,,,,False
+Ethanol,Fluvastatin,stockleys_00114,Stockley9thEd:p.77,A,1,,,,,,,False
+Ethanol,Sibutramine,stockleys_00165,Stockley9thEd:p.93,A,1,,,,,,,False
+Ethanol,Nefazodone,stockleys_00142,Stockley9thEd:p.86,A,1,,,,,,,False
+Ethanol,Bupropion,stockleys_00091,Stockley9thEd:p.67,A,1,,,,,,,False
+Ethanol,Procarbazine,stockleys_00159,Stockley9thEd:p.92,A,1,,,,,,,False
+Ethanol,Bromocriptine,stockleys_00090,Stockley9thEd:p.67,A,1,,,,,,,False
+Ethanol,Quetiapine,stockleys_00161,Stockley9thEd:p.93,A,1,,,,,,,False
+Ethanol,Metoclopramide,stockleys_00138,Stockley9thEd:p.85,A,1,,,,,,,False
+Ethanol,Kava,stockleys_00126,Stockley9thEd:p.82,A,1,,,,,,,False
+Ethanol,Lithium cation,stockleys_00130,Stockley9thEd:p.82,A,1,,,,,,,True
+Ethanol,Ginseng,stockleys_00117,Stockley9thEd:p.78,C,,,,,,,,False
+Ethanol,Amisulpride,stockleys_00076,Stockley9thEd:p.58,C,,,,,,,,False
+Ethanol,Nitrous oxide,stockleys_00147,Stockley9thEd:p.87,C,,,,,,,,False
+Ethanol,Niclosamide,stockleys_00143,Stockley9thEd:p.86,C,,,,,,,,False
+Ethanol,Sodium oxybate,stockleys_00168,Stockley9thEd:p.94,A,1,,,,,,,False
+Ethanol,Paraldehyde,stockleys_00154,Stockley9thEd:p.91,A,1,,,,,,,False
+Tiagabine,Cocaine,stockleys_01545,Stockley9thEd:p.663,C,,,,,,,,False
+Quinidine,Colesevelam,stockleys_00753,Stockley9thEd:p.324,C,,,,,,,,False
+Quinidine,Acetylsalicylic acid,stockleys_00750,Stockley9thEd:p.323,A,1,,,,,,,False
+Quinidine,Procainamide,stockleys_00733,Stockley9thEd:p.317,A,1,,,,,,,False
+Quinidine,Amiodarone,stockleys_00747,Stockley9thEd:p.321,D,1,2,R-007,cyp_inhibition,CYP3A,not checkable,FDA;Stockley2010,False
+Quinidine,Propafenone,stockleys_00743,Stockley9thEd:p.320,D,1,2,R-007,cyp_inhibition,CYP2D6,match,FDA,False
+Quinidine,Metoclopramide,stockleys_00765,Stockley9thEd:p.327,A,1,,,,,,,False
+Metronidazole,Busulfan,stockleys_01670,Stockley9thEd:p.718,A,1,,,,,,,False
+Metronidazole,Amiodarone,stockleys_00630,Stockley9thEd:p.289,A,1,,,,,,,False
+Metronidazole,Diosmin,stockleys_00904,Stockley9thEd:p.369,C,,,,,,,,False
+Phenoxybenzamine,Methyldopa,stockleys_02527,Stockley9thEd:p.1079,C,,,,,,,,False
+Felbamate,Gabapentin,stockleys_01444,Stockley9thEd:p.625,A,1,,,,,,,False
+Felbamate,Vigabatrin,stockleys_01569,Stockley9thEd:p.669,A,1,,,,,,,False
+Isoniazid,Levodopa,stockleys_01953,Stockley9thEd:p.811,A,1,,,,,,,False
+Methyldopa,Levodopa,stockleys_01955,Stockley9thEd:p.812,A,1,,,,,,,False
+Methyldopa,Lithium cation,stockleys_03209,Stockley9thEd:p.1368,A,1,,,,,,,True
+Ezetimibe,Rifampin,stockleys_03113,Stockley9thEd:p.1325,C,,,,,,,,False
+Dipyridamole,Cytarabine,stockleys_01701,Stockley9thEd:p.729,A,1,,,,,,,False
+Dipyridamole,Irbesartan,stockleys_02005,Stockley9thEd:p.834,A,1,,,,,,,False
+Dipyridamole,Fludarabine,stockleys_01723,Stockley9thEd:p.736,A,1,,,,,,,False
+Cytarabine,Flucytosine,stockleys_00551,Stockley9thEd:p.265,A,1,,,,,,,False
+Azathioprine,Mycophenolic acid,stockleys_03035,Stockley9thEd:p.1293,A,1,,,,,,,False
+Gabapentin,Probenecid,stockleys_01450,Stockley9thEd:p.626,C,,,,,,,,False
+Gabapentin,Lithium cation,stockleys_03203,Stockley9thEd:p.1367,A,1,,,,,,,True
+Doxorubicin,Thalidomide,stockleys_01866,Stockley9thEd:p.781,A,1,,,,,,,False
+Busulfan,Fludarabine,stockleys_01722,Stockley9thEd:p.736,A,1,,,,,,,False
+Guanfacine,Bupropion,stockleys_03462,Stockley9thEd:p.1476,A,1,,,,,,,False
+Mycophenolic acid,Probenecid,stockleys_03043,Stockley9thEd:p.1296,A,1,,,,,,,False
+Mycophenolic acid,Rifampin,stockleys_03045,Stockley9thEd:p.1296,A,1,,,,,,,False
+Mycophenolic acid,St. John's Wort,stockleys_03048,Stockley9thEd:p.1297,C,,,,,,,,False
+Mycophenolic acid,Cholestyramine,stockleys_03037,Stockley9thEd:p.1294,A,1,,,,,,,False
+Topotecan,Probenecid,stockleys_01882,Stockley9thEd:p.786,C,,,,,,,,False
+Topotecan,Amifostine,stockleys_01878,Stockley9thEd:p.786,C,,,,,,,,False
+Probenecid,Procainamide,stockleys_00732,Stockley9thEd:p.317,C,,,,,,,,False
+Probenecid,Rifampin,stockleys_00973,Stockley9thEd:p.396,A,1,,,,,,,False
+Probenecid,Heparin,stockleys_01259,Stockley9thEd:p.535,A,1,,,,,,,False
+Probenecid,Sulfinpyrazone,stockleys_03754,Stockley9thEd:p.1580,C,,,,,,,,False
+Probenecid,Levetiracetam,stockleys_01465,Stockley9thEd:p.631,A,1,,,,,,,False
+Procainamide,Amiodarone,stockleys_00727,Stockley9thEd:p.315,A,1,,,,,,,False
+Procainamide,Aminobenzoic acid,stockleys_00731,Stockley9thEd:p.317,C,,,,,,,,False
+Rifampin,Novobiocin,stockleys_00918,Stockley9thEd:p.371,C,,,,,,,,False
+Rifampin,Tocainide,stockleys_00774,Stockley9thEd:p.329,A,1,,,,,,,False
+Rifampin,Praziquantel,stockleys_00585,Stockley9thEd:p.275,A,1,,,,,,,False
+Rifampin,Amiodarone,stockleys_00635,Stockley9thEd:p.290,D,1,2,R-008,cyp_induction,CYP3A,match,FDA;Stockley2010,False
+Rifampin,Bupropion,stockleys_03469,Stockley9thEd:p.1478,D,1,2,R-008,cyp_induction,CYP2B6,match,FDA,False
+Rifampin,Propafenone,stockleys_00744,Stockley9thEd:p.320,D,1,2,R-008,cyp_induction,CYP2D6;CYP3A,match,FDA;Stockley2010,False
+Rifampin,Roflumilast,stockleys_03355,Stockley9thEd:p.1436,A,1,,,,,,,False
+Tocainide,Phenobarbital,stockleys_00773,Stockley9thEd:p.329,C,,,,,,,,False
+Vigabatrin,Clomipramine,stockleys_01568,Stockley9thEd:p.669,A,1,,,,,,,False
+Orlistat,Amiodarone,stockleys_00631,Stockley9thEd:p.289,A,1,,,,,,,False
+Primaquine,Quinacrine,stockleys_00588,Stockley9thEd:p.275,A,1,,,,,,,False
+Leflunomide,Itraconazole,stockleys_03019,Stockley9thEd:p.1286,A,1,,,,,,,False
+Sertraline,Amiodarone,stockleys_00636,Stockley9thEd:p.290,A,1,,,,,,,False
+Heparin,Aprotinin,stockleys_01253,Stockley9thEd:p.532,C,,,,,,,,False
+Papaverine,Levodopa,stockleys_01958,Stockley9thEd:p.813,C,,,,,,,,False
+Atovaquone,Proguanil,stockleys_00519,Stockley9thEd:p.251,C,,,,,,,,False
+Amiodarone,Flecainide,stockleys_00667,Stockley9thEd:p.300,D,1,2,R-007,cyp_inhibition,CYP2D6,match,FDA;Stockley2010,False
+Amiodarone,Lithium cation,stockleys_00628,Stockley9thEd:p.288,A,1,,,,,,,True
+Amiodarone,Cholestyramine,stockleys_00623,Stockley9thEd:p.287,C,,,,,,,,False
+Amiodarone,Tolvaptan,stockleys_00637,Stockley9thEd:p.290,D,1,2,R-007,cyp_inhibition,CYP3A,not checkable,FDA,False
+Amiodarone,Oxygen,stockleys_00632,Stockley9thEd:p.289,A,1,,,,,,,False
+Diazoxide,Hydralazine,stockleys_02471,Stockley9thEd:p.1064,A,1,,,,,,,False
+Dutasteride,Cholestyramine,stockleys_03637,Stockley9thEd:p.1540,C,,,,,,,,False
+Nefazodone,Lithium cation,stockleys_03211,Stockley9thEd:p.1369,A,1,,,,,,,True
+Bupropion,St. John's Wort,stockleys_03470,Stockley9thEd:p.1478,C,,,,,,,,False
+Guanethidine,Levodopa,stockleys_02482,Stockley9thEd:p.1068,A,1,,,,,,,False
+Phenobarbital,Troleandomycin,stockleys_01476,Stockley9thEd:p.634,C,,,,,,,,False
+Flecainide,Cholestyramine,stockleys_00672,Stockley9thEd:p.301,C,,,,,,,,False
+Zopiclone,Gemfibrozil,stockleys_02220,Stockley9thEd:p.921,A,1,,,,,,,False
+Dantrolene,Metoclopramide,stockleys_03702,Stockley9thEd:p.1565,A,1,,,,,,,False
+Quetiapine,Lithium cation,stockleys_03217,Stockley9thEd:p.1373,A,1,,,,,,,True
+Levodopa,Tetrabenazine,stockleys_01966,Stockley9thEd:p.815,A,1,,,,,,,False
+Aripiprazole,Lithium cation,stockleys_03189,Stockley9thEd:p.1360,A,1,,,,,,,True
+Sunitinib,Temsirolimus,stockleys_03104,Stockley9thEd:p.1321,A,1,,,,,,,False
+St. John's Wort,Ivabradine,stockleys_02507,Stockley9thEd:p.1075,D,1,2,R-008,cyp_induction,CYP3A,match,FDA,False
+Lithium cation,Amisulpride,stockleys_03180,Stockley9thEd:p.1358,A,1,,,,,,,True
+Colchicine,Beta carotene,stockleys_03278,Stockley9thEd:p.1410,C,,,,,,,,False

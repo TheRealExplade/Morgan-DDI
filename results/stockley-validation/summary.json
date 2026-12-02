@@ -1,0 +1,218 @@
+{
+  "settings": {
+    "n_boot": 1000,
+    "seed": 0,
+    "aliases": {
+      "lithium cation": "lithium carbonate"
+    },
+    "p1": "off",
+    "sample_n": 30,
+    "store": "copy of data/ddi.sqlite",
+    "pairs_file": "ddi_data_package/stockley_validation_pairs.csv",
+    "csv_rows": 882,
+    "resolved": 813,
+    "unresolved": 69
+  },
+  "summaries": [
+    {
+      "set": "without_lithium_alias",
+      "pairs": 784,
+      "drugs": 365,
+      "outcome": {
+        "A_documented_only": {
+          "n": 784,
+          "k": 508,
+          "p": 0.6479591836734694,
+          "lo": 0.5766524463598108,
+          "hi": 0.7238216598704724
+        },
+        "D_documented_and_rules": {
+          "n": 784,
+          "k": 86,
+          "p": 0.1096938775510204,
+          "lo": 0.047531119066021234,
+          "hi": 0.17733117167951032
+        },
+        "B_rules_no_record": {
+          "n": 784,
+          "k": 9,
+          "p": 0.011479591836734694,
+          "lo": 0.001561547256097561,
+          "hi": 0.024979393955862295
+        },
+        "C_no_evidence": {
+          "n": 784,
+          "k": 181,
+          "p": 0.2308673469387755,
+          "lo": 0.16544628896323674,
+          "hi": 0.30565203231133203
+        }
+      },
+      "documented_total": {
+        "n": 784,
+        "k": 594,
+        "p": 0.7576530612244898,
+        "lo": 0.6826674284781455,
+        "hi": 0.8254245553643144
+      },
+      "any_rules_finding": {
+        "n": 784,
+        "k": 95,
+        "p": 0.1211734693877551,
+        "lo": 0.056811154834564725,
+        "hi": 0.19406377204884664
+      },
+      "rules_pairs_premise_sources": {
+        "any_stockley2010": 58,
+        "fda_only": 37
+      },
+      "rules_pairs_tag_decision": {
+        "not checkable": 28,
+        "match": 62,
+        "mismatch": 5
+      },
+      "tag_match_among_checkable": {
+        "n": 67,
+        "k": 62,
+        "p": 0.9253731343283582,
+        "lo": 0.8241596638655462,
+        "hi": 1.0
+      },
+      "tag_match_among_checkable_fda_only": {
+        "n": 26,
+        "k": 24,
+        "p": 0.9230769230769231,
+        "lo": 0.7221354166666667,
+        "hi": 1.0
+      },
+      "tag_addressability": {
+        "untagged": 358,
+        "not_addressable_by_rule_base": 237,
+        "addressable": 189
+      },
+      "headline_no_record": {
+        "pairs": 190,
+        "with_rules_finding": {
+          "n": 190,
+          "k": 9,
+          "p": 0.04736842105263158,
+          "lo": 0.006288325471698114,
+          "hi": 0.10833584337349397
+        },
+        "tag_match_among_checkable": {
+          "n": 7,
+          "k": 7,
+          "p": 1.0,
+          "lo": 1.0,
+          "hi": 1.0
+        },
+        "rules_finding_not_checkable": 2,
+        "no_record_by_addressability": {
+          "untagged": 113,
+          "not_addressable_by_rule_base": 49,
+          "addressable": 28
+        }
+      }
+    },
+    {
+      "set": "with_lithium_alias",
+      "pairs": 813,
+      "drugs": 367,
+      "outcome": {
+        "A_documented_only": {
+          "n": 813,
+          "k": 535,
+          "p": 0.6580565805658056,
+          "lo": 0.5786854342867668,
+          "hi": 0.7398039518369868
+        },
+        "D_documented_and_rules": {
+          "n": 813,
+          "k": 86,
+          "p": 0.1057810578105781,
+          "lo": 0.04777465540008717,
+          "hi": 0.17286417286417283
+        },
+        "B_rules_no_record": {
+          "n": 813,
+          "k": 9,
+          "p": 0.01107011070110701,
+          "lo": 0.001700039312207295,
+          "hi": 0.025230919573055368
+        },
+        "C_no_evidence": {
+          "n": 813,
+          "k": 183,
+          "p": 0.22509225092250923,
+          "lo": 0.15850729642419517,
+          "hi": 0.3009569217078168
+        }
+      },
+      "documented_total": {
+        "n": 813,
+        "k": 621,
+        "p": 0.7638376383763837,
+        "lo": 0.6884757096069869,
+        "hi": 0.8289959138842571
+      },
+      "any_rules_finding": {
+        "n": 813,
+        "k": 95,
+        "p": 0.11685116851168512,
+        "lo": 0.057213676660075645,
+        "hi": 0.18729098466279534
+      },
+      "rules_pairs_premise_sources": {
+        "any_stockley2010": 58,
+        "fda_only": 37
+      },
+      "rules_pairs_tag_decision": {
+        "not checkable": 28,
+        "match": 62,
+        "mismatch": 5
+      },
+      "tag_match_among_checkable": {
+        "n": 67,
+        "k": 62,
+        "p": 0.9253731343283582,
+        "lo": 0.8241596638655462,
+        "hi": 1.0
+      },
+      "tag_match_among_checkable_fda_only": {
+        "n": 26,
+        "k": 24,
+        "p": 0.9230769230769231,
+        "lo": 0.7221354166666667,
+        "hi": 1.0
+      },
+      "tag_addressability": {
+        "untagged": 370,
+        "not_addressable_by_rule_base": 254,
+        "addressable": 189
+      },
+      "headline_no_record": {
+        "pairs": 192,
+        "with_rules_finding": {
+          "n": 192,
+          "k": 9,
+          "p": 0.046875,
+          "lo": 0.008610090446579989,
+          "hi": 0.10640702007452817
+        },
+        "tag_match_among_checkable": {
+          "n": 7,
+          "k": 7,
+          "p": 1.0,
+          "lo": 1.0,
+          "hi": 1.0
+        },
+        "rules_finding_not_checkable": 2,
+        "no_record_by_addressability": {
+          "untagged": 114,
+          "not_addressable_by_rule_base": 50,
+          "addressable": 28
+        }
+      }
+    }
+  ]
+}
