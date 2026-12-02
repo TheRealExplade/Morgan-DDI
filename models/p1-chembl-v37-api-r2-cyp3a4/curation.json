@@ -1,0 +1,209 @@
+{
+  "input": "data/raw/chembl/cyp3a4_v37_api_r2_activities_raw.csv",
+  "sha256": "f27c603cb809424bc6cdd1327271b4bba6c999b8c594950295ad2f40c9da4f7a",
+  "endpoint": {
+    "target_id": "CHEMBL340",
+    "model_property": "experimental CYP3A4 inhibition",
+    "rule_value": "CYP3A",
+    "field": "cyp_inhibitor",
+    "assay_target": "\\b(?:cyp\\s*3a4|(?:cytochrome\\s+)?p\\s*450\\s*3a4)\\b",
+    "activity_type": "IC50",
+    "cutoff_nm": 10000.0
+  },
+  "columns": [
+    "Molecule ChEMBL ID",
+    "Molecule Name",
+    "Molecule Max Phase",
+    "Molecular Weight",
+    "#RO5 Violations",
+    "AlogP",
+    "Compound Key",
+    "Smiles",
+    "Standard Type",
+    "Standard Relation",
+    "Standard Value",
+    "Standard Units",
+    "pChEMBL Value",
+    "Data Validity Comment",
+    "Comment",
+    "Uo Units",
+    "Ligand Efficiency BEI",
+    "Ligand Efficiency LE",
+    "Ligand Efficiency LLE",
+    "Ligand Efficiency SEI",
+    "Potential Duplicate",
+    "Assay ChEMBL ID",
+    "Assay Description",
+    "Assay Type",
+    "BAO Format ID",
+    "BAO Label",
+    "Assay Organism",
+    "Assay Tissue ChEMBL ID",
+    "Assay Tissue Name",
+    "Assay Cell Type",
+    "Assay Subcellular Fraction",
+    "Assay Parameters",
+    "Assay Variant Accession",
+    "Assay Variant Mutation",
+    "Target ChEMBL ID",
+    "Target Name",
+    "Target Organism",
+    "Target Type",
+    "Document ChEMBL ID",
+    "Source ID",
+    "Source Name",
+    "Document Journal",
+    "Document Year",
+    "Cell ChEMBL ID",
+    "Properties",
+    "Action Type",
+    "Standard Text Value",
+    "Value",
+    "Modality"
+  ],
+  "rows": 12326,
+  "distinct_compounds": 9921,
+  "distinct_assays": 2801,
+  "raw_values": {
+    "Target ChEMBL ID": {
+      "CHEMBL340": 12326
+    },
+    "Standard Type": {
+      "IC50": 12326
+    },
+    "Standard Units": {
+      "nM": 12322,
+      "ug.mL-1": 4
+    },
+    "Standard Relation": {
+      "=": 6741,
+      ">": 5312,
+      "": 1,
+      "<": 215,
+      ">=": 33,
+      "<=": 20,
+      "~": 4
+    },
+    "Assay Type": {
+      "A": 10856,
+      "B": 1470
+    },
+    "BAO Label": {
+      "single protein format": 7799,
+      "tissue-based format": 559,
+      "assay format": 1284,
+      "microsome format": 2348,
+      "cell-based format": 297,
+      "cell membrane format": 24,
+      "organism-based format": 15
+    },
+    "Assay Organism": {
+      "Cavia porcellus": 4,
+      "Homo sapiens": 9882,
+      "": 2431,
+      "Canis lupus familiaris": 5,
+      "Rattus norvegicus": 4
+    },
+    "Source Name": {
+      "Scientific Literature": 10495,
+      "DrugMatrix": 38,
+      "Drugs for Neglected Diseases Initiative (DNDi)": 144,
+      "BindingDB Patent Bioactivity Data": 1362,
+      "SureChEMBL Patent Bioactivity Data": 236,
+      "SGC Frankfurt - Donated Chemical Probes": 2,
+      "AI-driven Structure-enabled Antiviral Platform (ASAP)": 9,
+      "EUbOPEN Chemogenomic Library Literature Data": 4,
+      "Chemical Probe data from Scientific Literature": 36
+    }
+  },
+  "missing_structures": 2,
+  "missing_compound_ids": 0,
+  "missing_standard_values": 0,
+  "missing_structure_ids": [
+    "CHEMBL6067487"
+  ],
+  "excluded_rows": {
+    "nonhuman_matrix": 53,
+    "assay_species_unverified": 2321,
+    "validity_flag": 156,
+    "endpoint_not_explicit": 1008,
+    "chembl_duplicate": 449,
+    "missing_structure": 2,
+    "time_dependent_endpoint": 213,
+    "invalid_measurement": 6
+  },
+  "eligible_assay_rows": 8118,
+  "eligible_assay_ids": 1981,
+  "eligible_compound_ids": 6909,
+  "excluded_compound_ids": 3012,
+  "measurement_distribution_nm": {
+    "<": {
+      "n": 131,
+      "quantiles": {
+        "min": 18.0,
+        "p10": 68.0,
+        "p25": 100.0,
+        "median": 1000.0,
+        "p75": 5000.0,
+        "p90": 10000.0,
+        "max": 50118.72
+      }
+    },
+    "<=": {
+      "n": 5,
+      "quantiles": {
+        "min": 200.0,
+        "p10": 200.0,
+        "p25": 200.0,
+        "median": 200.0,
+        "p75": 1000.0,
+        "p90": 12400.000000000002,
+        "max": 20000.0
+      }
+    },
+    "=": {
+      "n": 4203,
+      "quantiles": {
+        "min": 0.4,
+        "p10": 205.20000000000005,
+        "p25": 1200.0,
+        "median": 5000.0,
+        "p75": 14600.0,
+        "p90": 28760.000000000036,
+        "max": 100000.0
+      }
+    },
+    ">": {
+      "n": 3755,
+      "quantiles": {
+        "min": 5.0,
+        "p10": 10000.0,
+        "p25": 10000.0,
+        "median": 20000.0,
+        "p75": 39810.72,
+        "p90": 50000.0,
+        "max": 199526.23
+      }
+    },
+    ">=": {
+      "n": 24,
+      "quantiles": {
+        "min": 1000.0,
+        "p10": 2500.0,
+        "p25": 5000.0,
+        "median": 20000.0,
+        "p75": 30000.0,
+        "p90": 56393.0,
+        "max": 100000.0
+      }
+    }
+  },
+  "eligible_structures": 6909,
+  "ambiguous_structures": {
+    "conflicting_definite_votes": 195,
+    "only_undetermined_bounds": 187
+  },
+  "labelled_structures": 6527,
+  "positive": 2471,
+  "negative": 4056
+}

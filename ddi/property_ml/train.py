@@ -17,6 +17,7 @@ from rdkit import rdBase
 from sklearn.ensemble import RandomForestClassifier
 from sklearn.linear_model import LogisticRegression
 from sklearn.pipeline import make_pipeline
+from sklearn.svm import SVC
 from sklearn.preprocessing import StandardScaler
 
 from ddi.data.chem.features import N_BITS, RADIUS, REPRESENTATION_VERSION
@@ -31,6 +32,18 @@ MODEL_VERSION = "p1-chembl-cyp3a4-v1"
 DEFAULT_CSV = Path("data/raw/chembl/cyp3a4_activities_raw.csv")
 DEFAULT_OUT = Path("models") / MODEL_VERSION
 RUN_CACHE = Path(".cache/p1-chembl")
+
+
+def pip_freeze() -> list[str]:
+    """Pinned versions of the interpreter that produced this artifact."""
+    import subprocess
+    import sys
+    try:
+        out = subprocess.run([sys.executable, "-m", "pip", "freeze"],
+                             capture_output=True, text=True, timeout=180, check=True)
+        return [line for line in out.stdout.splitlines() if line.strip()]
+    except Exception as exc:                       # noqa: BLE001 - never fail a run over this
+        return [f"pip freeze unavailable: {exc}"]
 
 
 def write_json(path, value):
@@ -69,9 +82,44 @@ def dataset(path, cache_dir=None, endpoint: Endpoint = CYP3A4):
     return molecules, audits, summary, feature_arrays(molecules)
 
 
-def candidates(y):
+class SigmoidSVC:
+    """RBF SVC whose decision_function is exposed as a pseudo-probability.
+
+    Opt-in only (see DEFAULT_FAMILIES). probability=False on purpose: SVC's own
+    probability=True runs an internal 5-fold Platt fit, which the pipeline's
+    calibrator would then calibrate a second time, diverging from how every
+    other family is treated. Routing decision_function through a sigmoid means
+    logit() recovers the margin, so the existing LogisticRegression calibrator
+    performs ONE Platt fit, on the calibration fold, exactly as elsewhere.
+    """
+
+    def __init__(self, **kw):
+        self.kw = dict(kw)
+        self.svc = SVC(probability=False, **kw)
+
+    def get_params(self, deep=True):
+        return dict(self.kw)
+
+    def fit(self, x, y):
+        self.svc.fit(x, y)
+        return self
+
+    def predict_proba(self, x):
+        d = self.svc.decision_function(x)
+        p = 1.0 / (1.0 + np.exp(-np.clip(d, -30, 30)))
+        return np.column_stack([1.0 - p, p])
+
+
+# The committed grid. rbf_svm is NOT in it: it is a comparison family, enabled
+# only by --families, so the default run, its gate and its artifacts are
+# unchanged.
+DEFAULT_FAMILIES = ("descriptor", "random_forest", "xgboost")
+OPTIONAL_FAMILIES = ("rbf_svm",)
+
+
+def candidates(y, families: tuple[str, ...] = DEFAULT_FAMILIES):
     weights = float((y == 0).sum() / (y == 1).sum())
-    return {
+    grid = {
         "descriptor": [make_pipeline(StandardScaler(), LogisticRegression(
             class_weight="balanced", max_iter=2500, random_state=E.SEED))],
         "random_forest": [RandomForestClassifier(
@@ -81,19 +129,34 @@ def candidates(y):
             n_estimators=300, max_depth=depth, learning_rate=.04, min_child_weight=2,
             subsample=.85, colsample_bytree=.8, scale_pos_weight=weights, tree_method="hist",
             eval_metric="logloss", random_state=E.SEED, n_jobs=6) for depth in (4, 7)],
+        "rbf_svm": [SigmoidSVC(kernel="rbf", gamma="scale", C=c,
+                               class_weight="balanced", random_state=E.SEED)
+                    for c in (1, 5)],
     }
+    unknown = set(families) - set(grid)
+    if unknown:
+        raise ValueError(f"unknown families: {sorted(unknown)}")
+    # Preserve the grid's own order, so a family's position never depends on
+    # the order they were requested in.
+    return {k: v for k, v in grid.items() if k in set(families)}
 
 
 def parameters(model):
     if hasattr(model, "steps"):
         return {"type": "standard_scaler+logistic", "class_weight": "balanced", "C": 1}
+    if isinstance(model, SigmoidSVC):
+        # Handled separately: adding "gamma" to the shared allow-list below
+        # would also start recording XGBoost's own gamma and change the
+        # default artifacts.
+        return {"type": "rbf_svc+sigmoid", **model.get_params()}
     return {k: v for k, v in model.get_params().items()
             if k in {"n_estimators", "min_samples_leaf", "class_weight", "max_depth",
                      "learning_rate", "min_child_weight", "subsample", "colsample_bytree",
                      "scale_pos_weight", "tree_method", "random_state"}}
 
 
-def fit_setting(setting, arrays, y, groups, parts):
+def fit_setting(setting, arrays, y, groups, parts,
+                families: tuple[str, ...] = DEFAULT_FAMILIES):
     from sklearn.metrics import average_precision_score
 
     train, cal, val, test = (parts[k] for k in E.FOLDS)
@@ -101,7 +164,7 @@ def fit_setting(setting, arrays, y, groups, parts):
     similarities = {k: E.nearest(fps, parts[k], train) for k in ("validation", "test")}
     val_mask = similarities["validation"] >= MIN_TANIMOTO
     fit, report = {}, {}
-    for family, options in candidates(y[train]).items():
+    for family, options in candidates(y[train], families).items():
         print(f"{setting}: fitting {family}", flush=True)
         x = arrays["desc"] if family == "descriptor" else fps
         trials = []
@@ -187,7 +250,8 @@ def plot_evaluations(path, all_reports):
 
 
 def train(path: Path, out: Path, *, endpoint: Endpoint = CYP3A4,
-          version: str = MODEL_VERSION, cache_dir: Path | None = None):
+          version: str = MODEL_VERSION, cache_dir: Path | None = None,
+          families: tuple[str, ...] = DEFAULT_FAMILIES):
     if out.exists() and any(out.iterdir()):
         raise FileExistsError(f"Use a new output directory: {out}")
     molecules, audits, curation, arrays = dataset(path, cache_dir, endpoint)
@@ -209,7 +273,8 @@ def train(path: Path, out: Path, *, endpoint: Endpoint = CYP3A4,
                 splits[i][name] = f
         for row in splits:
             row.setdefault(name, "excluded")
-        models, estimators, winner, predictions[name] = fit_setting(name, arrays, y, groups, parts)
+        models, estimators, winner, predictions[name] = fit_setting(
+            name, arrays, y, groups, parts, families)
         report[name] = {"folds": {k: E.label_counts(y[parts[k]]) | {
             "groups": len(set(groups[parts[k]]))} for k in E.FOLDS},
             "excluded": len(y) - sum(map(len, parts.values())),
@@ -236,9 +301,13 @@ def train(path: Path, out: Path, *, endpoint: Endpoint = CYP3A4,
                 "dependencies": {"rdkit": rdBase.rdkitVersion, "numpy": np.__version__,
                                  "scipy": scipy.__version__, "sklearn": sklearn.__version__,
                                  "xgboost": xgboost.__version__, "joblib": joblib.__version__},
+                # Full environment pin: the six versions above do not capture a
+                # transitive change (e.g. a numpy major) that can move metrics.
+                "pip_freeze": pip_freeze(),
                 "seed": E.SEED, "min_tanimoto": MIN_TANIMOTO, "near_duplicate_tanimoto": E.NEAR,
                 "validation_precision_floor": E.MIN_PRECISION, "min_emitted": E.MIN_EMITTED,
                 "bootstrap_draws": E.BOOTSTRAPS, "selection_split": "scaffold",
+                **({} if tuple(families) == DEFAULT_FAMILIES else {"families": list(families)}),
                 "gate": "scaffold test >=15 in-domain emissions, precision >=.75, bootstrap precision "
                         "lower >=.65 and paired in-domain AP gain over descriptors lower >0",
                 **{k: selected[k] for k in ("family", "threshold", "eligible_for_rule_hypotheses")}}

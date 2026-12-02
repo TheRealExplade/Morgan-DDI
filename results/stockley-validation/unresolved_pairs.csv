@@ -1,0 +1,70 @@
+monograph,drug_a,drug_b,reason
+stockleys_02911,Cyclosporine,Clodronic acid,Clodronic acid: name not in store
+stockleys_02902,Cyclosporine,Berberine,Berberine: name not in store
+stockleys_02969,Cyclosporine,Trimetazidine,Trimetazidine: name not in store
+stockleys_02901,Cyclosporine,Benzbromarone,Benzbromarone: name not in store
+stockleys_03426,Pyridoxal phosphate,Theophylline,Pyridoxal phosphate: name not in store
+stockleys_03448,Vidarabine,Theophylline,Vidarabine: name not in store
+stockleys_02354,Vidarabine,Allopurinol,Vidarabine: name not in store
+stockleys_03340,Caffeine,Tobacco leaf,Tobacco leaf: name not in store
+stockleys_03334,Caffeine,(+)-menthol,(+)-menthol: name not in store
+stockleys_00295,Succinylcholine,Dexpanthenol,Dexpanthenol: name not in store
+stockleys_01519,Phenytoin,Sulthiame,Sulthiame: name not in store
+stockleys_03418,Theophylline,Pirenzepine,Pirenzepine: name not in store
+stockleys_03387,Theophylline,Enoximone,Enoximone: name not in store
+stockleys_03442,Theophylline,Teicoplanin,Teicoplanin: name not in store
+stockleys_03447,Theophylline,Trimetazidine,Trimetazidine: name not in store
+stockleys_03446,Theophylline,Tobacco leaf,Tobacco leaf: name not in store
+stockleys_03369,Theophylline,BCG vaccine,BCG vaccine: identity unresolved
+stockleys_00704,Lidocaine,Tobacco leaf,Tobacco leaf: name not in store
+stockleys_00441,Acetaminophen,Garlic,Garlic: identity ambiguous
+stockleys_00455,Acetaminophen,Tobacco leaf,Tobacco leaf: name not in store
+stockleys_02156,Olanzapine,Tobacco leaf,Tobacco leaf: name not in store
+stockleys_03681,Terfenadine,Betahistine,Betahistine: name not in store
+stockleys_00720,Mexiletine,Tobacco leaf,Tobacco leaf: name not in store
+stockleys_03459,Carbimazole,Bupropion,Carbimazole: name not in store
+stockleys_02548,Digoxin,Acipimox,Acipimox: name not in store
+stockleys_02667,Digoxin,Trimetazidine,Trimetazidine: name not in store
+stockleys_02664,Digoxin,Trapidil,Trapidil: name not in store
+stockleys_02627,Digoxin,Mizolastine,Mizolastine: name not in store
+stockleys_00610,Quinine,Tobacco leaf,Tobacco leaf: name not in store
+stockleys_02757,Cimetidine,Pirenzepine,Pirenzepine: name not in store
+stockleys_02143,Haloperidol,Tobacco leaf,Tobacco leaf: name not in store
+stockleys_00498,Albendazole,Diethylcarbamazine,Diethylcarbamazine: name not in store
+stockleys_01708,Erlotinib,Tobacco leaf,Tobacco leaf: name not in store
+stockleys_01734,Fluorouracil,Interferon alfa,Interferon alfa: name not in store
+stockleys_03454,Zafirlukast,Tobacco leaf,Tobacco leaf: name not in store
+stockleys_01711,Clodronic acid,Estramustine,Clodronic acid: name not in store
+stockleys_02200,Risperidone,Melperone,Melperone: name not in store
+stockleys_01778,Irinotecan,Tobacco leaf,Tobacco leaf: name not in store
+stockleys_01767,Irinotecan,Milk thistle,Milk thistle: identity ambiguous
+stockleys_03542,Oxazepam,Tianeptine,Tianeptine: name not in store
+stockleys_03680,Chlorothiazide,Benzbromarone,Benzbromarone: name not in store
+stockleys_00129,Ethanol,Levosimendan,Levosimendan: name not in store
+stockleys_00118,Ethanol,Glutethimide,Glutethimide: name not in store
+stockleys_00135,Ethanol,Methaqualone,Methaqualone: name not in store
+stockleys_00107,Ethanol,Cyproterone acetate,Cyproterone acetate: name not in store
+stockleys_00099,Ethanol,Carmofur,Carmofur: name not in store
+stockleys_00095,Ethanol,Calcium carbimide,Calcium carbimide: name not in store
+stockleys_00175,Ethanol,Tianeptine,Tianeptine: name not in store
+stockleys_00178,Ethanol,Trichloroethylene,Trichloroethylene: name not in store
+stockleys_01910,Amantadine,Tobacco leaf,Tobacco leaf: name not in store
+stockleys_02516,Levosimendan,Felodipine,Levosimendan: name not in store
+stockleys_01995,Acetylsalicylic acid,Fish oil,Fish oil: name not in store
+stockleys_02533,Hydrochlorothiazide,Moxonidine,Moxonidine: name not in store
+stockleys_01751,Hydroxyurea,Interferon alfa,Interferon alfa: name not in store
+stockleys_01669,Busulfan,Ketobemidone,Ketobemidone: name not in store
+stockleys_03042,Mycophenolic acid,Calcium polycarbophil,Calcium polycarbophil: name not in store
+stockleys_01879,Topotecan,Amrubicin,Amrubicin: name not in store
+stockleys_01868,Thalidomide,Interferon alfa,Interferon alfa: name not in store
+stockleys_01786,Melphalan,Interferon alfa,Interferon alfa: name not in store
+stockleys_03299,Melatonin,Tobacco leaf,Tobacco leaf: name not in store
+stockleys_00639,Amiodarone,Aprindine,Aprindine: name not in store
+stockleys_00678,Flecainide,Tobacco leaf,Tobacco leaf: name not in store
+stockleys_00670,Flecainide,Benziodarone,Benziodarone: name not in store
+stockleys_01964,Levodopa,Spiramycin,Spiramycin: name not in store
+stockleys_03737,Tolevamer,Sorbitol,Tolevamer: identity unresolved
+stockleys_00850,Cholestyramine,Fusidic acid,Fusidic acid: name not in store
+stockleys_03105,Cholestyramine,Acipimox,Acipimox: name not in store
+stockleys_02124,Glutethimide,Tobacco leaf,Glutethimide: name not in store; Tobacco leaf: name not in store
+stockleys_00558,Zinc oxide,Oxyquinoline,Zinc oxide: name not in store
