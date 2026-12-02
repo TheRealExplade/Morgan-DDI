@@ -1,0 +1,16 @@
+{
+  "n_boot": 1000,
+  "seed": 0,
+  "alpha": 0.05,
+  "unit": "chemical group (split manifest)",
+  "split": "models/drug-groups-rerun/split_manifest.csv",
+  "folders": [
+    "drug-groups-v1",
+    "drug-groups-rerun",
+    "drug-groups-xgb",
+    "drug-groups-xgb-control",
+    "drug-groups-xgb-deep",
+    "drug-groups-xgb-deep-control"
+  ],
+  "groups_in_test": 846
+}

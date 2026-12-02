@@ -1,0 +1,21 @@
+folder,classes,comparison,difference,lo,hi,interval_excludes_zero
+drug-groups-xgb,six_class,xgboost - random_forest,-0.0335,-0.055,-0.0051,True
+drug-groups-xgb,six_class,xgboost - rbf_svm,-0.0248,-0.0472,-0.004,True
+drug-groups-xgb,six_class,xgboost - linear_svm,0.014,-0.0141,0.0601,False
+drug-groups-xgb,six_class,xgboost - morgan_logistic,0.0284,0.0001,0.0576,True
+drug-groups-xgb,six_class,xgboost - selected,-0.0153,-0.0391,0.0106,False
+drug-groups-xgb,five_class_no_sert,xgboost - random_forest,-0.0387,-0.0646,-0.0048,True
+drug-groups-xgb,five_class_no_sert,xgboost - rbf_svm,-0.0283,-0.0554,-0.0028,True
+drug-groups-xgb,five_class_no_sert,xgboost - linear_svm,0.0143,-0.0189,0.0688,False
+drug-groups-xgb,five_class_no_sert,xgboost - morgan_logistic,0.0321,-0.0017,0.0679,False
+drug-groups-xgb,five_class_no_sert,xgboost - selected,-0.017,-0.0454,0.0141,False
+drug-groups-xgb-deep,six_class,xgboost - random_forest,-0.0292,-0.0642,0.0093,False
+drug-groups-xgb-deep,six_class,xgboost - rbf_svm,-0.0205,-0.0543,0.0095,False
+drug-groups-xgb-deep,six_class,xgboost - linear_svm,0.0183,-0.0203,0.0701,False
+drug-groups-xgb-deep,six_class,xgboost - morgan_logistic,0.0327,-0.0062,0.0681,False
+drug-groups-xgb-deep,six_class,xgboost - selected,-0.011,-0.0481,0.0242,False
+drug-groups-xgb-deep,five_class_no_sert,xgboost - random_forest,-0.0336,-0.0762,0.012,False
+drug-groups-xgb-deep,five_class_no_sert,xgboost - rbf_svm,-0.0232,-0.064,0.0141,False
+drug-groups-xgb-deep,five_class_no_sert,xgboost - linear_svm,0.0194,-0.0262,0.0823,False
+drug-groups-xgb-deep,five_class_no_sert,xgboost - morgan_logistic,0.0372,-0.0094,0.0815,False
+drug-groups-xgb-deep,five_class_no_sert,xgboost - selected,-0.0119,-0.0569,0.0302,False
