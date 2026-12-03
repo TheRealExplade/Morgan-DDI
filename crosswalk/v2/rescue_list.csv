@@ -1,0 +1,12 @@
+class,drug,reason
+opioids,codeine,Opioid analgesic; appears in N02A only inside combination products
+opioids,hydrocodone,Opioid analgesic; appears in N02A only inside combination products
+antineoplastics,abiraterone,Antineoplastic (CYP17 inhibitor); appears in L01 only via abiraterone / niraparib
+carbapenems,imipenem,Carbapenem; appears in J01DH only as imipenem / cilastatin (/ relebactam)
+antibacterials,imipenem,Carbapenem; appears in J01 only as imipenem / cilastatin (/ relebactam)
+antibacterials,dalfopristin,Streptogramin antibacterial; exists only as the Synercid combination
+antibacterials,quinupristin,Streptogramin antibacterial; exists only as the Synercid combination
+antimalarials,atovaquone,Antimalarial; appears only as atovaquone / proguanil
+antimalarials,lumefantrine,Antimalarial; appears only as artemether / lumefantrine
+antiretrovirals,bictegravir,HIV integrase inhibitor; appears only in bictegravir / emtricitabine / tenofovir alafenamide
+antiretrovirals,lopinavir,HIV protease inhibitor; appears only as lopinavir / ritonavir

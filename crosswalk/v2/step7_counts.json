@@ -1,0 +1,43 @@
+{
+ "headings_total": 3775,
+ "headings_with_class_token": 2249,
+ "headings_class_fully_resolved": 1455,
+ "step7_population": 1167,
+ "units": {
+  "v1": 93911,
+  "fix": 87828,
+  "v2": 88105
+ },
+ "unique_pairs": {
+  "v1": 87816,
+  "fix": 83879,
+  "v2": 84018
+ },
+ "v1_to_fix": {
+  "added": 0,
+  "removed": 6083
+ },
+ "fix_to_final": {
+  "added": 3699,
+  "removed": 3422
+ },
+ "v1_to_final": {
+  "added": 3699,
+  "removed": 9505
+ },
+ "antiretrovirals": {
+  "members_v1": 73,
+  "members_fix": 65,
+  "members_final": 35,
+  "v1_to_fix": {
+   "added": 0,
+   "removed": 16
+  },
+  "fix_to_final": {
+   "added": 0,
+   "removed": 60
+  }
+ },
+ "classes_changed_by_combination_fix": 21,
+ "classes_grown_by_combination_fix": 0
+}

@@ -1,0 +1,65 @@
+# token -> list of (system, class id). DEFINED FROM ATC / MED-RT NAMES ONLY. No Stockley outcome used.
+A='ATC'; E='EPC'
+CLASS_MAP={
+'nsaids':[(A,'M01A')],'coxibs':[(A,'M01AH')],'beta blockers':[(A,'C07')],
+'ssris':[(A,'N06AB')],'snris':[(E,'N0000175749')],'maois':[(A,'N06AF'),(A,'N06AG')],'mao b inhibitors':[(A,'N04BD')],
+'tricyclic antidepressants':[(A,'N06AA')],'antidepressants':[(A,'N06A')],
+'opioids':[(A,'N02A')],'protease inhibitors':[(A,'J05AE')],
+'antacids':[(A,'A02A')],'h2 receptor antagonists':[(A,'A02BA')],'proton pump inhibitors':[(A,'A02BC')],
+'calcium channel blockers':[(A,'C08')],'dihydropyridines':[(A,'C08CA')],'antidiabetics':[(A,'A10')],
+'corticosteroids':[(A,'H02AB')],'macrolides':[(A,'J01FA')],'quinolones':[(A,'J01M')],'antibacterials':[(A,'J01')],
+'penicillins':[(A,'J01C')],'cephalosporins':[(A,'J01DB'),(A,'J01DC'),(A,'J01DD'),(A,'J01DE')],'aminoglycosides':[(A,'J01G')],
+'tetracyclines':[(A,'J01A')],'carbapenems':[(A,'J01DH')],'sulfonamides':[(A,'J01E')],
+'statins':[(A,'C10AA')],'fibrates':[(A,'C10AB')],'bile acid binding resins':[(A,'C10AC')],
+'ace inhibitors':[(A,'C09A'),(A,'C09B')],'angiotensin ii receptor antagonists':[(A,'C09C'),(A,'C09D')],
+'antiepileptics':[(A,'N03A')],'neuromuscular blockers':[(A,'M03A')],
+'nrtis':[(A,'J05AF')],'nnrtis':[(A,'J05AG')],'antihistamines':[(A,'R06A')],
+'diuretics':[(A,'C03')],'loop diuretics':[(A,'C03C')],'thiazide diuretics':[(A,'C03A')],'potassium sparing diuretics':[(A,'C03D')],
+'phenothiazines':[(A,'N05AA'),(A,'N05AB'),(A,'N05AC')],'antipsychotics':[(A,'N05A')],
+'thyroid hormones':[(A,'H03AA')],'hormonal contraceptives':[(A,'G03A')],
+'combined hormonal contraceptives':[(A,'G03AA'),(A,'G03AB')],'progestogen only contraceptives':[(A,'G03AC')],
+'phosphodiesterase type 5 inhibitors':[(A,'G04BE')],'triptans':[(A,'N02CC')],'anticholinesterases':[(A,'N07AA')],
+'antineoplastics':[(A,'L01')],'barbiturates':[(A,'N03AA'),(A,'N05CA')],
+'anaesthetics general':[(A,'N01A')],'anaesthetics local':[(A,'N01B')],'local anaesthetics':[(A,'N01B')],
+'alpha blockers':[(A,'C02CA'),(A,'G04CA')],'taxanes':[(A,'L01CD')],'vinca alkaloids':[(A,'L01CA')],'anthracyclines':[(A,'L01DB')],
+'urinary antimuscarinics':[(A,'G04BD')],'salicylates':[(A,'N02BA')],'ergot derivatives':[(A,'N02CA')],
+'thiazolidinediones':[(A,'A10BG')],'sulfonylureas':[(A,'A10BB')],'dipeptidylpeptidase 4 inhibitors':[(A,'A10BH')],
+'alpha glucosidase inhibitors':[(A,'A10BF')],'biguanides':[(A,'A10BA')],'5 ht3 receptor antagonists':[(A,'A04AA')],
+'dopamine agonists':[(A,'N04BC')],'comt inhibitors':[(A,'N04BX')],'endothelin receptor antagonists':[(A,'C02KX')],
+'thrombin inhibitors':[(A,'B01AE')],'echinocandins':[(A,'J02AX')],'thiopurines':[(A,'L01BB')],
+'interferons':[(A,'L03AB')],'laxatives':[(A,'A06A')],'anabolic steroids':[(A,'A14A')],'androgens':[(A,'G03B')],
+'oestrogens':[(A,'G03C')],'bisphosphonates':[(A,'M05B')],'antiretrovirals':[(A,'J05')],'antimycobacterials':[(A,'J04')],
+'nitrates':[(A,'C01DA')],'platinum compounds':[(A,'L01XA')],'antimalarials':[(A,'P01B')],'anthelmintics':[(A,'P02')],
+'aromatase inhibitors':[(A,'L02BG')],'5 alpha reductase inhibitors':[(A,'G04CB')],'tyrosine kinase inhibitors':[(A,'L01E')],
+'immunoglobulins':[(A,'J06B')],'vaccines':[(A,'J07')],'uricosuric drugs':[(A,'M04AB')],'antigout drugs':[(A,'M04')],
+'thrombolytics':[(A,'B01AD')],'lmwhs':[(A,'B01AB')],'antiplatelet drugs':[(A,'B01AC')],
+'inotropes and vasopressors':[(A,'C01CA')],'iron compounds':[(A,'B03A')],'somatostatin analogues':[(A,'H01CB')],
+'leukotriene antagonists':[(A,'R03DC')],'antiarrhythmics':[(A,'C01B')],'class i antiarrhythmics':[(A,'C01BA'),(A,'C01BB'),(A,'C01BC'),(A,'C01BG')],
+'azoles':[(A,'J02AB'),(A,'J02AC')],'benzodiazepines':[(E,'N0000175694')],
+'rimas':[(A,'N06AG')],'coumarins':[(A,'B01AA')],'nitrosoureas':[(A,'L01AD')],'antiemetics':[(A,'A04A')],'cholera vaccines':[(A,'J07AE')],
+'dexamfetamine':[],  # placeholder never used
+}
+CLASS_MAP={k:v for k,v in CLASS_MAP.items() if v}
+# explicit out-of-scope (alcohol and food/beverage) and non-entity headings
+OUT_OF_SCOPE={'monosodium glutamate','alcohol','food','foods','fruit juices','grapefruit','grapefruit juice','grapefruit and other fruit juices','cheese','fish','cheese or fish','cheese or fish food','milk','tea','coffee','coffee or tea','orange juice','cranberry juice','dairy products','ice cream','ice cream food','mango fruit','mango fruit food','soya bean products','soya bean products food','vitamin k1 rich','vitamin k1 rich food','tyramine rich foods','tyramine rich drinks','dopa rich foods','cola drinks','beverages','enteral feeds','enteral feeds or food','enteral and parenteral nutrition','enteral and parenteral nutrition food','total parenteral nutrition','food or antacids','food or guar gum','edible fungi','dietary fibre','fibre','alcohol and','alcohol and or antirheumatics','herbal medicines or foods','tobacco or cannabis'}
+NON_ENTITY={'miscellaneous','drug','oral','topical','ocular','live','moderate','potent','inhibitors','substrates','directly acting','indirectly acting','centrally acting','enzyme inducing','tricyclic','tetracyclic','loop','conclusions','src','antagonistic','additive','hyperbaric','influenza','typhoid','cholera','yellow fever','drug interactions overview','mechanisms of drug interactions','pharmacokinetic interactions','drug absorption interactions','drug distribution interactions','biotransformation','drug metabolism interactions','drug excretion interactions','drug transporter proteins','pharmacodynamic interactions','additive or synergistic interactions','synergistic interactions','antagonistic or opposing interactions','opposing interactions','drug or neurotransmitter uptake interactions','neurotransmitter uptake interactions','drug herb interactions','drug food interactions','dialysis','dialysis or transfusion membranes','transfusion membranes','anaesthesia','potassium sparing','thiazide and related','loop thiazide and related'}
+UK_US_CURATED={ # rINN/BAN -> USAN; each accepted ONLY if the US name hits the store directly (checked at runtime)
+'paracetamol':'acetaminophen','adrenaline':'epinephrine','noradrenaline':'norepinephrine','salbutamol':'albuterol',
+'ciclosporin':'cyclosporine','glibenclamide':'glyburide','pethidine':'meperidine','frusemide':'furosemide','lignocaine':'lidocaine',
+'rifampicin':'rifampin','isoprenaline':'isoproterenol','glyceryl trinitrate':'nitroglycerin','thyroxine':'levothyroxine',
+'dexamfetamine':'dextroamphetamine','amfetamine':'amphetamine','levamfetamine':'levoamphetamine','colestyramine':'cholestyramine',
+'indometacin':'indomethacin','tiabendazole':'thiabendazole','suxamethonium':'succinylcholine','hydroxycarbamide':'hydroxyurea',
+'aciclovir':'acyclovir','mesalazine':'mesalamine','chlorphenamine':'chlorpheniramine','orciprenaline':'metaproterenol',
+'cloral hydrate':'chloral hydrate','lysergide':'lysergic acid diethylamide','dosulfepin':'dothiepin','sulfafurazole':'sulfisoxazole',
+'cefalexin':'cephalexin','cefalotin':'cephalothin','cefradine':'cephradine','bendroflumethiazide':'bendroflumethiazide',
+'amoxicillin':'amoxicillin','trimethoprim':'trimethoprim','methylthioninium chloride':'methylene blue','liquorice':'licorice',
+'meclozine':'meclizine','levomepromazine':'methotrimeprazine','mepacrine':'quinacrine','mesuximide':'methsuximide',
+'moracizine':'moricizine','nicotinic acid':'niacin','simeticone':'simethicone','thiomersal':'thimerosal','trimetaphan':'trimethaphan',
+'tiotixene':'thiothixene','diprophylline':'dyphylline','chlormethine':'mechlorethamine','hexamethylmelamine':'altretamine',
+'ciclopirox':'ciclopirox','retigabine':'ezogabine','salcatonin':'calcitonin','hydroxyquinoline':'oxyquinoline','oxitropium':'oxitropium',
+'sodium cromoglicate':'cromolyn','sodium edetate':'edetate disodium','ecothiopate iodide':'echothiophate','metamizole sodium':'metamizole',
+'ursodiol':'ursodeoxycholic acid','ketobemidone':'ketobemidone','clomethiazole':'chlormethiazole','dipyrone':'metamizole',
+'zinc sulphate':'zinc sulfate','aluminium hydroxide':'aluminum hydroxide','betacarotene':'beta carotene','vitamin c':'ascorbic acid',
+'oestradiol':'estradiol','ethinylestradiol':'ethinyl estradiol','sulphasalazine':'sulfasalazine','flucloxacillin':'floxacillin',
+}
+ORTHO=[('oestr','estr'),('anaesth','anesth'),('haem','hem'),('sulph','sulf'),('aluminium','aluminum'),('ae','e'),('oe','e')]
