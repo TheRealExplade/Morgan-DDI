@@ -106,3 +106,32 @@ def test_build_aligns_columns_across_kinds():
     assert t.mat["inh"].shape[1] == t.mat["sub"].shape[1] == t.mat["ind"].shape[1]
     assert t.mat["tinh"].shape[1] == t.mat["tsub"].shape[1]
     assert t.lookup_count(np.array([(0, 1), (2, 3), (0, 3)])).tolist() == [1.0, 1.0, 0.0]
+
+
+def test_exclusion_mask_drops_same_skeleton_and_near_duplicates():
+    from ddi.evalh import ablation_p1 as P
+    keys = ["AAAAAAAAAAAAAA-SSSSSSSSSS-N", "AAAAAAAAAAAAAA-TTTTTTTTTT-N",   # same skeleton as held
+            "BBBBBBBBBBBBBB-SSSSSSSSSS-N", "CCCCCCCCCCCCCC-SSSSSSSSSS-N"]
+    fps = np.zeros((4, 64), np.uint8)
+    fps[0, :10] = 1
+    fps[1, 20:30] = 1
+    fps[2, :10] = 1            # identical fingerprint to row 0: near-duplicate by similarity
+    fps[2, 10] = 1
+    fps[3, 40:50] = 1          # unrelated
+    held_fps = np.zeros((1, 64), np.uint8)
+    held_fps[0, :10] = 1
+    drop, by_skel, by_sim = P.exclusion_mask(keys, fps, {"AAAAAAAAAAAAAA"}, held_fps)
+    assert drop.tolist() == [True, True, True, False]
+    assert by_skel.tolist() == [True, True, False, False]
+    assert by_sim[2] and not by_sim[3]
+
+
+def test_gate_fails_on_any_single_condition():
+    from ddi.evalh import ablation_p1 as P
+    ok_test = {"emitted": 40, "accepted_precision": 0.8,
+               "in_domain": {"ci95": {"precision": [0.7], "auprc_minus_descriptor": [0.05]}}}
+    assert P.gate({"threshold": 0.6}, ok_test)[0]
+    assert not P.gate({"threshold": None}, ok_test)[0]
+    assert not P.gate({"threshold": 0.6}, {**ok_test, "emitted": 14})[0]
+    low = {**ok_test, "in_domain": {"ci95": {"precision": [0.6], "auprc_minus_descriptor": [0.05]}}}
+    assert not P.gate({"threshold": 0.6}, low)[0]

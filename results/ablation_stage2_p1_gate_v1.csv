@@ -1,0 +1,4 @@
+grouping,model,n_heldout_drugs,selected_family,emitted,precision,precision_lower,ap_gain_over_descriptor_lower,gate_pass,threshold,seed,n_heldout_with_fingerprint,n_export_before,n_export_dropped,n_dropped_by_skeleton,n_dropped_by_similarity_only,n_export_after,max_tanimoto_heldout_to_training_export,n_test,n_test_in_domain,failed_conditions,fit_seconds
+both,p1-chembl-v37-api-r2-cyp3a4,0,random_forest,262,0.8854961832061069,0.8159148917444112,0.12888277500982598,True,0.6443414492336824,20261123,,,,,,,,,,,
+butina,p1-stage2-butina-heldout-excluded,456,random_forest,198,0.8282828282828283,0.7011622891104294,0.005429658649866535,True,0.6601857210896763,20261123,456,6527,24,23,1,6503,0.8485,1357,1201,,6
+fpident,p1-stage2-fpident-heldout-excluded,453,random_forest,238,0.7899159663865546,0.7344893059055922,0.11613879975329724,True,0.556250867353105,20261123,444,6527,47,42,5,6480,0.8387,1307,1094,,6
