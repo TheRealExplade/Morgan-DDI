@@ -1,0 +1,274 @@
+config,name,status,setting,grouping,stratum,population,label,seed,n_pairs,n_positive,prevalence,auroc,auroc_lo,auroc_hi,auprc,auprc_lo,auprc_hi,n_drugs_effective,n_boot
+A5,P2 fingerprints only,run,S0,butina,controlled,in_domain,label_major,0,48743,4033,0.08274,0.747723,0.724308,0.76982,0.235209,0.195317,0.281426,812,1000
+A6,P2 + retrieved properties,run,S0,butina,controlled,in_domain,label_major,0,48743,4033,0.08274,0.750799,0.72736,0.773004,0.244436,0.204444,0.290889,812,1000
+A1,degree only,run,S0,butina,controlled,in_domain,label_major,0,48743,4033,0.08274,0.795464,0.77265,0.817089,0.294206,0.260726,0.333278,812,1000
+CLSDEG-L2,"class-level degree, ATC level 2",run,S0,butina,controlled,in_domain,label_major,0,48743,4033,0.08274,0.663451,0.634094,0.691067,0.160952,0.135542,0.19201,812,1000
+A7,P2 + retrieved + predicted,run,S0,butina,controlled,in_domain,label_major,0,48743,4033,0.08274,0.752255,0.728479,0.775519,0.25189,0.211827,0.296508,812,1000
+A10-lex,"A10 declared lexicographic ranking (X1 tier, then A7 probability)",run,S0,butina,controlled,in_domain,label_major,0,48743,4033,0.08274,0.752394,0.729021,0.775375,0.250035,0.211478,0.292021,812,1000
+A5,P2 fingerprints only,run,S0,butina,full,characterised,label_major,0,2418,1285,0.531431,0.834009,0.795579,0.865797,0.84929,0.798162,0.892353,194,1000
+A6,P2 + retrieved properties,run,S0,butina,full,characterised,label_major,0,2418,1285,0.531431,0.876388,0.846675,0.903386,0.885559,0.842933,0.919165,194,1000
+A1,degree only,run,S0,butina,full,characterised,label_major,0,2418,1285,0.531431,0.799394,0.755999,0.838223,0.806506,0.750113,0.855352,194,1000
+CLSDEG-L2,"class-level degree, ATC level 2",run,S0,butina,full,characterised,label_major,0,2418,1285,0.531431,0.596875,0.535091,0.656699,0.638659,0.561667,0.713589,194,1000
+A7,P2 + retrieved + predicted,run,S0,butina,full,characterised,label_major,0,2418,1285,0.531431,0.874611,0.84496,0.901788,0.881347,0.839143,0.914806,194,1000
+A5,P2 fingerprints only,run,S0,butina,controlled,characterised,label_major,0,465,128,0.275269,0.794024,0.697502,0.868907,0.614728,0.445071,0.776549,80,1000
+A6,P2 + retrieved properties,run,S0,butina,controlled,characterised,label_major,0,465,128,0.275269,0.829435,0.736247,0.90181,0.705551,0.54551,0.842219,80,1000
+A1,degree only,run,S0,butina,controlled,characterised,label_major,0,465,128,0.275269,0.732984,0.607585,0.832876,0.530746,0.331024,0.759631,80,1000
+CLSDEG-L2,"class-level degree, ATC level 2",run,S0,butina,controlled,characterised,label_major,0,465,128,0.275269,0.530902,0.418745,0.635943,0.308634,0.213367,0.47134,80,1000
+A7,P2 + retrieved + predicted,run,S0,butina,controlled,characterised,label_major,0,465,128,0.275269,0.827453,0.73183,0.90051,0.690966,0.514818,0.838854,80,1000
+A5,P2 fingerprints only,run,S0,butina,controlled,in_domain,label_major,1,48743,4033,0.08274,0.739513,0.714868,0.762632,0.223472,0.187126,0.263747,812,1000
+A6,P2 + retrieved properties,run,S0,butina,controlled,in_domain,label_major,1,48743,4033,0.08274,0.745069,0.720869,0.768432,0.242398,0.203672,0.287509,812,1000
+A1,degree only,run,S0,butina,controlled,in_domain,label_major,1,48743,4033,0.08274,0.795464,0.77265,0.817089,0.294206,0.260726,0.333278,812,1000
+CLSDEG-L2,"class-level degree, ATC level 2",run,S0,butina,controlled,in_domain,label_major,1,48743,4033,0.08274,0.663451,0.634094,0.691067,0.160952,0.135542,0.19201,812,1000
+A7,P2 + retrieved + predicted,run,S0,butina,controlled,in_domain,label_major,1,48743,4033,0.08274,0.750357,0.726949,0.773566,0.247537,0.206938,0.295508,812,1000
+A10-lex,"A10 declared lexicographic ranking (X1 tier, then A7 probability)",run,S0,butina,controlled,in_domain,label_major,1,48743,4033,0.08274,0.750248,0.72674,0.773749,0.244844,0.206512,0.288866,812,1000
+A5,P2 fingerprints only,run,S0,butina,full,characterised,label_major,1,2418,1285,0.531431,0.829951,0.79034,0.86499,0.843275,0.789553,0.888739,194,1000
+A6,P2 + retrieved properties,run,S0,butina,full,characterised,label_major,1,2418,1285,0.531431,0.87534,0.844096,0.902962,0.883119,0.841498,0.917367,194,1000
+A1,degree only,run,S0,butina,full,characterised,label_major,1,2418,1285,0.531431,0.799394,0.755999,0.838223,0.806506,0.750113,0.855352,194,1000
+CLSDEG-L2,"class-level degree, ATC level 2",run,S0,butina,full,characterised,label_major,1,2418,1285,0.531431,0.596875,0.535091,0.656699,0.638659,0.561667,0.713589,194,1000
+A7,P2 + retrieved + predicted,run,S0,butina,full,characterised,label_major,1,2418,1285,0.531431,0.871993,0.84304,0.901353,0.877895,0.835905,0.913323,194,1000
+A5,P2 fingerprints only,run,S0,butina,controlled,characterised,label_major,1,465,128,0.275269,0.788587,0.683128,0.870872,0.604593,0.426174,0.779772,80,1000
+A6,P2 + retrieved properties,run,S0,butina,controlled,characterised,label_major,1,465,128,0.275269,0.827279,0.727123,0.903137,0.71235,0.552151,0.851971,80,1000
+A1,degree only,run,S0,butina,controlled,characterised,label_major,1,465,128,0.275269,0.732984,0.607585,0.832876,0.530746,0.331024,0.759631,80,1000
+CLSDEG-L2,"class-level degree, ATC level 2",run,S0,butina,controlled,characterised,label_major,1,465,128,0.275269,0.530902,0.418745,0.635943,0.308634,0.213367,0.47134,80,1000
+A7,P2 + retrieved + predicted,run,S0,butina,controlled,characterised,label_major,1,465,128,0.275269,0.830629,0.735995,0.90751,0.720139,0.553898,0.859565,80,1000
+A5,P2 fingerprints only,run,S0,butina,controlled,in_domain,label_major,2,48743,4033,0.08274,0.750135,0.727918,0.772367,0.241794,0.20306,0.285755,812,1000
+A6,P2 + retrieved properties,run,S0,butina,controlled,in_domain,label_major,2,48743,4033,0.08274,0.751248,0.728186,0.773146,0.253487,0.211613,0.298483,812,1000
+A1,degree only,run,S0,butina,controlled,in_domain,label_major,2,48743,4033,0.08274,0.795464,0.77265,0.817089,0.294206,0.260726,0.333278,812,1000
+CLSDEG-L2,"class-level degree, ATC level 2",run,S0,butina,controlled,in_domain,label_major,2,48743,4033,0.08274,0.663451,0.634094,0.691067,0.160952,0.135542,0.19201,812,1000
+A7,P2 + retrieved + predicted,run,S0,butina,controlled,in_domain,label_major,2,48743,4033,0.08274,0.750108,0.726003,0.772761,0.251952,0.212359,0.299,812,1000
+A10-lex,"A10 declared lexicographic ranking (X1 tier, then A7 probability)",run,S0,butina,controlled,in_domain,label_major,2,48743,4033,0.08274,0.750221,0.726363,0.772834,0.250481,0.212032,0.293666,812,1000
+A5,P2 fingerprints only,run,S0,butina,full,characterised,label_major,2,2418,1285,0.531431,0.831313,0.793535,0.865995,0.842476,0.789497,0.888117,194,1000
+A6,P2 + retrieved properties,run,S0,butina,full,characterised,label_major,2,2418,1285,0.531431,0.874566,0.845362,0.902009,0.881187,0.838065,0.917155,194,1000
+A1,degree only,run,S0,butina,full,characterised,label_major,2,2418,1285,0.531431,0.799394,0.755999,0.838223,0.806506,0.750113,0.855352,194,1000
+CLSDEG-L2,"class-level degree, ATC level 2",run,S0,butina,full,characterised,label_major,2,2418,1285,0.531431,0.596875,0.535091,0.656699,0.638659,0.561667,0.713589,194,1000
+A7,P2 + retrieved + predicted,run,S0,butina,full,characterised,label_major,2,2418,1285,0.531431,0.872819,0.842442,0.900667,0.878676,0.834147,0.913785,194,1000
+A5,P2 fingerprints only,run,S0,butina,controlled,characterised,label_major,2,465,128,0.275269,0.776764,0.674656,0.859649,0.589039,0.4119,0.764866,80,1000
+A6,P2 + retrieved properties,run,S0,butina,controlled,characterised,label_major,2,465,128,0.275269,0.826977,0.728023,0.902977,0.706918,0.530073,0.852528,80,1000
+A1,degree only,run,S0,butina,controlled,characterised,label_major,2,465,128,0.275269,0.732984,0.607585,0.832876,0.530746,0.331024,0.759631,80,1000
+CLSDEG-L2,"class-level degree, ATC level 2",run,S0,butina,controlled,characterised,label_major,2,465,128,0.275269,0.530902,0.418745,0.635943,0.308634,0.213367,0.47134,80,1000
+A7,P2 + retrieved + predicted,run,S0,butina,controlled,characterised,label_major,2,465,128,0.275269,0.838916,0.7468,0.912215,0.713765,0.531679,0.855364,80,1000
+A5,P2 fingerprints only,run,S1,butina,controlled,in_domain,label_major,0,92874,5837,0.062849,0.674085,0.633239,0.715165,0.148491,0.106889,0.200864,928,1000
+A6,P2 + retrieved properties,run,S1,butina,controlled,in_domain,label_major,0,92874,5837,0.062849,0.699521,0.658857,0.737435,0.172392,0.122881,0.226563,928,1000
+A1,degree only,run,S1,butina,controlled,in_domain,label_major,0,92874,5837,0.062849,0.723237,0.697343,0.746661,0.122096,0.098028,0.146874,928,1000
+CLSDEG-L2,"class-level degree, ATC level 2",run,S1,butina,controlled,in_domain,label_major,0,92874,5837,0.062849,0.638085,0.596553,0.676774,0.112046,0.084805,0.143434,928,1000
+A7,P2 + retrieved + predicted,run,S1,butina,controlled,in_domain,label_major,0,92874,5837,0.062849,0.707887,0.670421,0.74257,0.175178,0.1264,0.232863,928,1000
+A10-lex,"A10 declared lexicographic ranking (X1 tier, then A7 probability)",run,S1,butina,controlled,in_domain,label_major,0,92874,5837,0.062849,0.708506,0.670524,0.743814,0.175461,0.133712,0.223449,928,1000
+A5,P2 fingerprints only,run,S1,butina,full,characterised,label_major,0,3415,1505,0.440703,0.637777,0.587852,0.699374,0.551156,0.418393,0.711334,215,1000
+A6,P2 + retrieved properties,run,S1,butina,full,characterised,label_major,0,3415,1505,0.440703,0.749465,0.697659,0.801613,0.726259,0.614391,0.817736,215,1000
+A1,degree only,run,S1,butina,full,characterised,label_major,0,3415,1505,0.440703,0.685723,0.635365,0.743642,0.588864,0.444485,0.72231,215,1000
+CLSDEG-L2,"class-level degree, ATC level 2",run,S1,butina,full,characterised,label_major,0,3415,1505,0.440703,0.533516,0.435663,0.62998,0.489247,0.356689,0.636594,215,1000
+A7,P2 + retrieved + predicted,run,S1,butina,full,characterised,label_major,0,3415,1505,0.440703,0.759835,0.709302,0.808693,0.731753,0.627729,0.819792,215,1000
+A5,P2 fingerprints only,run,S1,butina,controlled,characterised,label_major,0,869,190,0.218642,0.555507,0.468358,0.651234,0.243953,0.140261,0.411111,91,1000
+A6,P2 + retrieved properties,run,S1,butina,controlled,characterised,label_major,0,869,190,0.218642,0.68997,0.575371,0.79159,0.490617,0.297378,0.678695,91,1000
+A1,degree only,run,S1,butina,controlled,characterised,label_major,0,869,190,0.218642,0.675378,0.555646,0.773084,0.314222,0.163611,0.487977,91,1000
+CLSDEG-L2,"class-level degree, ATC level 2",run,S1,butina,controlled,characterised,label_major,0,869,190,0.218642,0.527017,0.402465,0.646187,0.244809,0.140413,0.387509,91,1000
+A7,P2 + retrieved + predicted,run,S1,butina,controlled,characterised,label_major,0,869,190,0.218642,0.711612,0.609938,0.787772,0.520524,0.307952,0.696005,91,1000
+A5,P2 fingerprints only,run,S1,butina,controlled,in_domain,label_major,1,92874,5837,0.062849,0.699875,0.660426,0.738593,0.164381,0.116591,0.218527,928,1000
+A6,P2 + retrieved properties,run,S1,butina,controlled,in_domain,label_major,1,92874,5837,0.062849,0.698381,0.657095,0.737516,0.166828,0.119472,0.219492,928,1000
+A1,degree only,run,S1,butina,controlled,in_domain,label_major,1,92874,5837,0.062849,0.723237,0.697343,0.746661,0.122096,0.098028,0.146874,928,1000
+CLSDEG-L2,"class-level degree, ATC level 2",run,S1,butina,controlled,in_domain,label_major,1,92874,5837,0.062849,0.638085,0.596553,0.676774,0.112046,0.084805,0.143434,928,1000
+A7,P2 + retrieved + predicted,run,S1,butina,controlled,in_domain,label_major,1,92874,5837,0.062849,0.674501,0.638192,0.711482,0.155217,0.111821,0.205992,928,1000
+A10-lex,"A10 declared lexicographic ranking (X1 tier, then A7 probability)",run,S1,butina,controlled,in_domain,label_major,1,92874,5837,0.062849,0.67519,0.639014,0.711733,0.155335,0.117008,0.197106,928,1000
+A5,P2 fingerprints only,run,S1,butina,full,characterised,label_major,1,3415,1505,0.440703,0.663909,0.612747,0.725673,0.570496,0.431379,0.733436,215,1000
+A6,P2 + retrieved properties,run,S1,butina,full,characterised,label_major,1,3415,1505,0.440703,0.759465,0.70917,0.8127,0.739675,0.628693,0.830948,215,1000
+A1,degree only,run,S1,butina,full,characterised,label_major,1,3415,1505,0.440703,0.685723,0.635365,0.743642,0.588864,0.444485,0.72231,215,1000
+CLSDEG-L2,"class-level degree, ATC level 2",run,S1,butina,full,characterised,label_major,1,3415,1505,0.440703,0.533516,0.435663,0.62998,0.489247,0.356689,0.636594,215,1000
+A7,P2 + retrieved + predicted,run,S1,butina,full,characterised,label_major,1,3415,1505,0.440703,0.768726,0.71571,0.816986,0.754195,0.650824,0.83557,215,1000
+A5,P2 fingerprints only,run,S1,butina,controlled,characterised,label_major,1,869,190,0.218642,0.601543,0.495752,0.69047,0.270536,0.148359,0.465365,91,1000
+A6,P2 + retrieved properties,run,S1,butina,controlled,characterised,label_major,1,869,190,0.218642,0.694841,0.58965,0.790002,0.507009,0.302701,0.683476,91,1000
+A1,degree only,run,S1,butina,controlled,characterised,label_major,1,869,190,0.218642,0.675378,0.555646,0.773084,0.314222,0.163611,0.487977,91,1000
+CLSDEG-L2,"class-level degree, ATC level 2",run,S1,butina,controlled,characterised,label_major,1,869,190,0.218642,0.527017,0.402465,0.646187,0.244809,0.140413,0.387509,91,1000
+A7,P2 + retrieved + predicted,run,S1,butina,controlled,characterised,label_major,1,869,190,0.218642,0.705496,0.577919,0.805282,0.537409,0.317236,0.717584,91,1000
+A5,P2 fingerprints only,run,S1,butina,controlled,in_domain,label_major,2,92874,5837,0.062849,0.682743,0.640987,0.723378,0.150713,0.104495,0.206149,928,1000
+A6,P2 + retrieved properties,run,S1,butina,controlled,in_domain,label_major,2,92874,5837,0.062849,0.696318,0.654062,0.738108,0.166449,0.118435,0.219985,928,1000
+A1,degree only,run,S1,butina,controlled,in_domain,label_major,2,92874,5837,0.062849,0.723237,0.697343,0.746661,0.122096,0.098028,0.146874,928,1000
+CLSDEG-L2,"class-level degree, ATC level 2",run,S1,butina,controlled,in_domain,label_major,2,92874,5837,0.062849,0.638085,0.596553,0.676774,0.112046,0.084805,0.143434,928,1000
+A7,P2 + retrieved + predicted,run,S1,butina,controlled,in_domain,label_major,2,92874,5837,0.062849,0.680506,0.644962,0.718143,0.158742,0.111561,0.213559,928,1000
+A10-lex,"A10 declared lexicographic ranking (X1 tier, then A7 probability)",run,S1,butina,controlled,in_domain,label_major,2,92874,5837,0.062849,0.681211,0.645312,0.718991,0.158908,0.119174,0.20428,928,1000
+A5,P2 fingerprints only,run,S1,butina,full,characterised,label_major,2,3415,1505,0.440703,0.668066,0.619243,0.724093,0.580998,0.442115,0.738886,215,1000
+A6,P2 + retrieved properties,run,S1,butina,full,characterised,label_major,2,3415,1505,0.440703,0.750923,0.699635,0.80294,0.735284,0.626228,0.824249,215,1000
+A1,degree only,run,S1,butina,full,characterised,label_major,2,3415,1505,0.440703,0.685723,0.635365,0.743642,0.588864,0.444485,0.72231,215,1000
+CLSDEG-L2,"class-level degree, ATC level 2",run,S1,butina,full,characterised,label_major,2,3415,1505,0.440703,0.533516,0.435663,0.62998,0.489247,0.356689,0.636594,215,1000
+A7,P2 + retrieved + predicted,run,S1,butina,full,characterised,label_major,2,3415,1505,0.440703,0.761816,0.711637,0.809639,0.738934,0.6311,0.830088,215,1000
+A5,P2 fingerprints only,run,S1,butina,controlled,characterised,label_major,2,869,190,0.218642,0.591772,0.493045,0.681314,0.261707,0.143723,0.450827,91,1000
+A6,P2 + retrieved properties,run,S1,butina,controlled,characterised,label_major,2,869,190,0.218642,0.685257,0.576028,0.777332,0.507997,0.292272,0.687839,91,1000
+A1,degree only,run,S1,butina,controlled,characterised,label_major,2,869,190,0.218642,0.675378,0.555646,0.773084,0.314222,0.163611,0.487977,91,1000
+CLSDEG-L2,"class-level degree, ATC level 2",run,S1,butina,controlled,characterised,label_major,2,869,190,0.218642,0.527017,0.402465,0.646187,0.244809,0.140413,0.387509,91,1000
+A7,P2 + retrieved + predicted,run,S1,butina,controlled,characterised,label_major,2,869,190,0.218642,0.705031,0.600048,0.782708,0.510057,0.29563,0.68534,91,1000
+A5,P2 fingerprints only,run,S2,butina,controlled,in_domain,label_major,0,6540,314,0.048012,0.625015,0.552072,0.700311,0.084292,0.043917,0.156974,116,1000
+A6,P2 + retrieved properties,run,S2,butina,controlled,in_domain,label_major,0,6540,314,0.048012,0.629729,0.554514,0.702982,0.08332,0.045015,0.163277,116,1000
+A1,degree only,run,S2,butina,controlled,in_domain,label_major,0,6540,314,0.048012,0.5,0.5,0.5,0.048012,0.028923,0.070542,116,1000
+CLSDEG-L2,"class-level degree, ATC level 2",run,S2,butina,controlled,in_domain,label_major,0,6540,314,0.048012,0.662037,0.571516,0.743277,0.087014,0.054449,0.144769,116,1000
+A7,P2 + retrieved + predicted,run,S2,butina,controlled,in_domain,label_major,0,6540,314,0.048012,0.648091,0.576157,0.720267,0.085522,0.045433,0.163069,116,1000
+A10-lex,"A10 declared lexicographic ranking (X1 tier, then A7 probability)",run,S2,butina,controlled,in_domain,label_major,0,6540,314,0.048012,0.64869,0.575789,0.719862,0.079742,0.045391,0.148766,116,1000
+A5,P2 fingerprints only,run,S2,butina,full,characterised,label_major,0,166,55,0.331325,0.538739,0.35955,0.710361,0.378702,0.204285,0.638753,21,1000
+A6,P2 + retrieved properties,run,S2,butina,full,characterised,label_major,0,166,55,0.331325,0.648403,0.486966,0.81623,0.535731,0.265632,0.788028,21,1000
+A1,degree only,run,S2,butina,full,characterised,label_major,0,166,55,0.331325,0.5,0.5,0.5,0.331325,0.160193,0.556516,21,1000
+CLSDEG-L2,"class-level degree, ATC level 2",run,S2,butina,full,characterised,label_major,0,166,55,0.331325,0.508026,0.248922,0.71896,0.348389,0.150484,0.659457,21,1000
+A7,P2 + retrieved + predicted,run,S2,butina,full,characterised,label_major,0,166,55,0.331325,0.694103,0.515501,0.862995,0.58911,0.317878,0.838793,21,1000
+A5,P2 fingerprints only,run,S2,butina,controlled,characterised,label_major,0,55,7,0.127273,0.690476,0.306173,0.995641,0.28118,0.05,0.981877,11,962
+A6,P2 + retrieved properties,run,S2,butina,controlled,characterised,label_major,0,55,7,0.127273,0.700893,0.139547,1.0,0.293366,0.044457,1.0,11,962
+A1,degree only,run,S2,butina,controlled,characterised,label_major,0,55,7,0.127273,0.5,0.5,0.5,0.127273,0.02,0.3125,11,962
+CLSDEG-L2,"class-level degree, ATC level 2",run,S2,butina,controlled,characterised,label_major,0,55,7,0.127273,0.541667,0.155801,0.869565,0.150106,0.030303,0.526147,11,962
+A7,P2 + retrieved + predicted,run,S2,butina,controlled,characterised,label_major,0,55,7,0.127273,0.671131,0.120049,0.958311,0.211171,0.045455,0.820699,11,962
+A5,P2 fingerprints only,run,S2,butina,controlled,in_domain,label_major,1,6540,314,0.048012,0.629162,0.555182,0.708484,0.091722,0.042785,0.182644,116,1000
+A6,P2 + retrieved properties,run,S2,butina,controlled,in_domain,label_major,1,6540,314,0.048012,0.627517,0.550482,0.702031,0.083003,0.042476,0.165372,116,1000
+A1,degree only,run,S2,butina,controlled,in_domain,label_major,1,6540,314,0.048012,0.5,0.5,0.5,0.048012,0.028923,0.070542,116,1000
+CLSDEG-L2,"class-level degree, ATC level 2",run,S2,butina,controlled,in_domain,label_major,1,6540,314,0.048012,0.662037,0.571516,0.743277,0.087014,0.054449,0.144769,116,1000
+A7,P2 + retrieved + predicted,run,S2,butina,controlled,in_domain,label_major,1,6540,314,0.048012,0.641801,0.566016,0.710672,0.087724,0.042379,0.17137,116,1000
+A10-lex,"A10 declared lexicographic ranking (X1 tier, then A7 probability)",run,S2,butina,controlled,in_domain,label_major,1,6540,314,0.048012,0.641334,0.565102,0.710964,0.075593,0.041777,0.151359,116,1000
+A5,P2 fingerprints only,run,S2,butina,full,characterised,label_major,1,166,55,0.331325,0.571007,0.407841,0.7386,0.393489,0.228995,0.674368,21,1000
+A6,P2 + retrieved properties,run,S2,butina,full,characterised,label_major,1,166,55,0.331325,0.644308,0.445608,0.82983,0.541327,0.286301,0.800736,21,1000
+A1,degree only,run,S2,butina,full,characterised,label_major,1,166,55,0.331325,0.5,0.5,0.5,0.331325,0.160193,0.556516,21,1000
+CLSDEG-L2,"class-level degree, ATC level 2",run,S2,butina,full,characterised,label_major,1,166,55,0.331325,0.508026,0.248922,0.71896,0.348389,0.150484,0.659457,21,1000
+A7,P2 + retrieved + predicted,run,S2,butina,full,characterised,label_major,1,166,55,0.331325,0.708927,0.550049,0.859085,0.577755,0.331533,0.811789,21,1000
+A5,P2 fingerprints only,run,S2,butina,controlled,characterised,label_major,1,55,7,0.127273,0.739583,0.296519,1.0,0.475925,0.060663,1.0,11,962
+A6,P2 + retrieved properties,run,S2,butina,controlled,characterised,label_major,1,55,7,0.127273,0.659226,0.142897,1.0,0.426412,0.032342,1.0,11,962
+A1,degree only,run,S2,butina,controlled,characterised,label_major,1,55,7,0.127273,0.5,0.5,0.5,0.127273,0.02,0.3125,11,962
+CLSDEG-L2,"class-level degree, ATC level 2",run,S2,butina,controlled,characterised,label_major,1,55,7,0.127273,0.541667,0.155801,0.869565,0.150106,0.030303,0.526147,11,962
+A7,P2 + retrieved + predicted,run,S2,butina,controlled,characterised,label_major,1,55,7,0.127273,0.745536,0.39009,1.0,0.269274,0.066695,1.0,11,962
+A5,P2 fingerprints only,run,S2,butina,controlled,in_domain,label_major,2,6540,314,0.048012,0.625691,0.548303,0.699319,0.079884,0.040506,0.16522,116,1000
+A6,P2 + retrieved properties,run,S2,butina,controlled,in_domain,label_major,2,6540,314,0.048012,0.624351,0.547541,0.704403,0.079641,0.042182,0.155804,116,1000
+A1,degree only,run,S2,butina,controlled,in_domain,label_major,2,6540,314,0.048012,0.5,0.5,0.5,0.048012,0.028923,0.070542,116,1000
+CLSDEG-L2,"class-level degree, ATC level 2",run,S2,butina,controlled,in_domain,label_major,2,6540,314,0.048012,0.662037,0.571516,0.743277,0.087014,0.054449,0.144769,116,1000
+A7,P2 + retrieved + predicted,run,S2,butina,controlled,in_domain,label_major,2,6540,314,0.048012,0.624739,0.552035,0.698804,0.088045,0.041485,0.170926,116,1000
+A10-lex,"A10 declared lexicographic ranking (X1 tier, then A7 probability)",run,S2,butina,controlled,in_domain,label_major,2,6540,314,0.048012,0.625597,0.551885,0.700659,0.073879,0.040705,0.149962,116,1000
+A5,P2 fingerprints only,run,S2,butina,full,characterised,label_major,2,166,55,0.331325,0.55258,0.378386,0.718868,0.388365,0.204867,0.64627,21,1000
+A6,P2 + retrieved properties,run,S2,butina,full,characterised,label_major,2,166,55,0.331325,0.601474,0.443954,0.757795,0.447275,0.221966,0.712724,21,1000
+A1,degree only,run,S2,butina,full,characterised,label_major,2,166,55,0.331325,0.5,0.5,0.5,0.331325,0.160193,0.556516,21,1000
+CLSDEG-L2,"class-level degree, ATC level 2",run,S2,butina,full,characterised,label_major,2,166,55,0.331325,0.508026,0.248922,0.71896,0.348389,0.150484,0.659457,21,1000
+A7,P2 + retrieved + predicted,run,S2,butina,full,characterised,label_major,2,166,55,0.331325,0.695414,0.529748,0.861283,0.589843,0.313751,0.838277,21,1000
+A5,P2 fingerprints only,run,S2,butina,controlled,characterised,label_major,2,55,7,0.127273,0.641369,0.209348,0.951787,0.220226,0.033452,0.726398,11,962
+A6,P2 + retrieved properties,run,S2,butina,controlled,characterised,label_major,2,55,7,0.127273,0.61756,0.276097,0.880268,0.188059,0.037037,0.628582,11,962
+A1,degree only,run,S2,butina,controlled,characterised,label_major,2,55,7,0.127273,0.5,0.5,0.5,0.127273,0.02,0.3125,11,962
+CLSDEG-L2,"class-level degree, ATC level 2",run,S2,butina,controlled,characterised,label_major,2,55,7,0.127273,0.541667,0.155801,0.869565,0.150106,0.030303,0.526147,11,962
+A7,P2 + retrieved + predicted,run,S2,butina,controlled,characterised,label_major,2,55,7,0.127273,0.639881,0.205918,0.952321,0.202441,0.04,0.791428,11,962
+A5,P2 fingerprints only,run,S0,fpident,controlled,in_domain,label_major,0,51232,4079,0.079618,0.773376,0.752496,0.793703,0.255187,0.21584,0.29879,830,1000
+A6,P2 + retrieved properties,run,S0,fpident,controlled,in_domain,label_major,0,51232,4079,0.079618,0.770626,0.748988,0.790376,0.266356,0.224433,0.313434,830,1000
+A1,degree only,run,S0,fpident,controlled,in_domain,label_major,0,51232,4079,0.079618,0.807179,0.78682,0.824711,0.30476,0.267799,0.341738,830,1000
+CLSDEG-L2,"class-level degree, ATC level 2",run,S0,fpident,controlled,in_domain,label_major,0,51232,4079,0.079618,0.666406,0.639867,0.69355,0.150149,0.128267,0.180071,830,1000
+A7,P2 + retrieved + predicted,run,S0,fpident,controlled,in_domain,label_major,0,51232,4079,0.079618,0.77732,0.75677,0.797225,0.267305,0.226949,0.313603,830,1000
+A10-lex,"A10 declared lexicographic ranking (X1 tier, then A7 probability)",run,S0,fpident,controlled,in_domain,label_major,0,51232,4079,0.079618,0.777568,0.756855,0.796831,0.264198,0.224608,0.306894,830,1000
+A5,P2 fingerprints only,run,S0,fpident,full,characterised,label_major,0,2420,1206,0.498347,0.821682,0.784585,0.854383,0.82311,0.759335,0.873873,194,1000
+A6,P2 + retrieved properties,run,S0,fpident,full,characterised,label_major,0,2420,1206,0.498347,0.868632,0.837166,0.896219,0.874157,0.823132,0.911024,194,1000
+A1,degree only,run,S0,fpident,full,characterised,label_major,0,2420,1206,0.498347,0.812423,0.770031,0.851534,0.801541,0.737929,0.855613,194,1000
+CLSDEG-L2,"class-level degree, ATC level 2",run,S0,fpident,full,characterised,label_major,0,2420,1206,0.498347,0.576855,0.517651,0.639486,0.581937,0.499336,0.660709,194,1000
+A7,P2 + retrieved + predicted,run,S0,fpident,full,characterised,label_major,0,2420,1206,0.498347,0.864113,0.834451,0.892108,0.86994,0.82014,0.908223,194,1000
+A5,P2 fingerprints only,run,S0,fpident,controlled,characterised,label_major,0,540,141,0.261111,0.765949,0.660751,0.852406,0.590951,0.39347,0.768926,87,1000
+A6,P2 + retrieved properties,run,S0,fpident,controlled,characterised,label_major,0,540,141,0.261111,0.802076,0.698826,0.884428,0.702179,0.51266,0.838006,87,1000
+A1,degree only,run,S0,fpident,controlled,characterised,label_major,0,540,141,0.261111,0.799001,0.70295,0.873666,0.579037,0.411902,0.761585,87,1000
+CLSDEG-L2,"class-level degree, ATC level 2",run,S0,fpident,controlled,characterised,label_major,0,540,141,0.261111,0.505021,0.39707,0.624797,0.24865,0.169332,0.370034,87,1000
+A7,P2 + retrieved + predicted,run,S0,fpident,controlled,characterised,label_major,0,540,141,0.261111,0.800992,0.698755,0.880645,0.692871,0.495216,0.831504,87,1000
+A5,P2 fingerprints only,run,S0,fpident,controlled,in_domain,label_major,1,51232,4079,0.079618,0.775804,0.754168,0.7961,0.262326,0.222759,0.308579,830,1000
+A6,P2 + retrieved properties,run,S0,fpident,controlled,in_domain,label_major,1,51232,4079,0.079618,0.778849,0.757384,0.798872,0.278338,0.235802,0.322619,830,1000
+A1,degree only,run,S0,fpident,controlled,in_domain,label_major,1,51232,4079,0.079618,0.807179,0.78682,0.824711,0.30476,0.267799,0.341738,830,1000
+CLSDEG-L2,"class-level degree, ATC level 2",run,S0,fpident,controlled,in_domain,label_major,1,51232,4079,0.079618,0.666406,0.639867,0.69355,0.150149,0.128267,0.180071,830,1000
+A7,P2 + retrieved + predicted,run,S0,fpident,controlled,in_domain,label_major,1,51232,4079,0.079618,0.777108,0.754702,0.797938,0.27824,0.235574,0.3266,830,1000
+A10-lex,"A10 declared lexicographic ranking (X1 tier, then A7 probability)",run,S0,fpident,controlled,in_domain,label_major,1,51232,4079,0.079618,0.777472,0.755057,0.797612,0.270951,0.230475,0.315918,830,1000
+A5,P2 fingerprints only,run,S0,fpident,full,characterised,label_major,1,2420,1206,0.498347,0.810088,0.771486,0.8419,0.816034,0.752415,0.867604,194,1000
+A6,P2 + retrieved properties,run,S0,fpident,full,characterised,label_major,1,2420,1206,0.498347,0.862736,0.827864,0.8906,0.870668,0.820079,0.908793,194,1000
+A1,degree only,run,S0,fpident,full,characterised,label_major,1,2420,1206,0.498347,0.812423,0.770031,0.851534,0.801541,0.737929,0.855613,194,1000
+CLSDEG-L2,"class-level degree, ATC level 2",run,S0,fpident,full,characterised,label_major,1,2420,1206,0.498347,0.576855,0.517651,0.639486,0.581937,0.499336,0.660709,194,1000
+A7,P2 + retrieved + predicted,run,S0,fpident,full,characterised,label_major,1,2420,1206,0.498347,0.858469,0.825675,0.887876,0.865355,0.814769,0.906633,194,1000
+A5,P2 fingerprints only,run,S0,fpident,controlled,characterised,label_major,1,540,141,0.261111,0.751382,0.645445,0.839118,0.585596,0.394911,0.765039,87,1000
+A6,P2 + retrieved properties,run,S0,fpident,controlled,characterised,label_major,1,540,141,0.261111,0.790611,0.683535,0.879211,0.6931,0.50122,0.829252,87,1000
+A1,degree only,run,S0,fpident,controlled,characterised,label_major,1,540,141,0.261111,0.799001,0.70295,0.873666,0.579037,0.411902,0.761585,87,1000
+CLSDEG-L2,"class-level degree, ATC level 2",run,S0,fpident,controlled,characterised,label_major,1,540,141,0.261111,0.505021,0.39707,0.624797,0.24865,0.169332,0.370034,87,1000
+A7,P2 + retrieved + predicted,run,S0,fpident,controlled,characterised,label_major,1,540,141,0.261111,0.771432,0.660127,0.860204,0.656133,0.453943,0.799576,87,1000
+A5,P2 fingerprints only,run,S0,fpident,controlled,in_domain,label_major,2,51232,4079,0.079618,0.77213,0.750879,0.793678,0.265611,0.227043,0.309456,830,1000
+A6,P2 + retrieved properties,run,S0,fpident,controlled,in_domain,label_major,2,51232,4079,0.079618,0.77537,0.754141,0.795534,0.276723,0.235262,0.319287,830,1000
+A1,degree only,run,S0,fpident,controlled,in_domain,label_major,2,51232,4079,0.079618,0.807179,0.78682,0.824711,0.30476,0.267799,0.341738,830,1000
+CLSDEG-L2,"class-level degree, ATC level 2",run,S0,fpident,controlled,in_domain,label_major,2,51232,4079,0.079618,0.666406,0.639867,0.69355,0.150149,0.128267,0.180071,830,1000
+A7,P2 + retrieved + predicted,run,S0,fpident,controlled,in_domain,label_major,2,51232,4079,0.079618,0.775443,0.755468,0.795646,0.279171,0.237859,0.323095,830,1000
+A10-lex,"A10 declared lexicographic ranking (X1 tier, then A7 probability)",run,S0,fpident,controlled,in_domain,label_major,2,51232,4079,0.079618,0.775476,0.755246,0.795371,0.270455,0.232132,0.313404,830,1000
+A5,P2 fingerprints only,run,S0,fpident,full,characterised,label_major,2,2420,1206,0.498347,0.814768,0.776979,0.846143,0.816806,0.753236,0.870244,194,1000
+A6,P2 + retrieved properties,run,S0,fpident,full,characterised,label_major,2,2420,1206,0.498347,0.862518,0.829606,0.889964,0.871214,0.823301,0.909316,194,1000
+A1,degree only,run,S0,fpident,full,characterised,label_major,2,2420,1206,0.498347,0.812423,0.770031,0.851534,0.801541,0.737929,0.855613,194,1000
+CLSDEG-L2,"class-level degree, ATC level 2",run,S0,fpident,full,characterised,label_major,2,2420,1206,0.498347,0.576855,0.517651,0.639486,0.581937,0.499336,0.660709,194,1000
+A7,P2 + retrieved + predicted,run,S0,fpident,full,characterised,label_major,2,2420,1206,0.498347,0.864088,0.833212,0.891987,0.871646,0.824361,0.909926,194,1000
+A5,P2 fingerprints only,run,S0,fpident,controlled,characterised,label_major,2,540,141,0.261111,0.752768,0.644162,0.840178,0.591094,0.394492,0.764248,87,1000
+A6,P2 + retrieved properties,run,S0,fpident,controlled,characterised,label_major,2,540,141,0.261111,0.793286,0.688336,0.878635,0.699462,0.514626,0.836896,87,1000
+A1,degree only,run,S0,fpident,controlled,characterised,label_major,2,540,141,0.261111,0.799001,0.70295,0.873666,0.579037,0.411902,0.761585,87,1000
+CLSDEG-L2,"class-level degree, ATC level 2",run,S0,fpident,controlled,characterised,label_major,2,540,141,0.261111,0.505021,0.39707,0.624797,0.24865,0.169332,0.370034,87,1000
+A7,P2 + retrieved + predicted,run,S0,fpident,controlled,characterised,label_major,2,540,141,0.261111,0.803045,0.694667,0.886247,0.69487,0.498779,0.830391,87,1000
+A5,P2 fingerprints only,run,S1,fpident,controlled,in_domain,label_major,0,102290,8304,0.081181,0.735225,0.703016,0.765937,0.237595,0.188886,0.28929,955,1000
+A6,P2 + retrieved properties,run,S1,fpident,controlled,in_domain,label_major,0,102290,8304,0.081181,0.731372,0.695794,0.765509,0.248895,0.199036,0.303807,955,1000
+A1,degree only,run,S1,fpident,controlled,in_domain,label_major,0,102290,8304,0.081181,0.749415,0.729027,0.770011,0.17413,0.145187,0.20649,955,1000
+CLSDEG-L2,"class-level degree, ATC level 2",run,S1,fpident,controlled,in_domain,label_major,0,102290,8304,0.081181,0.668785,0.639519,0.698883,0.168913,0.136482,0.20314,955,1000
+A7,P2 + retrieved + predicted,run,S1,fpident,controlled,in_domain,label_major,0,102290,8304,0.081181,0.742632,0.708866,0.776203,0.24938,0.199165,0.304767,955,1000
+A10-lex,"A10 declared lexicographic ranking (X1 tier, then A7 probability)",run,S1,fpident,controlled,in_domain,label_major,0,102290,8304,0.081181,0.742649,0.709109,0.776276,0.246266,0.199368,0.296684,955,1000
+A5,P2 fingerprints only,run,S1,fpident,full,characterised,label_major,0,5655,2943,0.520424,0.769483,0.729871,0.810763,0.78584,0.71833,0.840944,229,1000
+A6,P2 + retrieved properties,run,S1,fpident,full,characterised,label_major,0,5655,2943,0.520424,0.836133,0.803592,0.867319,0.857103,0.811573,0.896845,229,1000
+A1,degree only,run,S1,fpident,full,characterised,label_major,0,5655,2943,0.520424,0.732315,0.686985,0.77592,0.713335,0.637343,0.778699,229,1000
+CLSDEG-L2,"class-level degree, ATC level 2",run,S1,fpident,full,characterised,label_major,0,5655,2943,0.520424,0.554566,0.490536,0.611818,0.590006,0.506494,0.665307,229,1000
+A7,P2 + retrieved + predicted,run,S1,fpident,full,characterised,label_major,0,5655,2943,0.520424,0.816816,0.781488,0.850853,0.835045,0.778545,0.879624,229,1000
+A5,P2 fingerprints only,run,S1,fpident,controlled,characterised,label_major,0,834,207,0.248201,0.713462,0.627033,0.797285,0.507254,0.297205,0.681704,97,1000
+A6,P2 + retrieved properties,run,S1,fpident,controlled,characterised,label_major,0,834,207,0.248201,0.826711,0.744904,0.900197,0.719978,0.571689,0.835435,97,1000
+A1,degree only,run,S1,fpident,controlled,characterised,label_major,0,834,207,0.248201,0.738791,0.626903,0.822727,0.45593,0.274698,0.646684,97,1000
+CLSDEG-L2,"class-level degree, ATC level 2",run,S1,fpident,controlled,characterised,label_major,0,834,207,0.248201,0.532314,0.427401,0.641952,0.272435,0.169584,0.420672,97,1000
+A7,P2 + retrieved + predicted,run,S1,fpident,controlled,characterised,label_major,0,834,207,0.248201,0.799374,0.697942,0.894191,0.655965,0.468799,0.799997,97,1000
+A5,P2 fingerprints only,run,S1,fpident,controlled,in_domain,label_major,1,102290,8304,0.081181,0.731007,0.69509,0.766128,0.237484,0.183611,0.294775,955,1000
+A6,P2 + retrieved properties,run,S1,fpident,controlled,in_domain,label_major,1,102290,8304,0.081181,0.716108,0.68027,0.750552,0.229825,0.174877,0.285199,955,1000
+A1,degree only,run,S1,fpident,controlled,in_domain,label_major,1,102290,8304,0.081181,0.749415,0.729027,0.770011,0.17413,0.145187,0.20649,955,1000
+CLSDEG-L2,"class-level degree, ATC level 2",run,S1,fpident,controlled,in_domain,label_major,1,102290,8304,0.081181,0.668785,0.639519,0.698883,0.168913,0.136482,0.20314,955,1000
+A7,P2 + retrieved + predicted,run,S1,fpident,controlled,in_domain,label_major,1,102290,8304,0.081181,0.736432,0.700994,0.770304,0.243786,0.194164,0.296562,955,1000
+A10-lex,"A10 declared lexicographic ranking (X1 tier, then A7 probability)",run,S1,fpident,controlled,in_domain,label_major,1,102290,8304,0.081181,0.736344,0.700858,0.770105,0.242513,0.196659,0.291001,955,1000
+A5,P2 fingerprints only,run,S1,fpident,full,characterised,label_major,1,5655,2943,0.520424,0.761735,0.721844,0.800375,0.779206,0.710296,0.833582,229,1000
+A6,P2 + retrieved properties,run,S1,fpident,full,characterised,label_major,1,5655,2943,0.520424,0.829519,0.796271,0.860441,0.852388,0.802261,0.891032,229,1000
+A1,degree only,run,S1,fpident,full,characterised,label_major,1,5655,2943,0.520424,0.732315,0.686985,0.77592,0.713335,0.637343,0.778699,229,1000
+CLSDEG-L2,"class-level degree, ATC level 2",run,S1,fpident,full,characterised,label_major,1,5655,2943,0.520424,0.554566,0.490536,0.611818,0.590006,0.506494,0.665307,229,1000
+A7,P2 + retrieved + predicted,run,S1,fpident,full,characterised,label_major,1,5655,2943,0.520424,0.817894,0.782752,0.852324,0.836153,0.780532,0.880488,229,1000
+A5,P2 fingerprints only,run,S1,fpident,controlled,characterised,label_major,1,834,207,0.248201,0.721876,0.63565,0.801699,0.512721,0.30775,0.681964,97,1000
+A6,P2 + retrieved properties,run,S1,fpident,controlled,characterised,label_major,1,834,207,0.248201,0.818914,0.720603,0.906102,0.720778,0.574878,0.848975,97,1000
+A1,degree only,run,S1,fpident,controlled,characterised,label_major,1,834,207,0.248201,0.738791,0.626903,0.822727,0.45593,0.274698,0.646684,97,1000
+CLSDEG-L2,"class-level degree, ATC level 2",run,S1,fpident,controlled,characterised,label_major,1,834,207,0.248201,0.532314,0.427401,0.641952,0.272435,0.169584,0.420672,97,1000
+A7,P2 + retrieved + predicted,run,S1,fpident,controlled,characterised,label_major,1,834,207,0.248201,0.805908,0.710041,0.887242,0.644189,0.495386,0.791332,97,1000
+A5,P2 fingerprints only,run,S1,fpident,controlled,in_domain,label_major,2,102290,8304,0.081181,0.737689,0.703098,0.771048,0.242506,0.193575,0.297648,955,1000
+A6,P2 + retrieved properties,run,S1,fpident,controlled,in_domain,label_major,2,102290,8304,0.081181,0.727362,0.689975,0.764499,0.24068,0.186338,0.299631,955,1000
+A1,degree only,run,S1,fpident,controlled,in_domain,label_major,2,102290,8304,0.081181,0.749415,0.729027,0.770011,0.17413,0.145187,0.20649,955,1000
+CLSDEG-L2,"class-level degree, ATC level 2",run,S1,fpident,controlled,in_domain,label_major,2,102290,8304,0.081181,0.668785,0.639519,0.698883,0.168913,0.136482,0.20314,955,1000
+A7,P2 + retrieved + predicted,run,S1,fpident,controlled,in_domain,label_major,2,102290,8304,0.081181,0.720799,0.685544,0.75471,0.233062,0.185146,0.283489,955,1000
+A10-lex,"A10 declared lexicographic ranking (X1 tier, then A7 probability)",run,S1,fpident,controlled,in_domain,label_major,2,102290,8304,0.081181,0.720725,0.685624,0.754543,0.229823,0.185496,0.27609,955,1000
+A5,P2 fingerprints only,run,S1,fpident,full,characterised,label_major,2,5655,2943,0.520424,0.768181,0.729044,0.806833,0.786007,0.715952,0.839049,229,1000
+A6,P2 + retrieved properties,run,S1,fpident,full,characterised,label_major,2,5655,2943,0.520424,0.834681,0.802268,0.865079,0.855716,0.805703,0.892965,229,1000
+A1,degree only,run,S1,fpident,full,characterised,label_major,2,5655,2943,0.520424,0.732315,0.686985,0.77592,0.713335,0.637343,0.778699,229,1000
+CLSDEG-L2,"class-level degree, ATC level 2",run,S1,fpident,full,characterised,label_major,2,5655,2943,0.520424,0.554566,0.490536,0.611818,0.590006,0.506494,0.665307,229,1000
+A7,P2 + retrieved + predicted,run,S1,fpident,full,characterised,label_major,2,5655,2943,0.520424,0.80391,0.766074,0.839228,0.829508,0.772363,0.876327,229,1000
+A5,P2 fingerprints only,run,S1,fpident,controlled,characterised,label_major,2,834,207,0.248201,0.720019,0.642943,0.807489,0.49657,0.314655,0.667558,97,1000
+A6,P2 + retrieved properties,run,S1,fpident,controlled,characterised,label_major,2,834,207,0.248201,0.804456,0.713468,0.880857,0.688805,0.536757,0.808541,97,1000
+A1,degree only,run,S1,fpident,controlled,characterised,label_major,2,834,207,0.248201,0.738791,0.626903,0.822727,0.45593,0.274698,0.646684,97,1000
+CLSDEG-L2,"class-level degree, ATC level 2",run,S1,fpident,controlled,characterised,label_major,2,834,207,0.248201,0.532314,0.427401,0.641952,0.272435,0.169584,0.420672,97,1000
+A7,P2 + retrieved + predicted,run,S1,fpident,controlled,characterised,label_major,2,834,207,0.248201,0.799132,0.701621,0.891622,0.648209,0.480324,0.807063,97,1000
+A5,P2 fingerprints only,run,S2,fpident,controlled,in_domain,label_major,0,7614,650,0.085369,0.680636,0.621203,0.738168,0.197115,0.12513,0.299727,125,1000
+A6,P2 + retrieved properties,run,S2,fpident,controlled,in_domain,label_major,0,7614,650,0.085369,0.663186,0.600093,0.728073,0.198425,0.120819,0.303408,125,1000
+A1,degree only,run,S2,fpident,controlled,in_domain,label_major,0,7614,650,0.085369,0.5,0.5,0.5,0.085369,0.061774,0.112537,125,1000
+CLSDEG-L2,"class-level degree, ATC level 2",run,S2,fpident,controlled,in_domain,label_major,0,7614,650,0.085369,0.675925,0.605322,0.739012,0.193315,0.122105,0.289317,125,1000
+A7,P2 + retrieved + predicted,run,S2,fpident,controlled,in_domain,label_major,0,7614,650,0.085369,0.678618,0.619636,0.73946,0.204106,0.126491,0.302047,125,1000
+A10-lex,"A10 declared lexicographic ranking (X1 tier, then A7 probability)",run,S2,fpident,controlled,in_domain,label_major,0,7614,650,0.085369,0.678422,0.619683,0.739452,0.200803,0.12602,0.300263,125,1000
+A5,P2 fingerprints only,run,S2,fpident,full,characterised,label_major,0,462,252,0.545455,0.679431,0.566964,0.783503,0.731899,0.580434,0.851469,35,1000
+A6,P2 + retrieved properties,run,S2,fpident,full,characterised,label_major,0,462,252,0.545455,0.764446,0.680942,0.83791,0.802678,0.669308,0.903844,35,1000
+A1,degree only,run,S2,fpident,full,characterised,label_major,0,462,252,0.545455,0.5,0.5,0.5,0.545455,0.412799,0.688793,35,1000
+CLSDEG-L2,"class-level degree, ATC level 2",run,S2,fpident,full,characterised,label_major,0,462,252,0.545455,0.533768,0.371766,0.684354,0.600592,0.448118,0.77602,35,1000
+A7,P2 + retrieved + predicted,run,S2,fpident,full,characterised,label_major,0,462,252,0.545455,0.725652,0.629526,0.80942,0.781037,0.643968,0.882499,35,1000
+A5,P2 fingerprints only,run,S2,fpident,controlled,in_domain,label_major,1,7614,650,0.085369,0.656744,0.594891,0.721798,0.190393,0.120758,0.30298,125,1000
+A6,P2 + retrieved properties,run,S2,fpident,controlled,in_domain,label_major,1,7614,650,0.085369,0.655773,0.591738,0.722439,0.196352,0.117796,0.300685,125,1000
+A1,degree only,run,S2,fpident,controlled,in_domain,label_major,1,7614,650,0.085369,0.5,0.5,0.5,0.085369,0.061774,0.112537,125,1000
+CLSDEG-L2,"class-level degree, ATC level 2",run,S2,fpident,controlled,in_domain,label_major,1,7614,650,0.085369,0.675925,0.605322,0.739012,0.193315,0.122105,0.289317,125,1000
+A7,P2 + retrieved + predicted,run,S2,fpident,controlled,in_domain,label_major,1,7614,650,0.085369,0.670064,0.605095,0.733148,0.199093,0.120892,0.305493,125,1000
+A10-lex,"A10 declared lexicographic ranking (X1 tier, then A7 probability)",run,S2,fpident,controlled,in_domain,label_major,1,7614,650,0.085369,0.6698,0.604521,0.733153,0.198336,0.122652,0.30424,125,1000
+A5,P2 fingerprints only,run,S2,fpident,full,characterised,label_major,1,462,252,0.545455,0.671325,0.577178,0.767513,0.736641,0.592217,0.854954,35,1000
+A6,P2 + retrieved properties,run,S2,fpident,full,characterised,label_major,1,462,252,0.545455,0.742177,0.65338,0.832354,0.787546,0.649893,0.88953,35,1000
+A1,degree only,run,S2,fpident,full,characterised,label_major,1,462,252,0.545455,0.5,0.5,0.5,0.545455,0.412799,0.688793,35,1000
+CLSDEG-L2,"class-level degree, ATC level 2",run,S2,fpident,full,characterised,label_major,1,462,252,0.545455,0.533768,0.371766,0.684354,0.600592,0.448118,0.77602,35,1000
+A7,P2 + retrieved + predicted,run,S2,fpident,full,characterised,label_major,1,462,252,0.545455,0.734014,0.639259,0.821243,0.783981,0.648663,0.894532,35,1000
+A5,P2 fingerprints only,run,S2,fpident,controlled,in_domain,label_major,2,7614,650,0.085369,0.668586,0.610355,0.728389,0.196764,0.126392,0.292493,125,1000
+A6,P2 + retrieved properties,run,S2,fpident,controlled,in_domain,label_major,2,7614,650,0.085369,0.654029,0.587414,0.725917,0.194901,0.119202,0.30284,125,1000
+A1,degree only,run,S2,fpident,controlled,in_domain,label_major,2,7614,650,0.085369,0.5,0.5,0.5,0.085369,0.061774,0.112537,125,1000
+CLSDEG-L2,"class-level degree, ATC level 2",run,S2,fpident,controlled,in_domain,label_major,2,7614,650,0.085369,0.675925,0.605322,0.739012,0.193315,0.122105,0.289317,125,1000
+A7,P2 + retrieved + predicted,run,S2,fpident,controlled,in_domain,label_major,2,7614,650,0.085369,0.661532,0.600278,0.725391,0.192311,0.119889,0.291685,125,1000
+A10-lex,"A10 declared lexicographic ranking (X1 tier, then A7 probability)",run,S2,fpident,controlled,in_domain,label_major,2,7614,650,0.085369,0.661577,0.600543,0.724998,0.190439,0.119136,0.289013,125,1000
+A5,P2 fingerprints only,run,S2,fpident,full,characterised,label_major,2,462,252,0.545455,0.663114,0.556311,0.771195,0.720601,0.551182,0.848081,35,1000
+A6,P2 + retrieved properties,run,S2,fpident,full,characterised,label_major,2,462,252,0.545455,0.75239,0.656712,0.833291,0.797708,0.658174,0.900469,35,1000
+A1,degree only,run,S2,fpident,full,characterised,label_major,2,462,252,0.545455,0.5,0.5,0.5,0.545455,0.412799,0.688793,35,1000
+CLSDEG-L2,"class-level degree, ATC level 2",run,S2,fpident,full,characterised,label_major,2,462,252,0.545455,0.533768,0.371766,0.684354,0.600592,0.448118,0.77602,35,1000
+A7,P2 + retrieved + predicted,run,S2,fpident,full,characterised,label_major,2,462,252,0.545455,0.712698,0.60757,0.810055,0.757755,0.608264,0.876779,35,1000
