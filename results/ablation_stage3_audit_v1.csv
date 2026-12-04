@@ -1,0 +1,13 @@
+grouping,train_setting,p1_model,n_train_pairs,n_heldout_drugs,heldout_pairs_in_training,heldout_skeletons_in_p1_export,max_tanimoto_heldout_to_p1_reference,audit,seed
+butina,S0,p1-chembl-v37-api-r2-cyp3a4,111703,0,0,0,,passed,0
+butina,S0,p1-chembl-v37-api-r2-cyp3a4,111721,0,0,0,,passed,1
+butina,S0,p1-chembl-v37-api-r2-cyp3a4,111695,0,0,0,,passed,2
+butina,S1,p1-stage2-butina-heldout-excluded,160298,456,0,0,0.7619,passed,0
+butina,S1,p1-stage2-butina-heldout-excluded,160328,456,0,0,0.7619,passed,1
+butina,S1,p1-stage2-butina-heldout-excluded,160271,456,0,0,0.7619,passed,2
+fpident,S0,p1-chembl-v37-api-r2-cyp3a4,106324,0,0,0,,passed,0
+fpident,S0,p1-chembl-v37-api-r2-cyp3a4,106342,0,0,0,,passed,1
+fpident,S0,p1-chembl-v37-api-r2-cyp3a4,106355,0,0,0,,passed,2
+fpident,S1,p1-stage2-fpident-heldout-excluded,153017,453,0,0,0.8387,passed,0
+fpident,S1,p1-stage2-fpident-heldout-excluded,153051,453,0,0,0.8387,passed,1
+fpident,S1,p1-stage2-fpident-heldout-excluded,153017,453,0,0,0.8387,passed,2

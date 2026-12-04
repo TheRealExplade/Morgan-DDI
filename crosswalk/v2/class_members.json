@@ -1,0 +1,7014 @@
+{
+ "5 alpha reductase inhibitors": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:G04CB"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_JWJOTENAMICLJG-QWBYCMEYSA-N",
+    "name": "dutasteride"
+   },
+   {
+    "key": "dk_DBEPLOCGEIEOCV-WSBQPABSSA-N",
+    "name": "finasteride"
+   }
+  ],
+  "n_members": 2,
+  "status": "closed"
+ },
+ "5 ht3 receptor antagonists": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:A04AA"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_UKTAZPQNNNJVKR-AKJUYKBHSA-N",
+    "name": "dolasetron"
+   },
+   {
+    "key": "dk_rx_26237",
+    "name": "granisetron"
+   },
+   {
+    "key": "dk_FELGMEQIXOGIFQ-UHFFFAOYSA-N",
+    "name": "ondansetron"
+   },
+   {
+    "key": "dk_CPZBLNMUGSZIPR-NVXWUHKLSA-N",
+    "name": "palonosetron"
+   }
+  ],
+  "n_members": 4,
+  "status": "closed"
+ },
+ "_notes": {
+  "choline_salicylate": "Not in the frozen salicylates class: its key dk_rx_20974 exists only in an unapplied candidate store. Add it when the store is rebuilt.",
+  "known_gaps": "ergoloid mesylates, tropisetron, cilazapril, spirapril, zofenopril, imidapril are not in the store",
+  "open_classes": "anthracyclines, azoles, barbiturates, immunoglobulins: workbook adds and removes held, nothing decided",
+  "open_name_mappings": "diclofenac topical, sodium edetate (unsure); topical minoxidil (kept unsure, caveat flag)",
+  "version": "crosswalk-v2"
+ },
+ "ace inhibitors": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:C09A",
+   "ATC:C09B"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_XPCFTKFZXHTYIP-PMACEKPBSA-N",
+    "name": "benazepril"
+   },
+   {
+    "key": "dk_FAKRSMQSSFJEIM-RQJHMYQMSA-N",
+    "name": "captopril"
+   },
+   {
+    "key": "dk_GBXSMTUPTTWBMN-XIRDDKMYSA-N",
+    "name": "enalapril"
+   },
+   {
+    "key": "dk_BIDNLKIUORFRQP-XYGFDPSESA-N",
+    "name": "fosinopril"
+   },
+   {
+    "key": "dk_RLAWWYSOJDYHDC-BZSNNMDCSA-N",
+    "name": "lisinopril"
+   },
+   {
+    "key": "dk_UWWDHYUMIORJTA-HSQYWUDLSA-N",
+    "name": "moexipril"
+   },
+   {
+    "key": "dk_IPVQLZZIHOAWMC-QXKUPLGCSA-N",
+    "name": "perindopril"
+   },
+   {
+    "key": "dk_JSDRRTOADPPCHY-HSQYWUDLSA-N",
+    "name": "quinapril"
+   },
+   {
+    "key": "dk_HDACQVRGBOVJII-JBDAPHQKSA-N",
+    "name": "ramipril"
+   },
+   {
+    "key": "dk_VXFJYXUZANRPDJ-WTNASJBWSA-N",
+    "name": "trandolapril"
+   }
+  ],
+  "n_members": 10,
+  "status": "closed"
+ },
+ "alpha blockers": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:C02CA",
+   "ATC:G04CA"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_WNMJYKCGWZFFKR-UHFFFAOYSA-N",
+    "name": "alfuzosin"
+   },
+   {
+    "key": "dk_RUZYUOTYCVRMRZ-UHFFFAOYSA-N",
+    "name": "doxazosin"
+   },
+   {
+    "key": "dk_IENZQIKPVFGBNW-UHFFFAOYSA-N",
+    "name": "prazosin"
+   },
+   {
+    "key": "dk_PNCPYILNMDWPEY-QGZVFWFLSA-N",
+    "name": "silodosin"
+   },
+   {
+    "key": "dk_DRHKJLXJIQTDTD-OAHLLOKOSA-N",
+    "name": "tamsulosin"
+   },
+   {
+    "key": "dk_VCKUSRYTPJJLNI-UHFFFAOYSA-N",
+    "name": "terazosin"
+   }
+  ],
+  "n_members": 6,
+  "status": "closed"
+ },
+ "alpha glucosidase inhibitors": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:A10BF"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_CEMXHAPUFJOOSV-XGWNLRGSSA-N",
+    "name": "acarbose"
+   },
+   {
+    "key": "dk_IBAQFPQHRJAVAV-ULAWRXDQSA-N",
+    "name": "miglitol"
+   }
+  ],
+  "n_members": 2,
+  "status": "closed"
+ },
+ "aminoglycosides": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:J01G"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_LKCWBDHBTVXHDL-RMDFUYIESA-N",
+    "name": "amikacin"
+   },
+   {
+    "key": "dk_CEAZRRDELHUEMR-UHFFFAOYSA-N",
+    "name": "gentamicin"
+   },
+   {
+    "key": "dk_SBUJHOSQTJFQJX-NOAMYHISSA-N",
+    "name": "kanamycin"
+   },
+   {
+    "key": "dk_PGBHMTALBVVCIT-VCIWKGPPSA-N",
+    "name": "neomycin"
+   },
+   {
+    "key": "dk_CIDUJQMULVCIBT-MQDUPKMGSA-N",
+    "name": "netilmicin"
+   },
+   {
+    "key": "dk_IYDYFVUFSPQPPV-PEXOCOHZSA-N",
+    "name": "plazomicin"
+   },
+   {
+    "key": "dk_UCSJYZPVAKXKNQ-HZYVHMACSA-N",
+    "name": "streptomycin"
+   },
+   {
+    "key": "dk_NLVFBUXFDBBNBW-PBSUHMDJSA-N",
+    "name": "tobramycin"
+   }
+  ],
+  "n_members": 8,
+  "status": "closed"
+ },
+ "anabolic steroids": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:A14A"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_NPAGDVCDWIYMMC-IZPLOLCNSA-N",
+    "name": "nandrolone"
+   },
+   {
+    "key": "dk_QSLJIVKCVHQPLV-PEMPUTJUSA-N",
+    "name": "oxandrolone"
+   },
+   {
+    "key": "dk_ICMWWNHDUZJFDW-DHODBPELSA-N",
+    "name": "oxymetholone"
+   },
+   {
+    "key": "dk_FMGSKLZLMKYGDP-USOAJAOKSA-N",
+    "name": "prasterone"
+   },
+   {
+    "key": "dk_LKAJKIOFIWVMDJ-IYRCEVNGSA-N",
+    "name": "stanozolol"
+   }
+  ],
+  "n_members": 5,
+  "status": "closed"
+ },
+ "anaesthetics general": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:N01A"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_IDBPHNDTYPBSNI-UHFFFAOYSA-N",
+    "name": "alfentanil"
+   },
+   {
+    "key": "dk_DPYMFVXJLLWWEU-UHFFFAOYSA-N",
+    "name": "desflurane"
+   },
+   {
+    "key": "dk_JPGQOUSTVILISH-UHFFFAOYSA-N",
+    "name": "enflurane"
+   },
+   {
+    "key": "dk_YQEZLKZALYSWHR-ZDUSSCGKSA-N",
+    "name": "esketamine"
+   },
+   {
+    "key": "dk_NPUKDXXFDDZOKR-LLVKDONJSA-N",
+    "name": "etomidate"
+   },
+   {
+    "key": "dk_PJMPHNIQZUBGLI-UHFFFAOYSA-N",
+    "name": "fentanyl"
+   },
+   {
+    "key": "dk_BCQZXOMGPXTTIC-UHFFFAOYSA-N",
+    "name": "halothane"
+   },
+   {
+    "key": "dk_PIWKPBJCKXDKJR-UHFFFAOYSA-N",
+    "name": "isoflurane"
+   },
+   {
+    "key": "dk_YQEZLKZALYSWHR-UHFFFAOYSA-N",
+    "name": "ketamine"
+   },
+   {
+    "key": "dk_NZXKDOXHBHYTKP-UHFFFAOYSA-N",
+    "name": "methohexital"
+   },
+   {
+    "key": "dk_GQPLMRYTRLFLPF-UHFFFAOYSA-N",
+    "name": "nitrous oxide"
+   },
+   {
+    "key": "dk_SJZRECIVHVDYJC-UHFFFAOYSA-N",
+    "name": "oxybate"
+   },
+   {
+    "key": "dk_OLBCVFGFOZPWHH-UHFFFAOYSA-N",
+    "name": "propofol"
+   },
+   {
+    "key": "dk_ZTVQQQVZCWLTDF-UHFFFAOYSA-N",
+    "name": "remifentanil"
+   },
+   {
+    "key": "dk_DFEYYRMXOJXZRJ-UHFFFAOYSA-N",
+    "name": "sevoflurane"
+   },
+   {
+    "key": "dk_GGCSSNBKKAUURC-UHFFFAOYSA-N",
+    "name": "sufentanil"
+   },
+   {
+    "key": "dk_IUJDSEJGGMCXSG-UHFFFAOYSA-N",
+    "name": "thiopental"
+   }
+  ],
+  "n_members": 17,
+  "status": "closed"
+ },
+ "anaesthetics local": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:N01B"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_QTGIAADRBBLJGA-UHFFFAOYSA-N",
+    "name": "articaine"
+   },
+   {
+    "key": "dk_BLFLLBZGZJTVJG-UHFFFAOYSA-N",
+    "name": "benzocaine"
+   },
+   {
+    "key": "dk_LEBVLXFERQHONN-UHFFFAOYSA-N",
+    "name": "bupivacaine"
+   },
+   {
+    "key": "dk_VDANGULDQQJODZ-UHFFFAOYSA-N",
+    "name": "chloroprocaine"
+   },
+   {
+    "key": "dk_ZPUCINDJVBIVPJ-LJISPDSOSA-N",
+    "name": "cocaine"
+   },
+   {
+    "key": "dk_PUFQVTATUTYEAL-UHFFFAOYSA-N",
+    "name": "dibucaine"
+   },
+   {
+    "key": "dk_VTUSIVBDOCDNHS-UHFFFAOYSA-N",
+    "name": "etidocaine"
+   },
+   {
+    "key": "dk_LEBVLXFERQHONN-INIZCTEOSA-N",
+    "name": "levobupivacaine"
+   },
+   {
+    "key": "dk_NNJVILVZKWQKPM-UHFFFAOYSA-N",
+    "name": "lidocaine"
+   },
+   {
+    "key": "dk_INWLQCZOYSRPNW-UHFFFAOYSA-N",
+    "name": "mepivacaine"
+   },
+   {
+    "key": "dk_MVFGUOIZUNYYSO-UHFFFAOYSA-N",
+    "name": "prilocaine"
+   },
+   {
+    "key": "dk_MFDFERRIHVXMIY-UHFFFAOYSA-N",
+    "name": "procaine"
+   },
+   {
+    "key": "dk_ZKMNUMMKYBVTFN-HNNXBMFYSA-N",
+    "name": "ropivacaine"
+   },
+   {
+    "key": "dk_GKCBAIGFKIBETG-UHFFFAOYSA-N",
+    "name": "tetracaine"
+   }
+  ],
+  "n_members": 14,
+  "status": "closed"
+ },
+ "androgens": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:G03B"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_YLRFCQOZQXIBAB-RBZZARIASA-N",
+    "name": "fluoxymesterone"
+   },
+   {
+    "key": "dk_GCKMFJBGXUYNAG-HLXURNFRSA-N",
+    "name": "methyltestosterone"
+   },
+   {
+    "key": "dk_MUMGGOZAMZWBJJ-DYKIIFRCSA-N",
+    "name": "testosterone"
+   }
+  ],
+  "n_members": 3,
+  "status": "closed"
+ },
+ "angiotensin ii receptor antagonists": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:C09C",
+   "ATC:C09D"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_QJFSABGVXDWMIW-UHFFFAOYSA-N",
+    "name": "azilsartan medoxomil"
+   },
+   {
+    "key": "dk_HTQMVQVXFRQIKW-UHFFFAOYSA-N",
+    "name": "candesartan"
+   },
+   {
+    "key": "dk_OROAFUQRIXKEMV-LDADJPATSA-N",
+    "name": "eprosartan"
+   },
+   {
+    "key": "dk_YOSHYTLCDANDAN-UHFFFAOYSA-N",
+    "name": "irbesartan"
+   },
+   {
+    "key": "dk_PSIFNNKUMBGKDQ-UHFFFAOYSA-N",
+    "name": "losartan"
+   },
+   {
+    "key": "dk_VTRAEEWXHOVJFV-UHFFFAOYSA-N",
+    "name": "olmesartan"
+   },
+   {
+    "key": "dk_RMMXLENWKUUMAY-UHFFFAOYSA-N",
+    "name": "telmisartan"
+   },
+   {
+    "key": "dk_ACWBQPMHZXGDFX-QFIPXVFZSA-N",
+    "name": "valsartan"
+   }
+  ],
+  "n_members": 8,
+  "status": "closed"
+ },
+ "antacids": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:A02A"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_rx_612",
+    "name": "aluminum hydroxide"
+   },
+   {
+    "key": "dk_rx_1897",
+    "name": "calcium carbonate"
+   },
+   {
+    "key": "dk_rx_29151",
+    "name": "magaldrate"
+   },
+   {
+    "key": "dk_rx_29155",
+    "name": "magnesium carbonate"
+   },
+   {
+    "key": "dk_rx_6581",
+    "name": "magnesium hydroxide"
+   },
+   {
+    "key": "dk_AXZKOIWUVFPNLO-UHFFFAOYSA-N",
+    "name": "magnesium oxide"
+   }
+  ],
+  "n_members": 6,
+  "status": "closed"
+ },
+ "anthelmintics": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:P02"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_HXHWSAZORRCQMX-UHFFFAOYSA-N",
+    "name": "albendazole"
+   },
+   {
+    "key": "dk_rx_6069",
+    "name": "ivermectin"
+   },
+   {
+    "key": "dk_HLFSDGLLUJUHTE-SNVBAGLBSA-N",
+    "name": "levamisole"
+   },
+   {
+    "key": "dk_OPXLLQIJSORQAM-UHFFFAOYSA-N",
+    "name": "mebendazole"
+   },
+   {
+    "key": "dk_RJMUSRYZPJIFPJ-UHFFFAOYSA-N",
+    "name": "niclosamide"
+   },
+   {
+    "key": "dk_XCGYUJZMCCFSRP-UHFFFAOYSA-N",
+    "name": "oxamniquine"
+   },
+   {
+    "key": "dk_GLUUGHFHXGJENI-UHFFFAOYSA-N",
+    "name": "piperazine"
+   },
+   {
+    "key": "dk_FSVJFNAIGNNGKK-UHFFFAOYSA-N",
+    "name": "praziquantel"
+   },
+   {
+    "key": "dk_YSAUAVHXTIETRK-AATRIKPKSA-N",
+    "name": "pyrantel"
+   },
+   {
+    "key": "dk_WJCNZQLZVWNLKY-UHFFFAOYSA-N",
+    "name": "thiabendazole"
+   },
+   {
+    "key": "dk_NQPDXQQQCQDHHW-UHFFFAOYSA-N",
+    "name": "triclabendazole"
+   }
+  ],
+  "n_members": 11,
+  "status": "closed"
+ },
+ "anthracyclines": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:L01DB"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_STQGQHZAVUOBTE-VGBVRHCVSA-N",
+    "name": "daunorubicin"
+   },
+   {
+    "key": "dk_AOJJSUZBOXZQNB-TZSSRYMLSA-N",
+    "name": "doxorubicin"
+   },
+   {
+    "key": "dk_AOJJSUZBOXZQNB-VTZDEGQISA-N",
+    "name": "epirubicin"
+   },
+   {
+    "key": "dk_XDXDZDZNSLXDNA-TZNDIEGXSA-N",
+    "name": "idarubicin"
+   },
+   {
+    "key": "dk_KKZJGLLVHKMTCM-UHFFFAOYSA-N",
+    "name": "mitoxantrone"
+   },
+   {
+    "key": "dk_ZOCKGBMQLCSHFP-KQRAQHLDSA-N",
+    "name": "valrubicin"
+   }
+  ],
+  "n_members": 6,
+  "status": "open"
+ },
+ "antiarrhythmics": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:C01B"
+  ],
+  "held": [
+   "adenosine (optional)"
+  ],
+  "members": [
+   {
+    "key": "dk_IYIKLHRQXLHMJQ-UHFFFAOYSA-N",
+    "name": "amiodarone"
+   },
+   {
+    "key": "dk_AAQOQKQBGPPFNS-UHFFFAOYSA-N",
+    "name": "bretylium"
+   },
+   {
+    "key": "dk_UVTNFZQICZKOEM-UHFFFAOYSA-N",
+    "name": "disopyramide"
+   },
+   {
+    "key": "dk_IXTMWRCNAAVVAI-UHFFFAOYSA-N",
+    "name": "dofetilide"
+   },
+   {
+    "key": "dk_ZQTNQVWKHCQYLQ-UHFFFAOYSA-N",
+    "name": "dronedarone"
+   },
+   {
+    "key": "dk_DJBNUMBKLMJRSA-UHFFFAOYSA-N",
+    "name": "flecainide"
+   },
+   {
+    "key": "dk_ALOBUEHUHMBRLE-UHFFFAOYSA-N",
+    "name": "ibutilide"
+   },
+   {
+    "key": "dk_NNJVILVZKWQKPM-UHFFFAOYSA-N",
+    "name": "lidocaine"
+   },
+   {
+    "key": "dk_VLPIATFUUWWMKC-UHFFFAOYSA-N",
+    "name": "mexiletine"
+   },
+   {
+    "key": "dk_FUBVWMNBEHXPSU-UHFFFAOYSA-N",
+    "name": "moricizine"
+   },
+   {
+    "key": "dk_REQCZEXYDRLIBE-UHFFFAOYSA-N",
+    "name": "procainamide"
+   },
+   {
+    "key": "dk_JWHAUXFOSRPERK-UHFFFAOYSA-N",
+    "name": "propafenone"
+   },
+   {
+    "key": "dk_LOUPRKONTZGTKE-LHHVKLHASA-N",
+    "name": "quinidine"
+   },
+   {
+    "key": "dk_ZBMZVLHSJCTVON-UHFFFAOYSA-N",
+    "name": "sotalol"
+   },
+   {
+    "key": "dk_BUJAGSGYPOAWEI-UHFFFAOYSA-N",
+    "name": "tocainide"
+   }
+  ],
+  "n_members": 15,
+  "status": "closed"
+ },
+ "antibacterials": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:J01"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_LKCWBDHBTVXHDL-RMDFUYIESA-N",
+    "name": "amikacin"
+   },
+   {
+    "key": "dk_LSQZJLSUYDQPKJ-NJBDSQKTSA-N",
+    "name": "amoxicillin"
+   },
+   {
+    "key": "dk_AVKUERGKIZMTKX-NJBDSQKTSA-N",
+    "name": "ampicillin"
+   },
+   {
+    "key": "dk_MQTOSJVFKKJCRP-BICOPXKESA-N",
+    "name": "azithromycin"
+   },
+   {
+    "key": "dk_WZPBZJONDBGPKJ-VEHQQRBSSA-N",
+    "name": "aztreonam"
+   },
+   {
+    "key": "dk_PFOLLRNADZZWEX-FFGRCDKISA-N",
+    "name": "bacampicillin"
+   },
+   {
+    "key": "dk_CLKOFPXJLQSYAH-ABRJDSQDSA-N",
+    "name": "bacitracin"
+   },
+   {
+    "key": "dk_FPPNZSSZRUTDAP-UWFZAAFLSA-N",
+    "name": "carbenicillin"
+   },
+   {
+    "key": "dk_QYIYFLOTGYLRGG-GPCCPHFNSA-N",
+    "name": "cefaclor"
+   },
+   {
+    "key": "dk_BOEGTKLJZSQCCD-UEKVPHQBSA-N",
+    "name": "cefadroxil"
+   },
+   {
+    "key": "dk_OLVCFLKTBJRLHI-AXAPSJFSSA-N",
+    "name": "cefamandole"
+   },
+   {
+    "key": "dk_MLYYVTUWGNIJIB-BXKDBHETSA-N",
+    "name": "cefazolin"
+   },
+   {
+    "key": "dk_RTXOFQZKPXMALH-GHXIOONMSA-N",
+    "name": "cefdinir"
+   },
+   {
+    "key": "dk_KMIPKYQIOVAHOP-YLGJWRNMSA-N",
+    "name": "cefditoren"
+   },
+   {
+    "key": "dk_HVFLCNVBZFFHBT-ZKDACBOMSA-N",
+    "name": "cefepime"
+   },
+   {
+    "key": "dk_DBPPRLRVDVJOCL-FQRUVTKNSA-N",
+    "name": "cefiderocol"
+   },
+   {
+    "key": "dk_OKBVVJOGVLARMR-QSWIMTSFSA-N",
+    "name": "cefixime"
+   },
+   {
+    "key": "dk_SNBUBQHDYVFSQF-HIFRSBDPSA-N",
+    "name": "cefmetazole"
+   },
+   {
+    "key": "dk_DYAIAHUQIPBDIP-AXAPSJFSSA-N",
+    "name": "cefonicid"
+   },
+   {
+    "key": "dk_GCFBRXLSHGKWDP-XCGNWRKASA-N",
+    "name": "cefoperazone"
+   },
+   {
+    "key": "dk_GPRBEKHLDVQUJE-QSWIMTSFSA-N",
+    "name": "cefotaxime"
+   },
+   {
+    "key": "dk_SRZNHPXWXCNNDU-RHBCBLIFSA-N",
+    "name": "cefotetan"
+   },
+   {
+    "key": "dk_WZOZEZRFJCJXNZ-ZBFHGGJFSA-N",
+    "name": "cefoxitin"
+   },
+   {
+    "key": "dk_WYUSVOMTXWRGEK-HBWVYFAYSA-N",
+    "name": "cefpodoxime"
+   },
+   {
+    "key": "dk_WDLWHQDACQUCJR-PBFPGSCMSA-N",
+    "name": "cefprozil"
+   },
+   {
+    "key": "dk_ZCCUWMICIWSJIX-NQJJCJBVSA-N",
+    "name": "ceftaroline fosamil"
+   },
+   {
+    "key": "dk_ORFOPKXBNMVMKC-DWVKKRMSSA-N",
+    "name": "ceftazidime"
+   },
+   {
+    "key": "dk_UNJFKXSSGBWRBZ-BJCIPQKHSA-N",
+    "name": "ceftibuten"
+   },
+   {
+    "key": "dk_NNULBSISHYWZJU-LLKWHZGFSA-N",
+    "name": "ceftizoxime"
+   },
+   {
+    "key": "dk_VAAUVRVFOQPIGI-SPQHTLEESA-N",
+    "name": "ceftriaxone"
+   },
+   {
+    "key": "dk_JFPVXVDWJQMJEE-IZRZKJBUSA-N",
+    "name": "cefuroxime"
+   },
+   {
+    "key": "dk_ZAIPMKNFIOOWCQ-UEKVPHQBSA-N",
+    "name": "cephalexin"
+   },
+   {
+    "key": "dk_XIURVHNZVLADCM-IUODEOHRSA-N",
+    "name": "cephalothin"
+   },
+   {
+    "key": "dk_UQLLWWBDSUHNEB-CZUORRHYSA-N",
+    "name": "cephapirin"
+   },
+   {
+    "key": "dk_RDLPVSKMFDYCOR-UEKVPHQBSA-N",
+    "name": "cephradine"
+   },
+   {
+    "key": "dk_WIIZWVCIJKGZOK-RKDXNWHRSA-N",
+    "name": "chloramphenicol"
+   },
+   {
+    "key": "dk_VDUWPHTZYNWKRN-UHFFFAOYSA-N",
+    "name": "cinoxacin"
+   },
+   {
+    "key": "dk_MYSWGUAQZAJSOK-UHFFFAOYSA-N",
+    "name": "ciprofloxacin"
+   },
+   {
+    "key": "dk_AGOYDEPGAOXOCK-KCBOHYOISA-N",
+    "name": "clarithromycin"
+   },
+   {
+    "key": "dk_HZZVJAQRINQKSD-PBFISZAISA-N",
+    "name": "clavulanate"
+   },
+   {
+    "key": "dk_KDLRVYVGXIQJDK-AWPVFWJPSA-N",
+    "name": "clindamycin"
+   },
+   {
+    "key": "dk_LQOLIRLGBULYKD-JKIFEVAISA-N",
+    "name": "cloxacillin"
+   },
+   {
+    "key": "dk_YKQOSKADJPQZHB-QNPLFGSASA-N",
+    "name": "colistin"
+   },
+   {
+    "key": "dk_KGPGQDLTDHGEGT-SZUNQUCBSA-N",
+    "name": "dalbavancin"
+   },
+   {
+    "key": "dk_SUYRLXYYZQTJHF-VMBLUXKRSA-N",
+    "name": "dalfopristin"
+   },
+   {
+    "key": "dk_DOAKLVKFURWEDJ-QCMAZARJSA-N",
+    "name": "daptomycin"
+   },
+   {
+    "key": "dk_DYDCPNMLZGFQTM-UHFFFAOYSA-N",
+    "name": "delafloxacin"
+   },
+   {
+    "key": "dk_GUXHBMASAHGULD-SEYHBJAFSA-N",
+    "name": "demeclocycline"
+   },
+   {
+    "key": "dk_YFAGHNZHGGCZAX-JKIFEVAISA-N",
+    "name": "dicloxacillin"
+   },
+   {
+    "key": "dk_WLOHNSSYAXHWNR-DWIOZXRMSA-N",
+    "name": "dirithromycin"
+   },
+   {
+    "key": "dk_AVAACINZEOAHHE-VFZPANTDSA-N",
+    "name": "doripenem"
+   },
+   {
+    "key": "dk_SGKRLCUYIXIAHR-AKNGSSGZSA-N",
+    "name": "doxycycline"
+   },
+   {
+    "key": "dk_IDYZIJYBMGIQMJ-UHFFFAOYSA-N",
+    "name": "enoxacin"
+   },
+   {
+    "key": "dk_AKLMFDDQCHURPW-ISIOAQNYSA-N",
+    "name": "eravacycline"
+   },
+   {
+    "key": "dk_JUZNIMUFDBIJCM-ANEDZVCMSA-N",
+    "name": "ertapenem"
+   },
+   {
+    "key": "dk_ULGZDMOVFRHVEP-RWJQBGPGSA-N",
+    "name": "erythromycin"
+   },
+   {
+    "key": "dk_YMDXZJFXQJVXBF-STHAYSLISA-N",
+    "name": "fosfomycin"
+   },
+   {
+    "key": "dk_XUBOMFCQGDBHNK-UHFFFAOYSA-N",
+    "name": "gatifloxacin"
+   },
+   {
+    "key": "dk_ZRCVYEYHRGVLOC-HYARGMPZSA-N",
+    "name": "gemifloxacin"
+   },
+   {
+    "key": "dk_CEAZRRDELHUEMR-UHFFFAOYSA-N",
+    "name": "gentamicin"
+   },
+   {
+    "key": "dk_AIJTTZAVMXIJGM-UHFFFAOYSA-N",
+    "name": "grepafloxacin"
+   },
+   {
+    "key": "dk_ZSKVGTPCRGIANV-ZXFLCMHBSA-N",
+    "name": "imipenem"
+   },
+   {
+    "key": "dk_SBUJHOSQTJFQJX-NOAMYHISSA-N",
+    "name": "kanamycin"
+   },
+   {
+    "key": "dk_KPVIXBKIJXZQJX-CSOZIWFHSA-N",
+    "name": "lefamulin"
+   },
+   {
+    "key": "dk_GSDSWSVVBLHKDQ-JTQLQIEISA-N",
+    "name": "levofloxacin"
+   },
+   {
+    "key": "dk_OJMMVQQUTAEWLP-KIDUDLJLSA-N",
+    "name": "lincomycin"
+   },
+   {
+    "key": "dk_TYZROVQLWOKYKF-ZDUSSCGKSA-N",
+    "name": "linezolid"
+   },
+   {
+    "key": "dk_ZEKZLJVOYLTDKK-UHFFFAOYSA-N",
+    "name": "lomefloxacin"
+   },
+   {
+    "key": "dk_JAPHQRWPEGVNBT-UTUOFQBUSA-N",
+    "name": "loracarbef"
+   },
+   {
+    "key": "dk_DMJNNHOOLUXYBV-PQTSNVLCSA-N",
+    "name": "meropenem"
+   },
+   {
+    "key": "dk_VKYKSIONXSXAKP-UHFFFAOYSA-N",
+    "name": "methenamine"
+   },
+   {
+    "key": "dk_RJQXTJLFIWVMTO-TYNCELHUSA-N",
+    "name": "methicillin"
+   },
+   {
+    "key": "dk_VAOCPAMSLUNLGC-UHFFFAOYSA-N",
+    "name": "metronidazole"
+   },
+   {
+    "key": "dk_YPBATNHYBCGSSN-VWPFQQQWSA-N",
+    "name": "mezlocillin"
+   },
+   {
+    "key": "dk_FFTVPQUHLQBXQZ-KVUCHLLUSA-N",
+    "name": "minocycline"
+   },
+   {
+    "key": "dk_FABPRXSRWADJSP-MEDUHNTESA-N",
+    "name": "moxifloxacin"
+   },
+   {
+    "key": "dk_GPXLMGHLHQJAGZ-JTDSTZFVSA-N",
+    "name": "nafcillin"
+   },
+   {
+    "key": "dk_MHWLWQUZZRMNGJ-UHFFFAOYSA-N",
+    "name": "nalidixate"
+   },
+   {
+    "key": "dk_PGBHMTALBVVCIT-VCIWKGPPSA-N",
+    "name": "neomycin"
+   },
+   {
+    "key": "dk_CIDUJQMULVCIBT-MQDUPKMGSA-N",
+    "name": "netilmicin"
+   },
+   {
+    "key": "dk_NXFQHRVNIOXGAQ-YCRREMRBSA-N",
+    "name": "nitrofurantoin"
+   },
+   {
+    "key": "dk_OGJPXUAPXNRGGI-UHFFFAOYSA-N",
+    "name": "norfloxacin"
+   },
+   {
+    "key": "dk_GSDSWSVVBLHKDQ-UHFFFAOYSA-N",
+    "name": "ofloxacin"
+   },
+   {
+    "key": "dk_VJYKVCURWJGLPG-IQZGDKDPSA-N",
+    "name": "omadacycline"
+   },
+   {
+    "key": "dk_VHFGEBVPHAGQPI-LXKZPTCJSA-N",
+    "name": "oritavancin"
+   },
+   {
+    "key": "dk_UWYHMGVUTGAWSP-JKIFEVAISA-N",
+    "name": "oxacillin"
+   },
+   {
+    "key": "dk_OWFJMIVZYSDULZ-PXOLEDIWSA-N",
+    "name": "oxytetracycline"
+   },
+   {
+    "key": "dk_JGSARLDLIJGVTE-MBNYWOFBSA-N",
+    "name": "penicillin G"
+   },
+   {
+    "key": "dk_BPLBGHOLXOTWMN-MBNYWOFBSA-N",
+    "name": "penicillin V"
+   },
+   {
+    "key": "dk_IVBHGBMCVLDMKU-GXNBUGAJSA-N",
+    "name": "piperacillin"
+   },
+   {
+    "key": "dk_IYDYFVUFSPQPPV-PEXOCOHZSA-N",
+    "name": "plazomicin"
+   },
+   {
+    "key": "dk_rx_8536",
+    "name": "polymyxin B"
+   },
+   {
+    "key": "dk_WTHRRGMBUAHGNI-LCYNINFDSA-N",
+    "name": "quinupristin"
+   },
+   {
+    "key": "dk_JQXXHWHPUNPDRT-WLSIYKJHSA-N",
+    "name": "rifampin"
+   },
+   {
+    "key": "dk_AYUMVPHUMFKFPJ-SBAJWEJLSA-N",
+    "name": "sarecycline"
+   },
+   {
+    "key": "dk_DZZWHBIBMUVIIW-DTORHVGOSA-N",
+    "name": "sparfloxacin"
+   },
+   {
+    "key": "dk_UNFWWIHTNXNPBV-WXKVUWSESA-N",
+    "name": "spectinomycin"
+   },
+   {
+    "key": "dk_UCSJYZPVAKXKNQ-HZYVHMACSA-N",
+    "name": "streptomycin"
+   },
+   {
+    "key": "dk_FKENQMMABCRJMK-RITPCOANSA-N",
+    "name": "sulbactam"
+   },
+   {
+    "key": "dk_SEEPANYCNGTZFQ-UHFFFAOYSA-N",
+    "name": "sulfadiazine"
+   },
+   {
+    "key": "dk_VACCAVUAMIDAGB-UHFFFAOYSA-N",
+    "name": "sulfamethizole"
+   },
+   {
+    "key": "dk_JLKIGFTWXXRPMT-UHFFFAOYSA-N",
+    "name": "sulfamethoxazole"
+   },
+   {
+    "key": "dk_NHUHCSRWZMLRLA-UHFFFAOYSA-N",
+    "name": "sulfisoxazole"
+   },
+   {
+    "key": "dk_LPQZKKCYTLCDGQ-WEDXCCLWSA-N",
+    "name": "tazobactam"
+   },
+   {
+    "key": "dk_XFALPSLJIHVRKE-GFCCVEGCSA-N",
+    "name": "tedizolid"
+   },
+   {
+    "key": "dk_ONUMZHGUFYIKPM-MXNFEBESSA-N",
+    "name": "telavancin"
+   },
+   {
+    "key": "dk_LJVAJPDWBABPEJ-PNUFFHFMSA-N",
+    "name": "telithromycin"
+   },
+   {
+    "key": "dk_NWXMGUDVXFXRIG-WESIUVDSSA-N",
+    "name": "tetracycline"
+   },
+   {
+    "key": "dk_OHKOGUYZJXTSFX-KZFFXBSXSA-N",
+    "name": "ticarcillin"
+   },
+   {
+    "key": "dk_SOVUOXKZCCAWOJ-HJYUBDRYSA-N",
+    "name": "tigecycline"
+   },
+   {
+    "key": "dk_HJLSLZFTEKNLFI-UHFFFAOYSA-N",
+    "name": "tinidazole"
+   },
+   {
+    "key": "dk_NLVFBUXFDBBNBW-PBSUHMDJSA-N",
+    "name": "tobramycin"
+   },
+   {
+    "key": "dk_IEDVJHCEMCRBQM-UHFFFAOYSA-N",
+    "name": "trimethoprim"
+   },
+   {
+    "key": "dk_LQCLVBQBTUVCEQ-QTFUVMRISA-N",
+    "name": "troleandomycin"
+   },
+   {
+    "key": "dk_WVPSKSLAZQPAKQ-SOSAQKQKSA-N",
+    "name": "trovafloxacin"
+   },
+   {
+    "key": "dk_MYPYJXKWCTUITO-LYRMYLQWSA-N",
+    "name": "vancomycin"
+   }
+  ],
+  "n_members": 116,
+  "status": "closed"
+ },
+ "anticholinesterases": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:N07AA"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_rx_623",
+    "name": "ambenonium"
+   },
+   {
+    "key": "dk_ADEBPBSSDYVVLD-UHFFFAOYSA-N",
+    "name": "donepezil"
+   },
+   {
+    "key": "dk_BJOLKYGKSZKIGU-UHFFFAOYSA-N",
+    "name": "ecothiopate"
+   },
+   {
+    "key": "dk_ASUTZQLVASHGKV-JDFRZJQESA-N",
+    "name": "galantamine"
+   },
+   {
+    "key": "dk_ALWKGYPQUAPLQC-UHFFFAOYSA-N",
+    "name": "neostigmine"
+   },
+   {
+    "key": "dk_PIJVFDBKTWXHHD-HIFRSBDPSA-N",
+    "name": "physostigmine"
+   },
+   {
+    "key": "dk_RVOLLAQWKVFTGE-UHFFFAOYSA-N",
+    "name": "pyridostigmine"
+   },
+   {
+    "key": "dk_XSVMFMHYUFZWBK-NSHDSACASA-N",
+    "name": "rivastigmine"
+   }
+  ],
+  "n_members": 8,
+  "status": "closed"
+ },
+ "antidepressants": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:N06A"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_KRMDCWKBEZIMAB-UHFFFAOYSA-N",
+    "name": "amitriptyline"
+   },
+   {
+    "key": "dk_QWGDMFLQWFTERH-UHFFFAOYSA-N",
+    "name": "amoxapine"
+   },
+   {
+    "key": "dk_AURFZBICLPNKBZ-SYBPFIFISA-N",
+    "name": "brexanolone"
+   },
+   {
+    "key": "dk_SNPPWIUOZRMYNY-UHFFFAOYSA-N",
+    "name": "bupropion"
+   },
+   {
+    "key": "dk_WSEQXVZVJXJVFP-UHFFFAOYSA-N",
+    "name": "citalopram"
+   },
+   {
+    "key": "dk_GDLIGKIOYRNHDA-UHFFFAOYSA-N",
+    "name": "clomipramine"
+   },
+   {
+    "key": "dk_HCYAFALTSJYZDH-UHFFFAOYSA-N",
+    "name": "desipramine"
+   },
+   {
+    "key": "dk_KYYIDSXMWOZKMP-UHFFFAOYSA-N",
+    "name": "desvenlafaxine"
+   },
+   {
+    "key": "dk_ODQWQRRAPPTVAG-UHFFFAOYSA-N",
+    "name": "doxepin"
+   },
+   {
+    "key": "dk_MHNSPTUQQIYJOT-SJDTYFKWSA-N",
+    "name": "doxepin hydrochloride"
+   },
+   {
+    "key": "dk_ZEUITGRIYCTCEM-KRWDZBQOSA-N",
+    "name": "duloxetine"
+   },
+   {
+    "key": "dk_WSEQXVZVJXJVFP-FQEVSTJZSA-N",
+    "name": "escitalopram"
+   },
+   {
+    "key": "dk_YQEZLKZALYSWHR-ZDUSSCGKSA-N",
+    "name": "esketamine"
+   },
+   {
+    "key": "dk_RTHCYVBBDHJXIQ-UHFFFAOYSA-N",
+    "name": "fluoxetine"
+   },
+   {
+    "key": "dk_CJOFXWAVKWHTFT-XSFVSMFZSA-N",
+    "name": "fluvoxamine"
+   },
+   {
+    "key": "dk_BCGWQEUPMDMJNV-UHFFFAOYSA-N",
+    "name": "imipramine"
+   },
+   {
+    "key": "dk_XKFPYPQQHFEXRZ-UHFFFAOYSA-N",
+    "name": "isocarboxazid"
+   },
+   {
+    "key": "dk_GJJFMKBJSRMPLA-DZGCQCFKSA-N",
+    "name": "levomilnacipran"
+   },
+   {
+    "key": "dk_QSLMDECMDJKHMQ-UHFFFAOYSA-N",
+    "name": "maprotiline"
+   },
+   {
+    "key": "dk_GJJFMKBJSRMPLA-HIFRSBDPSA-N",
+    "name": "milnacipran"
+   },
+   {
+    "key": "dk_RONZAEMNMFQXRA-UHFFFAOYSA-N",
+    "name": "mirtazapine"
+   },
+   {
+    "key": "dk_YHXISWVBGDMDLQ-UHFFFAOYSA-N",
+    "name": "moclobemide"
+   },
+   {
+    "key": "dk_VRBKIVRKKCLPHA-UHFFFAOYSA-N",
+    "name": "nefazodone"
+   },
+   {
+    "key": "dk_PHVGLTMQBUFIQQ-UHFFFAOYSA-N",
+    "name": "nortriptyline"
+   },
+   {
+    "key": "dk_AHOUBRCZNHFOSL-YOEHRIQHSA-N",
+    "name": "paroxetine"
+   },
+   {
+    "key": "dk_RMUCZJUITONUFY-UHFFFAOYSA-N",
+    "name": "phenelzine"
+   },
+   {
+    "key": "dk_BWPIARFWQZKAIA-UHFFFAOYSA-N",
+    "name": "protriptyline"
+   },
+   {
+    "key": "dk_CBQGYUDMJHNJBX-RTBURBONSA-N",
+    "name": "reboxetine"
+   },
+   {
+    "key": "dk_VGKDLMBJGBXTGI-SJCJKPOMSA-N",
+    "name": "sertraline"
+   },
+   {
+    "key": "dk_rx_258326",
+    "name": "St. John's wort extract"
+   },
+   {
+    "key": "dk_AELCINSCMGFISI-UHFFFAOYSA-N",
+    "name": "tranylcypromine"
+   },
+   {
+    "key": "dk_PHLBKPHSAVXXEF-UHFFFAOYSA-N",
+    "name": "trazodone"
+   },
+   {
+    "key": "dk_ZSCDBOWYZJWBIY-UHFFFAOYSA-N",
+    "name": "trimipramine"
+   },
+   {
+    "key": "dk_PNVNVHUZROJLTJ-UHFFFAOYSA-N",
+    "name": "venlafaxine"
+   },
+   {
+    "key": "dk_SGEGOXDYSFKCPT-UHFFFAOYSA-N",
+    "name": "vilazodone"
+   },
+   {
+    "key": "dk_YWPHCCPCQOJSGZ-UHFFFAOYSA-N",
+    "name": "viloxazine"
+   },
+   {
+    "key": "dk_YQNWZWMKLDQSAC-UHFFFAOYSA-N",
+    "name": "vortioxetine"
+   }
+  ],
+  "n_members": 37,
+  "status": "closed"
+ },
+ "antidiabetics": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:A10"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_CEMXHAPUFJOOSV-XGWNLRGSSA-N",
+    "name": "acarbose"
+   },
+   {
+    "key": "dk_VGZSUPCWNCWDAN-UHFFFAOYSA-N",
+    "name": "acetohexamide"
+   },
+   {
+    "key": "dk_OGWAVGNOAMXIIM-VTAHJYCESA-N",
+    "name": "albiglutide"
+   },
+   {
+    "key": "dk_ZSBOMTDTBDDKMP-OAHLLOKOSA-N",
+    "name": "alogliptin"
+   },
+   {
+    "key": "dk_BTCRKOKVYTVOLU-SJSRKZJXSA-N",
+    "name": "bexagliflozin"
+   },
+   {
+    "key": "dk_XTNGUQKDFGDXSJ-ZXGKGEBGSA-N",
+    "name": "canagliflozin"
+   },
+   {
+    "key": "dk_RKWGIWYCVPQPMF-UHFFFAOYSA-N",
+    "name": "chlorpropamide"
+   },
+   {
+    "key": "dk_JVHXJTBJCFBINQ-ADAARDCZSA-N",
+    "name": "dapagliflozin"
+   },
+   {
+    "key": "dk_rx_1551291",
+    "name": "dulaglutide"
+   },
+   {
+    "key": "dk_OBWASQILIWPZMG-QZMOQZSNSA-N",
+    "name": "empagliflozin"
+   },
+   {
+    "key": "dk_MCIACXAZCBVDEE-CUUWFGFTSA-N",
+    "name": "ertugliflozin"
+   },
+   {
+    "key": "dk_HTQBXNHDCUEHJF-XWLPCZSASA-N",
+    "name": "exenatide"
+   },
+   {
+    "key": "dk_BOVGTQGAOIONJV-UHFFFAOYSA-N",
+    "name": "gliclazide"
+   },
+   {
+    "key": "dk_WIGIZIANZCJQQY-UHFFFAOYSA-N",
+    "name": "glimepiride"
+   },
+   {
+    "key": "dk_ZJJXGWJIGJFDTL-UHFFFAOYSA-N",
+    "name": "glipizide"
+   },
+   {
+    "key": "dk_ZNNLBTZKUZBEKO-UHFFFAOYSA-N",
+    "name": "glyburide"
+   },
+   {
+    "key": "dk_rx_26344",
+    "name": "guar gum"
+   },
+   {
+    "key": "dk_rx_51428",
+    "name": "insulin aspart, human"
+   },
+   {
+    "key": "dk_rx_1670007",
+    "name": "insulin degludec"
+   },
+   {
+    "key": "dk_rx_139825",
+    "name": "insulin detemir"
+   },
+   {
+    "key": "dk_rx_274783",
+    "name": "insulin glargine"
+   },
+   {
+    "key": "dk_rx_400008",
+    "name": "insulin glulisine, human"
+   },
+   {
+    "key": "dk_rx_86009",
+    "name": "insulin lispro"
+   },
+   {
+    "key": "dk_rx_253182",
+    "name": "insulin, regular, human"
+   },
+   {
+    "key": "dk_LTXREWYXXSTFRX-QGZVFWFLSA-N",
+    "name": "linagliptin"
+   },
+   {
+    "key": "dk_YSDQQAXHVYUZIW-QCIJIYAXSA-N",
+    "name": "liraglutide"
+   },
+   {
+    "key": "dk_XVVOERDUTLJJHN-IAEQDCLQSA-N",
+    "name": "lixisenatide"
+   },
+   {
+    "key": "dk_XZWYZXLIPXDOLR-UHFFFAOYSA-N",
+    "name": "metformin"
+   },
+   {
+    "key": "dk_IBAQFPQHRJAVAV-ULAWRXDQSA-N",
+    "name": "miglitol"
+   },
+   {
+    "key": "dk_OELFLUMRDSZNSF-OFLPRAFFSA-N",
+    "name": "nateglinide"
+   },
+   {
+    "key": "dk_HYAFETHFCAUJAY-UHFFFAOYSA-N",
+    "name": "pioglitazone"
+   },
+   {
+    "key": "dk_TZIRZGBAFTZREM-MKAGXXMWSA-N",
+    "name": "pramlintide"
+   },
+   {
+    "key": "dk_FAEKWTJYAYMJKF-QHCPKHFHSA-N",
+    "name": "repaglinide"
+   },
+   {
+    "key": "dk_YASAKCUCGLMORW-UHFFFAOYSA-N",
+    "name": "rosiglitazone"
+   },
+   {
+    "key": "dk_QGJUIPDUBHWZPV-SGTAVMJGSA-N",
+    "name": "saxagliptin"
+   },
+   {
+    "key": "dk_DLSWIYLPEUIQAV-CCUURXOWSA-N",
+    "name": "semaglutide"
+   },
+   {
+    "key": "dk_MFFMDFFZMYYVKS-SECBINFHSA-N",
+    "name": "sitagliptin"
+   },
+   {
+    "key": "dk_rx_2601723",
+    "name": "tirzepatide"
+   },
+   {
+    "key": "dk_OUDSBRTVNLOZBN-UHFFFAOYSA-N",
+    "name": "tolazamide"
+   },
+   {
+    "key": "dk_JLRGJRBPOGGCBT-UHFFFAOYSA-N",
+    "name": "tolbutamide"
+   },
+   {
+    "key": "dk_GXPHKUHSUJUWKP-UHFFFAOYSA-N",
+    "name": "troglitazone"
+   }
+  ],
+  "n_members": 41,
+  "status": "closed"
+ },
+ "antiemetics": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:A04A"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_ATALOFNDEOCMKK-OITMNORJSA-N",
+    "name": "aprepitant"
+   },
+   {
+    "key": "dk_UKTAZPQNNNJVKR-AKJUYKBHSA-N",
+    "name": "dolasetron"
+   },
+   {
+    "key": "dk_CYQFCXCEBYINGO-IAGOWNOFSA-N",
+    "name": "dronabinol"
+   },
+   {
+    "key": "dk_rx_26237",
+    "name": "granisetron"
+   },
+   {
+    "key": "dk_TTWJBBZEZQICBI-UHFFFAOYSA-N",
+    "name": "metoclopramide"
+   },
+   {
+    "key": "dk_GECBBEABIDMGGL-RTBURBONSA-N",
+    "name": "nabilone"
+   },
+   {
+    "key": "dk_FELGMEQIXOGIFQ-UHFFFAOYSA-N",
+    "name": "ondansetron"
+   },
+   {
+    "key": "dk_CPZBLNMUGSZIPR-NVXWUHKLSA-N",
+    "name": "palonosetron"
+   },
+   {
+    "key": "dk_WIKYUJGCLQQFNW-UHFFFAOYSA-N",
+    "name": "prochlorperazine"
+   },
+   {
+    "key": "dk_PWWVAXIEGOYWEE-UHFFFAOYSA-N",
+    "name": "promethazine"
+   },
+   {
+    "key": "dk_FIVSJYGQAIEMOC-ZGNKEGEESA-N",
+    "name": "rolapitant"
+   },
+   {
+    "key": "dk_rx_9601",
+    "name": "scopolamine"
+   },
+   {
+    "key": "dk_XCTYLCDETUVOIP-UHFFFAOYSA-N",
+    "name": "thiethylperazine"
+   },
+   {
+    "key": "dk_FEZBIKUBAYAZIU-UHFFFAOYSA-N",
+    "name": "trimethobenzamide"
+   }
+  ],
+  "n_members": 14,
+  "status": "closed"
+ },
+ "antiepileptics": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:N03A"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_MSYKRHVOOPPJKU-BDAKNGLRSA-N",
+    "name": "brivaracetam"
+   },
+   {
+    "key": "dk_QHMBSVQNZZTUGM-ZWKOTPCHSA-N",
+    "name": "cannabidiol"
+   },
+   {
+    "key": "dk_FFGPTBGBLSHEPO-UHFFFAOYSA-N",
+    "name": "carbamazepine"
+   },
+   {
+    "key": "dk_GFHAXPJGXSQLPT-VIFPVBQESA-N",
+    "name": "cenobamate"
+   },
+   {
+    "key": "dk_CXOXHMZGEKVPMT-UHFFFAOYSA-N",
+    "name": "clobazam"
+   },
+   {
+    "key": "dk_DGBIGWXXNGSACT-UHFFFAOYSA-N",
+    "name": "clonazepam"
+   },
+   {
+    "key": "dk_BMPDWHIDQYTSHX-AWEZNQCLSA-N",
+    "name": "eslicarbazepine"
+   },
+   {
+    "key": "dk_HAPOVYFOVVWLRS-UHFFFAOYSA-N",
+    "name": "ethosuximide"
+   },
+   {
+    "key": "dk_SZQIFWWUIBRPBZ-UHFFFAOYSA-N",
+    "name": "ethotoin"
+   },
+   {
+    "key": "dk_PCOBBVZJEWWZFR-UHFFFAOYSA-N",
+    "name": "ezogabine"
+   },
+   {
+    "key": "dk_WKGXYQFOCVYPAC-UHFFFAOYSA-N",
+    "name": "felbamate"
+   },
+   {
+    "key": "dk_DBGIVFWFUFKIQN-UHFFFAOYSA-N",
+    "name": "fenfluramine"
+   },
+   {
+    "key": "dk_XWLUWCNOOVRFPX-UHFFFAOYSA-N",
+    "name": "fosphenytoin"
+   },
+   {
+    "key": "dk_UGJMXCAKCUNAIE-UHFFFAOYSA-N",
+    "name": "gabapentin"
+   },
+   {
+    "key": "dk_PGTVWKLGGCQMBR-FLBATMFCSA-N",
+    "name": "ganaxolone"
+   },
+   {
+    "key": "dk_VPPJLAIAVCUEMN-GFCCVEGCSA-N",
+    "name": "lacosamide"
+   },
+   {
+    "key": "dk_PYZRQGJRPPTADH-UHFFFAOYSA-N",
+    "name": "lamotrigine"
+   },
+   {
+    "key": "dk_HPHUVLMMVZITSG-LURJTMIESA-N",
+    "name": "levetiracetam"
+   },
+   {
+    "key": "dk_GMHKMTDVRCWUDX-UHFFFAOYSA-N",
+    "name": "mephenytoin"
+   },
+   {
+    "key": "dk_ALARQZQTBTVLJV-UHFFFAOYSA-N",
+    "name": "mephobarbital"
+   },
+   {
+    "key": "dk_AJXPJJZHWIXJCJ-UHFFFAOYSA-N",
+    "name": "methsuximide"
+   },
+   {
+    "key": "dk_CTRLABGOLIVAIY-UHFFFAOYSA-N",
+    "name": "oxcarbazepine"
+   },
+   {
+    "key": "dk_VQASKUSHBVDKGU-UHFFFAOYSA-N",
+    "name": "paramethadione"
+   },
+   {
+    "key": "dk_PRMWGUBFXWROHD-UHFFFAOYSA-N",
+    "name": "perampanel"
+   },
+   {
+    "key": "dk_XPFRXWCVYUEORT-UHFFFAOYSA-N",
+    "name": "phenacemide"
+   },
+   {
+    "key": "dk_DDBREPKUVSBGFI-UHFFFAOYSA-N",
+    "name": "phenobarbital"
+   },
+   {
+    "key": "dk_WLWFNJKHKGIJNW-UHFFFAOYSA-N",
+    "name": "phensuximide"
+   },
+   {
+    "key": "dk_CXOFVDLJLONNDW-UHFFFAOYSA-N",
+    "name": "phenytoin"
+   },
+   {
+    "key": "dk_AYXYPKUFHZROOJ-ZETCQYMHSA-N",
+    "name": "pregabalin"
+   },
+   {
+    "key": "dk_DQMZLTXERSFNPB-UHFFFAOYSA-N",
+    "name": "primidone"
+   },
+   {
+    "key": "dk_POGQSBRIGCQNEG-UHFFFAOYSA-N",
+    "name": "rufinamide"
+   },
+   {
+    "key": "dk_IBLNKMRFIPWSOY-FNORWQNLSA-N",
+    "name": "stiripentol"
+   },
+   {
+    "key": "dk_PBJUNZJWGZTSKL-MRXNPFEDSA-N",
+    "name": "tiagabine"
+   },
+   {
+    "key": "dk_KJADKKWYZYXHBB-XBWDGYHZSA-N",
+    "name": "topiramate"
+   },
+   {
+    "key": "dk_IRYJRGCIQBGHIV-UHFFFAOYSA-N",
+    "name": "trimethadione"
+   },
+   {
+    "key": "dk_NIJJYAXOARWZEE-UHFFFAOYSA-N",
+    "name": "valproate"
+   },
+   {
+    "key": "dk_PJDFLNIOAUIZSL-UHFFFAOYSA-N",
+    "name": "vigabatrin"
+   },
+   {
+    "key": "dk_UBQNRHZMVUUOMG-UHFFFAOYSA-N",
+    "name": "zonisamide"
+   }
+  ],
+  "n_members": 38,
+  "status": "closed"
+ },
+ "antigout drugs": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:M04"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_OFCNXPDARWKPPY-UHFFFAOYSA-N",
+    "name": "allopurinol"
+   },
+   {
+    "key": "dk_IAKHMKGGTNLKSZ-INIZCTEOSA-N",
+    "name": "colchicine"
+   },
+   {
+    "key": "dk_BQSJTQLCZDPROO-UHFFFAOYSA-N",
+    "name": "febuxostat"
+   },
+   {
+    "key": "dk_FGQFOYHRJSUHMR-UHFFFAOYSA-N",
+    "name": "lesinurad"
+   },
+   {
+    "key": "dk_rx_1011650",
+    "name": "pegloticase"
+   },
+   {
+    "key": "dk_DBABZHXKTCFAPX-UHFFFAOYSA-N",
+    "name": "probenecid"
+   },
+   {
+    "key": "dk_MBGGBVCUIVRRBF-UHFFFAOYSA-N",
+    "name": "sulfinpyrazone"
+   }
+  ],
+  "n_members": 7,
+  "status": "closed"
+ },
+ "antihistamines": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:R06A"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_PWACSDKDOHSSQD-IUTFFREVSA-N",
+    "name": "acrivastine"
+   },
+   {
+    "key": "dk_GXDALQBWZGODGZ-UHFFFAOYSA-N",
+    "name": "astemizole"
+   },
+   {
+    "key": "dk_SEBMTIQKRHYNIT-UHFFFAOYSA-N",
+    "name": "azatadine"
+   },
+   {
+    "key": "dk_MBUVEWMHONZEQD-UHFFFAOYSA-N",
+    "name": "azelastine"
+   },
+   {
+    "key": "dk_ZDIGNSYAACHWNL-UHFFFAOYSA-N",
+    "name": "brompheniramine"
+   },
+   {
+    "key": "dk_OJFSXZCBGQGRNV-UHFFFAOYSA-N",
+    "name": "carbinoxamine"
+   },
+   {
+    "key": "dk_ZKLPARSLTMPFCP-UHFFFAOYSA-N",
+    "name": "cetirizine"
+   },
+   {
+    "key": "dk_WFNAKBGANONZEQ-UHFFFAOYSA-N",
+    "name": "chlorcyclizine"
+   },
+   {
+    "key": "dk_SOYKEARSMXGVTM-UHFFFAOYSA-N",
+    "name": "chlorpheniramine"
+   },
+   {
+    "key": "dk_YNNUSGIPVFPVBX-NHCUHLMSSA-N",
+    "name": "clemastine"
+   },
+   {
+    "key": "dk_UVKZSORBKUEBAZ-UHFFFAOYSA-N",
+    "name": "cyclizine"
+   },
+   {
+    "key": "dk_JJCFRYNCJDLXIK-UHFFFAOYSA-N",
+    "name": "cyproheptadine"
+   },
+   {
+    "key": "dk_JAUOIFJMECXRGI-UHFFFAOYSA-N",
+    "name": "desloratadine"
+   },
+   {
+    "key": "dk_ZDIGNSYAACHWNL-HNNXBMFYSA-N",
+    "name": "dexbrompheniramine"
+   },
+   {
+    "key": "dk_SOYKEARSMXGVTM-HNNXBMFYSA-N",
+    "name": "dexchlorpheniramine"
+   },
+   {
+    "key": "dk_NFLLKCVHYJRNRH-UHFFFAOYSA-N",
+    "name": "dimenhydrinate"
+   },
+   {
+    "key": "dk_ZZVUWRFHKOJYTH-UHFFFAOYSA-N",
+    "name": "diphenhydramine"
+   },
+   {
+    "key": "dk_HCFDWZZGGLSKEP-UHFFFAOYSA-N",
+    "name": "doxylamine"
+   },
+   {
+    "key": "dk_RWTNPBWLLIMQHL-UHFFFAOYSA-N",
+    "name": "fexofenadine"
+   },
+   {
+    "key": "dk_ZCVMWBYGMWKGHF-UHFFFAOYSA-N",
+    "name": "ketotifen"
+   },
+   {
+    "key": "dk_ZKLPARSLTMPFCP-OAQYLSRUSA-N",
+    "name": "levocetirizine"
+   },
+   {
+    "key": "dk_JCCNYMKQOSZNPW-UHFFFAOYSA-N",
+    "name": "loratadine"
+   },
+   {
+    "key": "dk_OCJYIGYOJCODJL-UHFFFAOYSA-N",
+    "name": "meclizine"
+   },
+   {
+    "key": "dk_HTMIBDQKFHUPSX-UHFFFAOYSA-N",
+    "name": "methdilazine"
+   },
+   {
+    "key": "dk_ISFHAYSTHMVOJR-UHFFFAOYSA-N",
+    "name": "phenindamine"
+   },
+   {
+    "key": "dk_IJHNSHDBIRRJRN-UHFFFAOYSA-N",
+    "name": "pheniramine"
+   },
+   {
+    "key": "dk_PWWVAXIEGOYWEE-UHFFFAOYSA-N",
+    "name": "promethazine"
+   },
+   {
+    "key": "dk_YECBIJXISLIIDS-UHFFFAOYSA-N",
+    "name": "pyrilamine"
+   },
+   {
+    "key": "dk_rx_42330",
+    "name": "terfenadine"
+   },
+   {
+    "key": "dk_ZZHLYYDVIOPZBE-UHFFFAOYSA-N",
+    "name": "trimeprazine"
+   },
+   {
+    "key": "dk_UFLGIAIHIAPJJC-UHFFFAOYSA-N",
+    "name": "tripelennamine"
+   },
+   {
+    "key": "dk_CBEQULMOCCWAQT-WOJGMQOQSA-N",
+    "name": "triprolidine"
+   }
+  ],
+  "n_members": 32,
+  "status": "closed"
+ },
+ "antimalarials": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:P01B"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_SXYIRMFQILZOAM-HVNFFKDJSA-N",
+    "name": "artemether"
+   },
+   {
+    "key": "dk_FIHJKUPKCHIPAT-AHIGJZGOSA-N",
+    "name": "artesunate"
+   },
+   {
+    "key": "dk_BSJMWHQBCZFXBR-UHFFFAOYSA-N",
+    "name": "atovaquone"
+   },
+   {
+    "key": "dk_WHTVZRBIWZFKQO-UHFFFAOYSA-N",
+    "name": "chloroquine"
+   },
+   {
+    "key": "dk_FOHHNHSLJDZUGQ-UHFFFAOYSA-N",
+    "name": "halofantrine"
+   },
+   {
+    "key": "dk_XXSMGPRMXLTPCZ-UHFFFAOYSA-N",
+    "name": "hydroxychloroquine"
+   },
+   {
+    "key": "dk_DYLGFOYVTXJFJP-MYYYXRDXSA-N",
+    "name": "lumefantrine"
+   },
+   {
+    "key": "dk_XEEQGYMUWCZPDN-UHFFFAOYSA-N",
+    "name": "mefloquine"
+   },
+   {
+    "key": "dk_INDBQLZJXZLFIT-UHFFFAOYSA-N",
+    "name": "primaquine"
+   },
+   {
+    "key": "dk_SSOLNOMRVKKSON-UHFFFAOYSA-N",
+    "name": "proguanil"
+   },
+   {
+    "key": "dk_WKSAUQYGYAYLPV-UHFFFAOYSA-N",
+    "name": "pyrimethamine"
+   },
+   {
+    "key": "dk_LOUPRKONTZGTKE-WZBLMQSHSA-N",
+    "name": "quinine"
+   },
+   {
+    "key": "dk_LBHLFPGPEGDCJG-UHFFFAOYSA-N",
+    "name": "tafenoquine"
+   }
+  ],
+  "n_members": 13,
+  "status": "closed"
+ },
+ "antimycobacterials": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:J04"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_WUBBRNOQWQTFEX-UHFFFAOYSA-N",
+    "name": "aminosalicylic acid"
+   },
+   {
+    "key": "dk_QUIJNHUBAXPXFS-XLJNKUFUSA-N",
+    "name": "bedaquiline"
+   },
+   {
+    "key": "dk_VCOPTHOUUNAYKQ-WBTCAYNUSA-N",
+    "name": "capreomycin"
+   },
+   {
+    "key": "dk_WDQPAMHFFCXSNU-UHFFFAOYSA-N",
+    "name": "clofazimine"
+   },
+   {
+    "key": "dk_DYDCUQKUCUHJBH-UWTATZPHSA-N",
+    "name": "cycloserine"
+   },
+   {
+    "key": "dk_MQJKPEGWNLWLTK-UHFFFAOYSA-N",
+    "name": "dapsone"
+   },
+   {
+    "key": "dk_AEUTYOVWOVBAKS-UWVGGRQHSA-N",
+    "name": "ethambutol"
+   },
+   {
+    "key": "dk_AEOCXXJPGCBFJA-UHFFFAOYSA-N",
+    "name": "ethionamide"
+   },
+   {
+    "key": "dk_QRXWMOHMRWLFEY-UHFFFAOYSA-N",
+    "name": "isoniazid"
+   },
+   {
+    "key": "dk_ZLHZLMOSPGACSZ-NSHDSACASA-N",
+    "name": "pretomanid"
+   },
+   {
+    "key": "dk_IPEHBUMCGVEMRF-UHFFFAOYSA-N",
+    "name": "pyrazinamide"
+   },
+   {
+    "key": "dk_AZFBLLCNOQPJGJ-VXTBVIBXSA-N",
+    "name": "rifabutin"
+   },
+   {
+    "key": "dk_JQXXHWHPUNPDRT-WLSIYKJHSA-N",
+    "name": "rifampin"
+   },
+   {
+    "key": "dk_HJYYPODYNSCCOU-ODRIEIDWSA-N",
+    "name": "rifamycin SV"
+   },
+   {
+    "key": "dk_WDZCUPBHRAEYDL-GZAUEHORSA-N",
+    "name": "rifapentine"
+   }
+  ],
+  "n_members": 15,
+  "status": "closed"
+ },
+ "antineoplastics": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:L01"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_UZWDCWONPYILKI-UHFFFAOYSA-N",
+    "name": "abemaciclib"
+   },
+   {
+    "key": "dk_GZOSMCIZMLWJML-VJLLXTKPSA-N",
+    "name": "abiraterone"
+   },
+   {
+    "key": "dk_WDENQIQQYWYTPO-IBGZPJMESA-N",
+    "name": "acalabrutinib"
+   },
+   {
+    "key": "dk_PEMUGDMSUDYLHU-ZEQRLZLVSA-N",
+    "name": "adagrasib"
+   },
+   {
+    "key": "dk_ULXXDDBFHOBEHA-CWDCEQMOSA-N",
+    "name": "afatinib"
+   },
+   {
+    "key": "dk_rx_1232150",
+    "name": "aflibercept"
+   },
+   {
+    "key": "dk_KDGFLJKFZUIJMX-UHFFFAOYSA-N",
+    "name": "alectinib"
+   },
+   {
+    "key": "dk_SHGAZHPCJJPHSC-ZVCIMWCZSA-N",
+    "name": "alitretinoin"
+   },
+   {
+    "key": "dk_STUWGJZDJHPWGZ-LBPRGKRZSA-N",
+    "name": "alpelisib"
+   },
+   {
+    "key": "dk_UUVWYPNAQBNQJQ-UHFFFAOYSA-N",
+    "name": "altretamine"
+   },
+   {
+    "key": "dk_ZGXJTSGNIOSYLO-UHFFFAOYSA-N",
+    "name": "aminolevulinic acid"
+   },
+   {
+    "key": "dk_rx_2549199",
+    "name": "amivantamab"
+   },
+   {
+    "key": "dk_OTBXOEAOVRKTNQ-UHFFFAOYSA-N",
+    "name": "anagrelide"
+   },
+   {
+    "key": "dk_QTLQKAJBUDWPIB-UHFFFAOYSA-N",
+    "name": "arsenic trioxide"
+   },
+   {
+    "key": "dk_VOVZXURTCKPRDQ-CQSZACIVSA-N",
+    "name": "asciminib"
+   },
+   {
+    "key": "dk_rx_1156",
+    "name": "asparaginase"
+   },
+   {
+    "key": "dk_rx_1792776",
+    "name": "atezolizumab"
+   },
+   {
+    "key": "dk_DWYRIWUZIJHQKQ-SANMLTNESA-N",
+    "name": "avapritinib"
+   },
+   {
+    "key": "dk_rx_1875534",
+    "name": "avelumab"
+   },
+   {
+    "key": "dk_rx_1987398",
+    "name": "axicabtagene ciloleucel"
+   },
+   {
+    "key": "dk_RITAVMQDGBJQJZ-FMIVXFBMSA-N",
+    "name": "axitinib"
+   },
+   {
+    "key": "dk_NMUSYJAQQFHJEW-KVTDHHQDSA-N",
+    "name": "azacitidine"
+   },
+   {
+    "key": "dk_rx_2387834",
+    "name": "belantamab mafodotin"
+   },
+   {
+    "key": "dk_NCNRHFGMJRPRSK-MDZDMXLPSA-N",
+    "name": "belinostat"
+   },
+   {
+    "key": "dk_LOMMPXLFBTZENJ-ZACQAIPSSA-N",
+    "name": "belzutifan"
+   },
+   {
+    "key": "dk_YTKUWDBFDASYHO-UHFFFAOYSA-N",
+    "name": "bendamustine"
+   },
+   {
+    "key": "dk_rx_253337",
+    "name": "bevacizumab"
+   },
+   {
+    "key": "dk_NAVMQTYZDKMPEU-UHFFFAOYSA-N",
+    "name": "bexarotene"
+   },
+   {
+    "key": "dk_ACWZRVQXLIRSDF-UHFFFAOYSA-N",
+    "name": "binimetinib"
+   },
+   {
+    "key": "dk_rx_1622",
+    "name": "bleomycin"
+   },
+   {
+    "key": "dk_rx_1597258",
+    "name": "blinatumomab"
+   },
+   {
+    "key": "dk_GXJABQQUPOEUTA-RDJZCZTQSA-N",
+    "name": "bortezomib"
+   },
+   {
+    "key": "dk_UBPYILGKFZZVDX-UHFFFAOYSA-N",
+    "name": "bosutinib"
+   },
+   {
+    "key": "dk_rx_1147320",
+    "name": "brentuximab vedotin"
+   },
+   {
+    "key": "dk_rx_2387277",
+    "name": "brexucabtagene autoleucel"
+   },
+   {
+    "key": "dk_AILRADAXUVEEIR-UHFFFAOYSA-N",
+    "name": "brigatinib"
+   },
+   {
+    "key": "dk_COVZYZSDYWQREU-UHFFFAOYSA-N",
+    "name": "busulfan"
+   },
+   {
+    "key": "dk_BMQGVNUXMIRLCK-OAGWZNDDSA-N",
+    "name": "cabazitaxel"
+   },
+   {
+    "key": "dk_ONIQOQHATWINJY-UHFFFAOYSA-N",
+    "name": "cabozantinib"
+   },
+   {
+    "key": "dk_rx_2121416",
+    "name": "calaspargase pegol"
+   },
+   {
+    "key": "dk_GAGWJHPBXLXJQN-UORFTKCHSA-N",
+    "name": "capecitabine"
+   },
+   {
+    "key": "dk_LIOLIMKSCNQPLV-UHFFFAOYSA-N",
+    "name": "capmatinib"
+   },
+   {
+    "key": "dk_VSRXQHXAPYXROS-UHFFFAOYSA-N",
+    "name": "carboplatin"
+   },
+   {
+    "key": "dk_BLMPQMFVWMYDKT-NZTKNTHTSA-N",
+    "name": "carfilzomib"
+   },
+   {
+    "key": "dk_DLGOEMSEDOSKAD-UHFFFAOYSA-N",
+    "name": "carmustine"
+   },
+   {
+    "key": "dk_rx_2058826",
+    "name": "cemiplimab"
+   },
+   {
+    "key": "dk_VERWOWGGCGHDQE-UHFFFAOYSA-N",
+    "name": "ceritinib"
+   },
+   {
+    "key": "dk_rx_318341",
+    "name": "cetuximab"
+   },
+   {
+    "key": "dk_JCKYGMPEJWAADB-UHFFFAOYSA-N",
+    "name": "chlorambucil"
+   },
+   {
+    "key": "dk_rx_2594775",
+    "name": "ciltacabtagene autoleucel"
+   },
+   {
+    "key": "dk_rx_2555",
+    "name": "cisplatin"
+   },
+   {
+    "key": "dk_PTOAARAWEBMLNO-KVQBGUIXSA-N",
+    "name": "cladribine"
+   },
+   {
+    "key": "dk_WDDPHFBMKLOVOX-AYQXTPAHSA-N",
+    "name": "clofarabine"
+   },
+   {
+    "key": "dk_BSMCAPRUBJMWDF-KRWDZBQOSA-N",
+    "name": "cobimetinib"
+   },
+   {
+    "key": "dk_MWYDSXOGIBMAET-UHFFFAOYSA-N",
+    "name": "copanlisib"
+   },
+   {
+    "key": "dk_KTEIFNKAUNYNJU-GFCCVEGCSA-N",
+    "name": "crizotinib"
+   },
+   {
+    "key": "dk_CMSMOCZEIVJLDB-UHFFFAOYSA-N",
+    "name": "cyclophosphamide"
+   },
+   {
+    "key": "dk_UHDGCWIWMRVCDJ-CCXZUQQUSA-N",
+    "name": "cytarabine"
+   },
+   {
+    "key": "dk_BFSMGDJOXZAERB-UHFFFAOYSA-N",
+    "name": "dabrafenib"
+   },
+   {
+    "key": "dk_FDKXTQMXEQVLRF-ZHACJKMWSA-N",
+    "name": "dacarbazine"
+   },
+   {
+    "key": "dk_LVXJQMNHJWSHET-AATRIKPKSA-N",
+    "name": "dacomitinib"
+   },
+   {
+    "key": "dk_RJURFGZVJUQBHK-IIXSONLDSA-N",
+    "name": "dactinomycin"
+   },
+   {
+    "key": "dk_rx_1721947",
+    "name": "daratumumab"
+   },
+   {
+    "key": "dk_ZBNZXTGUTAYRHI-UHFFFAOYSA-N",
+    "name": "dasatinib"
+   },
+   {
+    "key": "dk_STQGQHZAVUOBTE-VGBVRHCVSA-N",
+    "name": "daunorubicin"
+   },
+   {
+    "key": "dk_XAUDJQYHKZQPEU-KVQBGUIXSA-N",
+    "name": "decitabine"
+   },
+   {
+    "key": "dk_rx_214470",
+    "name": "denileukin diftitox"
+   },
+   {
+    "key": "dk_rx_23066",
+    "name": "dihematoporphyrin ether"
+   },
+   {
+    "key": "dk_ZDZOTLJHXYCWBA-VCVYQWHSSA-N",
+    "name": "docetaxel"
+   },
+   {
+    "key": "dk_rx_2539967",
+    "name": "dostarlimab"
+   },
+   {
+    "key": "dk_AOJJSUZBOXZQNB-TZSSRYMLSA-N",
+    "name": "doxorubicin"
+   },
+   {
+    "key": "dk_rx_1919503",
+    "name": "durvalumab"
+   },
+   {
+    "key": "dk_SJVQHLPISAIATJ-ZDUSSCGKSA-N",
+    "name": "duvelisib"
+   },
+   {
+    "key": "dk_rx_1726104",
+    "name": "elotuzumab"
+   },
+   {
+    "key": "dk_DYLUUSLLRIQKOE-UHFFFAOYSA-N",
+    "name": "enasidenib"
+   },
+   {
+    "key": "dk_CMJCXYNUCSMDBY-ZDUSSCGKSA-N",
+    "name": "encorafenib"
+   },
+   {
+    "key": "dk_rx_2268307",
+    "name": "enfortumab"
+   },
+   {
+    "key": "dk_unresolved_enfortumab-vedotin",
+    "name": "Enfortumab vedotin"
+   },
+   {
+    "key": "dk_HAYYBYPASCDWEQ-UHFFFAOYSA-N",
+    "name": "entrectinib"
+   },
+   {
+    "key": "dk_AOJJSUZBOXZQNB-VTZDEGQISA-N",
+    "name": "epirubicin"
+   },
+   {
+    "key": "dk_OLAHOMJCDNXHFI-UHFFFAOYSA-N",
+    "name": "erdafitinib"
+   },
+   {
+    "key": "dk_UFNVPOGXISZXJD-JBQZKEIOSA-N",
+    "name": "eribulin"
+   },
+   {
+    "key": "dk_AAKJLRGGTJKAMG-UHFFFAOYSA-N",
+    "name": "erlotinib"
+   },
+   {
+    "key": "dk_FRPJXPJMRWBBIH-RBRWEJTLSA-N",
+    "name": "estramustine"
+   },
+   {
+    "key": "dk_rx_4179",
+    "name": "etoposide"
+   },
+   {
+    "key": "dk_HKVAMNSJSFKALM-GKUWKFKPSA-N",
+    "name": "everolimus"
+   },
+   {
+    "key": "dk_JOOXLOJCABQBSG-UHFFFAOYSA-N",
+    "name": "fedratinib"
+   },
+   {
+    "key": "dk_ODKNJVUHOIMIIZ-RRKCRQDMSA-N",
+    "name": "floxuridine"
+   },
+   {
+    "key": "dk_HBUBKKRHXORPQB-FJFJXFQQSA-N",
+    "name": "fludarabine"
+   },
+   {
+    "key": "dk_GHASVSINZRGABV-UHFFFAOYSA-N",
+    "name": "fluorouracil"
+   },
+   {
+    "key": "dk_KEIPNCCJPRMIAX-HNNXBMFYSA-N",
+    "name": "futibatinib"
+   },
+   {
+    "key": "dk_XGALLCVXEZPNRQ-UHFFFAOYSA-N",
+    "name": "gefitinib"
+   },
+   {
+    "key": "dk_SDUQYLNIPVEERB-QPPQHZFASA-N",
+    "name": "gemcitabine"
+   },
+   {
+    "key": "dk_rx_1294580",
+    "name": "gemtuzumab ozogamicin"
+   },
+   {
+    "key": "dk_GYQYAJJFPNQOOW-UHFFFAOYSA-N",
+    "name": "gilteritinib"
+   },
+   {
+    "key": "dk_SFNSLLSYNZWZQG-VQIMIIECSA-N",
+    "name": "glasdegib"
+   },
+   {
+    "key": "dk_rx_1316105",
+    "name": "herpesvirus 1, human"
+   },
+   {
+    "key": "dk_VSNHCAURESNICA-UHFFFAOYSA-N",
+    "name": "hydroxyurea"
+   },
+   {
+    "key": "dk_XYFPWWZEPKGCCK-GOSISDBHSA-N",
+    "name": "ibrutinib"
+   },
+   {
+    "key": "dk_XDXDZDZNSLXDNA-TZNDIEGXSA-N",
+    "name": "idarubicin"
+   },
+   {
+    "key": "dk_rx_2536430",
+    "name": "idecabtagene vicleucel"
+   },
+   {
+    "key": "dk_IFSDAJWBUCMOAH-HNNXBMFYSA-N",
+    "name": "idelalisib"
+   },
+   {
+    "key": "dk_HOMGKSMUEGBAAB-UHFFFAOYSA-N",
+    "name": "ifosfamide"
+   },
+   {
+    "key": "dk_KTUFNOKKBVMGRW-UHFFFAOYSA-N",
+    "name": "imatinib"
+   },
+   {
+    "key": "dk_QADPYRIHXKWUSV-UHFFFAOYSA-N",
+    "name": "infigratinib"
+   },
+   {
+    "key": "dk_rx_1942950",
+    "name": "inotuzumab ozogamicin"
+   },
+   {
+    "key": "dk_rx_1094833",
+    "name": "ipilimumab"
+   },
+   {
+    "key": "dk_UWKQSNNFCGGAFS-XIFFEERXSA-N",
+    "name": "irinotecan"
+   },
+   {
+    "key": "dk_rx_2282018",
+    "name": "isatuximab"
+   },
+   {
+    "key": "dk_WIJZXSAJMHAVGX-DHLKQENFSA-N",
+    "name": "ivosidenib"
+   },
+   {
+    "key": "dk_FABUFPQFXZVHFB-PVYNADRNSA-N",
+    "name": "ixabepilone"
+   },
+   {
+    "key": "dk_MXAYKZJJDUDWDS-LBPRGKRZSA-N",
+    "name": "ixazomib"
+   },
+   {
+    "key": "dk_BCFGMOOMADDAQU-UHFFFAOYSA-N",
+    "name": "lapatinib"
+   },
+   {
+    "key": "dk_NYNZQNWKBKUAII-KBXCAEBGSA-N",
+    "name": "larotrectinib"
+   },
+   {
+    "key": "dk_RRMJMHOQSALEJJ-UHFFFAOYSA-N",
+    "name": "lazertinib"
+   },
+   {
+    "key": "dk_WOSKHXYHFSIKNG-UHFFFAOYSA-N",
+    "name": "lenvatinib"
+   },
+   {
+    "key": "dk_rx_2479136",
+    "name": "lisocabtagene maraleucel"
+   },
+   {
+    "key": "dk_GQYIWUVLTXOXAJ-UHFFFAOYSA-N",
+    "name": "lomustine"
+   },
+   {
+    "key": "dk_rx_2540964",
+    "name": "loncastuximab tesirine"
+   },
+   {
+    "key": "dk_IIXWYSCJSQVBQM-LLVKDONJSA-N",
+    "name": "lorlatinib"
+   },
+   {
+    "key": "dk_YDDMIZRDDREKEP-HWTBNCOESA-N",
+    "name": "lurbinectedin"
+   },
+   {
+    "key": "dk_rx_2473851",
+    "name": "margetuximab"
+   },
+   {
+    "key": "dk_HAWPXGHAZFHHAD-UHFFFAOYSA-N",
+    "name": "mechlorethamine"
+   },
+   {
+    "key": "dk_SGDBTWWWUNNDEQ-LBPRGKRZSA-N",
+    "name": "melphalan"
+   },
+   {
+    "key": "dk_YQZNKYXGZSVEHI-VXKWHMMOSA-N",
+    "name": "melphalan flufenamide"
+   },
+   {
+    "key": "dk_GLVAUDGFNGKCSF-UHFFFAOYSA-N",
+    "name": "mercaptopurine"
+   },
+   {
+    "key": "dk_FBOZXECLQNJBKD-ZDUSSCGKSA-N",
+    "name": "methotrexate"
+   },
+   {
+    "key": "dk_YUUAYBAIHCDHHD-UHFFFAOYSA-N",
+    "name": "methyl 5-aminolevulinate"
+   },
+   {
+    "key": "dk_BMGQWWVMWDBQGC-IIFHNQTCSA-N",
+    "name": "midostaurin"
+   },
+   {
+    "key": "dk_rx_2621548",
+    "name": "mirvetuximab soravtansine"
+   },
+   {
+    "key": "dk_NWIBSHFKIJFRCO-WUDYKRTCSA-N",
+    "name": "mitomycin"
+   },
+   {
+    "key": "dk_JWBOIMRXGHLCPP-UHFFFAOYSA-N",
+    "name": "mitotane"
+   },
+   {
+    "key": "dk_KKZJGLLVHKMTCM-UHFFFAOYSA-N",
+    "name": "mitoxantrone"
+   },
+   {
+    "key": "dk_AZSRSNUQCUDCGG-UHFFFAOYSA-N",
+    "name": "mobocertinib"
+   },
+   {
+    "key": "dk_rx_2054068",
+    "name": "mogamulizumab"
+   },
+   {
+    "key": "dk_ZVHNDZWQTBEVRY-UHFFFAOYSA-N",
+    "name": "momelotinib"
+   },
+   {
+    "key": "dk_rx_2625122",
+    "name": "mosunetuzumab"
+   },
+   {
+    "key": "dk_rx_2099295",
+    "name": "moxetumomab pasudotox"
+   },
+   {
+    "key": "dk_rx_2474039",
+    "name": "naxitamab"
+   },
+   {
+    "key": "dk_rx_1723738",
+    "name": "necitumumab"
+   },
+   {
+    "key": "dk_IXOXBSCIXZEQEQ-UHTZMRCNSA-N",
+    "name": "nelarabine"
+   },
+   {
+    "key": "dk_JWNPDZNEKVCWMY-VQHVLOKHSA-N",
+    "name": "neratinib"
+   },
+   {
+    "key": "dk_HHZIURLSWUIHRB-UHFFFAOYSA-N",
+    "name": "nilotinib"
+   },
+   {
+    "key": "dk_CPMDPSXJELVGJG-UHFFFAOYSA-N",
+    "name": "nintedanib"
+   },
+   {
+    "key": "dk_PCHKPVIQAHNQLW-CQSZACIVSA-N",
+    "name": "niraparib"
+   },
+   {
+    "key": "dk_rx_1597876",
+    "name": "nivolumab"
+   },
+   {
+    "key": "dk_rx_974779",
+    "name": "obinutuzumab"
+   },
+   {
+    "key": "dk_rx_712566",
+    "name": "ofatumumab"
+   },
+   {
+    "key": "dk_FDLYAMZZIXQODN-UHFFFAOYSA-N",
+    "name": "olaparib"
+   },
+   {
+    "key": "dk_rx_1855735",
+    "name": "olaratumab"
+   },
+   {
+    "key": "dk_NEQYWYXGTJDAKR-JTQLQIEISA-N",
+    "name": "olutasidenib"
+   },
+   {
+    "key": "dk_HYFHYPWGAURHIV-JFIAXGOJSA-N",
+    "name": "omacetaxine mepesuccinate"
+   },
+   {
+    "key": "dk_DUYJMQONPNNFPI-UHFFFAOYSA-N",
+    "name": "osimertinib"
+   },
+   {
+    "key": "dk_rx_32592",
+    "name": "oxaliplatin"
+   },
+   {
+    "key": "dk_RCINICONZNJXQF-MZXODVADSA-N",
+    "name": "paclitaxel"
+   },
+   {
+    "key": "dk_HWXVIOGONBBTBY-ONEGZZNKSA-N",
+    "name": "pacritinib"
+   },
+   {
+    "key": "dk_AHJRHEGDXFFMBM-UHFFFAOYSA-N",
+    "name": "palbociclib"
+   },
+   {
+    "key": "dk_rx_263034",
+    "name": "panitumumab"
+   },
+   {
+    "key": "dk_FPOHNWQLNRZRFC-ZHACJKMWSA-N",
+    "name": "panobinostat"
+   },
+   {
+    "key": "dk_CUIHSIWYWATEQL-UHFFFAOYSA-N",
+    "name": "pazopanib"
+   },
+   {
+    "key": "dk_rx_34132",
+    "name": "pegaspargase"
+   },
+   {
+    "key": "dk_rx_1547545",
+    "name": "pembrolizumab"
+   },
+   {
+    "key": "dk_WBXPDJSOTKVWSJ-ZDUSSCGKSA-N",
+    "name": "pemetrexed"
+   },
+   {
+    "key": "dk_HCDMJFOHIXMBOV-UHFFFAOYSA-N",
+    "name": "pemigatinib"
+   },
+   {
+    "key": "dk_FPVKHBSQESCIEP-JQCXWYLXSA-N",
+    "name": "pentostatin"
+   },
+   {
+    "key": "dk_rx_1298944",
+    "name": "pertuzumab"
+   },
+   {
+    "key": "dk_JGWRKYUXBBNENE-UHFFFAOYSA-N",
+    "name": "pexidartinib"
+   },
+   {
+    "key": "dk_FWZAWAUZXYCBKZ-NSHDSACASA-N",
+    "name": "pirtobrutinib"
+   },
+   {
+    "key": "dk_CFCUWKMKBJTWLW-BKHRDMLASA-N",
+    "name": "plicamycin"
+   },
+   {
+    "key": "dk_rx_2174090",
+    "name": "polatuzumab vedotin"
+   },
+   {
+    "key": "dk_PHXJVRSECIGDHY-UHFFFAOYSA-N",
+    "name": "ponatinib"
+   },
+   {
+    "key": "dk_unresolved_porfimer-sodium",
+    "name": "Porfimer sodium"
+   },
+   {
+    "key": "dk_OGSBUKJUDHAQEA-WMCAAGNKSA-N",
+    "name": "pralatrexate"
+   },
+   {
+    "key": "dk_GBLBJPZSROAGMF-SIYOEGHHSA-N",
+    "name": "pralsetinib"
+   },
+   {
+    "key": "dk_CPTBDICYNRMXFX-UHFFFAOYSA-N",
+    "name": "procarbazine"
+   },
+   {
+    "key": "dk_rx_1535922",
+    "name": "ramucirumab"
+   },
+   {
+    "key": "dk_FNHKPVJBJVTLMP-UHFFFAOYSA-N",
+    "name": "regorafenib"
+   },
+   {
+    "key": "dk_FIKPXCOQUIZNHB-WDEREUQCSA-N",
+    "name": "repotrectinib"
+   },
+   {
+    "key": "dk_RHXHGRAEPCAFML-UHFFFAOYSA-N",
+    "name": "ribociclib"
+   },
+   {
+    "key": "dk_CEFJVGZHQAGLHS-UHFFFAOYSA-N",
+    "name": "ripretinib"
+   },
+   {
+    "key": "dk_rx_121191",
+    "name": "rituximab"
+   },
+   {
+    "key": "dk_OHRURASPPZQGQM-GCCNXGTGSA-N",
+    "name": "romidepsin"
+   },
+   {
+    "key": "dk_HMABYWSNWIZPAG-UHFFFAOYSA-N",
+    "name": "rucaparib"
+   },
+   {
+    "key": "dk_HFNKQEVNSGCOJV-OAHLLOKOSA-N",
+    "name": "ruxolitinib"
+   },
+   {
+    "key": "dk_rx_2360231",
+    "name": "sacituzumab"
+   },
+   {
+    "key": "dk_unresolved_sacituzumab-govitecan",
+    "name": "Sacituzumab govitecan"
+   },
+   {
+    "key": "dk_DEVSOMFAQLZNKR-RJRFIUFISA-N",
+    "name": "selinexor"
+   },
+   {
+    "key": "dk_XIIOFHFUYBLOLW-UHFFFAOYSA-N",
+    "name": "selpercatinib"
+   },
+   {
+    "key": "dk_CYOHGALHFOKKQC-UHFFFAOYSA-N",
+    "name": "selumetinib"
+   },
+   {
+    "key": "dk_VYQVHWNNPKOJEA-AWEZNQCLSA-N",
+    "name": "sevabertinib"
+   },
+   {
+    "key": "dk_QFJCIRLUMZQUOT-HPLJOQBZSA-N",
+    "name": "sirolimus"
+   },
+   {
+    "key": "dk_VZZJRYRQSPEMTK-CALCHBBNSA-N",
+    "name": "sonidegib"
+   },
+   {
+    "key": "dk_MLDQJTXFUGDVEO-UHFFFAOYSA-N",
+    "name": "sorafenib"
+   },
+   {
+    "key": "dk_NXQKSXLFSAEQCZ-SFHVURJKSA-N",
+    "name": "sotorasib"
+   },
+   {
+    "key": "dk_ZSJLQEPLLKMAKR-GKHCUFPYSA-N",
+    "name": "streptozocin"
+   },
+   {
+    "key": "dk_WINHZLLDWRZWRT-ATVHPVEESA-N",
+    "name": "sunitinib"
+   },
+   {
+    "key": "dk_rx_2387211",
+    "name": "tafasitamab"
+   },
+   {
+    "key": "dk_rx_2109055",
+    "name": "tagraxofusp"
+   },
+   {
+    "key": "dk_rx_2099704",
+    "name": "talazoparib"
+   },
+   {
+    "key": "dk_unresolved_talimogene-laherparepvec",
+    "name": "Talimogene laherparepvec"
+   },
+   {
+    "key": "dk_NSQSAUGJQHDYNO-UHFFFAOYSA-N",
+    "name": "tazemetostat"
+   },
+   {
+    "key": "dk_rx_2590743",
+    "name": "tebentafusp"
+   },
+   {
+    "key": "dk_rx_2619426",
+    "name": "teclistamab"
+   },
+   {
+    "key": "dk_BPEGJWRSRHCHSN-UHFFFAOYSA-N",
+    "name": "temozolomide"
+   },
+   {
+    "key": "dk_CBPNZQVSJQDFBE-FUXHJELOSA-N",
+    "name": "temsirolimus"
+   },
+   {
+    "key": "dk_rx_10362",
+    "name": "teniposide"
+   },
+   {
+    "key": "dk_AHYMHWXQRWRBKT-UHFFFAOYSA-N",
+    "name": "tepotinib"
+   },
+   {
+    "key": "dk_WYWHKKSPHMUBEB-UHFFFAOYSA-N",
+    "name": "thioguanine"
+   },
+   {
+    "key": "dk_FOCVUCIESVLUNU-UHFFFAOYSA-N",
+    "name": "thiotepa"
+   },
+   {
+    "key": "dk_rx_1986438",
+    "name": "tisagenlecleucel"
+   },
+   {
+    "key": "dk_rx_2571095",
+    "name": "tisotumab"
+   },
+   {
+    "key": "dk_unresolved_tisotumab-vedotin",
+    "name": "Tisotumab vedotin"
+   },
+   {
+    "key": "dk_SPMVMDHWKHCIDT-UHFFFAOYSA-N",
+    "name": "tivozanib"
+   },
+   {
+    "key": "dk_UCFGDBYHRUNTLO-QHCPKHFHSA-N",
+    "name": "topotecan"
+   },
+   {
+    "key": "dk_PKVRCIRHQMSYJX-AIFWHQITSA-N",
+    "name": "trabectedin"
+   },
+   {
+    "key": "dk_LIRYPHYGHXZJBZ-UHFFFAOYSA-N",
+    "name": "trametinib"
+   },
+   {
+    "key": "dk_rx_224905",
+    "name": "trastuzumab"
+   },
+   {
+    "key": "dk_unresolved_trastuzumab-deruxtecan",
+    "name": "Trastuzumab deruxtecan"
+   },
+   {
+    "key": "dk_SHGAZHPCJJPHSC-YCNIQYBTSA-N",
+    "name": "tretinoin"
+   },
+   {
+    "key": "dk_SDEAXTCZPQIFQM-UHFFFAOYSA-N",
+    "name": "tucatinib"
+   },
+   {
+    "key": "dk_IUVCFHHAEHNCFT-INIZCTEOSA-N",
+    "name": "umbralisib"
+   },
+   {
+    "key": "dk_IDPUKCWIGUEADI-UHFFFAOYSA-N",
+    "name": "uracil mustard"
+   },
+   {
+    "key": "dk_ZOCKGBMQLCSHFP-KQRAQHLDSA-N",
+    "name": "valrubicin"
+   },
+   {
+    "key": "dk_UHTHHESEBZOYNR-UHFFFAOYSA-N",
+    "name": "vandetanib"
+   },
+   {
+    "key": "dk_GPXBXXGIAQBQNI-UHFFFAOYSA-N",
+    "name": "vemurafenib"
+   },
+   {
+    "key": "dk_LQBVNQSMGBZMKD-UHFFFAOYSA-N",
+    "name": "venetoclax"
+   },
+   {
+    "key": "dk_JXLYSJRDGCGARV-CFWMRBGOSA-N",
+    "name": "vinblastine"
+   },
+   {
+    "key": "dk_OGWKCGZFUXNPDA-XQKSVPLYSA-N",
+    "name": "vincristine"
+   },
+   {
+    "key": "dk_GBABOYUKABKIAF-IELIFDKJSA-N",
+    "name": "vinorelbine"
+   },
+   {
+    "key": "dk_BPQMGSKTAYIVFO-UHFFFAOYSA-N",
+    "name": "vismodegib"
+   },
+   {
+    "key": "dk_WAEXFXRVDQXREF-UHFFFAOYSA-N",
+    "name": "vorinostat"
+   },
+   {
+    "key": "dk_RNOAOAWBMHREKO-QFIPXVFZSA-N",
+    "name": "zanubrutinib"
+   },
+   {
+    "key": "dk_YSGNGFPNTLERCR-UHFFFAOYSA-N",
+    "name": "zongertinib"
+   }
+  ],
+  "n_members": 233,
+  "status": "closed"
+ },
+ "antiplatelet drugs": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:B01AC"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_rx_83929",
+    "name": "abciximab"
+   },
+   {
+    "key": "dk_BSYNRYMUTXBXSQ-UHFFFAOYSA-N",
+    "name": "aspirin"
+   },
+   {
+    "key": "dk_PAEBIVWUMLRPSK-IDTAVKCVSA-N",
+    "name": "cangrelor"
+   },
+   {
+    "key": "dk_RRGUKTPIGVIEKM-UHFFFAOYSA-N",
+    "name": "cilostazol"
+   },
+   {
+    "key": "dk_GKTWGGQPFAXNFI-HNNXBMFYSA-N",
+    "name": "clopidogrel"
+   },
+   {
+    "key": "dk_IZEKFCXSFNUWAM-UHFFFAOYSA-N",
+    "name": "dipyridamole"
+   },
+   {
+    "key": "dk_KAQKFAOMNZTLHT-OZUDYXHBSA-N",
+    "name": "epoprostenol"
+   },
+   {
+    "key": "dk_CZKPOZZJODAYPZ-LROMGURASA-N",
+    "name": "eptifibatide"
+   },
+   {
+    "key": "dk_HIFJCPQKFCZDDL-ACWOEMLNSA-N",
+    "name": "iloprost"
+   },
+   {
+    "key": "dk_DTGLZDAWLRGWQN-UHFFFAOYSA-N",
+    "name": "prasugrel"
+   },
+   {
+    "key": "dk_QXWZQTURMXZVHJ-UHFFFAOYSA-N",
+    "name": "selexipag"
+   },
+   {
+    "key": "dk_OEKWJQXRCDYSHL-FNOIDJSQSA-N",
+    "name": "ticagrelor"
+   },
+   {
+    "key": "dk_PHWBOXQYWZNQIN-UHFFFAOYSA-N",
+    "name": "ticlopidine"
+   },
+   {
+    "key": "dk_COKMIXFXJJXBQG-NRFANRHFSA-N",
+    "name": "tirofiban"
+   },
+   {
+    "key": "dk_PAJMKGZZBBTTOY-ZFORQUDYSA-N",
+    "name": "treprostinil"
+   },
+   {
+    "key": "dk_ZBGXUVOIWDMMJE-QHNZEKIYSA-N",
+    "name": "vorapaxar"
+   }
+  ],
+  "n_members": 16,
+  "status": "closed"
+ },
+ "antipsychotics": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:N05A"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_NTJOBXMMWNYJFB-UHFFFAOYSA-N",
+    "name": "amisulpride"
+   },
+   {
+    "key": "dk_CEUORZQYGODEFX-UHFFFAOYSA-N",
+    "name": "aripiprazole"
+   },
+   {
+    "key": "dk_VSWBSWWIRNCQIJ-HUUCEWRRSA-N",
+    "name": "asenapine"
+   },
+   {
+    "key": "dk_ZKIAIYBUSXZPLP-UHFFFAOYSA-N",
+    "name": "brexpiprazole"
+   },
+   {
+    "key": "dk_KPWSJANDNDDRMB-UHFFFAOYSA-N",
+    "name": "cariprazine"
+   },
+   {
+    "key": "dk_ZPEIMTDSQAKGNT-UHFFFAOYSA-N",
+    "name": "chlorpromazine"
+   },
+   {
+    "key": "dk_QZUDBNBUXVUHMW-UHFFFAOYSA-N",
+    "name": "clozapine"
+   },
+   {
+    "key": "dk_RMEDXOLNCUSCGS-UHFFFAOYSA-N",
+    "name": "droperidol"
+   },
+   {
+    "key": "dk_PLDUPXSUYLZYBN-UHFFFAOYSA-N",
+    "name": "fluphenazine"
+   },
+   {
+    "key": "dk_LNEPOXFFQSENCJ-UHFFFAOYSA-N",
+    "name": "haloperidol"
+   },
+   {
+    "key": "dk_XMXHEBAFVSFQEX-UHFFFAOYSA-N",
+    "name": "iloperidone"
+   },
+   {
+    "key": "dk_XJGVXQDUIWGIRW-UHFFFAOYSA-N",
+    "name": "loxapine"
+   },
+   {
+    "key": "dk_HOIIHACBCFLJET-SFTDATJTSA-N",
+    "name": "lumateperone"
+   },
+   {
+    "key": "dk_PQXKDMSYBGKCJA-CVTJIBDQSA-N",
+    "name": "lurasidone"
+   },
+   {
+    "key": "dk_SLVMESMUVMCQIY-UHFFFAOYSA-N",
+    "name": "mesoridazine"
+   },
+   {
+    "key": "dk_VRQVVMDWGGWHTJ-CQSZACIVSA-N",
+    "name": "methotrimeprazine"
+   },
+   {
+    "key": "dk_KLPWJLBORRMFGK-UHFFFAOYSA-N",
+    "name": "molindone"
+   },
+   {
+    "key": "dk_KVWDHTXUZHCGIO-UHFFFAOYSA-N",
+    "name": "olanzapine"
+   },
+   {
+    "key": "dk_PMXMIIMHBWHSKN-UHFFFAOYSA-N",
+    "name": "paliperidone"
+   },
+   {
+    "key": "dk_RGCVKNLCSQQDEP-UHFFFAOYSA-N",
+    "name": "perphenazine"
+   },
+   {
+    "key": "dk_RKEWSXXUOLRFBX-UHFFFAOYSA-N",
+    "name": "pimavanserin"
+   },
+   {
+    "key": "dk_YVUQSNJEYSNKRX-UHFFFAOYSA-N",
+    "name": "pimozide"
+   },
+   {
+    "key": "dk_WIKYUJGCLQQFNW-UHFFFAOYSA-N",
+    "name": "prochlorperazine"
+   },
+   {
+    "key": "dk_ZGUGWUXLJSTTMA-UHFFFAOYSA-N",
+    "name": "promazine"
+   },
+   {
+    "key": "dk_URKOMYMAXPYINW-UHFFFAOYSA-N",
+    "name": "quetiapine"
+   },
+   {
+    "key": "dk_RAPZEAPATHNIPO-UHFFFAOYSA-N",
+    "name": "risperidone"
+   },
+   {
+    "key": "dk_KLBQZWRITKRQQV-UHFFFAOYSA-N",
+    "name": "thioridazine"
+   },
+   {
+    "key": "dk_GFBKORZTTCHDGY-UWVJOHFNSA-N",
+    "name": "thiothixene"
+   },
+   {
+    "key": "dk_ZEWQUBUPAILYHI-UHFFFAOYSA-N",
+    "name": "trifluoperazine"
+   },
+   {
+    "key": "dk_XSCGXQMFQXDFCW-UHFFFAOYSA-N",
+    "name": "triflupromazine"
+   },
+   {
+    "key": "dk_MVWVFYHBGMAFLY-UHFFFAOYSA-N",
+    "name": "ziprasidone"
+   }
+  ],
+  "n_members": 31,
+  "status": "closed"
+ },
+ "antiretrovirals": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:J05"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_MCGSCOLBFJQGHM-SCZZXKLOSA-N",
+    "name": "abacavir"
+   },
+   {
+    "key": "dk_YMARZQAQMVYCKC-OEMFJLHTSA-N",
+    "name": "amprenavir"
+   },
+   {
+    "key": "dk_AXRYRYVKAWYZBR-GASGPIRDSA-N",
+    "name": "atazanavir"
+   },
+   {
+    "key": "dk_SOLUWJRYJLAZCX-LYOVBCGYSA-N",
+    "name": "bictegravir"
+   },
+   {
+    "key": "dk_WCWSTNLSLKSJPK-LKFCYVNXSA-N",
+    "name": "cabotegravir"
+   },
+   {
+    "key": "dk_CJBJHOAVZSMMDJ-HEXNFIEUSA-N",
+    "name": "darunavir"
+   },
+   {
+    "key": "dk_WHBIGIKBNXZKFE-UHFFFAOYSA-N",
+    "name": "delavirdine"
+   },
+   {
+    "key": "dk_BXZVVICBKDXVGW-NKWVEPMBSA-N",
+    "name": "didanosine"
+   },
+   {
+    "key": "dk_RHWKPHLQXYSBKR-BMIGLBTASA-N",
+    "name": "dolutegravir"
+   },
+   {
+    "key": "dk_ZIAOVIPSKUPPQW-UHFFFAOYSA-N",
+    "name": "doravirine"
+   },
+   {
+    "key": "dk_XPOQHMRABVBWPR-ZDUSSCGKSA-N",
+    "name": "efavirenz"
+   },
+   {
+    "key": "dk_JUZYLCPPVHEVSV-LJQANCHMSA-N",
+    "name": "elvitegravir"
+   },
+   {
+    "key": "dk_XQSPYNMVSIKCOC-NTSWFWBYSA-N",
+    "name": "emtricitabine"
+   },
+   {
+    "key": "dk_PEASPLKKXBYDKL-FXEVSJAOSA-N",
+    "name": "enfuvirtide"
+   },
+   {
+    "key": "dk_PYGWGZALEOIKDF-UHFFFAOYSA-N",
+    "name": "etravirine"
+   },
+   {
+    "key": "dk_MLBVMOWEQCZNCC-OEMFJLHTSA-N",
+    "name": "fosamprenavir"
+   },
+   {
+    "key": "dk_SWMDAPWAQQTBOG-UHFFFAOYSA-N",
+    "name": "fostemsavir"
+   },
+   {
+    "key": "dk_rx_2043283",
+    "name": "ibalizumab"
+   },
+   {
+    "key": "dk_CBVCZFGXHXORBI-PXQQMZJSSA-N",
+    "name": "indinavir"
+   },
+   {
+    "key": "dk_JTEGQNOMFQHVDC-NKWVEPMBSA-N",
+    "name": "lamivudine"
+   },
+   {
+    "key": "dk_BRYXUCLEHAUSDY-WEWMWRJBSA-N",
+    "name": "lenacapavir"
+   },
+   {
+    "key": "dk_KJHKTHWMRKYKJE-SUGCFTRWSA-N",
+    "name": "lopinavir"
+   },
+   {
+    "key": "dk_GSNHKUDZZFZSJB-HLMSNRGBSA-N",
+    "name": "maraviroc"
+   },
+   {
+    "key": "dk_QAGYKUNXZHXKMR-HKWSIXNMSA-N",
+    "name": "nelfinavir"
+   },
+   {
+    "key": "dk_NQDJXKOVJZTUJA-UHFFFAOYSA-N",
+    "name": "nevirapine"
+   },
+   {
+    "key": "dk_CZFFBEXEKNGXKS-UHFFFAOYSA-N",
+    "name": "raltegravir"
+   },
+   {
+    "key": "dk_YIBOMRUWOWDFLG-ONEGZZNKSA-N",
+    "name": "rilpivirine"
+   },
+   {
+    "key": "dk_NCDNCNXCDXHOMX-XGKFQTDJSA-N",
+    "name": "ritonavir"
+   },
+   {
+    "key": "dk_QWAXKHKRTORLEM-UGJKXSETSA-N",
+    "name": "saquinavir"
+   },
+   {
+    "key": "dk_XNKLLVCARDGLGL-JGVFFNPUSA-N",
+    "name": "stavudine"
+   },
+   {
+    "key": "dk_LDEKQSIMHVQZJK-CAQYMETFSA-N",
+    "name": "tenofovir alafenamide"
+   },
+   {
+    "key": "dk_JFVZFKDSXNQEJW-CQSZACIVSA-N",
+    "name": "tenofovir disoproxil"
+   },
+   {
+    "key": "dk_SUJUHGSWHZTSEU-FYBSXPHGSA-N",
+    "name": "tipranavir"
+   },
+   {
+    "key": "dk_WREGKURFCTUGRC-POYBYMJQSA-N",
+    "name": "zalcitabine"
+   },
+   {
+    "key": "dk_HBOMLICNUCNMMY-XLPZGREQSA-N",
+    "name": "zidovudine"
+   }
+  ],
+  "n_members": 35,
+  "status": "closed"
+ },
+ "aromatase inhibitors": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:L02BG"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_ROBVIMPUHSLWNV-UHFFFAOYSA-N",
+    "name": "aminoglutethimide"
+   },
+   {
+    "key": "dk_YBBLVLTVTVSKRW-UHFFFAOYSA-N",
+    "name": "anastrozole"
+   },
+   {
+    "key": "dk_BFYIZQONLCFLEV-DAELLWKTSA-N",
+    "name": "exemestane"
+   },
+   {
+    "key": "dk_HPJKCIUCZWXJDR-UHFFFAOYSA-N",
+    "name": "letrozole"
+   }
+  ],
+  "n_members": 4,
+  "status": "closed"
+ },
+ "azoles": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:J02AB",
+   "ATC:J02AC"
+  ],
+  "held": [
+   "ADD levoketoconazole"
+  ],
+  "members": [
+   {
+    "key": "dk_RFHAOTPXVQNOHP-UHFFFAOYSA-N",
+    "name": "fluconazole"
+   },
+   {
+    "key": "dk_DDFOUSQFMYRUQK-RCDICMHDSA-N",
+    "name": "isavuconazole"
+   },
+   {
+    "key": "dk_VHVPQPYKVGDNFY-ZPGVKDDISA-N",
+    "name": "itraconazole"
+   },
+   {
+    "key": "dk_XMAYWYJOQHXEEK-ZEQKJWHPSA-N",
+    "name": "ketoconazole"
+   },
+   {
+    "key": "dk_BYBLEWFAAKGYCD-UHFFFAOYSA-N",
+    "name": "miconazole"
+   },
+   {
+    "key": "dk_IDUYJRXRDSPPRC-NRFANRHFSA-N",
+    "name": "oteseconazole"
+   },
+   {
+    "key": "dk_RAGOYPUPXAKGKH-XAKZXMRKSA-N",
+    "name": "posaconazole"
+   },
+   {
+    "key": "dk_BCEHBSKCWLPMDN-MGPLVRAMSA-N",
+    "name": "voriconazole"
+   }
+  ],
+  "n_members": 8,
+  "status": "open"
+ },
+ "barbiturates": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:N03AA",
+   "ATC:N05CA"
+  ],
+  "held": [
+   "ADD butalbital"
+  ],
+  "members": [
+   {
+    "key": "dk_VIROVYVQCGLCII-UHFFFAOYSA-N",
+    "name": "amobarbital"
+   },
+   {
+    "key": "dk_ALARQZQTBTVLJV-UHFFFAOYSA-N",
+    "name": "mephobarbital"
+   },
+   {
+    "key": "dk_NZXKDOXHBHYTKP-UHFFFAOYSA-N",
+    "name": "methohexital"
+   },
+   {
+    "key": "dk_WEXRUCMBJFQVBZ-UHFFFAOYSA-N",
+    "name": "pentobarbital"
+   },
+   {
+    "key": "dk_DDBREPKUVSBGFI-UHFFFAOYSA-N",
+    "name": "phenobarbital"
+   },
+   {
+    "key": "dk_DQMZLTXERSFNPB-UHFFFAOYSA-N",
+    "name": "primidone"
+   },
+   {
+    "key": "dk_KQPKPCNLIDLUMF-UHFFFAOYSA-N",
+    "name": "secobarbital"
+   },
+   {
+    "key": "dk_IUJDSEJGGMCXSG-UHFFFAOYSA-N",
+    "name": "thiopental"
+   }
+  ],
+  "n_members": 8,
+  "status": "open"
+ },
+ "benzodiazepines": {
+  "adds_not_applied": [],
+  "classes": [
+   "EPC:N0000175694"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_VREFGVBLTWBCJP-UHFFFAOYSA-N",
+    "name": "alprazolam"
+   },
+   {
+    "key": "dk_BUCORZSTKDOEKQ-UHFFFAOYSA-N",
+    "name": "chlordiazepoxide"
+   },
+   {
+    "key": "dk_CXOXHMZGEKVPMT-UHFFFAOYSA-N",
+    "name": "clobazam"
+   },
+   {
+    "key": "dk_DGBIGWXXNGSACT-UHFFFAOYSA-N",
+    "name": "clonazepam"
+   },
+   {
+    "key": "dk_XDDJGVMJFWAHJX-UHFFFAOYSA-N",
+    "name": "clorazepate"
+   },
+   {
+    "key": "dk_AAOVKJBEBIDNHE-UHFFFAOYSA-N",
+    "name": "diazepam"
+   },
+   {
+    "key": "dk_CDCHDCWJMGXXRH-UHFFFAOYSA-N",
+    "name": "estazolam"
+   },
+   {
+    "key": "dk_SAADBVWGJQAEFS-UHFFFAOYSA-N",
+    "name": "flurazepam"
+   },
+   {
+    "key": "dk_DIWRORZWFLOCLC-UHFFFAOYSA-N",
+    "name": "lorazepam"
+   },
+   {
+    "key": "dk_DDLIGBOFAVUZHB-UHFFFAOYSA-N",
+    "name": "midazolam"
+   },
+   {
+    "key": "dk_ADIMAYPTOBDMTL-UHFFFAOYSA-N",
+    "name": "oxazepam"
+   },
+   {
+    "key": "dk_IKMPWMZBZSAONZ-UHFFFAOYSA-N",
+    "name": "quazepam"
+   },
+   {
+    "key": "dk_SEQDDYPDSLOBDC-UHFFFAOYSA-N",
+    "name": "temazepam"
+   },
+   {
+    "key": "dk_JOFWLTCLBGQGBO-UHFFFAOYSA-N",
+    "name": "triazolam"
+   }
+  ],
+  "n_members": 14,
+  "status": "closed"
+ },
+ "beta blockers": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:C07"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_GOEMGAFJFRBGGG-UHFFFAOYSA-N",
+    "name": "acebutolol"
+   },
+   {
+    "key": "dk_METKIMKYRPQLGS-UHFFFAOYSA-N",
+    "name": "atenolol"
+   },
+   {
+    "key": "dk_NWIUTZDMDHAVTP-UHFFFAOYSA-N",
+    "name": "betaxolol"
+   },
+   {
+    "key": "dk_VHYCDWMUTMEGQY-UHFFFAOYSA-N",
+    "name": "bisoprolol"
+   },
+   {
+    "key": "dk_LWAFSWPYPHEXKX-UHFFFAOYSA-N",
+    "name": "carteolol"
+   },
+   {
+    "key": "dk_OGHNVEJMJSYVRP-UHFFFAOYSA-N",
+    "name": "carvedilol"
+   },
+   {
+    "key": "dk_AQNDDEOPVVGCPG-UHFFFAOYSA-N",
+    "name": "esmolol"
+   },
+   {
+    "key": "dk_SGUAFYQXFOLMHL-UHFFFAOYSA-N",
+    "name": "labetalol"
+   },
+   {
+    "key": "dk_IUBSYMUCCVWXPE-UHFFFAOYSA-N",
+    "name": "metoprolol"
+   },
+   {
+    "key": "dk_VWPOSFSPZNDTMJ-UCWKZMIHSA-N",
+    "name": "nadolol"
+   },
+   {
+    "key": "dk_KOHIRBRYDXPAMZ-UHFFFAOYSA-N",
+    "name": "nebivolol"
+   },
+   {
+    "key": "dk_KQXKVJAGOJTNJS-HNNXBMFYSA-N",
+    "name": "penbutolol"
+   },
+   {
+    "key": "dk_JZQKKSLKJUAGIC-UHFFFAOYSA-N",
+    "name": "pindolol"
+   },
+   {
+    "key": "dk_AQHHHDLHHXJYJD-UHFFFAOYSA-N",
+    "name": "propranolol"
+   },
+   {
+    "key": "dk_ZBMZVLHSJCTVON-UHFFFAOYSA-N",
+    "name": "sotalol"
+   },
+   {
+    "key": "dk_BLJRIMJGRPQVNF-JTQLQIEISA-N",
+    "name": "timolol"
+   }
+  ],
+  "n_members": 16,
+  "status": "closed"
+ },
+ "biguanides": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:A10BA"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_XZWYZXLIPXDOLR-UHFFFAOYSA-N",
+    "name": "metformin"
+   }
+  ],
+  "n_members": 1,
+  "status": "closed"
+ },
+ "bile acid binding resins": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:C10AC"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_rx_2447",
+    "name": "cholestyramine resin"
+   },
+   {
+    "key": "dk_rx_141626",
+    "name": "colesevelam"
+   },
+   {
+    "key": "dk_rx_2685",
+    "name": "colestipol"
+   }
+  ],
+  "n_members": 3,
+  "status": "closed"
+ },
+ "bisphosphonates": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:M05B"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_OGSPWJRAVKPPFI-UHFFFAOYSA-N",
+    "name": "alendronate"
+   },
+   {
+    "key": "dk_DBVJJBKOTRCVKF-UHFFFAOYSA-N",
+    "name": "etidronate"
+   },
+   {
+    "key": "dk_MPBVHIBUJCELCL-UHFFFAOYSA-N",
+    "name": "ibandronate"
+   },
+   {
+    "key": "dk_WRUUGTRCQOWXEG-UHFFFAOYSA-N",
+    "name": "pamidronate"
+   },
+   {
+    "key": "dk_IIDJRNMFWXDHID-UHFFFAOYSA-N",
+    "name": "risedronic acid"
+   },
+   {
+    "key": "dk_DKJJVAGXPKPDRL-UHFFFAOYSA-N",
+    "name": "tiludronic acid"
+   },
+   {
+    "key": "dk_XRASPMIURGNCCH-UHFFFAOYSA-N",
+    "name": "zoledronic acid"
+   }
+  ],
+  "n_members": 7,
+  "status": "closed"
+ },
+ "calcium channel blockers": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:C08"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_HTIQEAQVCYTUBX-UHFFFAOYSA-N",
+    "name": "amlodipine"
+   },
+   {
+    "key": "dk_UIEATEWHFDRYRU-UHFFFAOYSA-N",
+    "name": "bepridil"
+   },
+   {
+    "key": "dk_KPBZROQVTHLCDU-UHFFFAOYSA-N",
+    "name": "clevidipine"
+   },
+   {
+    "key": "dk_HSUGRBWQSSZJOP-RTWAWAEBSA-N",
+    "name": "diltiazem"
+   },
+   {
+    "key": "dk_RZTAMFZIAATZDJ-UHFFFAOYSA-N",
+    "name": "felodipine"
+   },
+   {
+    "key": "dk_HMJIYCCIJYRONP-UHFFFAOYSA-N",
+    "name": "isradipine"
+   },
+   {
+    "key": "dk_ZDXUKAKRHYTAKV-UHFFFAOYSA-N",
+    "name": "lercanidipine"
+   },
+   {
+    "key": "dk_HTIQEAQVCYTUBX-KRWDZBQOSA-N",
+    "name": "levamlodipine"
+   },
+   {
+    "key": "dk_HBNPJJILLOYFJU-VMPREFPWSA-N",
+    "name": "mibefradil"
+   },
+   {
+    "key": "dk_ZBBHBTPTTSWHBA-UHFFFAOYSA-N",
+    "name": "nicardipine"
+   },
+   {
+    "key": "dk_HYIMSNHJOBLJNT-UHFFFAOYSA-N",
+    "name": "nifedipine"
+   },
+   {
+    "key": "dk_UIAGMCDKSXEBJQ-UHFFFAOYSA-N",
+    "name": "nimodipine"
+   },
+   {
+    "key": "dk_VKQFCGNPDRICFG-UHFFFAOYSA-N",
+    "name": "nisoldipine"
+   },
+   {
+    "key": "dk_SGTNSNPWRIOYBX-UHFFFAOYSA-N",
+    "name": "verapamil"
+   }
+  ],
+  "n_members": 14,
+  "status": "closed"
+ },
+ "carbapenems": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:J01DH"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_AVAACINZEOAHHE-VFZPANTDSA-N",
+    "name": "doripenem"
+   },
+   {
+    "key": "dk_JUZNIMUFDBIJCM-ANEDZVCMSA-N",
+    "name": "ertapenem"
+   },
+   {
+    "key": "dk_ZSKVGTPCRGIANV-ZXFLCMHBSA-N",
+    "name": "imipenem"
+   },
+   {
+    "key": "dk_DMJNNHOOLUXYBV-PQTSNVLCSA-N",
+    "name": "meropenem"
+   }
+  ],
+  "n_members": 4,
+  "status": "closed"
+ },
+ "cephalosporins": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:J01DB",
+   "ATC:J01DC",
+   "ATC:J01DD",
+   "ATC:J01DE"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_QYIYFLOTGYLRGG-GPCCPHFNSA-N",
+    "name": "cefaclor"
+   },
+   {
+    "key": "dk_BOEGTKLJZSQCCD-UEKVPHQBSA-N",
+    "name": "cefadroxil"
+   },
+   {
+    "key": "dk_OLVCFLKTBJRLHI-AXAPSJFSSA-N",
+    "name": "cefamandole"
+   },
+   {
+    "key": "dk_MLYYVTUWGNIJIB-BXKDBHETSA-N",
+    "name": "cefazolin"
+   },
+   {
+    "key": "dk_RTXOFQZKPXMALH-GHXIOONMSA-N",
+    "name": "cefdinir"
+   },
+   {
+    "key": "dk_KMIPKYQIOVAHOP-YLGJWRNMSA-N",
+    "name": "cefditoren"
+   },
+   {
+    "key": "dk_HVFLCNVBZFFHBT-ZKDACBOMSA-N",
+    "name": "cefepime"
+   },
+   {
+    "key": "dk_DBPPRLRVDVJOCL-FQRUVTKNSA-N",
+    "name": "cefiderocol"
+   },
+   {
+    "key": "dk_OKBVVJOGVLARMR-QSWIMTSFSA-N",
+    "name": "cefixime"
+   },
+   {
+    "key": "dk_SNBUBQHDYVFSQF-HIFRSBDPSA-N",
+    "name": "cefmetazole"
+   },
+   {
+    "key": "dk_DYAIAHUQIPBDIP-AXAPSJFSSA-N",
+    "name": "cefonicid"
+   },
+   {
+    "key": "dk_GCFBRXLSHGKWDP-XCGNWRKASA-N",
+    "name": "cefoperazone"
+   },
+   {
+    "key": "dk_GPRBEKHLDVQUJE-QSWIMTSFSA-N",
+    "name": "cefotaxime"
+   },
+   {
+    "key": "dk_SRZNHPXWXCNNDU-RHBCBLIFSA-N",
+    "name": "cefotetan"
+   },
+   {
+    "key": "dk_WZOZEZRFJCJXNZ-ZBFHGGJFSA-N",
+    "name": "cefoxitin"
+   },
+   {
+    "key": "dk_WYUSVOMTXWRGEK-HBWVYFAYSA-N",
+    "name": "cefpodoxime"
+   },
+   {
+    "key": "dk_WDLWHQDACQUCJR-PBFPGSCMSA-N",
+    "name": "cefprozil"
+   },
+   {
+    "key": "dk_ZCCUWMICIWSJIX-NQJJCJBVSA-N",
+    "name": "ceftaroline fosamil"
+   },
+   {
+    "key": "dk_ORFOPKXBNMVMKC-DWVKKRMSSA-N",
+    "name": "ceftazidime"
+   },
+   {
+    "key": "dk_UNJFKXSSGBWRBZ-BJCIPQKHSA-N",
+    "name": "ceftibuten"
+   },
+   {
+    "key": "dk_NNULBSISHYWZJU-LLKWHZGFSA-N",
+    "name": "ceftizoxime"
+   },
+   {
+    "key": "dk_VAAUVRVFOQPIGI-SPQHTLEESA-N",
+    "name": "ceftriaxone"
+   },
+   {
+    "key": "dk_JFPVXVDWJQMJEE-IZRZKJBUSA-N",
+    "name": "cefuroxime"
+   },
+   {
+    "key": "dk_ZAIPMKNFIOOWCQ-UEKVPHQBSA-N",
+    "name": "cephalexin"
+   },
+   {
+    "key": "dk_XIURVHNZVLADCM-IUODEOHRSA-N",
+    "name": "cephalothin"
+   },
+   {
+    "key": "dk_UQLLWWBDSUHNEB-CZUORRHYSA-N",
+    "name": "cephapirin"
+   },
+   {
+    "key": "dk_RDLPVSKMFDYCOR-UEKVPHQBSA-N",
+    "name": "cephradine"
+   },
+   {
+    "key": "dk_JAPHQRWPEGVNBT-UTUOFQBUSA-N",
+    "name": "loracarbef"
+   }
+  ],
+  "n_members": 28,
+  "status": "closed"
+ },
+ "cholera vaccines": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:J07AE"
+  ],
+  "held": [],
+  "members": [],
+  "n_members": 0,
+  "status": "closed"
+ },
+ "class i antiarrhythmics": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:C01BA",
+   "ATC:C01BB",
+   "ATC:C01BC",
+   "ATC:C01BG"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_UVTNFZQICZKOEM-UHFFFAOYSA-N",
+    "name": "disopyramide"
+   },
+   {
+    "key": "dk_DJBNUMBKLMJRSA-UHFFFAOYSA-N",
+    "name": "flecainide"
+   },
+   {
+    "key": "dk_NNJVILVZKWQKPM-UHFFFAOYSA-N",
+    "name": "lidocaine"
+   },
+   {
+    "key": "dk_VLPIATFUUWWMKC-UHFFFAOYSA-N",
+    "name": "mexiletine"
+   },
+   {
+    "key": "dk_FUBVWMNBEHXPSU-UHFFFAOYSA-N",
+    "name": "moricizine"
+   },
+   {
+    "key": "dk_REQCZEXYDRLIBE-UHFFFAOYSA-N",
+    "name": "procainamide"
+   },
+   {
+    "key": "dk_JWHAUXFOSRPERK-UHFFFAOYSA-N",
+    "name": "propafenone"
+   },
+   {
+    "key": "dk_LOUPRKONTZGTKE-LHHVKLHASA-N",
+    "name": "quinidine"
+   },
+   {
+    "key": "dk_BUJAGSGYPOAWEI-UHFFFAOYSA-N",
+    "name": "tocainide"
+   }
+  ],
+  "n_members": 9,
+  "status": "closed"
+ },
+ "combined hormonal contraceptives": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:G03AA",
+   "ATC:G03AB"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_RPLCPCMSCLEKRS-BPIQYHPVSA-N",
+    "name": "desogestrel"
+   },
+   {
+    "key": "dk_AZFLJNIPTRTECV-FUMNGEBKSA-N",
+    "name": "dienogest"
+   },
+   {
+    "key": "dk_METQSPRSQINEEU-HXCATZOESA-N",
+    "name": "drospirenone"
+   },
+   {
+    "key": "dk_AJIPIJNNOJSSQC-NYLIRDPKSA-N",
+    "name": "estetrol"
+   },
+   {
+    "key": "dk_VOXZDWNPVJITMN-ZBRFXRBCSA-N",
+    "name": "estradiol"
+   },
+   {
+    "key": "dk_BFPYWIDHMRZLRN-SLHNCBLASA-N",
+    "name": "ethinyl estradiol"
+   },
+   {
+    "key": "dk_GCKFUYQCUCGESZ-BPIQYHPVSA-N",
+    "name": "etonogestrel"
+   },
+   {
+    "key": "dk_WWYNJERNGUHSAO-XUDSTZEESA-N",
+    "name": "levonorgestrel"
+   },
+   {
+    "key": "dk_ISHXLNHNDMZNMC-XUDSTZEESA-N",
+    "name": "norelgestromin"
+   },
+   {
+    "key": "dk_VIKNJXKGJWUCNN-XGXHKTLJSA-N",
+    "name": "norethindrone"
+   },
+   {
+    "key": "dk_KIQQMECNKUGGKA-NMYWJIRASA-N",
+    "name": "norgestimate"
+   }
+  ],
+  "n_members": 11,
+  "status": "closed"
+ },
+ "comt inhibitors": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:N04BX"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_JRURYQJSLYLRLN-BJMVGYQFSA-N",
+    "name": "entacapone"
+   },
+   {
+    "key": "dk_ASOADIZOVZTJSR-UHFFFAOYSA-N",
+    "name": "opicapone"
+   },
+   {
+    "key": "dk_MIQPIUSUKVNLNT-UHFFFAOYSA-N",
+    "name": "tolcapone"
+   }
+  ],
+  "n_members": 3,
+  "status": "closed"
+ },
+ "corticosteroids": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:H02AB"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_UREBDLICKHMUKA-DVTGEIKXSA-N",
+    "name": "betamethasone"
+   },
+   {
+    "key": "dk_SNHRLVCMMWUAJD-SUYDQAKGSA-N",
+    "name": "betamethasone valerate"
+   },
+   {
+    "key": "dk_VOVIALXJUBGFJZ-KWVAZRHASA-N",
+    "name": "budesonide"
+   },
+   {
+    "key": "dk_MFYSYFVPBJMHGN-ZPOLXVRWSA-N",
+    "name": "cortisone"
+   },
+   {
+    "key": "dk_FBHSPRKOSMHSIF-GRMWVWQJSA-N",
+    "name": "deflazacort"
+   },
+   {
+    "key": "dk_UREBDLICKHMUKA-CXSFZGCWSA-N",
+    "name": "dexamethasone"
+   },
+   {
+    "key": "dk_VQODGRNSFPNSQE-CXSFZGCWSA-N",
+    "name": "dexamethasone phosphate"
+   },
+   {
+    "key": "dk_AAXVEMMRQDVLJB-BULBTXNYSA-N",
+    "name": "fludrocortisone"
+   },
+   {
+    "key": "dk_MGNNYOODZCAHBA-GQKYHHCASA-N",
+    "name": "fluticasone"
+   },
+   {
+    "key": "dk_JYGXADMDTFJGBT-VWUMJDOOSA-N",
+    "name": "hydrocortisone"
+   },
+   {
+    "key": "dk_ALEXXDVDDISNDU-JZYPGELDSA-N",
+    "name": "hydrocortisone acetate"
+   },
+   {
+    "key": "dk_BMCQMVFGOVHVNG-TUFAYURCSA-N",
+    "name": "hydrocortisone butyrate"
+   },
+   {
+    "key": "dk_FOGXJPFPZOHSQS-AYVLZSQQSA-N",
+    "name": "hydrocortisone probutate"
+   },
+   {
+    "key": "dk_FZCHYNWYXKICIO-FZNHGJLXSA-N",
+    "name": "hydrocortisone valerate"
+   },
+   {
+    "key": "dk_VHRSUDSXCMQTMA-PJHHCJLFSA-N",
+    "name": "methylprednisolone"
+   },
+   {
+    "key": "dk_PLBHSZGDDKCEHR-LFYFAGGJSA-N",
+    "name": "methylprednisolone acetate"
+   },
+   {
+    "key": "dk_OIGNJSKKLXVSLS-VWUMJDOOSA-N",
+    "name": "prednisolone"
+   },
+   {
+    "key": "dk_LRJOMUJRLNCICJ-JZYPGELDSA-N",
+    "name": "prednisolone acetate"
+   },
+   {
+    "key": "dk_rx_55062",
+    "name": "prednisolone sodium phosphate"
+   },
+   {
+    "key": "dk_XOFYZVNMUHMLCC-ZPOLXVRWSA-N",
+    "name": "prednisone"
+   },
+   {
+    "key": "dk_QTTRZHGPGKRAFB-OOKHYKNYSA-N",
+    "name": "rimexolone"
+   },
+   {
+    "key": "dk_GFNANZIMVAIWHM-OBYCQNJPSA-N",
+    "name": "triamcinolone"
+   },
+   {
+    "key": "dk_YNDXUCZADRHECN-JNQJZLCISA-N",
+    "name": "triamcinolone acetonide"
+   }
+  ],
+  "n_members": 23,
+  "status": "closed"
+ },
+ "coumarins": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:B01AA"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_VABCILAOYCMVPS-UHFFFAOYSA-N",
+    "name": "acenocoumarol"
+   },
+   {
+    "key": "dk_DOBMPNYZJYQDGZ-UHFFFAOYSA-N",
+    "name": "dicumarol"
+   },
+   {
+    "key": "dk_PJVWKTKQMONHTI-UHFFFAOYSA-N",
+    "name": "warfarin"
+   }
+  ],
+  "n_members": 3,
+  "status": "closed"
+ },
+ "coxibs": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:M01AH"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_RZEKVGVHFLEQIL-UHFFFAOYSA-N",
+    "name": "celecoxib"
+   },
+   {
+    "key": "dk_MNJVRJDLRVPLFE-UHFFFAOYSA-N",
+    "name": "etoricoxib"
+   },
+   {
+    "key": "dk_RZJQGNCSTQAWON-UHFFFAOYSA-N",
+    "name": "rofecoxib"
+   },
+   {
+    "key": "dk_LNPDTQAFDNKSHK-UHFFFAOYSA-N",
+    "name": "valdecoxib"
+   }
+  ],
+  "n_members": 4,
+  "status": "closed"
+ },
+ "dihydropyridines": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:C08CA"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_HTIQEAQVCYTUBX-UHFFFAOYSA-N",
+    "name": "amlodipine"
+   },
+   {
+    "key": "dk_KPBZROQVTHLCDU-UHFFFAOYSA-N",
+    "name": "clevidipine"
+   },
+   {
+    "key": "dk_RZTAMFZIAATZDJ-UHFFFAOYSA-N",
+    "name": "felodipine"
+   },
+   {
+    "key": "dk_HMJIYCCIJYRONP-UHFFFAOYSA-N",
+    "name": "isradipine"
+   },
+   {
+    "key": "dk_ZDXUKAKRHYTAKV-UHFFFAOYSA-N",
+    "name": "lercanidipine"
+   },
+   {
+    "key": "dk_HTIQEAQVCYTUBX-KRWDZBQOSA-N",
+    "name": "levamlodipine"
+   },
+   {
+    "key": "dk_ZBBHBTPTTSWHBA-UHFFFAOYSA-N",
+    "name": "nicardipine"
+   },
+   {
+    "key": "dk_HYIMSNHJOBLJNT-UHFFFAOYSA-N",
+    "name": "nifedipine"
+   },
+   {
+    "key": "dk_UIAGMCDKSXEBJQ-UHFFFAOYSA-N",
+    "name": "nimodipine"
+   },
+   {
+    "key": "dk_VKQFCGNPDRICFG-UHFFFAOYSA-N",
+    "name": "nisoldipine"
+   }
+  ],
+  "n_members": 10,
+  "status": "closed"
+ },
+ "dipeptidylpeptidase 4 inhibitors": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:A10BH"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_ZSBOMTDTBDDKMP-OAHLLOKOSA-N",
+    "name": "alogliptin"
+   },
+   {
+    "key": "dk_LTXREWYXXSTFRX-QGZVFWFLSA-N",
+    "name": "linagliptin"
+   },
+   {
+    "key": "dk_QGJUIPDUBHWZPV-SGTAVMJGSA-N",
+    "name": "saxagliptin"
+   },
+   {
+    "key": "dk_MFFMDFFZMYYVKS-SECBINFHSA-N",
+    "name": "sitagliptin"
+   }
+  ],
+  "n_members": 4,
+  "status": "closed"
+ },
+ "diuretics": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:C03"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_XSDQTOBWRPYKKA-UHFFFAOYSA-N",
+    "name": "amiloride"
+   },
+   {
+    "key": "dk_HDWIHXWEUNVBIY-UHFFFAOYSA-N",
+    "name": "bendroflumethiazide"
+   },
+   {
+    "key": "dk_MAEIEVLCKWDQJH-UHFFFAOYSA-N",
+    "name": "bumetanide"
+   },
+   {
+    "key": "dk_JBMKAUGHUNFTOL-UHFFFAOYSA-N",
+    "name": "chlorothiazide"
+   },
+   {
+    "key": "dk_JIVPVXMEBJLZRO-UHFFFAOYSA-N",
+    "name": "chlorthalidone"
+   },
+   {
+    "key": "dk_IKENVDNFQMCRTR-UHFFFAOYSA-N",
+    "name": "conivaptan"
+   },
+   {
+    "key": "dk_JUKPWJGBANNWMW-VWBFHTRKSA-N",
+    "name": "eplerenone"
+   },
+   {
+    "key": "dk_AVOLMBLBETYQHX-UHFFFAOYSA-N",
+    "name": "ethacrynate"
+   },
+   {
+    "key": "dk_BTBHLEZXCOBLCY-QGZVFWFLSA-N",
+    "name": "finerenone"
+   },
+   {
+    "key": "dk_ZZUFCTLCJUWOSV-UHFFFAOYSA-N",
+    "name": "furosemide"
+   },
+   {
+    "key": "dk_JZUFKLXOESDKRF-UHFFFAOYSA-N",
+    "name": "hydrochlorothiazide"
+   },
+   {
+    "key": "dk_DMDGGSIALPNSEE-UHFFFAOYSA-N",
+    "name": "hydroflumethiazide"
+   },
+   {
+    "key": "dk_NDDAHWYSQHTHNT-UHFFFAOYSA-N",
+    "name": "indapamide"
+   },
+   {
+    "key": "dk_CESYKOGBSMNBPD-UHFFFAOYSA-N",
+    "name": "methyclothiazide"
+   },
+   {
+    "key": "dk_AQCHWTWZEMGIFD-UHFFFAOYSA-N",
+    "name": "metolazone"
+   },
+   {
+    "key": "dk_rx_8565",
+    "name": "polythiazide"
+   },
+   {
+    "key": "dk_LXMSZDCAJNLERA-ZHYRCANASA-N",
+    "name": "spironolactone"
+   },
+   {
+    "key": "dk_GYHCTFXIZSNGJT-UHFFFAOYSA-N",
+    "name": "tolvaptan"
+   },
+   {
+    "key": "dk_NGBFQHCMQULJNZ-UHFFFAOYSA-N",
+    "name": "torsemide"
+   },
+   {
+    "key": "dk_FNYLWPVRPXGIIP-UHFFFAOYSA-N",
+    "name": "triamterene"
+   },
+   {
+    "key": "dk_LMJSLTNSBFUCMU-UHFFFAOYSA-N",
+    "name": "trichlormethiazide"
+   }
+  ],
+  "n_members": 21,
+  "status": "closed"
+ },
+ "dopamine agonists": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:N04BC"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_VMWNQDUVQKEIOC-CYBMUJFWSA-N",
+    "name": "apomorphine"
+   },
+   {
+    "key": "dk_OZVBMTJYIDMWIL-AYFBDAFISA-N",
+    "name": "bromocriptine"
+   },
+   {
+    "key": "dk_KORNTPPJEAJQIU-KJXAQDMKSA-N",
+    "name": "cabergoline"
+   },
+   {
+    "key": "dk_YEHCICAEULNIGD-MZMPZRCHSA-N",
+    "name": "pergolide"
+   },
+   {
+    "key": "dk_FASDKYOPVNHBLU-ZETCQYMHSA-N",
+    "name": "pramipexole"
+   },
+   {
+    "key": "dk_UHSKFQJFRQCDBE-UHFFFAOYSA-N",
+    "name": "ropinirole"
+   },
+   {
+    "key": "dk_KFQYTPMOWPVWEJ-INIZCTEOSA-N",
+    "name": "rotigotine"
+   }
+  ],
+  "n_members": 7,
+  "status": "closed"
+ },
+ "echinocandins": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:J02AX"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_JHVAMHSQVVQIOT-MFAJLEFUSA-N",
+    "name": "anidulafungin"
+   },
+   {
+    "key": "dk_JYIKNQVWKBUSNH-WVDDFWQHSA-N",
+    "name": "caspofungin"
+   },
+   {
+    "key": "dk_PIEUQSKUWLMALL-YABMTYFHSA-N",
+    "name": "micafungin"
+   }
+  ],
+  "n_members": 3,
+  "status": "closed"
+ },
+ "endothelin receptor antagonists": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:C02KX"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_OUJTZYPIHDYQMC-LJQANCHMSA-N",
+    "name": "ambrisentan"
+   },
+   {
+    "key": "dk_GJPICJJJRGTNOD-UHFFFAOYSA-N",
+    "name": "bosentan"
+   },
+   {
+    "key": "dk_JGCMEBMXRHSZKX-UHFFFAOYSA-N",
+    "name": "macitentan"
+   }
+  ],
+  "n_members": 3,
+  "status": "closed"
+ },
+ "ergot derivatives": {
+  "adds_not_applied": [
+   "ergoloid mesylates"
+  ],
+  "classes": [
+   "ATC:N02CA"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_LUZRJRNZXALNLM-JGRZULCMSA-N",
+    "name": "dihydroergotamine"
+   },
+   {
+    "key": "dk_XCGSFFUVFURLIX-VFGNJEKYSA-N",
+    "name": "ergotamine"
+   },
+   {
+    "key": "dk_UNBRKDKAWYKMIV-QWQRMKEZSA-N",
+    "name": "methylergonovine"
+   },
+   {
+    "key": "dk_KPJZHOPZRAFDTN-ZRGWGRIASA-N",
+    "name": "methysergide"
+   }
+  ],
+  "n_members": 4,
+  "status": "closed"
+ },
+ "fibrates": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:C10AB"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_KNHUKKLJHYUCFP-UHFFFAOYSA-N",
+    "name": "clofibrate"
+   },
+   {
+    "key": "dk_YMTINGFKWWXKFG-UHFFFAOYSA-N",
+    "name": "fenofibrate"
+   },
+   {
+    "key": "dk_MQOBSOSZFYZQOK-UHFFFAOYSA-N",
+    "name": "fenofibric acid"
+   },
+   {
+    "key": "dk_HEMJJKBWTPKOJG-UHFFFAOYSA-N",
+    "name": "gemfibrozil"
+   }
+  ],
+  "n_members": 4,
+  "status": "closed"
+ },
+ "h2 receptor antagonists": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:A02BA"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_AQIXAKUUQRKLND-UHFFFAOYSA-N",
+    "name": "cimetidine"
+   },
+   {
+    "key": "dk_XUFQPHANEAPEMJ-UHFFFAOYSA-N",
+    "name": "famotidine"
+   },
+   {
+    "key": "dk_SGXXNSQHWDMGGP-UHFFFAOYSA-N",
+    "name": "nizatidine"
+   },
+   {
+    "key": "dk_VMXUWOKSQNHOCA-UKTHLTGXSA-N",
+    "name": "ranitidine"
+   },
+   {
+    "key": "dk_rx_55471",
+    "name": "ranitidine bismuth citrate"
+   }
+  ],
+  "n_members": 5,
+  "status": "closed"
+ },
+ "hormonal contraceptives": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:G03A"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_RPLCPCMSCLEKRS-BPIQYHPVSA-N",
+    "name": "desogestrel"
+   },
+   {
+    "key": "dk_AZFLJNIPTRTECV-FUMNGEBKSA-N",
+    "name": "dienogest"
+   },
+   {
+    "key": "dk_METQSPRSQINEEU-HXCATZOESA-N",
+    "name": "drospirenone"
+   },
+   {
+    "key": "dk_AJIPIJNNOJSSQC-NYLIRDPKSA-N",
+    "name": "estetrol"
+   },
+   {
+    "key": "dk_VOXZDWNPVJITMN-ZBRFXRBCSA-N",
+    "name": "estradiol"
+   },
+   {
+    "key": "dk_BFPYWIDHMRZLRN-SLHNCBLASA-N",
+    "name": "ethinyl estradiol"
+   },
+   {
+    "key": "dk_GCKFUYQCUCGESZ-BPIQYHPVSA-N",
+    "name": "etonogestrel"
+   },
+   {
+    "key": "dk_WWYNJERNGUHSAO-XUDSTZEESA-N",
+    "name": "levonorgestrel"
+   },
+   {
+    "key": "dk_PSGAAPLEWMOORI-PEINSRQWSA-N",
+    "name": "medroxyprogesterone acetate"
+   },
+   {
+    "key": "dk_ISHXLNHNDMZNMC-XUDSTZEESA-N",
+    "name": "norelgestromin"
+   },
+   {
+    "key": "dk_VIKNJXKGJWUCNN-XGXHKTLJSA-N",
+    "name": "norethindrone"
+   },
+   {
+    "key": "dk_KIQQMECNKUGGKA-NMYWJIRASA-N",
+    "name": "norgestimate"
+   },
+   {
+    "key": "dk_HKDLNTKNLJPAIY-WKWWZUSTSA-N",
+    "name": "ulipristal"
+   }
+  ],
+  "n_members": 13,
+  "status": "closed"
+ },
+ "immunoglobulins": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:J06B"
+  ],
+  "held": [
+   "REMOVE bezlotoxumab",
+   "REMOVE palivizumab",
+   "REMOVE sotrovimab"
+  ],
+  "members": [
+   {
+    "key": "dk_rx_1855048",
+    "name": "bezlotoxumab"
+   },
+   {
+    "key": "dk_rx_22178",
+    "name": "cytomegalovirus immune globulin"
+   },
+   {
+    "key": "dk_rx_3510",
+    "name": "diphtheria antitoxin"
+   },
+   {
+    "key": "dk_rx_26744",
+    "name": "hepatitis B immune globulin"
+   },
+   {
+    "key": "dk_rx_597392",
+    "name": "human vaccinia immune globulin"
+   },
+   {
+    "key": "dk_rx_194279",
+    "name": "palivizumab"
+   },
+   {
+    "key": "dk_rx_89886",
+    "name": "rabies immune globulin, human"
+   },
+   {
+    "key": "dk_rx_35465",
+    "name": "Rho(D) immune globulin"
+   },
+   {
+    "key": "dk_rx_2550731",
+    "name": "sotrovimab"
+   },
+   {
+    "key": "dk_rx_1727875",
+    "name": "tetanus immune globulin"
+   },
+   {
+    "key": "dk_rx_39385",
+    "name": "varicella-zoster immune globulin"
+   }
+  ],
+  "n_members": 11,
+  "status": "open"
+ },
+ "inotropes and vasopressors": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:C01CA"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_CZGUSIXMZVURDU-JZXHSEFVSA-N",
+    "name": "angiotensin II"
+   },
+   {
+    "key": "dk_IIRWWTKISYTTBL-SFHVURJKSA-N",
+    "name": "arbutamine"
+   },
+   {
+    "key": "dk_JRWZLRBJNMZMFE-UHFFFAOYSA-N",
+    "name": "dobutamine"
+   },
+   {
+    "key": "dk_VYFYYTLLBUKUHU-UHFFFAOYSA-N",
+    "name": "dopamine"
+   },
+   {
+    "key": "dk_QXWYKJLNLSIPIN-JGVFFNPUSA-N",
+    "name": "droxidopa"
+   },
+   {
+    "key": "dk_KWGRBVOPPLSCSI-WPRPVWTQSA-N",
+    "name": "ephedrine"
+   },
+   {
+    "key": "dk_UCTWMZQNUQWSLP-VIFPVBQESA-N",
+    "name": "epinephrine"
+   },
+   {
+    "key": "dk_JWZZKOKVBUJMES-UHFFFAOYSA-N",
+    "name": "isoproterenol"
+   },
+   {
+    "key": "dk_RXQCGGRTAILOIN-UHFFFAOYSA-N",
+    "name": "mephentermine"
+   },
+   {
+    "key": "dk_WXFIGDLSSYIKKV-RCOVLWMOSA-N",
+    "name": "metaraminol"
+   },
+   {
+    "key": "dk_WJAJPNHVVFWKKL-UHFFFAOYSA-N",
+    "name": "methoxamine"
+   },
+   {
+    "key": "dk_PTKSEFOSCHHMPD-UHFFFAOYSA-N",
+    "name": "midodrine"
+   },
+   {
+    "key": "dk_PZRHRDRVRGEVNW-UHFFFAOYSA-N",
+    "name": "milrinone"
+   },
+   {
+    "key": "dk_SFLSHLFXELFNJZ-QMMMGPOBSA-N",
+    "name": "norepinephrine"
+   },
+   {
+    "key": "dk_SONNWYBIRXJNDC-VIFPVBQESA-N",
+    "name": "phenylephrine"
+   },
+   {
+    "key": "dk_rx_11149",
+    "name": "vasopressin (USP)"
+   }
+  ],
+  "n_members": 16,
+  "status": "closed"
+ },
+ "interferons": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:L03AB"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_rx_5879",
+    "name": "interferon alfa-2a"
+   },
+   {
+    "key": "dk_rx_5880",
+    "name": "interferon alfa-2b"
+   },
+   {
+    "key": "dk_rx_202912",
+    "name": "interferon alfa-n1"
+   },
+   {
+    "key": "dk_rx_59744",
+    "name": "interferon alfacon-1"
+   },
+   {
+    "key": "dk_rx_75917",
+    "name": "interferon beta-1a"
+   },
+   {
+    "key": "dk_rx_72257",
+    "name": "interferon beta-1b"
+   },
+   {
+    "key": "dk_rx_120608",
+    "name": "peginterferon alfa-2a"
+   },
+   {
+    "key": "dk_rx_253453",
+    "name": "peginterferon alfa-2b"
+   },
+   {
+    "key": "dk_rx_1546168",
+    "name": "peginterferon beta-1a"
+   },
+   {
+    "key": "dk_rx_2587059",
+    "name": "ropeginterferon alfa-2b"
+   }
+  ],
+  "n_members": 10,
+  "status": "closed"
+ },
+ "iron compounds": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:B03A"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_rx_2539932",
+    "name": "ferric maltol"
+   },
+   {
+    "key": "dk_rx_24941",
+    "name": "ferrous fumarate"
+   },
+   {
+    "key": "dk_rx_24942",
+    "name": "ferrous gluconate"
+   },
+   {
+    "key": "dk_rx_24947",
+    "name": "ferrous sulfate"
+   },
+   {
+    "key": "dk_rx_24909",
+    "name": "iron sucrose"
+   }
+  ],
+  "n_members": 5,
+  "status": "closed"
+ },
+ "laxatives": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:A06A"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_KHOITXIGCFIULA-UHFFFAOYSA-N",
+    "name": "bisacodyl"
+   },
+   {
+    "key": "dk_rx_2129",
+    "name": "castor oil"
+   },
+   {
+    "key": "dk_HNSDLXPSAYFUHK-UHFFFAOYSA-N",
+    "name": "docusate"
+   },
+   {
+    "key": "dk_PEDCQBHIVMGVHV-UHFFFAOYSA-N",
+    "name": "glycerin"
+   },
+   {
+    "key": "dk_VQHSOMBJVWLPSR-JVCRWLNRSA-N",
+    "name": "lactitol"
+   },
+   {
+    "key": "dk_JCQLYHFGKNRPGE-FCVZTGTOSA-N",
+    "name": "lactulose"
+   },
+   {
+    "key": "dk_KXGCNMMJRFDFNR-WDRJZQOASA-N",
+    "name": "linaclotide"
+   },
+   {
+    "key": "dk_WGFOBBZOWHGYQH-MXHNKVEKSA-N",
+    "name": "lubiprostone"
+   },
+   {
+    "key": "dk_rx_29155",
+    "name": "magnesium carbonate"
+   },
+   {
+    "key": "dk_rx_52356",
+    "name": "magnesium citrate"
+   },
+   {
+    "key": "dk_AXZKOIWUVFPNLO-UHFFFAOYSA-N",
+    "name": "magnesium oxide"
+   },
+   {
+    "key": "dk_rx_6585",
+    "name": "magnesium sulfate"
+   },
+   {
+    "key": "dk_FBPFZTCFMRRESA-KVTDHHQDSA-N",
+    "name": "mannitol"
+   },
+   {
+    "key": "dk_rx_6873",
+    "name": "methylcellulose"
+   },
+   {
+    "key": "dk_rx_6972",
+    "name": "mineral oil"
+   },
+   {
+    "key": "dk_KJFMBFZCATUALV-UHFFFAOYSA-N",
+    "name": "phenolphthalein"
+   },
+   {
+    "key": "dk_rx_1546458",
+    "name": "picosulfurate"
+   },
+   {
+    "key": "dk_NSPHQWLKCGGCQR-DLJDZFDSSA-N",
+    "name": "plecanatide"
+   },
+   {
+    "key": "dk_ZPMNHBXQOOVQJL-UHFFFAOYSA-N",
+    "name": "prucalopride"
+   },
+   {
+    "key": "dk_rx_36721",
+    "name": "sodium sulfate"
+   },
+   {
+    "key": "dk_FBPFZTCFMRRESA-JGWLITMVSA-N",
+    "name": "sorbitol"
+   },
+   {
+    "key": "dk_IKBKZGMPCYNSLU-RGVLZGJSSA-N",
+    "name": "tegaserod"
+   }
+  ],
+  "n_members": 22,
+  "status": "closed"
+ },
+ "leukotriene antagonists": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:R03DC"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_UCHDWCPVSPXUMX-TZIWLTJVSA-N",
+    "name": "montelukast"
+   },
+   {
+    "key": "dk_YEEZWCHGZNKEEK-UHFFFAOYSA-N",
+    "name": "zafirlukast"
+   }
+  ],
+  "n_members": 2,
+  "status": "closed"
+ },
+ "lmwhs": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:B01AB"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_rx_1009",
+    "name": "antithrombin III"
+   },
+   {
+    "key": "dk_rx_67109",
+    "name": "dalteparin"
+   },
+   {
+    "key": "dk_rx_78484",
+    "name": "danaparoid"
+   },
+   {
+    "key": "dk_rx_67108",
+    "name": "enoxaparin"
+   },
+   {
+    "key": "dk_rx_5224",
+    "name": "heparin"
+   },
+   {
+    "key": "dk_rx_69646",
+    "name": "tinzaparin"
+   }
+  ],
+  "n_members": 6,
+  "status": "closed"
+ },
+ "local anaesthetics": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:N01B"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_QTGIAADRBBLJGA-UHFFFAOYSA-N",
+    "name": "articaine"
+   },
+   {
+    "key": "dk_BLFLLBZGZJTVJG-UHFFFAOYSA-N",
+    "name": "benzocaine"
+   },
+   {
+    "key": "dk_LEBVLXFERQHONN-UHFFFAOYSA-N",
+    "name": "bupivacaine"
+   },
+   {
+    "key": "dk_VDANGULDQQJODZ-UHFFFAOYSA-N",
+    "name": "chloroprocaine"
+   },
+   {
+    "key": "dk_ZPUCINDJVBIVPJ-LJISPDSOSA-N",
+    "name": "cocaine"
+   },
+   {
+    "key": "dk_PUFQVTATUTYEAL-UHFFFAOYSA-N",
+    "name": "dibucaine"
+   },
+   {
+    "key": "dk_VTUSIVBDOCDNHS-UHFFFAOYSA-N",
+    "name": "etidocaine"
+   },
+   {
+    "key": "dk_LEBVLXFERQHONN-INIZCTEOSA-N",
+    "name": "levobupivacaine"
+   },
+   {
+    "key": "dk_NNJVILVZKWQKPM-UHFFFAOYSA-N",
+    "name": "lidocaine"
+   },
+   {
+    "key": "dk_INWLQCZOYSRPNW-UHFFFAOYSA-N",
+    "name": "mepivacaine"
+   },
+   {
+    "key": "dk_MVFGUOIZUNYYSO-UHFFFAOYSA-N",
+    "name": "prilocaine"
+   },
+   {
+    "key": "dk_MFDFERRIHVXMIY-UHFFFAOYSA-N",
+    "name": "procaine"
+   },
+   {
+    "key": "dk_ZKMNUMMKYBVTFN-HNNXBMFYSA-N",
+    "name": "ropivacaine"
+   },
+   {
+    "key": "dk_GKCBAIGFKIBETG-UHFFFAOYSA-N",
+    "name": "tetracaine"
+   }
+  ],
+  "n_members": 14,
+  "status": "closed"
+ },
+ "loop diuretics": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:C03C"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_MAEIEVLCKWDQJH-UHFFFAOYSA-N",
+    "name": "bumetanide"
+   },
+   {
+    "key": "dk_AVOLMBLBETYQHX-UHFFFAOYSA-N",
+    "name": "ethacrynate"
+   },
+   {
+    "key": "dk_ZZUFCTLCJUWOSV-UHFFFAOYSA-N",
+    "name": "furosemide"
+   },
+   {
+    "key": "dk_NGBFQHCMQULJNZ-UHFFFAOYSA-N",
+    "name": "torsemide"
+   }
+  ],
+  "n_members": 4,
+  "status": "closed"
+ },
+ "macrolides": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:J01FA"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_MQTOSJVFKKJCRP-BICOPXKESA-N",
+    "name": "azithromycin"
+   },
+   {
+    "key": "dk_AGOYDEPGAOXOCK-KCBOHYOISA-N",
+    "name": "clarithromycin"
+   },
+   {
+    "key": "dk_WLOHNSSYAXHWNR-DWIOZXRMSA-N",
+    "name": "dirithromycin"
+   },
+   {
+    "key": "dk_ULGZDMOVFRHVEP-RWJQBGPGSA-N",
+    "name": "erythromycin"
+   },
+   {
+    "key": "dk_LJVAJPDWBABPEJ-PNUFFHFMSA-N",
+    "name": "telithromycin"
+   },
+   {
+    "key": "dk_LQCLVBQBTUVCEQ-QTFUVMRISA-N",
+    "name": "troleandomycin"
+   }
+  ],
+  "n_members": 6,
+  "status": "closed"
+ },
+ "mao b inhibitors": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:N04BD"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_RUOKEQAAGRXIBM-GFCCVEGCSA-N",
+    "name": "rasagiline"
+   },
+   {
+    "key": "dk_NEMGRZFTLSKBAP-LBPRGKRZSA-N",
+    "name": "safinamide"
+   },
+   {
+    "key": "dk_MEZLKOACVSPNER-GFCCVEGCSA-N",
+    "name": "selegiline"
+   }
+  ],
+  "n_members": 3,
+  "status": "closed"
+ },
+ "maois": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:N06AF",
+   "ATC:N06AG"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_XKFPYPQQHFEXRZ-UHFFFAOYSA-N",
+    "name": "isocarboxazid"
+   },
+   {
+    "key": "dk_YHXISWVBGDMDLQ-UHFFFAOYSA-N",
+    "name": "moclobemide"
+   },
+   {
+    "key": "dk_RMUCZJUITONUFY-UHFFFAOYSA-N",
+    "name": "phenelzine"
+   },
+   {
+    "key": "dk_AELCINSCMGFISI-UHFFFAOYSA-N",
+    "name": "tranylcypromine"
+   }
+  ],
+  "n_members": 4,
+  "status": "closed"
+ },
+ "neuromuscular blockers": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:M03A"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_YXSLJKQTIDHPOT-UHFFFAOYSA-N",
+    "name": "atracurium"
+   },
+   {
+    "key": "dk_YXSLJKQTIDHPOT-LJCJQEJUSA-N",
+    "name": "cisatracurium"
+   },
+   {
+    "key": "dk_GBLRQXKSCRCLBZ-UHFFFAOYSA-N",
+    "name": "doxacurium"
+   },
+   {
+    "key": "dk_ILVYCEVXHALBSC-OTBYEXOQSA-N",
+    "name": "mivacurium"
+   },
+   {
+    "key": "dk_GVEAYVLWDAFXET-XGHATYIMSA-N",
+    "name": "pancuronium"
+   },
+   {
+    "key": "dk_OWWLUIWOFHMHOQ-XGHATYIMSA-N",
+    "name": "pipecuronium"
+   },
+   {
+    "key": "dk_YXRDKMPIGHSVRX-OOJCLDBCSA-N",
+    "name": "rocuronium"
+   },
+   {
+    "key": "dk_AXOIZCJOOAYSMI-UHFFFAOYSA-N",
+    "name": "succinylcholine"
+   },
+   {
+    "key": "dk_rx_10917",
+    "name": "tubocurarine"
+   },
+   {
+    "key": "dk_BGSZAXLLHYERSY-XQIGCQGXSA-N",
+    "name": "vecuronium"
+   }
+  ],
+  "n_members": 10,
+  "status": "closed"
+ },
+ "nitrates": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:C01DA"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_KLDXJTOLSGUMSJ-JGWLITMVSA-N",
+    "name": "isosorbide"
+   },
+   {
+    "key": "dk_MOYKHGMNXAOIAT-JGWLITMVSA-N",
+    "name": "isosorbide dinitrate"
+   },
+   {
+    "key": "dk_YWXYYJSYQOXTPL-SLPGGIOYSA-N",
+    "name": "isosorbide mononitrate"
+   },
+   {
+    "key": "dk_SNIOPGDIGTZGOP-UHFFFAOYSA-N",
+    "name": "nitroglycerin"
+   }
+  ],
+  "n_members": 4,
+  "status": "closed"
+ },
+ "nitrosoureas": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:L01AD"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_DLGOEMSEDOSKAD-UHFFFAOYSA-N",
+    "name": "carmustine"
+   },
+   {
+    "key": "dk_GQYIWUVLTXOXAJ-UHFFFAOYSA-N",
+    "name": "lomustine"
+   },
+   {
+    "key": "dk_ZSJLQEPLLKMAKR-GKHCUFPYSA-N",
+    "name": "streptozocin"
+   }
+  ],
+  "n_members": 3,
+  "status": "closed"
+ },
+ "nnrtis": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:J05AG"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_WHBIGIKBNXZKFE-UHFFFAOYSA-N",
+    "name": "delavirdine"
+   },
+   {
+    "key": "dk_ZIAOVIPSKUPPQW-UHFFFAOYSA-N",
+    "name": "doravirine"
+   },
+   {
+    "key": "dk_XPOQHMRABVBWPR-ZDUSSCGKSA-N",
+    "name": "efavirenz"
+   },
+   {
+    "key": "dk_PYGWGZALEOIKDF-UHFFFAOYSA-N",
+    "name": "etravirine"
+   },
+   {
+    "key": "dk_NQDJXKOVJZTUJA-UHFFFAOYSA-N",
+    "name": "nevirapine"
+   },
+   {
+    "key": "dk_YIBOMRUWOWDFLG-ONEGZZNKSA-N",
+    "name": "rilpivirine"
+   }
+  ],
+  "n_members": 6,
+  "status": "closed"
+ },
+ "nrtis": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:J05AF"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_MCGSCOLBFJQGHM-SCZZXKLOSA-N",
+    "name": "abacavir"
+   },
+   {
+    "key": "dk_SUPKOOSCJHTBAH-UHFFFAOYSA-N",
+    "name": "adefovir"
+   },
+   {
+    "key": "dk_WOZSCQDILHKSGG-UHFFFAOYSA-N",
+    "name": "adefovir dipivoxil"
+   },
+   {
+    "key": "dk_BXZVVICBKDXVGW-NKWVEPMBSA-N",
+    "name": "didanosine"
+   },
+   {
+    "key": "dk_XQSPYNMVSIKCOC-NTSWFWBYSA-N",
+    "name": "emtricitabine"
+   },
+   {
+    "key": "dk_QDGZDCVAUDNJFG-FXQIFTODSA-N",
+    "name": "entecavir"
+   },
+   {
+    "key": "dk_JTEGQNOMFQHVDC-NKWVEPMBSA-N",
+    "name": "lamivudine"
+   },
+   {
+    "key": "dk_XNKLLVCARDGLGL-JGVFFNPUSA-N",
+    "name": "stavudine"
+   },
+   {
+    "key": "dk_IQFYYKKMVGJFEH-CSMHCCOUSA-N",
+    "name": "telbivudine"
+   },
+   {
+    "key": "dk_LDEKQSIMHVQZJK-CAQYMETFSA-N",
+    "name": "tenofovir alafenamide"
+   },
+   {
+    "key": "dk_JFVZFKDSXNQEJW-CQSZACIVSA-N",
+    "name": "tenofovir disoproxil"
+   },
+   {
+    "key": "dk_WREGKURFCTUGRC-POYBYMJQSA-N",
+    "name": "zalcitabine"
+   },
+   {
+    "key": "dk_HBOMLICNUCNMMY-XLPZGREQSA-N",
+    "name": "zidovudine"
+   }
+  ],
+  "n_members": 13,
+  "status": "closed"
+ },
+ "nsaids": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:M01A"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_RZEKVGVHFLEQIL-UHFFFAOYSA-N",
+    "name": "celecoxib"
+   },
+   {
+    "key": "dk_DCOPUUMXTXDBNB-UHFFFAOYSA-N",
+    "name": "diclofenac"
+   },
+   {
+    "key": "dk_NNYBQONXHNTVIJ-UHFFFAOYSA-N",
+    "name": "etodolac"
+   },
+   {
+    "key": "dk_MNJVRJDLRVPLFE-UHFFFAOYSA-N",
+    "name": "etoricoxib"
+   },
+   {
+    "key": "dk_RDJGLLICXDHJDY-UHFFFAOYSA-N",
+    "name": "fenoprofen"
+   },
+   {
+    "key": "dk_SYTBZMRGLBWNTM-UHFFFAOYSA-N",
+    "name": "flurbiprofen"
+   },
+   {
+    "key": "dk_HEFNNWSXXWATRW-UHFFFAOYSA-N",
+    "name": "ibuprofen"
+   },
+   {
+    "key": "dk_CGIGDMFJXJATDK-UHFFFAOYSA-N",
+    "name": "indomethacin"
+   },
+   {
+    "key": "dk_DKYWVDODHFEZIM-UHFFFAOYSA-N",
+    "name": "ketoprofen"
+   },
+   {
+    "key": "dk_OZWKMVRBQXNZKK-UHFFFAOYSA-N",
+    "name": "ketorolac"
+   },
+   {
+    "key": "dk_SBDNJUWAMKYJOX-UHFFFAOYSA-N",
+    "name": "meclofenamic acid"
+   },
+   {
+    "key": "dk_HYYBABOKPJLUIN-UHFFFAOYSA-N",
+    "name": "mefenamate"
+   },
+   {
+    "key": "dk_ZRVUJXDFFKFLMG-UHFFFAOYSA-N",
+    "name": "meloxicam"
+   },
+   {
+    "key": "dk_BLXXJMDCKKHMKV-UHFFFAOYSA-N",
+    "name": "nabumetone"
+   },
+   {
+    "key": "dk_CMWTZPSULFXXJA-VIFPVBQESA-N",
+    "name": "naproxen"
+   },
+   {
+    "key": "dk_OFPXSFXSNFPTHF-UHFFFAOYSA-N",
+    "name": "oxaprozin"
+   },
+   {
+    "key": "dk_VYMDGNCVAMGZFE-UHFFFAOYSA-N",
+    "name": "phenylbutazone"
+   },
+   {
+    "key": "dk_QYSPLQLAKJAUJT-UHFFFAOYSA-N",
+    "name": "piroxicam"
+   },
+   {
+    "key": "dk_RZJQGNCSTQAWON-UHFFFAOYSA-N",
+    "name": "rofecoxib"
+   },
+   {
+    "key": "dk_MLKXDPUZXIRXEP-MFOYZWKCSA-N",
+    "name": "sulindac"
+   },
+   {
+    "key": "dk_MDKGKXOCJGEUJW-UHFFFAOYSA-N",
+    "name": "suprofen"
+   },
+   {
+    "key": "dk_UPSPUYADGBWSHF-UHFFFAOYSA-N",
+    "name": "tolmetin"
+   },
+   {
+    "key": "dk_LNPDTQAFDNKSHK-UHFFFAOYSA-N",
+    "name": "valdecoxib"
+   }
+  ],
+  "n_members": 23,
+  "status": "closed"
+ },
+ "oestrogens": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:G03C"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_BFPSDSIWYFKGBC-UHFFFAOYSA-N",
+    "name": "chlorotrianisene"
+   },
+   {
+    "key": "dk_NFDFQCUYFHCNBW-SCGPFSFSSA-N",
+    "name": "dienestrol"
+   },
+   {
+    "key": "dk_RGLYKWWBQGJZGM-ISLYRVAYSA-N",
+    "name": "diethylstilbestrol"
+   },
+   {
+    "key": "dk_AJIPIJNNOJSSQC-NYLIRDPKSA-N",
+    "name": "estetrol"
+   },
+   {
+    "key": "dk_VOXZDWNPVJITMN-ZBRFXRBCSA-N",
+    "name": "estradiol"
+   },
+   {
+    "key": "dk_rx_4099",
+    "name": "estrogens, conjugated (USP)"
+   },
+   {
+    "key": "dk_DNXHEGUUPJUMQT-CBZIJGRNSA-N",
+    "name": "estrone"
+   },
+   {
+    "key": "dk_BFPYWIDHMRZLRN-SLHNCBLASA-N",
+    "name": "ethinyl estradiol"
+   },
+   {
+    "key": "dk_rx_91428",
+    "name": "sodium estrone sulfate"
+   }
+  ],
+  "n_members": 9,
+  "status": "closed"
+ },
+ "opioids": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:N02A"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_IDBPHNDTYPBSNI-UHFFFAOYSA-N",
+    "name": "alfentanil"
+   },
+   {
+    "key": "dk_RMRJXGBAOAMLHD-IHFGGWKQSA-N",
+    "name": "buprenorphine"
+   },
+   {
+    "key": "dk_IFKLAQQSCNILHL-QHAWAJNXSA-N",
+    "name": "butorphanol"
+   },
+   {
+    "key": "dk_OROGSEYTTFOCAN-DNJOTXNNSA-N",
+    "name": "codeine"
+   },
+   {
+    "key": "dk_VTMVHDZWSFQSQP-VBNZEHGJSA-N",
+    "name": "dezocine"
+   },
+   {
+    "key": "dk_RBOXVHNMENFORY-DNJOTXNNSA-N",
+    "name": "dihydrocodeine"
+   },
+   {
+    "key": "dk_PJMPHNIQZUBGLI-UHFFFAOYSA-N",
+    "name": "fentanyl"
+   },
+   {
+    "key": "dk_LLPOLZWFYMWNKH-CMKMFDCUSA-N",
+    "name": "hydrocodone"
+   },
+   {
+    "key": "dk_WVLOADHCBXTIJK-YNHQPCIGSA-N",
+    "name": "hydromorphone"
+   },
+   {
+    "key": "dk_XADCESSVHJOZHK-UHFFFAOYSA-N",
+    "name": "meperidine"
+   },
+   {
+    "key": "dk_USSIQXCVUWKGNF-UHFFFAOYSA-N",
+    "name": "methadone"
+   },
+   {
+    "key": "dk_BQJCRHHNABKAKU-KBQPJGBKSA-N",
+    "name": "morphine"
+   },
+   {
+    "key": "dk_NETZHAKZCGBWSS-CEDHKZHLSA-N",
+    "name": "nalbuphine"
+   },
+   {
+    "key": "dk_DMNOVGJWPASQDL-OAQYLSRUSA-N",
+    "name": "oliceridine"
+   },
+   {
+    "key": "dk_rx_7676",
+    "name": "opium"
+   },
+   {
+    "key": "dk_BRUQQQPBMZOVGD-XFKAJCMBSA-N",
+    "name": "oxycodone"
+   },
+   {
+    "key": "dk_UQCNKQCJZOAFTQ-ISWURRPUSA-N",
+    "name": "oxymorphone"
+   },
+   {
+    "key": "dk_VOKSWYLNZZRQPF-GDIGMMSISA-N",
+    "name": "pentazocine"
+   },
+   {
+    "key": "dk_XLMALTXPSGQGBX-GCJKJVERSA-N",
+    "name": "propoxyphene"
+   },
+   {
+    "key": "dk_ZTVQQQVZCWLTDF-UHFFFAOYSA-N",
+    "name": "remifentanil"
+   },
+   {
+    "key": "dk_GGCSSNBKKAUURC-UHFFFAOYSA-N",
+    "name": "sufentanil"
+   },
+   {
+    "key": "dk_KWTWDQCKEHXFFR-SMDDNHRTSA-N",
+    "name": "tapentadol"
+   },
+   {
+    "key": "dk_TVYLLZQTGLZFBW-ZBFHGGJFSA-N",
+    "name": "tramadol"
+   }
+  ],
+  "n_members": 23,
+  "status": "closed"
+ },
+ "penicillins": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:J01C"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_LSQZJLSUYDQPKJ-NJBDSQKTSA-N",
+    "name": "amoxicillin"
+   },
+   {
+    "key": "dk_AVKUERGKIZMTKX-NJBDSQKTSA-N",
+    "name": "ampicillin"
+   },
+   {
+    "key": "dk_PFOLLRNADZZWEX-FFGRCDKISA-N",
+    "name": "bacampicillin"
+   },
+   {
+    "key": "dk_FPPNZSSZRUTDAP-UWFZAAFLSA-N",
+    "name": "carbenicillin"
+   },
+   {
+    "key": "dk_LQOLIRLGBULYKD-JKIFEVAISA-N",
+    "name": "cloxacillin"
+   },
+   {
+    "key": "dk_YFAGHNZHGGCZAX-JKIFEVAISA-N",
+    "name": "dicloxacillin"
+   },
+   {
+    "key": "dk_RJQXTJLFIWVMTO-TYNCELHUSA-N",
+    "name": "methicillin"
+   },
+   {
+    "key": "dk_YPBATNHYBCGSSN-VWPFQQQWSA-N",
+    "name": "mezlocillin"
+   },
+   {
+    "key": "dk_GPXLMGHLHQJAGZ-JTDSTZFVSA-N",
+    "name": "nafcillin"
+   },
+   {
+    "key": "dk_UWYHMGVUTGAWSP-JKIFEVAISA-N",
+    "name": "oxacillin"
+   },
+   {
+    "key": "dk_JGSARLDLIJGVTE-MBNYWOFBSA-N",
+    "name": "penicillin G"
+   },
+   {
+    "key": "dk_BPLBGHOLXOTWMN-MBNYWOFBSA-N",
+    "name": "penicillin V"
+   },
+   {
+    "key": "dk_IVBHGBMCVLDMKU-GXNBUGAJSA-N",
+    "name": "piperacillin"
+   },
+   {
+    "key": "dk_FKENQMMABCRJMK-RITPCOANSA-N",
+    "name": "sulbactam"
+   },
+   {
+    "key": "dk_LPQZKKCYTLCDGQ-WEDXCCLWSA-N",
+    "name": "tazobactam"
+   },
+   {
+    "key": "dk_OHKOGUYZJXTSFX-KZFFXBSXSA-N",
+    "name": "ticarcillin"
+   }
+  ],
+  "n_members": 16,
+  "status": "closed"
+ },
+ "phenothiazines": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:N05AA",
+   "ATC:N05AB",
+   "ATC:N05AC"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_ZPEIMTDSQAKGNT-UHFFFAOYSA-N",
+    "name": "chlorpromazine"
+   },
+   {
+    "key": "dk_PLDUPXSUYLZYBN-UHFFFAOYSA-N",
+    "name": "fluphenazine"
+   },
+   {
+    "key": "dk_SLVMESMUVMCQIY-UHFFFAOYSA-N",
+    "name": "mesoridazine"
+   },
+   {
+    "key": "dk_HTMIBDQKFHUPSX-UHFFFAOYSA-N",
+    "name": "methdilazine"
+   },
+   {
+    "key": "dk_VRQVVMDWGGWHTJ-CQSZACIVSA-N",
+    "name": "methotrimeprazine"
+   },
+   {
+    "key": "dk_RGCVKNLCSQQDEP-UHFFFAOYSA-N",
+    "name": "perphenazine"
+   },
+   {
+    "key": "dk_WIKYUJGCLQQFNW-UHFFFAOYSA-N",
+    "name": "prochlorperazine"
+   },
+   {
+    "key": "dk_ZGUGWUXLJSTTMA-UHFFFAOYSA-N",
+    "name": "promazine"
+   },
+   {
+    "key": "dk_PWWVAXIEGOYWEE-UHFFFAOYSA-N",
+    "name": "promethazine"
+   },
+   {
+    "key": "dk_XCTYLCDETUVOIP-UHFFFAOYSA-N",
+    "name": "thiethylperazine"
+   },
+   {
+    "key": "dk_KLBQZWRITKRQQV-UHFFFAOYSA-N",
+    "name": "thioridazine"
+   },
+   {
+    "key": "dk_ZEWQUBUPAILYHI-UHFFFAOYSA-N",
+    "name": "trifluoperazine"
+   },
+   {
+    "key": "dk_XSCGXQMFQXDFCW-UHFFFAOYSA-N",
+    "name": "triflupromazine"
+   },
+   {
+    "key": "dk_ZZHLYYDVIOPZBE-UHFFFAOYSA-N",
+    "name": "trimeprazine"
+   }
+  ],
+  "n_members": 14,
+  "status": "closed"
+ },
+ "phosphodiesterase type 5 inhibitors": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:G04BE"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_WEAJZXNPAWBCOA-INIZCTEOSA-N",
+    "name": "avanafil"
+   },
+   {
+    "key": "dk_BNRNXUUZRGQAQC-UHFFFAOYSA-N",
+    "name": "sildenafil"
+   },
+   {
+    "key": "dk_WOXKDUGGOYFFRN-IIBYNOLFSA-N",
+    "name": "tadalafil"
+   },
+   {
+    "key": "dk_SECKRCOLJRRGGV-UHFFFAOYSA-N",
+    "name": "vardenafil"
+   }
+  ],
+  "n_members": 4,
+  "status": "closed"
+ },
+ "platinum compounds": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:L01XA"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_VSRXQHXAPYXROS-UHFFFAOYSA-N",
+    "name": "carboplatin"
+   },
+   {
+    "key": "dk_rx_2555",
+    "name": "cisplatin"
+   },
+   {
+    "key": "dk_rx_32592",
+    "name": "oxaliplatin"
+   }
+  ],
+  "n_members": 3,
+  "status": "closed"
+ },
+ "potassium sparing diuretics": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:C03D"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_XSDQTOBWRPYKKA-UHFFFAOYSA-N",
+    "name": "amiloride"
+   },
+   {
+    "key": "dk_JUKPWJGBANNWMW-VWBFHTRKSA-N",
+    "name": "eplerenone"
+   },
+   {
+    "key": "dk_BTBHLEZXCOBLCY-QGZVFWFLSA-N",
+    "name": "finerenone"
+   },
+   {
+    "key": "dk_LXMSZDCAJNLERA-ZHYRCANASA-N",
+    "name": "spironolactone"
+   },
+   {
+    "key": "dk_FNYLWPVRPXGIIP-UHFFFAOYSA-N",
+    "name": "triamterene"
+   }
+  ],
+  "n_members": 5,
+  "status": "closed"
+ },
+ "progestogen only contraceptives": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:G03AC"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_RPLCPCMSCLEKRS-BPIQYHPVSA-N",
+    "name": "desogestrel"
+   },
+   {
+    "key": "dk_METQSPRSQINEEU-HXCATZOESA-N",
+    "name": "drospirenone"
+   },
+   {
+    "key": "dk_GCKFUYQCUCGESZ-BPIQYHPVSA-N",
+    "name": "etonogestrel"
+   },
+   {
+    "key": "dk_WWYNJERNGUHSAO-XUDSTZEESA-N",
+    "name": "levonorgestrel"
+   },
+   {
+    "key": "dk_PSGAAPLEWMOORI-PEINSRQWSA-N",
+    "name": "medroxyprogesterone acetate"
+   },
+   {
+    "key": "dk_VIKNJXKGJWUCNN-XGXHKTLJSA-N",
+    "name": "norethindrone"
+   }
+  ],
+  "n_members": 6,
+  "status": "closed"
+ },
+ "protease inhibitors": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:J05AE"
+  ],
+  "held": [
+   "HCV NS3/4A protease inhibitors (if heading is mechanism-based)"
+  ],
+  "members": [
+   {
+    "key": "dk_YMARZQAQMVYCKC-OEMFJLHTSA-N",
+    "name": "amprenavir"
+   },
+   {
+    "key": "dk_AXRYRYVKAWYZBR-GASGPIRDSA-N",
+    "name": "atazanavir"
+   },
+   {
+    "key": "dk_CJBJHOAVZSMMDJ-HEXNFIEUSA-N",
+    "name": "darunavir"
+   },
+   {
+    "key": "dk_MLBVMOWEQCZNCC-OEMFJLHTSA-N",
+    "name": "fosamprenavir"
+   },
+   {
+    "key": "dk_CBVCZFGXHXORBI-PXQQMZJSSA-N",
+    "name": "indinavir"
+   },
+   {
+    "key": "dk_KJHKTHWMRKYKJE-SUGCFTRWSA-N",
+    "name": "lopinavir"
+   },
+   {
+    "key": "dk_QAGYKUNXZHXKMR-HKWSIXNMSA-N",
+    "name": "nelfinavir"
+   },
+   {
+    "key": "dk_NCDNCNXCDXHOMX-XGKFQTDJSA-N",
+    "name": "ritonavir"
+   },
+   {
+    "key": "dk_QWAXKHKRTORLEM-UGJKXSETSA-N",
+    "name": "saquinavir"
+   },
+   {
+    "key": "dk_SUJUHGSWHZTSEU-FYBSXPHGSA-N",
+    "name": "tipranavir"
+   }
+  ],
+  "n_members": 10,
+  "status": "closed"
+ },
+ "proton pump inhibitors": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:A02BC"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_MJIHNNLFOKEZEW-RUZDIDTESA-N",
+    "name": "dexlansoprazole"
+   },
+   {
+    "key": "dk_SUBDBMMJDZJVOS-DEOSSOPVSA-N",
+    "name": "esomeprazole"
+   },
+   {
+    "key": "dk_MJIHNNLFOKEZEW-UHFFFAOYSA-N",
+    "name": "lansoprazole"
+   },
+   {
+    "key": "dk_SUBDBMMJDZJVOS-UHFFFAOYSA-N",
+    "name": "omeprazole"
+   },
+   {
+    "key": "dk_IQPSEEYGBUAQFF-UHFFFAOYSA-N",
+    "name": "pantoprazole"
+   },
+   {
+    "key": "dk_YREYEVIYCVEVJK-UHFFFAOYSA-N",
+    "name": "rabeprazole"
+   }
+  ],
+  "n_members": 6,
+  "status": "closed"
+ },
+ "quinolones": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:J01M"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_VDUWPHTZYNWKRN-UHFFFAOYSA-N",
+    "name": "cinoxacin"
+   },
+   {
+    "key": "dk_MYSWGUAQZAJSOK-UHFFFAOYSA-N",
+    "name": "ciprofloxacin"
+   },
+   {
+    "key": "dk_DYDCPNMLZGFQTM-UHFFFAOYSA-N",
+    "name": "delafloxacin"
+   },
+   {
+    "key": "dk_IDYZIJYBMGIQMJ-UHFFFAOYSA-N",
+    "name": "enoxacin"
+   },
+   {
+    "key": "dk_XUBOMFCQGDBHNK-UHFFFAOYSA-N",
+    "name": "gatifloxacin"
+   },
+   {
+    "key": "dk_ZRCVYEYHRGVLOC-HYARGMPZSA-N",
+    "name": "gemifloxacin"
+   },
+   {
+    "key": "dk_AIJTTZAVMXIJGM-UHFFFAOYSA-N",
+    "name": "grepafloxacin"
+   },
+   {
+    "key": "dk_GSDSWSVVBLHKDQ-JTQLQIEISA-N",
+    "name": "levofloxacin"
+   },
+   {
+    "key": "dk_ZEKZLJVOYLTDKK-UHFFFAOYSA-N",
+    "name": "lomefloxacin"
+   },
+   {
+    "key": "dk_FABPRXSRWADJSP-MEDUHNTESA-N",
+    "name": "moxifloxacin"
+   },
+   {
+    "key": "dk_MHWLWQUZZRMNGJ-UHFFFAOYSA-N",
+    "name": "nalidixate"
+   },
+   {
+    "key": "dk_OGJPXUAPXNRGGI-UHFFFAOYSA-N",
+    "name": "norfloxacin"
+   },
+   {
+    "key": "dk_GSDSWSVVBLHKDQ-UHFFFAOYSA-N",
+    "name": "ofloxacin"
+   },
+   {
+    "key": "dk_DZZWHBIBMUVIIW-DTORHVGOSA-N",
+    "name": "sparfloxacin"
+   },
+   {
+    "key": "dk_WVPSKSLAZQPAKQ-SOSAQKQKSA-N",
+    "name": "trovafloxacin"
+   }
+  ],
+  "n_members": 15,
+  "status": "closed"
+ },
+ "rimas": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:N06AG"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_YHXISWVBGDMDLQ-UHFFFAOYSA-N",
+    "name": "moclobemide"
+   }
+  ],
+  "n_members": 1,
+  "status": "closed"
+ },
+ "salicylates": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:N02BA"
+  ],
+  "held": [
+   "choline salicylate (dk_rx_20974) left out: key exists only in the unapplied candidate store"
+  ],
+  "members": [
+   {
+    "key": "dk_BSYNRYMUTXBXSQ-UHFFFAOYSA-N",
+    "name": "aspirin"
+   },
+   {
+    "key": "dk_rx_19478",
+    "name": "bismuth subsalicylate"
+   },
+   {
+    "key": "dk_HUPFGZXOMWLGNK-UHFFFAOYSA-N",
+    "name": "diflunisal"
+   },
+   {
+    "key": "dk_rx_52364",
+    "name": "magnesium salicylate"
+   },
+   {
+    "key": "dk_YGSDEFSMJLZEOE-UHFFFAOYSA-N",
+    "name": "salicylic acid"
+   },
+   {
+    "key": "dk_WVYADZUPLLSGPU-UHFFFAOYSA-N",
+    "name": "salsalate"
+   }
+  ],
+  "n_members": 6,
+  "status": "closed"
+ },
+ "snris": {
+  "adds_not_applied": [],
+  "classes": [
+   "EPC:N0000175749"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_KYYIDSXMWOZKMP-UHFFFAOYSA-N",
+    "name": "desvenlafaxine"
+   },
+   {
+    "key": "dk_ZEUITGRIYCTCEM-KRWDZBQOSA-N",
+    "name": "duloxetine"
+   },
+   {
+    "key": "dk_GJJFMKBJSRMPLA-DZGCQCFKSA-N",
+    "name": "levomilnacipran"
+   },
+   {
+    "key": "dk_GJJFMKBJSRMPLA-HIFRSBDPSA-N",
+    "name": "milnacipran"
+   },
+   {
+    "key": "dk_PNVNVHUZROJLTJ-UHFFFAOYSA-N",
+    "name": "venlafaxine"
+   }
+  ],
+  "n_members": 5,
+  "status": "closed"
+ },
+ "somatostatin analogues": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:H01CB"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_PUDHBTGHUJUUFI-SCTWWAJVSA-N",
+    "name": "lanreotide"
+   },
+   {
+    "key": "dk_DEQANNDTNATYII-OULOTJBUSA-N",
+    "name": "octreotide"
+   },
+   {
+    "key": "dk_VMZMNAABQBOLAK-DBILLSOUSA-N",
+    "name": "pasireotide"
+   }
+  ],
+  "n_members": 3,
+  "status": "closed"
+ },
+ "ssris": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:N06AB"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_WSEQXVZVJXJVFP-UHFFFAOYSA-N",
+    "name": "citalopram"
+   },
+   {
+    "key": "dk_WSEQXVZVJXJVFP-FQEVSTJZSA-N",
+    "name": "escitalopram"
+   },
+   {
+    "key": "dk_RTHCYVBBDHJXIQ-UHFFFAOYSA-N",
+    "name": "fluoxetine"
+   },
+   {
+    "key": "dk_CJOFXWAVKWHTFT-XSFVSMFZSA-N",
+    "name": "fluvoxamine"
+   },
+   {
+    "key": "dk_AHOUBRCZNHFOSL-YOEHRIQHSA-N",
+    "name": "paroxetine"
+   },
+   {
+    "key": "dk_VGKDLMBJGBXTGI-SJCJKPOMSA-N",
+    "name": "sertraline"
+   }
+  ],
+  "n_members": 6,
+  "status": "closed"
+ },
+ "statins": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:C10AA"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_XUKUURHRXDUEBC-KAYWLYCHSA-N",
+    "name": "atorvastatin"
+   },
+   {
+    "key": "dk_SEERZIQQUAZTOL-ANMDKAQQSA-N",
+    "name": "cerivastatin"
+   },
+   {
+    "key": "dk_FJLGEFLZQAZZCD-JUFISIKESA-N",
+    "name": "fluvastatin"
+   },
+   {
+    "key": "dk_PCZOHLXUXFIOCF-BXMDZJJMSA-N",
+    "name": "lovastatin"
+   },
+   {
+    "key": "dk_VGYFMXBACGZSIL-MCBHFWOFSA-N",
+    "name": "pitavastatin"
+   },
+   {
+    "key": "dk_TUZYXOIXSAXUGO-PZAWKZKUSA-N",
+    "name": "pravastatin"
+   },
+   {
+    "key": "dk_BPRHUIZQVSMCRT-VEUZHWNKSA-N",
+    "name": "rosuvastatin"
+   },
+   {
+    "key": "dk_RYMZZMVNJRMUDD-HGQWONQESA-N",
+    "name": "simvastatin"
+   }
+  ],
+  "n_members": 8,
+  "status": "closed"
+ },
+ "sulfonamides": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:J01E"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_SEEPANYCNGTZFQ-UHFFFAOYSA-N",
+    "name": "sulfadiazine"
+   },
+   {
+    "key": "dk_VACCAVUAMIDAGB-UHFFFAOYSA-N",
+    "name": "sulfamethizole"
+   },
+   {
+    "key": "dk_JLKIGFTWXXRPMT-UHFFFAOYSA-N",
+    "name": "sulfamethoxazole"
+   },
+   {
+    "key": "dk_NHUHCSRWZMLRLA-UHFFFAOYSA-N",
+    "name": "sulfisoxazole"
+   }
+  ],
+  "n_members": 4,
+  "status": "closed"
+ },
+ "sulfonylureas": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:A10BB"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_VGZSUPCWNCWDAN-UHFFFAOYSA-N",
+    "name": "acetohexamide"
+   },
+   {
+    "key": "dk_RKWGIWYCVPQPMF-UHFFFAOYSA-N",
+    "name": "chlorpropamide"
+   },
+   {
+    "key": "dk_BOVGTQGAOIONJV-UHFFFAOYSA-N",
+    "name": "gliclazide"
+   },
+   {
+    "key": "dk_WIGIZIANZCJQQY-UHFFFAOYSA-N",
+    "name": "glimepiride"
+   },
+   {
+    "key": "dk_ZJJXGWJIGJFDTL-UHFFFAOYSA-N",
+    "name": "glipizide"
+   },
+   {
+    "key": "dk_ZNNLBTZKUZBEKO-UHFFFAOYSA-N",
+    "name": "glyburide"
+   },
+   {
+    "key": "dk_OUDSBRTVNLOZBN-UHFFFAOYSA-N",
+    "name": "tolazamide"
+   },
+   {
+    "key": "dk_JLRGJRBPOGGCBT-UHFFFAOYSA-N",
+    "name": "tolbutamide"
+   }
+  ],
+  "n_members": 8,
+  "status": "closed"
+ },
+ "taxanes": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:L01CD"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_BMQGVNUXMIRLCK-OAGWZNDDSA-N",
+    "name": "cabazitaxel"
+   },
+   {
+    "key": "dk_ZDZOTLJHXYCWBA-VCVYQWHSSA-N",
+    "name": "docetaxel"
+   },
+   {
+    "key": "dk_RCINICONZNJXQF-MZXODVADSA-N",
+    "name": "paclitaxel"
+   }
+  ],
+  "n_members": 3,
+  "status": "closed"
+ },
+ "tetracyclines": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:J01A"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_GUXHBMASAHGULD-SEYHBJAFSA-N",
+    "name": "demeclocycline"
+   },
+   {
+    "key": "dk_SGKRLCUYIXIAHR-AKNGSSGZSA-N",
+    "name": "doxycycline"
+   },
+   {
+    "key": "dk_AKLMFDDQCHURPW-ISIOAQNYSA-N",
+    "name": "eravacycline"
+   },
+   {
+    "key": "dk_FFTVPQUHLQBXQZ-KVUCHLLUSA-N",
+    "name": "minocycline"
+   },
+   {
+    "key": "dk_VJYKVCURWJGLPG-IQZGDKDPSA-N",
+    "name": "omadacycline"
+   },
+   {
+    "key": "dk_OWFJMIVZYSDULZ-PXOLEDIWSA-N",
+    "name": "oxytetracycline"
+   },
+   {
+    "key": "dk_AYUMVPHUMFKFPJ-SBAJWEJLSA-N",
+    "name": "sarecycline"
+   },
+   {
+    "key": "dk_NWXMGUDVXFXRIG-WESIUVDSSA-N",
+    "name": "tetracycline"
+   },
+   {
+    "key": "dk_SOVUOXKZCCAWOJ-HJYUBDRYSA-N",
+    "name": "tigecycline"
+   }
+  ],
+  "n_members": 9,
+  "status": "closed"
+ },
+ "thiazide diuretics": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:C03A"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_HDWIHXWEUNVBIY-UHFFFAOYSA-N",
+    "name": "bendroflumethiazide"
+   },
+   {
+    "key": "dk_JBMKAUGHUNFTOL-UHFFFAOYSA-N",
+    "name": "chlorothiazide"
+   },
+   {
+    "key": "dk_JIVPVXMEBJLZRO-UHFFFAOYSA-N",
+    "name": "chlorthalidone"
+   },
+   {
+    "key": "dk_JZUFKLXOESDKRF-UHFFFAOYSA-N",
+    "name": "hydrochlorothiazide"
+   },
+   {
+    "key": "dk_DMDGGSIALPNSEE-UHFFFAOYSA-N",
+    "name": "hydroflumethiazide"
+   },
+   {
+    "key": "dk_NDDAHWYSQHTHNT-UHFFFAOYSA-N",
+    "name": "indapamide"
+   },
+   {
+    "key": "dk_CESYKOGBSMNBPD-UHFFFAOYSA-N",
+    "name": "methyclothiazide"
+   },
+   {
+    "key": "dk_AQCHWTWZEMGIFD-UHFFFAOYSA-N",
+    "name": "metolazone"
+   },
+   {
+    "key": "dk_rx_8565",
+    "name": "polythiazide"
+   },
+   {
+    "key": "dk_LMJSLTNSBFUCMU-UHFFFAOYSA-N",
+    "name": "trichlormethiazide"
+   }
+  ],
+  "n_members": 10,
+  "status": "closed"
+ },
+ "thiazolidinediones": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:A10BG"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_HYAFETHFCAUJAY-UHFFFAOYSA-N",
+    "name": "pioglitazone"
+   },
+   {
+    "key": "dk_YASAKCUCGLMORW-UHFFFAOYSA-N",
+    "name": "rosiglitazone"
+   },
+   {
+    "key": "dk_GXPHKUHSUJUWKP-UHFFFAOYSA-N",
+    "name": "troglitazone"
+   }
+  ],
+  "n_members": 3,
+  "status": "closed"
+ },
+ "thiopurines": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:L01BB"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_LMEKQMALGUDUQG-UHFFFAOYSA-N",
+    "name": "azathioprine"
+   },
+   {
+    "key": "dk_GLVAUDGFNGKCSF-UHFFFAOYSA-N",
+    "name": "mercaptopurine"
+   },
+   {
+    "key": "dk_WYWHKKSPHMUBEB-UHFFFAOYSA-N",
+    "name": "thioguanine"
+   }
+  ],
+  "n_members": 3,
+  "status": "closed"
+ },
+ "thrombin inhibitors": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:B01AE"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_KXNPVXPOPUZYGB-IOVMHBDKSA-N",
+    "name": "argatroban"
+   },
+   {
+    "key": "dk_OIRCOABEOLEUMC-GEJPAHFPSA-N",
+    "name": "bivalirudin"
+   },
+   {
+    "key": "dk_KSGXQBZTULBEEQ-UHFFFAOYSA-N",
+    "name": "dabigatran etexilate"
+   },
+   {
+    "key": "dk_XYWBJDRHGNULKG-OUMQNGNKSA-N",
+    "name": "desirudin"
+   },
+   {
+    "key": "dk_FIBJDTSHOUXTKV-BRHMIFOHSA-N",
+    "name": "lepirudin"
+   }
+  ],
+  "n_members": 5,
+  "status": "closed"
+ },
+ "thrombolytics": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:B01AD"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_rx_8410",
+    "name": "alteplase"
+   },
+   {
+    "key": "dk_rx_40028",
+    "name": "anistreplase"
+   },
+   {
+    "key": "dk_rx_76895",
+    "name": "reteplase"
+   },
+   {
+    "key": "dk_rx_10106",
+    "name": "streptokinase"
+   },
+   {
+    "key": "dk_rx_259280",
+    "name": "tenecteplase"
+   },
+   {
+    "key": "dk_rx_11055",
+    "name": "urokinase"
+   }
+  ],
+  "n_members": 6,
+  "status": "closed"
+ },
+ "thyroid hormones": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:H03AA"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_XUIIKFGFIJCVMT-LBPRGKRZSA-N",
+    "name": "levothyroxine"
+   },
+   {
+    "key": "dk_AUYYCJSJGJYCDS-LBPRGKRZSA-N",
+    "name": "liothyronine"
+   }
+  ],
+  "n_members": 2,
+  "status": "closed"
+ },
+ "tricyclic antidepressants": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:N06AA"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_KRMDCWKBEZIMAB-UHFFFAOYSA-N",
+    "name": "amitriptyline"
+   },
+   {
+    "key": "dk_QWGDMFLQWFTERH-UHFFFAOYSA-N",
+    "name": "amoxapine"
+   },
+   {
+    "key": "dk_GDLIGKIOYRNHDA-UHFFFAOYSA-N",
+    "name": "clomipramine"
+   },
+   {
+    "key": "dk_HCYAFALTSJYZDH-UHFFFAOYSA-N",
+    "name": "desipramine"
+   },
+   {
+    "key": "dk_ODQWQRRAPPTVAG-UHFFFAOYSA-N",
+    "name": "doxepin"
+   },
+   {
+    "key": "dk_MHNSPTUQQIYJOT-SJDTYFKWSA-N",
+    "name": "doxepin hydrochloride"
+   },
+   {
+    "key": "dk_BCGWQEUPMDMJNV-UHFFFAOYSA-N",
+    "name": "imipramine"
+   },
+   {
+    "key": "dk_QSLMDECMDJKHMQ-UHFFFAOYSA-N",
+    "name": "maprotiline"
+   },
+   {
+    "key": "dk_PHVGLTMQBUFIQQ-UHFFFAOYSA-N",
+    "name": "nortriptyline"
+   },
+   {
+    "key": "dk_BWPIARFWQZKAIA-UHFFFAOYSA-N",
+    "name": "protriptyline"
+   },
+   {
+    "key": "dk_ZSCDBOWYZJWBIY-UHFFFAOYSA-N",
+    "name": "trimipramine"
+   }
+  ],
+  "n_members": 11,
+  "status": "closed"
+ },
+ "triptans": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:N02CC"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_WKEMJKQOLOHJLZ-UHFFFAOYSA-N",
+    "name": "almotriptan"
+   },
+   {
+    "key": "dk_PWVXXGRKLHYWKM-LJQANCHMSA-N",
+    "name": "eletriptan"
+   },
+   {
+    "key": "dk_XPSQPHWEGNHMSK-SECBINFHSA-N",
+    "name": "frovatriptan"
+   },
+   {
+    "key": "dk_AMKVXSZCKVJAGH-UHFFFAOYSA-N",
+    "name": "naratriptan"
+   },
+   {
+    "key": "dk_ULFRLSNUDGIQQP-UHFFFAOYSA-N",
+    "name": "rizatriptan"
+   },
+   {
+    "key": "dk_KQKPFRSPSRPDEB-UHFFFAOYSA-N",
+    "name": "sumatriptan"
+   },
+   {
+    "key": "dk_ULSDMUVEXKOYBU-ZDUSSCGKSA-N",
+    "name": "zolmitriptan"
+   }
+  ],
+  "n_members": 7,
+  "status": "closed"
+ },
+ "tyrosine kinase inhibitors": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:L01E"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_UZWDCWONPYILKI-UHFFFAOYSA-N",
+    "name": "abemaciclib"
+   },
+   {
+    "key": "dk_WDENQIQQYWYTPO-IBGZPJMESA-N",
+    "name": "acalabrutinib"
+   },
+   {
+    "key": "dk_ULXXDDBFHOBEHA-CWDCEQMOSA-N",
+    "name": "afatinib"
+   },
+   {
+    "key": "dk_KDGFLJKFZUIJMX-UHFFFAOYSA-N",
+    "name": "alectinib"
+   },
+   {
+    "key": "dk_VOVZXURTCKPRDQ-CQSZACIVSA-N",
+    "name": "asciminib"
+   },
+   {
+    "key": "dk_DWYRIWUZIJHQKQ-SANMLTNESA-N",
+    "name": "avapritinib"
+   },
+   {
+    "key": "dk_RITAVMQDGBJQJZ-FMIVXFBMSA-N",
+    "name": "axitinib"
+   },
+   {
+    "key": "dk_ACWZRVQXLIRSDF-UHFFFAOYSA-N",
+    "name": "binimetinib"
+   },
+   {
+    "key": "dk_UBPYILGKFZZVDX-UHFFFAOYSA-N",
+    "name": "bosutinib"
+   },
+   {
+    "key": "dk_AILRADAXUVEEIR-UHFFFAOYSA-N",
+    "name": "brigatinib"
+   },
+   {
+    "key": "dk_ONIQOQHATWINJY-UHFFFAOYSA-N",
+    "name": "cabozantinib"
+   },
+   {
+    "key": "dk_LIOLIMKSCNQPLV-UHFFFAOYSA-N",
+    "name": "capmatinib"
+   },
+   {
+    "key": "dk_VERWOWGGCGHDQE-UHFFFAOYSA-N",
+    "name": "ceritinib"
+   },
+   {
+    "key": "dk_BSMCAPRUBJMWDF-KRWDZBQOSA-N",
+    "name": "cobimetinib"
+   },
+   {
+    "key": "dk_KTEIFNKAUNYNJU-GFCCVEGCSA-N",
+    "name": "crizotinib"
+   },
+   {
+    "key": "dk_BFSMGDJOXZAERB-UHFFFAOYSA-N",
+    "name": "dabrafenib"
+   },
+   {
+    "key": "dk_LVXJQMNHJWSHET-AATRIKPKSA-N",
+    "name": "dacomitinib"
+   },
+   {
+    "key": "dk_ZBNZXTGUTAYRHI-UHFFFAOYSA-N",
+    "name": "dasatinib"
+   },
+   {
+    "key": "dk_CMJCXYNUCSMDBY-ZDUSSCGKSA-N",
+    "name": "encorafenib"
+   },
+   {
+    "key": "dk_HAYYBYPASCDWEQ-UHFFFAOYSA-N",
+    "name": "entrectinib"
+   },
+   {
+    "key": "dk_OLAHOMJCDNXHFI-UHFFFAOYSA-N",
+    "name": "erdafitinib"
+   },
+   {
+    "key": "dk_AAKJLRGGTJKAMG-UHFFFAOYSA-N",
+    "name": "erlotinib"
+   },
+   {
+    "key": "dk_JOOXLOJCABQBSG-UHFFFAOYSA-N",
+    "name": "fedratinib"
+   },
+   {
+    "key": "dk_KEIPNCCJPRMIAX-HNNXBMFYSA-N",
+    "name": "futibatinib"
+   },
+   {
+    "key": "dk_XGALLCVXEZPNRQ-UHFFFAOYSA-N",
+    "name": "gefitinib"
+   },
+   {
+    "key": "dk_GYQYAJJFPNQOOW-UHFFFAOYSA-N",
+    "name": "gilteritinib"
+   },
+   {
+    "key": "dk_XYFPWWZEPKGCCK-GOSISDBHSA-N",
+    "name": "ibrutinib"
+   },
+   {
+    "key": "dk_KTUFNOKKBVMGRW-UHFFFAOYSA-N",
+    "name": "imatinib"
+   },
+   {
+    "key": "dk_QADPYRIHXKWUSV-UHFFFAOYSA-N",
+    "name": "infigratinib"
+   },
+   {
+    "key": "dk_BCFGMOOMADDAQU-UHFFFAOYSA-N",
+    "name": "lapatinib"
+   },
+   {
+    "key": "dk_NYNZQNWKBKUAII-KBXCAEBGSA-N",
+    "name": "larotrectinib"
+   },
+   {
+    "key": "dk_RRMJMHOQSALEJJ-UHFFFAOYSA-N",
+    "name": "lazertinib"
+   },
+   {
+    "key": "dk_WOSKHXYHFSIKNG-UHFFFAOYSA-N",
+    "name": "lenvatinib"
+   },
+   {
+    "key": "dk_IIXWYSCJSQVBQM-LLVKDONJSA-N",
+    "name": "lorlatinib"
+   },
+   {
+    "key": "dk_BMGQWWVMWDBQGC-IIFHNQTCSA-N",
+    "name": "midostaurin"
+   },
+   {
+    "key": "dk_AZSRSNUQCUDCGG-UHFFFAOYSA-N",
+    "name": "mobocertinib"
+   },
+   {
+    "key": "dk_ZVHNDZWQTBEVRY-UHFFFAOYSA-N",
+    "name": "momelotinib"
+   },
+   {
+    "key": "dk_JWNPDZNEKVCWMY-VQHVLOKHSA-N",
+    "name": "neratinib"
+   },
+   {
+    "key": "dk_HHZIURLSWUIHRB-UHFFFAOYSA-N",
+    "name": "nilotinib"
+   },
+   {
+    "key": "dk_CPMDPSXJELVGJG-UHFFFAOYSA-N",
+    "name": "nintedanib"
+   },
+   {
+    "key": "dk_DUYJMQONPNNFPI-UHFFFAOYSA-N",
+    "name": "osimertinib"
+   },
+   {
+    "key": "dk_HWXVIOGONBBTBY-ONEGZZNKSA-N",
+    "name": "pacritinib"
+   },
+   {
+    "key": "dk_AHJRHEGDXFFMBM-UHFFFAOYSA-N",
+    "name": "palbociclib"
+   },
+   {
+    "key": "dk_CUIHSIWYWATEQL-UHFFFAOYSA-N",
+    "name": "pazopanib"
+   },
+   {
+    "key": "dk_HCDMJFOHIXMBOV-UHFFFAOYSA-N",
+    "name": "pemigatinib"
+   },
+   {
+    "key": "dk_JGWRKYUXBBNENE-UHFFFAOYSA-N",
+    "name": "pexidartinib"
+   },
+   {
+    "key": "dk_FWZAWAUZXYCBKZ-NSHDSACASA-N",
+    "name": "pirtobrutinib"
+   },
+   {
+    "key": "dk_PHXJVRSECIGDHY-UHFFFAOYSA-N",
+    "name": "ponatinib"
+   },
+   {
+    "key": "dk_GBLBJPZSROAGMF-SIYOEGHHSA-N",
+    "name": "pralsetinib"
+   },
+   {
+    "key": "dk_FNHKPVJBJVTLMP-UHFFFAOYSA-N",
+    "name": "regorafenib"
+   },
+   {
+    "key": "dk_FIKPXCOQUIZNHB-WDEREUQCSA-N",
+    "name": "repotrectinib"
+   },
+   {
+    "key": "dk_RHXHGRAEPCAFML-UHFFFAOYSA-N",
+    "name": "ribociclib"
+   },
+   {
+    "key": "dk_CEFJVGZHQAGLHS-UHFFFAOYSA-N",
+    "name": "ripretinib"
+   },
+   {
+    "key": "dk_HFNKQEVNSGCOJV-OAHLLOKOSA-N",
+    "name": "ruxolitinib"
+   },
+   {
+    "key": "dk_XIIOFHFUYBLOLW-UHFFFAOYSA-N",
+    "name": "selpercatinib"
+   },
+   {
+    "key": "dk_CYOHGALHFOKKQC-UHFFFAOYSA-N",
+    "name": "selumetinib"
+   },
+   {
+    "key": "dk_VYQVHWNNPKOJEA-AWEZNQCLSA-N",
+    "name": "sevabertinib"
+   },
+   {
+    "key": "dk_MLDQJTXFUGDVEO-UHFFFAOYSA-N",
+    "name": "sorafenib"
+   },
+   {
+    "key": "dk_WINHZLLDWRZWRT-ATVHPVEESA-N",
+    "name": "sunitinib"
+   },
+   {
+    "key": "dk_AHYMHWXQRWRBKT-UHFFFAOYSA-N",
+    "name": "tepotinib"
+   },
+   {
+    "key": "dk_SPMVMDHWKHCIDT-UHFFFAOYSA-N",
+    "name": "tivozanib"
+   },
+   {
+    "key": "dk_LIRYPHYGHXZJBZ-UHFFFAOYSA-N",
+    "name": "trametinib"
+   },
+   {
+    "key": "dk_SDEAXTCZPQIFQM-UHFFFAOYSA-N",
+    "name": "tucatinib"
+   },
+   {
+    "key": "dk_UHTHHESEBZOYNR-UHFFFAOYSA-N",
+    "name": "vandetanib"
+   },
+   {
+    "key": "dk_GPXBXXGIAQBQNI-UHFFFAOYSA-N",
+    "name": "vemurafenib"
+   },
+   {
+    "key": "dk_RNOAOAWBMHREKO-QFIPXVFZSA-N",
+    "name": "zanubrutinib"
+   },
+   {
+    "key": "dk_YSGNGFPNTLERCR-UHFFFAOYSA-N",
+    "name": "zongertinib"
+   }
+  ],
+  "n_members": 67,
+  "status": "closed"
+ },
+ "uricosuric drugs": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:M04AB"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_FGQFOYHRJSUHMR-UHFFFAOYSA-N",
+    "name": "lesinurad"
+   },
+   {
+    "key": "dk_DBABZHXKTCFAPX-UHFFFAOYSA-N",
+    "name": "probenecid"
+   },
+   {
+    "key": "dk_MBGGBVCUIVRRBF-UHFFFAOYSA-N",
+    "name": "sulfinpyrazone"
+   }
+  ],
+  "n_members": 3,
+  "status": "closed"
+ },
+ "urinary antimuscarinics": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:G04BD"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_HXGBXQDTNZMWGS-RUZDIDTESA-N",
+    "name": "darifenacin"
+   },
+   {
+    "key": "dk_DCCSDBARQIPTGU-HSZRJFAPSA-N",
+    "name": "fesoterodine"
+   },
+   {
+    "key": "dk_SPIUTQOUKAMGCX-UHFFFAOYSA-N",
+    "name": "flavoxate"
+   },
+   {
+    "key": "dk_XIQVNETUBQGFHX-UHFFFAOYSA-N",
+    "name": "oxybutynin"
+   },
+   {
+    "key": "dk_FBOUYBDGKBSUES-VXKWHMMOSA-N",
+    "name": "solifenacin"
+   },
+   {
+    "key": "dk_OOGJQPCLVADCPB-HXUWFJFHSA-N",
+    "name": "tolterodine"
+   },
+   {
+    "key": "dk_OYYDSUSKLWTMMQ-AIZNXBIQSA-N",
+    "name": "trospium"
+   }
+  ],
+  "n_members": 7,
+  "status": "closed"
+ },
+ "vaccines": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:J07"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_rx_798304",
+    "name": "diphtheria toxoid vaccine, inactivated"
+   },
+   {
+    "key": "dk_rx_2468231",
+    "name": "SARS-CoV-2 (COVID-19) vaccine, mRNA spike protein"
+   },
+   {
+    "key": "dk_rx_798306",
+    "name": "tetanus toxoid vaccine, inactivated"
+   },
+   {
+    "key": "dk_rx_1292422",
+    "name": "varicella-zoster virus vaccine live (Oka-Merck) strain"
+   }
+  ],
+  "n_members": 4,
+  "status": "closed"
+ },
+ "vinca alkaloids": {
+  "adds_not_applied": [],
+  "classes": [
+   "ATC:L01CA"
+  ],
+  "held": [],
+  "members": [
+   {
+    "key": "dk_JXLYSJRDGCGARV-CFWMRBGOSA-N",
+    "name": "vinblastine"
+   },
+   {
+    "key": "dk_OGWKCGZFUXNPDA-XQKSVPLYSA-N",
+    "name": "vincristine"
+   },
+   {
+    "key": "dk_GBABOYUKABKIAF-IELIFDKJSA-N",
+    "name": "vinorelbine"
+   }
+  ],
+  "n_members": 3,
+  "status": "closed"
+ }
+}

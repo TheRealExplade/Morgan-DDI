@@ -1,0 +1,25 @@
+{
+  "veith_file_sha256": "471c1f8c3462ec4109f05d53b956c8404c4d25f64880800a47eb4f8ce109ae87",
+  "veith_rows": 12328,
+  "veith_active": 5110,
+  "veith_standardisation_failures": {
+    "standardisation_or_features": 1
+  },
+  "veith_rows_merged_same_inchikey": 3,
+  "veith_conflicting_structures_dropped": 0,
+  "veith_structures_after_cleaning": 12324,
+  "overlap_with_chembl_full_inchikey": 24,
+  "overlap_label_agreement": {
+    "chembl0_veith0": 12,
+    "chembl1_veith1": 7,
+    "chembl0_veith1": 2,
+    "chembl1_veith0": 3
+  },
+  "veith_only_added": 12300,
+  "veith_only_active": 5101,
+  "chembl_structures": 6527,
+  "chembl_active": 2471,
+  "pooled_structures": 18827,
+  "pooled_active": 7572,
+  "chembl_input_sha256": "f27c603cb809424bc6cdd1327271b4bba6c999b8c594950295ad2f40c9da4f7a"
+}

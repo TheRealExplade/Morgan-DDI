@@ -18,6 +18,7 @@ ddi = "ddi.cli:main"
 
 [project.optional-dependencies]
 test = ["pytest>=8"]
+graph = ["torch>=2.5"]   # ddi/property_ml/graph.py (P1-v2 D-MPNN); stage 4 ran on 2.15.0+cpu
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
