@@ -487,5 +487,5 @@ Source of every figure: results/ablation_stage4_*.csv and reports/ablation_stage
 
 **What I would not claim.** That the Veith data improved P1: gate numbers moved, but the fold changed, the ChEMBL-only precision is under the floor, and the families are indistinguishable. What it did clearly do is enlarge the applicability domain and the number of accepted claims. Whether those extra claims are useful is the A9 question above, and the answer is mixed.
 
-## 2026-12-04 — Note: licence of the TDC CYP3A4_Veith file unconfirmed
-Licence of the TDC CYP3A4_Veith file unconfirmed: the "CC BY 4.0" above came from a single web fetch and has not been checked on the dataset page. Paper states only the source (Veith et al., PubChem AID 1851).
+## 2026-12-04 — Note: licence of the TDC Veith inhibition sets (CC BY 4.0, confirmed on the dataset page)
+The TDC dataset page (https://tdcommons.ai/single_pred_tasks/adme/, accessed 4 December 2026) lists "Dataset License: CC BY 4.0" for all five Veith inhibition sets (CYP2C19, CYP2D6, CYP3A4, CYP1A2, CYP2C9). This replaces the earlier note that the licence was unconfirmed. The files stay outside the repository. The paper (Veith et al. 2009, Nat Biotechnol 27(11):1050-1055) states only the source, PubChem AID 1851.
