@@ -486,3 +486,6 @@ Source of every figure: results/ablation_stage4_*.csv and reports/ablation_stage
 **A10:** the rule route widens (rule-route-only pairs 203 and 149 in S1, at precision 0.29 and 0.28, against 51 and 52 at 0.39 and 0.23 for v1) and the both-routes set is a little less precise (0.81 and 0.76 against 0.89 and 0.90 in S1). More coverage, bought with precision, not a gain in either.
 
 **What I would not claim.** That the Veith data improved P1: gate numbers moved, but the fold changed, the ChEMBL-only precision is under the floor, and the families are indistinguishable. What it did clearly do is enlarge the applicability domain and the number of accepted claims. Whether those extra claims are useful is the A9 question above, and the answer is mixed.
+
+## 2026-12-04 — Note: licence of the TDC CYP3A4_Veith file unconfirmed
+Licence of the TDC CYP3A4_Veith file unconfirmed: the "CC BY 4.0" above came from a single web fetch and has not been checked on the dataset page. Paper states only the source (Veith et al., PubChem AID 1851).
