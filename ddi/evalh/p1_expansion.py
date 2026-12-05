@@ -249,6 +249,7 @@ def _build_pool(enz: Enzyme) -> dict:
         by_key[k]["labels"].append(int(r["Y"]))
         by_key[k]["cids"].append(r["Drug_ID"])
     veith, merged, conflict, overlap = [], 0, 0, Counter()
+    disagree = {"chembl1_veith0": [], "chembl0_veith1": []}
     for k, e in sorted(by_key.items()):
         merged += len(e["labels"]) - 1
         if len(set(e["labels"])) != 1:
@@ -257,6 +258,8 @@ def _build_pool(enz: Enzyme) -> dict:
         label = e["labels"][0]
         if k in chembl_label:
             overlap[(chembl_label[k], label)] += 1
+            if chembl_label[k] != label:
+                disagree[f"chembl{chembl_label[k]}_veith{label}"].append(k)
             if decision == "pooled":
                 continue                       # ChEMBL wins on overlap (stage-4 rule)
         veith.append({"structure_key": k, "smiles": e["std"], "label": label,
@@ -284,7 +287,17 @@ def _build_pool(enz: Enzyme) -> dict:
         "veith_rows_in_table": len(veith), "veith_positive_in_table": sum(m["label"] for m in veith),
         "table_structures": len(table), "table_positive": sum(m["label"] for m in table)}
     return {"molecules": table, "arrays": arrays, "smiles": smiles, "report": report, "invalid": invalid,
-            "chembl_seen": set(cur["structures_seen"])}
+            "overlap_disagree": disagree, "chembl_seen": set(cur["structures_seen"])}
+
+
+def without_structures(P: dict, drop_keys: set[str]) -> dict:
+    """The pooled table with the given structures removed (both sources' rows for them).
+    Used only by labelled exploratory checks."""
+    keys = P["arrays"]["keys"].tolist()
+    keep = np.array([k not in drop_keys for k in keys], dtype=bool)
+    arrays = {k: (v[keep] if k != "names" else v) for k, v in P["arrays"].items()}
+    return {**P, "arrays": arrays, "smiles": [s for s, kp in zip(P["smiles"], keep) if kp],
+            "molecules": [m for m, kp in zip(P["molecules"], keep) if kp]}
 
 
 def fit_cell(enz: Enzyme, cell: str, P: dict, run: str, seed: int = P1.P1_SEED, variant: str = "all") -> dict:
@@ -748,6 +761,37 @@ def write_e1_results(key: str) -> dict:
     return summary
 
 
+def run_exploratory_drop(key: str) -> dict:
+    """EXPLORATORY (not part of the pre-registered admission rule): does the committed-split
+    gate verdict change if the structures on which ChEMBL and the screen disagree are
+    dropped from the pooled table? Committed split (seed 20261123), three repeats if
+    graph-dependent. The partition is rebuilt on the smaller table."""
+    enz = ENZYMES[key]
+    P = pool(enz)
+    drop = set(P["overlap_disagree"]["chembl1_veith0"]) | set(P["overlap_disagree"]["chembl0_veith1"])
+    P2 = without_structures(P, drop)
+    runs = []
+    for rep in range(REPEATS + 1):
+        res = fit_cell(enz, "S0", P2, f"explore_drop_r{rep}")
+        a = res["audit"]
+        runs.append({"rep": rep, "selected_family": a["selected_family"], "emitted": a["emitted"],
+                     "precision": a["precision"], "precision_lower": a["precision_lower"],
+                     "ap_gain_lower": a["ap_gain_over_descriptor_lower"], "gate_pass": a["gate_pass"],
+                     "graph_dependent": a["graph_dependent"], "n_test": a["n_test"]})
+        progress(f"{key}:explore-drop:r{rep}", f"gate={a['gate_pass']} emitted={a['emitted']} dep={a['graph_dependent']}")
+        if not a["graph_dependent"]:
+            break
+    out = {"label": "EXPLORATORY", "enzyme": key, "dropped_structures": len(drop),
+           "dropped_chembl_active_screen_inactive": len(P["overlap_disagree"]["chembl1_veith0"]),
+           "dropped_chembl_inactive_screen_active": len(P["overlap_disagree"]["chembl0_veith1"]),
+           "table_structures_after": len(P2["molecules"]), "runs": runs,
+           "verdict": ("pass" if all(r["gate_pass"] for r in runs) else "fail" if not any(r["gate_pass"] for r in runs)
+                       else "graph-unstable")}
+    RESULTS.mkdir(exist_ok=True)
+    (RESULTS / f"p1_expansion_e1_{key}_exploratory_drop_conflicts.json").write_text(json.dumps(out, indent=2, default=float))
+    return out
+
+
 def regress_cyp2d6() -> dict:
     """Regression check before any new enzyme: the committed CYP2D6 curation and stage-1
     gate must reproduce through the new endpoint module. Raises if either differs."""
@@ -788,6 +832,8 @@ def main(argv: list[str] | None = None) -> None:
         OUT.mkdir(parents=True, exist_ok=True)
         r = data_card(args[1])
         progress(f"data:{args[1]}", f"decision={r['pool_decision']} table={r['table_structures']}")
+    elif len(args) == 2 and args[0] == "explore" and args[1] in ENZYMES:
+        run_exploratory_drop(args[1])
     elif len(args) == 2 and args[0] == "e1" and args[1] in ENZYMES:
         run_e1(args[1])
     elif len(args) == 5 and args[0] == "worker":

@@ -111,3 +111,13 @@ def test_screen_driven_label_when_the_chembl_rows_fail_the_floor():
 def test_pool_decision_uses_the_500_75_75_rule():
     assert X.pool_decision(500, 75, 75) == "pooled"
     assert X.pool_decision(499, 100, 100) == "veith_only" and X.pool_decision(900, 74, 800) == "veith_only"
+
+
+def test_without_structures_removes_rows_consistently_across_every_array():
+    import numpy as np
+    P = {"arrays": {"keys": np.array(["A-1", "B-1", "C-1"]), "fps": np.arange(6).reshape(3, 2), "names": np.array(["x"])},
+         "smiles": ["a", "b", "c"], "molecules": [{"k": 1}, {"k": 2}, {"k": 3}], "report": {}}
+    Q = X.without_structures(P, {"B-1"})
+    assert Q["arrays"]["keys"].tolist() == ["A-1", "C-1"] and Q["arrays"]["fps"].tolist() == [[0, 1], [4, 5]]
+    assert Q["smiles"] == ["a", "c"] and [m["k"] for m in Q["molecules"]] == [1, 3]
+    assert Q["arrays"]["names"].tolist() == ["x"] and len(P["molecules"]) == 3
