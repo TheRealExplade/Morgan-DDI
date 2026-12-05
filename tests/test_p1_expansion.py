@@ -52,3 +52,62 @@ def test_the_cyp3a4_enzyme_is_pinned_to_the_stage4_inputs():
     e = X.ENZYMES["cyp3a4"]
     assert (e.veith_rows, e.veith_active, e.veith_sha256) == (V.VEITH_ROWS, V.VEITH_ACTIVE, V.VEITH_SHA256)
     assert X.REPEATS == 3 and X.CELLS == ("S0", "butina", "fpident")
+
+
+def test_diff_close_tolerates_ulp_float_noise_but_not_real_changes():
+    d, worst = X.diff_close({"a": 0.1 + 0.2, "b": [1, "x"]}, {"a": 0.3, "b": [1, "x"]})
+    assert d == [] and 0 < worst < 1e-15
+    assert X.diff_close({"a": 0.31}, {"a": 0.3})[0]
+    assert X.diff_close({"a": 1}, {"a": 2})[0] and X.diff_close({"a": 1}, {})[0]
+
+
+def _run(variant, seed, rep, gate, dep):
+    return {"variant": variant, "seed": seed, "rep": rep,
+            "audit": {"gate_pass": gate, "graph_dependent": dep}}
+
+
+def _all_runs(split_pass, all_pass, dep=False):
+    runs = [_run("both", 20261123, r, True, dep) for r in range(4 if dep else 1)]
+    for sd, g in zip(range(20261124, 20261128), split_pass):
+        runs += [_run("split", sd, r, g, dep) for r in range(4 if dep else 1)]
+    for sd, g in zip(range(20261124, 20261128), all_pass):
+        runs += [_run("all", sd, r, g, dep) for r in range(4 if dep else 1)]
+    return runs
+
+
+def test_plan_runs_the_committed_seed_once():
+    p = X.plan()
+    assert p[0] == ("both", 20261123) and len(p) == 9 and len(set(p)) == 9
+
+
+def test_admission_follows_the_pre_registered_rule():
+    f = lambda sp, al, **kw: X.admission(X.verdicts(_all_runs(sp, al, **kw)), 0.8, 100)
+    assert f([1, 1, 1, 0], [0, 0, 0, 0])["label"] == "admitted"            # 4 of 5 split-only splits
+    assert f([1, 1, 0, 0], [1, 1, 1, 1])["label"] == "split-dependent"
+    out = f([1, 1, 1, 1], [1, 1, 1, 1], dep=True)
+    assert out["label"] == "admitted" and out["splits_passed_all_vary"] == 5
+
+
+def test_a_graph_dependent_verdict_that_disagrees_across_repeats_does_not_pass():
+    runs = _all_runs([1, 1, 1, 1], [1, 1, 1, 1], dep=True)
+    runs[1]["audit"]["gate_pass"] = False                                   # one repeat of the base fit fails
+    v = X.verdicts(runs)
+    assert v[("both", 20261123)]["status"] == "graph-unstable" and not v[("both", 20261123)]["passes"]
+    assert X.admission(v, 0.8, 100)["label"] == "not admitted"
+
+
+def test_missing_repeats_leave_the_verdict_pending_not_passing():
+    runs = [r for r in _all_runs([1, 1, 1, 1], [1, 1, 1, 1], dep=True) if r["rep"] == 0]
+    assert X.admission(X.verdicts(runs), 0.8, 100)["label"] == "pending"
+
+
+def test_screen_driven_label_when_the_chembl_rows_fail_the_floor():
+    v = X.verdicts(_all_runs([1, 1, 1, 1], [1, 1, 1, 1]))
+    assert X.admission(v, 0.70, 100)["pass_driven_by_screen_rows"]
+    assert X.admission(v, 0.80, 10)["pass_driven_by_screen_rows"]
+    assert not X.admission(v, 0.80, 100)["pass_driven_by_screen_rows"]
+
+
+def test_pool_decision_uses_the_500_75_75_rule():
+    assert X.pool_decision(500, 75, 75) == "pooled"
+    assert X.pool_decision(499, 100, 100) == "veith_only" and X.pool_decision(900, 74, 800) == "veith_only"
