@@ -1,0 +1,8 @@
+id,item,choice,reason
+C1,anthracyclines,keep mitoxantrone; add aclarubicin and amrubicin if in store,Reviewer found the book groups mitoxantrone with the anthracyclines and names the two others as members.
+C2,azoles,systemic only; add levoketoconazole if in store; topical azoles out; miconazole stays,Interaction headings concern systemic azoles and topical azoles have their own heading; levoketoconazole added on pharmacology not on the book; miconazole stays for systemic absorption from oral gel.
+C3,barbiturates,add butalbital; also add butabarbital hexobarbital aprobarbital if in store,Reviewer found the book treats butalbital as a barbiturate and names the other three as drugs.
+C4,immunoglobulins,remove bezlotoxumab palivizumab sotrovimab and diphtheria antitoxin; keep pooled immune globulins,Book class is pooled human immunoglobulin so monoclonals and equine antitoxin do not belong; reviewer could not check the retained pooled products against the book.
+N1,diclofenac topical,do not map; exclude the pair,Book gives topical diclofenac its own heading and finds interaction unlikely so mapping to systemic diclofenac would misattach it.
+N2,sodium edetate,map to the sodium edetate salt(s) in store; edetic acid only if neither; never calcium disodium edetate,Book heading leaves the salt unspecified and files it with tetrasodium edetate; the book never uses edetic acid or calcium disodium edetate.
+N3,topical minoxidil,keep mapping with topical-route caveat flag; do not apply oral minoxidil pairs to topical use,Book heading is about other topical products raising absorption with only a theoretical hypotension risk so exclusion is too strong.
