@@ -71,3 +71,16 @@ def test_a_graph_dependent_verdict_needs_four_agreeing_fits():
     v = E2.verdict(mixed, "chembl_test")
     assert v["status"] == "graph-unstable" and not v["passes"]
     assert E2.verdict([_run(0, False, dep=False)], "chembl_test")["status"] == "fail"
+
+
+def test_the_batch_reports_a_skipped_fit_after_the_cutoff_and_does_not_start_it(monkeypatch, tmp_path):
+    import time
+    started = []
+    monkeypatch.setattr(E2.subprocess, "Popen", lambda *a, **k: started.append(a))
+    monkeypatch.setattr(E2, "OUT", tmp_path)
+    monkeypatch.setattr(E2, "_T0", [time.time() - E2.NO_NEW_FITS_S - 5])
+    assert E2._batch([("pooled", "f0.25", 1, 0)]) is False and not started
+    monkeypatch.setattr(E2, "_T0", [time.time() - E2.HARD_STOP_S - 5])
+    assert E2._batch([("pooled", "f0.25", 1, 0)]) is False
+    monkeypatch.setattr(E2, "_T0", [time.time()])
+    assert E2._batch([]) is True                    # nothing to run is not a failure

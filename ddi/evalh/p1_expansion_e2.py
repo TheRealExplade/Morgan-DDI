@@ -246,14 +246,15 @@ def _batch(todo: list[tuple[str, str, int, int]], workers: int = 3) -> bool:
     """Run fits, at most three at a time. Returns False if the hard stop cut the batch short."""
     todo = [j for j in todo if not result_path(*j).exists()]
     live: list = []
+    skipped = False
     OUT.mkdir(parents=True, exist_ok=True)
     while todo or live:
         if _elapsed() > HARD_STOP_S:
             for p in live:
                 p.kill()
             return False
-        if _elapsed() > NO_NEW_FITS_S:
-            todo = []
+        if todo and _elapsed() > NO_NEW_FITS_S:
+            skipped, todo = True, []
         while todo and len(live) < workers:
             arm, label, seed, rep = todo.pop(0)
             live.append(subprocess.Popen(
@@ -265,7 +266,7 @@ def _batch(todo: list[tuple[str, str, int, int]], workers: int = 3) -> bool:
                 if p.returncode:
                     raise SystemExit(f"a worker failed (exit {p.returncode}); see {OUT / 'worker.log'}")
                 live.remove(p)
-    return not (_elapsed() > NO_NEW_FITS_S and todo)
+    return not skipped
 
 
 def load_runs() -> list[dict]:
