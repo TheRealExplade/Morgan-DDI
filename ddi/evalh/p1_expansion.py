@@ -53,10 +53,26 @@ class Enzyme:
     veith_active: int
 
 
+_TDC = Path("/home/banu/external-data/tdc_veith_expansion")
 ENZYMES = {
     "cyp3a4": Enzyme("cyp3a4", P1.CSV_PATH, P1.COMMITTED, V.VEITH_CSV,
                      V.VEITH_SHA256, V.VEITH_ROWS, V.VEITH_ACTIVE),
+    "cyp2d6": Enzyme("cyp2d6", ROOT / "data/raw/chembl/cyp2d6_v37_api_r2_activities_raw.csv",
+                     ROOT / "models/p1-chembl-v37-api-r2-cyp2d6", _TDC / "cyp2d6_veith_tdc.csv",
+                     "0db6dcb8a30d2961fd533cc69e910df1fde7b694d87a869f929e8bc725ca39c1", 13130, 2514),
+    "cyp2c9": Enzyme("cyp2c9", ROOT / "data/raw/chembl/cyp2c9_v37_api_r2_activities_raw.csv",
+                     ROOT / "models/p1-chembl-v37-api-r2-cyp2c9", _TDC / "cyp2c9_veith_tdc.csv",
+                     "7a9e96c1f1040d00c435ca75a3cf808ade045d3b06fd2f7aafc735cc876e8735", 12092, 4045),
+    "cyp2c19": Enzyme("cyp2c19", ROOT / "data/raw/chembl/cyp2c19_v37_api_r2_activities_raw.csv",
+                      ROOT / "models/p1-chembl-v37-api-r2-cyp2c19", _TDC / "cyp2c19_veith_tdc.csv",
+                      "53407bd5b4d126b26c5201ecceaf35b4fc4b43a3d31ee1f67f3629587d032d13", 12665, 5819),
+    "cyp1a2": Enzyme("cyp1a2", ROOT / "data/raw/chembl/cyp1a2_v37_api_r2_activities_raw.csv",
+                     ROOT / "models/p1-chembl-v37-api-r2-cyp1a2", _TDC / "cyp1a2_veith_tdc.csv",
+                     "222c06b5503d88aac1f74765587035b93028299fc89d011923886abb27349a9b", 12579, 5829),
 }
+# Protocol 5: pooled when ChEMBL has >= 500 labelled structures with >= 75 positives and >= 75 negatives.
+POOL_MIN = (500, 75, 75)
+DOCS_DATA = ROOT / "docs" / "data"
 
 
 # ----------------------------------------------------------------- bookkeeping
@@ -101,7 +117,7 @@ def stage1(enz: Enzyme, seed: int = P1.P1_SEED) -> dict:
     scripts/p1_gate_multiseed.py), returning the complete model report."""
     from ddi.property_ml import evaluate as E
     from ddi.property_ml import train as T
-    from ddi.property_ml.curate import ENDPOINTS
+    from ddi.property_ml.endpoints_expansion import ENDPOINTS
     molecules, _, curation, arrays = T.dataset(enz.chembl_csv, None, ENDPOINTS[enz.key])
     meta = json.loads((enz.committed_dir / "metadata.json").read_text(encoding="utf-8"))
     if curation["sha256"] != meta["input_sha256"]:
@@ -133,16 +149,35 @@ def diff_exact(new, old, path="") -> list[str]:
     return [] if new == old else [f"{path}: {new!r} vs {old!r}"]
 
 
+def diff_close(new, old, tol: float = 1e-12) -> tuple[list[str], float]:
+    """Differences between two JSON-like values, floats equal within ``tol`` (absolute).
+    Returns the real differences and the largest float discrepancy tolerated."""
+    worst = [0.0]
+
+    def walk(a, b, path):
+        if isinstance(a, dict) and isinstance(b, dict):
+            return [d for k in sorted(set(a) | set(b))
+                    for d in (walk(a[k], b[k], f"{path}/{k}") if k in a and k in b else [f"{path}/{k}: one side only"])]
+        if isinstance(a, list) and isinstance(b, list):
+            return ([f"{path}: length {len(a)} vs {len(b)}"] if len(a) != len(b)
+                    else [d for i, (x, y) in enumerate(zip(a, b)) for d in walk(x, y, f"{path}[{i}]")])
+        if isinstance(a, float) and isinstance(b, float):
+            worst[0] = max(worst[0], abs(a - b))
+            return [] if abs(a - b) <= tol else [f"{path}: {a!r} vs {b!r}"]
+        return [] if a == b else [f"{path}: {a!r} vs {b!r}"]
+    out = walk(new, old, "")
+    return out, worst[0]
+
+
 # --------------------------------------------------------------- pooled fitting
 
-def pool(enz: Enzyme) -> dict:
-    """Stage-4 pooling, parametrised. The stage-4 builder is called with this enzyme's
-    paths; for CYP3A4 the result must equal the committed pooling report."""
+def pool_stage4(enz: Enzyme) -> dict:
+    """The stage-4 builder, unchanged, for the E6 control (CYP3A4 only)."""
     cache = OUT / enz.key / "pooled.joblib"
     key = (enz.veith_sha256, sha256_file(enz.chembl_csv))
     if cache.exists():
         got = joblib.load(cache)
-        if got["key"] == key:
+        if got["key"] == key and "pool_decision" not in got["pool"]["report"]:
             return got["pool"]
     saved = (V.VEITH_CSV, V.VEITH_SHA256, V.VEITH_ROWS, V.VEITH_ACTIVE, V.OUT, P1.CSV_PATH, P1.COMMITTED)
     V.VEITH_CSV, V.VEITH_SHA256, V.VEITH_ROWS, V.VEITH_ACTIVE = (
@@ -157,7 +192,102 @@ def pool(enz: Enzyme) -> dict:
     return P
 
 
-def fit_cell(enz: Enzyme, cell: str, P: dict, run: str) -> dict:
+def pool_decision(labelled: int, positives: int, negatives: int) -> str:
+    n, pos, neg = POOL_MIN
+    return "pooled" if labelled >= n and positives >= pos and negatives >= neg else "veith_only"
+
+
+def load_veith(enz: Enzyme) -> list[dict]:
+    raw = enz.veith_csv.read_bytes()
+    if hashlib.sha256(raw).hexdigest() != enz.veith_sha256:
+        raise SystemExit(f"{enz.key}: the Veith file does not match the recorded hash")
+    rows = list(csv.DictReader(raw.decode("utf-8").splitlines()))
+    ones = sum(int(r["Y"]) for r in rows)
+    if (len(rows), ones) != (enz.veith_rows, enz.veith_active):
+        raise SystemExit(f"{enz.key}: Veith counts {len(rows)}/{ones} differ from {enz.veith_rows}/{enz.veith_active}")
+    return rows
+
+
+def pool(enz: Enzyme) -> dict:
+    """The pooled labelled table (ChEMBL by the committed curation, plus Veith structures
+    not already in ChEMBL; ChEMBL wins on overlap), or Veith only when ChEMBL is too small.
+    Cached by the two input hashes. Counts and the invalid-SMILES log go in ``report``."""
+    cache = OUT / enz.key / "pooled_v2.joblib"
+    key = (enz.veith_sha256, sha256_file(enz.chembl_csv))
+    if cache.exists():
+        got = joblib.load(cache)
+        if got["key"] == key:
+            return got["pool"]
+    P = _build_pool(enz)
+    (OUT / enz.key).mkdir(parents=True, exist_ok=True)
+    joblib.dump({"key": key, "pool": P}, cache, compress=3)
+    return P
+
+
+def _build_pool(enz: Enzyme) -> dict:
+    from ddi.data.chem.features import feature_smiles_from
+    from ddi.property_ml import train as T
+    from ddi.property_ml.curate import fingerprint, structure
+    from ddi.property_ml.endpoints_expansion import ENDPOINTS
+
+    chembl, _, cur, _ = T.dataset(enz.chembl_csv, None, ENDPOINTS[enz.key])
+    decision = pool_decision(cur["labelled_structures"], cur["positive"], cur["negative"])
+    for m in chembl:
+        m["origin"] = "chembl"
+    chembl_label = {m["structure_key"]: m["label"] for m in chembl}
+    rows = load_veith(enz)
+    invalid, by_key = [], {}
+    for r in rows:
+        try:
+            k, std = structure(r["Drug"])
+            fingerprint(k, std)
+        except (ValueError, RuntimeError) as exc:
+            invalid.append({"Drug_ID": r["Drug_ID"], "Y": r["Y"], "smiles": r["Drug"],
+                            "error": f"{type(exc).__name__}: {exc}"})
+            continue
+        by_key.setdefault(k, {"std": std, "labels": [], "cids": []})
+        by_key[k]["labels"].append(int(r["Y"]))
+        by_key[k]["cids"].append(r["Drug_ID"])
+    veith, merged, conflict, overlap = [], 0, 0, Counter()
+    for k, e in sorted(by_key.items()):
+        merged += len(e["labels"]) - 1
+        if len(set(e["labels"])) != 1:
+            conflict += 1
+            continue
+        label = e["labels"][0]
+        if k in chembl_label:
+            overlap[(chembl_label[k], label)] += 1
+            if decision == "pooled":
+                continue                       # ChEMBL wins on overlap (stage-4 rule)
+        veith.append({"structure_key": k, "smiles": e["std"], "label": label,
+                      "compound_ids": sorted(set(e["cids"])), "assay_ids": ["AID1851"],
+                      "document_ids": ["PMC2783980"], "sources": [V.VEITH_SOURCE],
+                      "usable_rows": len(e["labels"]), "origin": "veith"})
+    table = (chembl if decision == "pooled" else []) + veith
+    arrays = T.feature_arrays(table)
+    smiles = [feature_smiles_from(m["smiles"]) for m in table]
+    report = {
+        "enzyme": enz.key, "pool_decision": decision, "pool_rule_min_labelled_pos_neg": list(POOL_MIN),
+        "chembl_input_sha256": cur["sha256"], "chembl_rows": cur["rows"],
+        "chembl_distinct_compounds": cur["distinct_compounds"], "chembl_excluded_rows": cur["excluded_rows"],
+        "chembl_eligible_assay_rows": cur["eligible_assay_rows"], "chembl_eligible_structures": cur["eligible_structures"],
+        "chembl_ambiguous_structures": cur["ambiguous_structures"],
+        "chembl_labelled": cur["labelled_structures"], "chembl_positive": cur["positive"],
+        "chembl_negative": cur["negative"],
+        "veith_file_sha256": enz.veith_sha256, "veith_rows": len(rows), "veith_active": enz.veith_active,
+        "veith_invalid_smiles": len(invalid), "veith_rows_merged_same_inchikey": merged,
+        "veith_conflicting_structures_dropped": conflict,
+        "veith_structures_after_cleaning": len(by_key) - conflict,
+        "overlap_with_chembl_full_inchikey": sum(overlap.values()),
+        "overlap_label_agreement": {"chembl0_veith0": overlap[(0, 0)], "chembl1_veith1": overlap[(1, 1)],
+                                    "chembl0_veith1": overlap[(0, 1)], "chembl1_veith0": overlap[(1, 0)]},
+        "veith_rows_in_table": len(veith), "veith_positive_in_table": sum(m["label"] for m in veith),
+        "table_structures": len(table), "table_positive": sum(m["label"] for m in table)}
+    return {"molecules": table, "arrays": arrays, "smiles": smiles, "report": report, "invalid": invalid,
+            "chembl_seen": set(cur["structures_seen"])}
+
+
+def fit_cell(enz: Enzyme, cell: str, P: dict, run: str, seed: int = P1.P1_SEED, variant: str = "all") -> dict:
     """One pooled P1 fit for ``cell``: stage-4 ``fit_cell`` logic with leakage asserted,
     plus the ChEMBL-row and screen-row diagnostics of protocol 7.4. Returns the audit,
     the model report and the gate verdict with and without the graph family."""
@@ -189,8 +319,12 @@ def fit_cell(enz: Enzyme, cell: str, P: dict, run: str) -> dict:
     k_origin = origin[keep]
     y = np.asarray([m["label"] for m in kept_mol])
     _, scaffold = E.groups_for(kept["fps"], kept["keys"].tolist(), kept["scaffolds"].tolist())
-    E.SEED = P1.P1_SEED
+    E.SEED = seed
     parts = E.partition(y, scaffold, None)
+    if variant == "split":              # only the split uses the run's seed (protocol 7.2)
+        E.SEED = P1.P1_SEED
+    graph_seed = seed if variant == "all" else P1.P1_SEED
+    _seed_graph(graph_seed)
 
     kept_skel = {k.split("-", 1)[0] for k in kept["keys"].tolist()}
     max_sim = {"pooled": 0.0, "veith": 0.0}
@@ -204,7 +338,10 @@ def fit_cell(enz: Enzyme, cell: str, P: dict, run: str) -> dict:
         "a held-out drug has a near-duplicate in the training export"
 
     t0 = time.time()
-    report, fit, winner, scored, sim_test = V.fit_setting_v2(kept, kept_smiles, y, scaffold, parts)
+    try:
+        report, fit, winner, scored, sim_test = V.fit_setting_v2(kept, kept_smiles, y, scaffold, parts)
+    finally:
+        _seed_graph(None)
     row = report[winner]
     passed, cond = P1.gate(row, row["test"])
     non_graph = max((k for k in fit if k not in ("descriptor", "graph")), key=lambda k: (
@@ -227,6 +364,7 @@ def fit_cell(enz: Enzyme, cell: str, P: dict, run: str) -> dict:
         "n_export_after": int(keep.sum()), "n_export_after_veith": int((k_origin == "veith").sum()),
         "max_tanimoto_heldout_to_export": round(max_sim["pooled"], 4),
         "max_tanimoto_heldout_to_veith_rows": round(max_sim["veith"], 4),
+        "seed": seed, "variant": variant, "max_tanimoto_test_to_train": round(float(sim_test.max()), 4),
         "selected_family": winner, "selected_graph_depth": (
             [t["parameters"].get("depth") for t in graph_trials]
             [int(np.argmax([t["validation_auprc"] for t in graph_trials]))]),
@@ -240,13 +378,32 @@ def fit_cell(enz: Enzyme, cell: str, P: dict, run: str) -> dict:
         "best_non_graph_family": non_graph,
         "graph_dependent": winner == "graph" or bool(passed) != bool(passed_ng),
         "failed_conditions": ";".join(k for k, v in cond.items() if not k.startswith("_") and not v),
-        "threshold": row["threshold"], "seed": P1.P1_SEED, "fit_seconds": round(time.time() - t0),
+        "threshold": row["threshold"], "fit_seconds": round(time.time() - t0),
         "chembl_only_test": chembl, "screen_only_test": screen,
         "pooled_input_sha256": {"chembl": sha256_file(enz.chembl_csv), "veith": enz.veith_sha256}}
     (d_out / "audit.json").write_text(json.dumps(audit, indent=2, default=float))
     (d_out / "evaluation.json").write_text(json.dumps(
         {"scaffold": {"selection": winner, "models": report}}, indent=2, default=float))
     return {"audit": audit, "report": json.loads(json.dumps(report, default=float)), "winner": winner}
+
+
+def _seed_graph(seed: int | None) -> None:
+    """Give ``GraphClassifier`` a default seed for the duration of one fit (restored with
+    ``None``). ``fit_setting_v2`` builds the graph with its default seed; a variant in which
+    all seeds vary needs the graph's seed to vary too, without editing graph.py."""
+    from ddi.property_ml import graph as G
+    if not hasattr(G, "_ORIGINAL_CLASSIFIER"):
+        G._ORIGINAL_CLASSIFIER = G.GraphClassifier
+    base = G._ORIGINAL_CLASSIFIER
+    if seed is None or seed == base().seed:
+        G.GraphClassifier = base
+        return
+
+    class Seeded(base):
+        def __init__(self, **kw):
+            kw.setdefault("seed", seed)
+            super().__init__(**kw)
+    G.GraphClassifier = Seeded
 
 
 def _subset(y, scores, sims, mask, threshold) -> dict:
@@ -332,7 +489,7 @@ def run_e6() -> None:
                           f"{time.time() - t0:.0f}s")
 
     # (b) pooled table; must equal the committed pooling report
-    P = pool(enz)
+    P = pool_stage4(enz)
     committed_pool = json.loads((RESULTS / "ablation_stage4_pooling_v2.json").read_text())
     pool_diffs = diff_exact(json.loads(json.dumps(P["report"])), committed_pool)
     progress("e6:pool", f"differences_vs_committed={len(pool_diffs)}")
@@ -389,11 +546,256 @@ def write_e6_results(s1, diffs, pool_diffs, runs, cmp_rows, gate_ref, env) -> No
     (RESULTS / "p1_expansion_e6_summary.json").write_text(json.dumps(summary, indent=2))
 
 
+def data_card(key: str) -> dict:
+    """Phase 3 for one enzyme: build the table, write the counts, the invalid-SMILES log
+    and the card under docs/data/. The data itself is never written there."""
+    enz = ENZYMES[key]
+    P = pool(enz)
+    r = P["report"]
+    DOCS_DATA.mkdir(parents=True, exist_ok=True)
+    (DOCS_DATA / f"{key}_counts.json").write_text(json.dumps(r, indent=2, sort_keys=True) + "\n")
+    with (DOCS_DATA / f"{key}_veith_invalid_smiles.csv").open("w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, ["Drug_ID", "Y", "smiles", "error"], lineterminator="\n")
+        w.writeheader()
+        w.writerows(P["invalid"])
+    name = key.upper()
+    ex = ", ".join(f"{k} {v}" for k, v in sorted(r["chembl_excluded_rows"].items(), key=lambda kv: -kv[1]))
+    ov = r["overlap_label_agreement"]
+    md = f"""# Data card: {name} (P1 expansion)
+
+Research prototype, not for clinical use. Counts below are generated by
+`python -m ddi.evalh.p1_expansion data {key}` and are also in `{key}_counts.json`.
+The data files themselves are not in the repository.
+
+## ChEMBL
+* Release ChEMBL_37 (released 2026-05-01), human single-protein target, IC50, standard_flag=1
+  (`scripts/fetch_chembl_activities.py`); curation by `ddi.property_ml.curate` with the endpoint in
+  `ddi.property_ml.endpoints_expansion` (IC50 at or below 10,000 nM is an inhibitor; conflicting votes dropped).
+* Input file SHA-256: `{r['chembl_input_sha256']}`
+* Rows {r['chembl_rows']}; distinct compounds {r['chembl_distinct_compounds']}; eligible assay rows {r['chembl_eligible_assay_rows']};
+  eligible structures {r['chembl_eligible_structures']}; ambiguous structures {sum(r['chembl_ambiguous_structures'].values())}
+* **Labelled structures {r['chembl_labelled']}** (positive {r['chembl_positive']}, negative {r['chembl_negative']})
+* Rows excluded, by reason: {ex}
+
+## Veith screen (TDC `{name}_Veith`)
+* Source assay PubChem AID 1851 (NCATS); Veith et al. 2009, Nat Biotechnol 27(11):1050-1055.
+* Licence: CC BY 4.0, as listed on the TDC dataset page (https://tdcommons.ai/single_pred_tasks/adme/), accessed 4 December 2026.
+* File SHA-256: `{r['veith_file_sha256']}`; rows {r['veith_rows']}; actives {r['veith_active']} (label as distributed; no potency in the file).
+* The 10 uM equivalence of the TDC label cannot be verified and is not assumed (protocol 4.3).
+* Invalid or unfeaturisable SMILES: {r['veith_invalid_smiles']} (listed in `{key}_veith_invalid_smiles.csv`)
+* Rows merged because they share a full InChIKey: {r['veith_rows_merged_same_inchikey']}; structures dropped for conflicting labels: {r['veith_conflicting_structures_dropped']}
+* Structures after cleaning: {r['veith_structures_after_cleaning']}
+
+## Overlap with ChEMBL (full InChIKey)
+* Shared structures {r['overlap_with_chembl_full_inchikey']}: both inactive {ov['chembl0_veith0']}, both active {ov['chembl1_veith1']}, ChEMBL inactive and screen active {ov['chembl0_veith1']}, ChEMBL active and screen inactive {ov['chembl1_veith0']}
+
+## Pool decision (rule fixed in the protocol before any count: ChEMBL labelled >= 500, positives >= 75, negatives >= 75)
+* **{r['pool_decision']}**
+* Table for modelling: {r['table_structures']} structures ({r['table_positive']} positive); Veith rows in it {r['veith_rows_in_table']} ({r['veith_positive_in_table']} positive)
+"""
+    (DOCS_DATA / f"{key}.md").write_text(md, encoding="utf-8")
+    return r
+
+
+# ------------------------------------------------------------------------ E1 / E3-E5
+
+SEEDS5 = tuple(range(20261123, 20261128))
+
+
+def plan(seeds=SEEDS5) -> list[tuple[str, int]]:
+    """Distinct scaffold-split fits. The split-only and all-vary variants coincide at the
+    committed seed, so that fit is run once and counted in both."""
+    base = seeds[0]
+    return [("both", base)] + [(v, sd) for v in ("split", "all") for sd in seeds[1:]]
+
+
+def result_path(key: str, variant: str, seed: int, rep: int) -> Path:
+    return OUT / key / "runs" / f"{variant}_{seed}_r{rep}.json"
+
+
+def worker(key: str, variant: str, seed: int, rep: int) -> None:
+    enz = ENZYMES[key]
+    path = result_path(key, variant, seed, rep)
+    if path.exists():
+        return
+    P = pool(enz)
+    res = fit_cell(enz, "S0", P, f"{variant}_{seed}_r{rep}", seed=seed,
+                   variant="split" if variant == "split" else "all")
+    a = res["audit"]
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps({"enzyme": key, "variant": variant, "seed": seed, "rep": rep, "audit": a,
+                                "report": res["report"]}, default=float))
+    progress(f"{key}:{variant}:{seed}:r{rep}", f"family={a['selected_family']} gate={a['gate_pass']} "
+                                               f"emitted={a['emitted']} {a['fit_seconds']}s")
+
+
+def _run_batch(key: str, jobs: list[tuple[str, int, int]], workers: int = 3) -> None:
+    import subprocess as sp
+    todo = [j for j in jobs if not result_path(key, *j).exists()]
+    live: list = []
+    while todo or live:
+        while todo and len(live) < workers:
+            v, sd, rep = todo.pop(0)
+            live.append(sp.Popen([sys.executable, "-m", "ddi.evalh.p1_expansion", "worker", key, v, str(sd), str(rep)],
+                                 cwd=ROOT, stdout=open(OUT / key / "worker.log", "a"), stderr=sp.STDOUT))
+        time.sleep(15)
+        for p in list(live):
+            if p.poll() is not None:
+                if p.returncode:
+                    raise SystemExit(f"a worker failed (exit {p.returncode}); see {OUT / key / 'worker.log'}")
+                live.remove(p)
+
+
+def load_runs(key: str) -> list[dict]:
+    return [json.loads(f.read_text()) for f in sorted((OUT / key / "runs").glob("*.json"))]
+
+
+def verdicts(runs: list[dict]) -> dict:
+    """Per (variant, seed): the r0 gate result, and, for graph-dependent runs, whether all
+    four fits (r0 and three repeats) agree. Unstable counts as not passing (protocol 3.3)."""
+    by: dict[tuple[str, int], list[dict]] = {}
+    for r in runs:
+        by.setdefault((r["variant"], r["seed"]), []).append(r)
+    out = {}
+    for k, rs in by.items():
+        rs.sort(key=lambda r: r["rep"])
+        r0 = rs[0]["audit"]
+        dep = r0["graph_dependent"]
+        need = REPEATS + 1 if dep else 1
+        gates = [r["audit"]["gate_pass"] for r in rs]
+        complete = len(rs) >= need
+        stable = complete and len(set(gates)) == 1
+        out[k] = {"gate_r0": bool(r0["gate_pass"]), "graph_dependent": dep, "complete": complete,
+                  "stable": stable, "passes": bool(stable and gates[0]),
+                  "status": ("pending" if not complete else "pass" if stable and gates[0]
+                             else "fail" if stable else "graph-unstable")}
+    return out
+
+
+def admission(v: dict, base_chembl_precision, base_chembl_emitted) -> dict:
+    """Protocol section 9, applied to the output of ``verdicts``."""
+    base = v.get(("both", SEEDS5[0]))
+    split_only = [v.get(("both", SEEDS5[0]))] + [v.get(("split", sd)) for sd in SEEDS5[1:]]
+    all_vary = [v.get(("both", SEEDS5[0]))] + [v.get(("all", sd)) for sd in SEEDS5[1:]]
+    count = lambda xs: sum(1 for x in xs if x and x["passes"])
+    pending = any(x is None or not x["complete"] for x in split_only + all_vary)
+    n_split, n_all = count(split_only), count(all_vary)
+    if pending:
+        label = "pending"
+    elif base["passes"] and n_split >= 4:
+        label = "admitted"
+    elif base["passes"]:
+        label = "split-dependent"
+    else:
+        label = "not admitted"
+    screen_driven = (label in ("admitted", "split-dependent") and
+                     ((base_chembl_precision or 0) < 0.75 or (base_chembl_emitted or 0) < 15))
+    return {"label": label, "committed_split_passes": bool(base and base["passes"]),
+            "splits_passed_split_only": n_split, "splits_passed_all_vary": n_all,
+            "pass_driven_by_screen_rows": bool(screen_driven)}
+
+
+def run_e1(key: str = "cyp2d6") -> None:
+    OUT.mkdir(parents=True, exist_ok=True)
+    (OUT / key).mkdir(parents=True, exist_ok=True)
+    (OUT / f"{key}_environment.json").write_text(json.dumps(environment(), indent=2))
+    progress(f"{key}:start")
+    pool(ENZYMES[key])
+    _run_batch(key, [(v, sd, 0) for v, sd in plan()])
+    progress(f"{key}:first-fits-done")
+    while True:
+        runs = load_runs(key)
+        need = [(r["variant"], r["seed"], rep) for r in runs if r["rep"] == 0 and r["audit"]["graph_dependent"]
+                for rep in range(1, REPEATS + 1)]
+        todo = [j for j in need if not result_path(key, *j).exists()]
+        if not todo:
+            break
+        _run_batch(key, todo)
+    progress(f"{key}:repeats-done")
+    write_e1_results(key)
+    progress(f"{key}:done")
+
+
+def write_e1_results(key: str) -> dict:
+    runs = load_runs(key)
+    v = verdicts(runs)
+    rows = []
+    for r in sorted(runs, key=lambda r: (r["variant"], r["seed"], r["rep"])):
+        a = r["audit"]
+        g = {t["depth"]: t for t in a["graph_trials"]}
+        rows.append({
+            "enzyme": key, "variant": r["variant"], "seed": r["seed"], "rep": r["rep"],
+            "selected_family": a["selected_family"], "selected_graph_depth": a["selected_graph_depth"],
+            "n_test": a["n_test"], "n_test_in_domain": a["n_test_in_domain"],
+            "emitted": a["emitted"], "precision": a["precision"], "precision_lower": a["precision_lower"],
+            "ap_gain_lower": a["ap_gain_over_descriptor_lower"], "gate_pass": a["gate_pass"],
+            "gate_pass_without_graph": a["gate_pass_without_graph"], "graph_dependent": a["graph_dependent"],
+            "failed_conditions": a["failed_conditions"], "threshold": a["threshold"],
+            "depth3_validation_auprc": g[3]["validation_auprc"], "depth5_validation_auprc": g[5]["validation_auprc"],
+            "chembl_only_n": a["chembl_only_test"].get("n"), "chembl_only_emitted": a["chembl_only_test"].get("emitted"),
+            "chembl_only_precision": a["chembl_only_test"].get("accepted_precision"),
+            "screen_only_n": a["screen_only_test"].get("n"), "screen_only_emitted": a["screen_only_test"].get("emitted"),
+            "screen_only_precision": a["screen_only_test"].get("accepted_precision"),
+            "test_share_screen_rows": a["test_share_screen_rows"],
+            "max_tanimoto_test_to_train": a["max_tanimoto_test_to_train"], "fit_seconds": a["fit_seconds"]})
+    RESULTS.mkdir(exist_ok=True)
+    A._write(RESULTS / f"p1_expansion_e1_{key}_runs.csv", rows)
+    base = next((r for r in runs if r["variant"] == "both" and r["rep"] == 0), None)
+    co = base["audit"]["chembl_only_test"] if base else {}
+    summary = {"enzyme": key, "verdicts": {f"{k[0]}:{k[1]}": x for k, x in sorted(v.items())},
+               "admission": admission(v, co.get("accepted_precision"), co.get("emitted"))}
+    (RESULTS / f"p1_expansion_e1_{key}_summary.json").write_text(json.dumps(summary, indent=2))
+    return summary
+
+
+def regress_cyp2d6() -> dict:
+    """Regression check before any new enzyme: the committed CYP2D6 curation and stage-1
+    gate must reproduce through the new endpoint module. Raises if either differs."""
+    from ddi.property_ml import train as T
+    from ddi.property_ml.endpoints_expansion import ENDPOINTS
+    enz = ENZYMES["cyp2d6"]
+    molecules, _, curation, _ = T.dataset(enz.chembl_csv, None, ENDPOINTS["cyp2d6"])
+    got = {"labelled": len(molecules), "positives": sum(m["label"] for m in molecules)}
+    if got != {"labelled": 4233, "positives": 1093}:
+        raise SystemExit(f"CYP2D6 curation differs from the committed 4233/1093: {got}")
+    s1 = stage1(enz)
+    row = s1["models"][s1["selection"]]
+    summary = {**got, "selection": s1["selection"], "emitted": row["test"]["emitted"],
+               "precision": row["test"]["accepted_precision"],
+               "precision_lower": row["test"]["in_domain"]["ci95"]["precision"][0],
+               "gate_pass": s1["gate_pass"], "input_sha256": s1["input_sha256"]}
+    committed = json.loads((enz.committed_dir / "evaluation.json").read_text(encoding="utf-8"))["scaffold"]
+    diffs, worst = diff_close(s1["models"], committed["models"])
+    summary["differences_vs_committed_evaluation"] = diffs
+    summary["largest_float_difference_tolerated"] = worst
+    summary["exactly_equal"] = not diff_exact(s1["models"], committed["models"])
+    ok = (summary["selection"] == "xgboost" and summary["emitted"] == 71 and not summary["gate_pass"]
+          and round(summary["precision"], 4) == 0.7606 and round(summary["precision_lower"], 4) == 0.5820
+          and not summary["differences_vs_committed_evaluation"])
+    (OUT / "regress_cyp2d6.json").write_text(json.dumps(summary, indent=2))
+    if not ok:
+        raise SystemExit(f"CYP2D6 stage-1 gate does not reproduce: {summary}")
+    return summary
+
+
 def main(argv: list[str] | None = None) -> None:
     args = list(sys.argv[1:] if argv is None else argv)
-    if args != ["e6"]:
-        raise SystemExit("usage: python -m ddi.evalh.p1_expansion e6")
-    run_e6()
+    if args == ["regress"]:
+        OUT.mkdir(parents=True, exist_ok=True)
+        print(json.dumps(regress_cyp2d6(), indent=2), flush=True)
+        progress("regress:cyp2d6", "reproduced")
+    elif len(args) == 2 and args[0] == "data" and args[1] in ENZYMES:
+        OUT.mkdir(parents=True, exist_ok=True)
+        r = data_card(args[1])
+        progress(f"data:{args[1]}", f"decision={r['pool_decision']} table={r['table_structures']}")
+    elif len(args) == 2 and args[0] == "e1" and args[1] in ENZYMES:
+        run_e1(args[1])
+    elif len(args) == 5 and args[0] == "worker":
+        worker(args[1], args[2], int(args[3]), int(args[4]))
+    elif args == ["e6"]:
+        run_e6()
+    else:
+        raise SystemExit("usage: python -m ddi.evalh.p1_expansion {regress|e6|data <enzyme>|e1 <enzyme>}")
 
 
 if __name__ == "__main__":
