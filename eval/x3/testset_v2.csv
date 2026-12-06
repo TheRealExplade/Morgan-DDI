@@ -1,0 +1,51 @@
+id,stratum,drug_a,drug_b,selection_basis
+R01,S1_documented,amitriptyline,enalapril,D2 documented
+R02,S1_documented,amitriptyline,lisinopril,D2 documented
+R03,S1_documented,amlodipine,methotrexate,D2 documented
+R04,S1_documented,aspirin,diclofenac,D2 documented
+R05,S1_documented,celecoxib,tacrolimus,D2 documented
+R06,S1_documented,darunavir,haloperidol,D2 documented
+R07,S1_documented,darunavir,tamoxifen,D2 documented
+R08,S1_documented,fluoxetine,tramadol,D2 documented
+R09,S1_documented,furosemide,haloperidol,D2 documented
+R10,S1_documented,furosemide,lisinopril,D2 documented
+R11,S1_documented,lovastatin,metoprolol,D2 documented
+R12,S1_documented,metoprolol,tacrolimus,D2 documented
+R13,S1_documented,midazolam,venlafaxine,D2 documented
+R14,S1_documented,pantoprazole,simvastatin,D2 documented
+R15,S2_mechanism,alprazolam,econazole,"R2 rule fired, not documented"
+R16,S2_mechanism,atorvastatin,econazole,"R2 rule fired, not documented"
+R17,S2_mechanism,atorvastatin,sitagliptin,"R2 rule fired, not documented"
+R18,S2_mechanism,colchicine,econazole,"R2 rule fired, not documented"
+R19,S2_mechanism,colchicine,rifampicin,"R2 rule fired, not documented"
+R20,S2_mechanism,darunavir,econazole,"R2 rule fired, not documented"
+R21,S2_mechanism,darunavir,ritonavir,"R2 rule fired, not documented"
+R22,S2_mechanism,econazole,rivaroxaban,"R2 rule fired, not documented"
+R23,S2_mechanism,econazole,simvastatin,"R2 rule fired, not documented"
+R24,S2_mechanism,midazolam,sitagliptin,"R2 rule fired, not documented"
+R25,S2_mechanism,sildenafil,sitagliptin,"R2 rule fired, not documented"
+R26,S2_mechanism,sitagliptin,triazolam,"R2 rule fired, not documented"
+R27,S3_class_level,alprazolam,oxycodone,hand-listed drug classes
+R28,S3_class_level,enalapril,losartan,hand-listed drug classes
+R29,S3_class_level,furosemide,gentamicin,hand-listed drug classes
+R30,S3_class_level,haloperidol,citalopram,hand-listed drug classes
+R31,S3_class_level,midazolam,erythromycin,hand-listed drug classes
+R32,S3_class_level,naproxen,lisinopril,hand-listed drug classes
+R33,S3_class_level,omeprazole,clopidogrel,hand-listed drug classes
+R34,S3_class_level,paroxetine,tamoxifen,hand-listed drug classes
+R35,S3_class_level,phenytoin,fluconazole,hand-listed drug classes
+R36,S3_class_level,rivaroxaban,ketoconazole,hand-listed drug classes
+R37,S3_class_level,rosuvastatin,cyclosporine,hand-listed drug classes
+R38,S3_class_level,sildenafil,diltiazem,hand-listed drug classes
+R39,S4_no_evidence,allopurinol,codeine,"no tier, no DrugBank annotation"
+R40,S4_no_evidence,apixaban,atenolol,"no tier, no DrugBank annotation"
+R41,S4_no_evidence,apixaban,tramadol,"no tier, no DrugBank annotation"
+R42,S4_no_evidence,aspirin,codeine,"no tier, no DrugBank annotation"
+R43,S4_no_evidence,atenolol,posaconazole,"no tier, no DrugBank annotation"
+R44,S4_no_evidence,codeine,naproxen,"no tier, no DrugBank annotation"
+R45,S4_no_evidence,codeine,pravastatin,"no tier, no DrugBank annotation"
+R46,S4_no_evidence,colchicine,heparin,"no tier, no DrugBank annotation"
+R47,S4_no_evidence,econazole,naproxen,"no tier, no DrugBank annotation"
+R48,S4_no_evidence,econazole,rosuvastatin,"no tier, no DrugBank annotation"
+R49,S4_no_evidence,heparin,sitagliptin,"no tier, no DrugBank annotation"
+R50,S4_no_evidence,lovastatin,theophylline,"no tier, no DrugBank annotation"
