@@ -110,6 +110,80 @@ def step3(key: str) -> str:
     return "\n".join(out)
 
 
+def a9_table(key: str) -> str:
+    """Extra firings that accepted predicted premises add to A8, in-domain pairs, both strata."""
+    rows = [r for r in csv.DictReader((R / f"p1_expansion_step3_{key}_a9.csv").open(encoding="utf-8"))
+            if r["population"] == "in_domain"]
+    L = [f"**{key.upper()} A9** (extra firings over A8, in-domain pairs; interval = 95% drug-clustered bootstrap)", "",
+         "| Grouping | Setting | Stratum | Gate | P1-eligible pairs | A8 fired | Extra firings | Extra positive | Extra precision (interval) | Eligible prevalence | Lift (interval) |",
+         "|---|---|---|---|---|---|---|---|---|---|---|"]
+    for r in rows:
+        ep = (f"{_f(r['extra_precision'], 3)} ({_f(r['extra_precision_lo'], 3)} to {_f(r['extra_precision_hi'], 3)})"
+              if r.get("extra_precision") not in ("", None) else "none")
+        lift = (f"{_f(r['extra_lift'], 2)} ({_f(r['extra_lift_lo'], 2)} to {_f(r['extra_lift_hi'], 2)})"
+                if r.get("extra_lift") not in ("", None) else "none")
+        L.append(f"| {r['grouping']} | {r['setting']} | {r['stratum']} | {r['p1_gate_pass']} | {r['n_p1_eligible_pairs']} | "
+                 f"{r['n_a8_fired']} | {r['n_extra']} | {r.get('n_extra_positive') or 0} | {ep} | "
+                 f"{_f(r.get('prevalence_p1_eligible'), 3)} | {lift} |")
+    return "\n".join(L)
+
+
+def a10_table(key: str) -> str:
+    """A10 partitions (seed means over seeds 0 to 2) for the controlled stratum."""
+    from collections import defaultdict
+    rows = list(csv.DictReader((R / f"p1_expansion_step3_{key}_a10.csv").open(encoding="utf-8")))
+    g = defaultdict(list)
+    for r in rows:
+        if r["partition"] in ("both_routes", "rule_route_only", "model_route_only"):
+            g[(r["grouping"], r["setting"], r["partition"])].append(r)
+    L = [f"**{key.upper()} A10** (controlled stratum, label_major; mean over seeds 0 to 2)", "",
+         "| Grouping | Setting | Partition | Pairs flagged (mean) | Precision (mean) | Precision lower (mean) | Prevalence |",
+         "|---|---|---|---|---|---|---|"]
+    for k in sorted(g):
+        v = g[k]
+        def m(c):
+            xs = [float(x[c]) for x in v if x[c] != ""]
+            return f"{sum(xs) / len(xs):.3f}" if xs else "none"
+        L.append(f"| {k[0]} | {k[1]} | {k[2]} | {m('n')} | {m('precision')} | {m('precision_lo')} | "
+                 f"{m('prevalence')} |")
+    return "\n".join(L)
+
+
+def a7_table(key: str) -> str:
+    """A7 (P6 features plus predicted-claim columns) minus A6, in-domain controlled pairs."""
+    rows = [r for r in csv.DictReader((R / f"p1_expansion_step3_{key}_a7_paired.csv").open(encoding="utf-8"))
+            if r["comparison"] == "A7-A6" and r["population"] == "in_domain" and r["stratum"] == "controlled"
+            and r["metric"] in ("auroc", "auprc")]
+    L = [f"**{key.upper()} A7 minus A6** (controlled, in-domain, label_major; paired difference, mean over seeds 0 to 2; "
+         "intervals excluding zero counted over seeds)", "",
+         "| Grouping | Setting | Metric | Mean difference | Seeds with interval excluding zero (of 3) |", "|---|---|---|---|---|"]
+    keys = sorted({(r["grouping"], r["setting"], r["metric"]) for r in rows})
+    for g, st, m in keys:
+        v = [r for r in rows if (r["grouping"], r["setting"], r["metric"]) == (g, st, m)]
+        L.append(f"| {g} | {st} | {m} | {sum(float(x['observed_delta']) for x in v) / len(v):+.4f} | "
+                 f"{sum(x['excludes_zero'] == 'True' for x in v)} |")
+    return "\n".join(L)
+
+
+def reach_table(key: str) -> str:
+    p = R / f"p1_expansion_step3_{key}_reach.json"
+    if not p.exists():
+        return f"(reach for {key} not run)"
+    r = json.loads(p.read_text())
+    return "\n".join([
+        f"**{key.upper()} reach** ({r['label']})", "",
+        "| Quantity | Value |", "|---|---|",
+        f"| Characterised drugs | {r['n_characterised_drugs']} |",
+        f"| Partners with an independent retrieved substrate premise | {r['n_partners_with_independent_substrate_premise']} |",
+        f"| Accepted predicted inhibitor claims (whole-table model) | {r['n_accepted_predicted_claims']} |",
+        f"| Undocumented pairs a rule on this enzyme acts on, before | {r['undocumented_pairs_with_a_rule_on_this_enzyme_before']} |",
+        f"| Candidate undocumented pairs with a predicted premise | {r['candidate_undocumented_pairs']} |",
+        f"| New pairs a rule acts on, after | {r['new_pairs_after']} |",
+        f"| of which the predicted drug was not previously characterised | {r['new_pairs_where_the_predicted_drug_was_not_characterised']} |",
+        f"| New pairs by rule | {json.dumps(r['new_pairs_by_rule'])} |",
+        f"| Assessment status counts | {json.dumps(r['assessment_status_counts'])} |"])
+
+
 def main(argv: list[str] | None = None) -> None:
     a = list(sys.argv[1:] if argv is None else argv) or ["summary"]
     if a[0] == "summary":
@@ -121,7 +195,8 @@ def main(argv: list[str] | None = None) -> None:
         print(e2())
     elif a[0] == "step3":
         for k in ("cyp2c9", "cyp1a2"):
-            print(step3(k), "\n")
+            if (R / f"p1_expansion_step3_{k}_summary.json").exists():
+                print(step3(k), "\n", a9_table(k), "\n", a10_table(k), "\n", a7_table(k), "\n", reach_table(k), "\n", sep="\n")
     else:
         raise SystemExit(__doc__)
 
