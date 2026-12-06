@@ -1,0 +1,360 @@
+{#- Evidence report body. Every top-level section is a <details class="sec">, and so is every pair, so the reader can fold the
+    report down to an outline. JS hooks used by app.js: data-goto, data-export, data-narrate, data-use, data-expand, data-new, data-f. -#}
+{% macro tier_badge(t) -%}<span class="badge b-t{{ t }}" title="{{ tier_meaning[t|string] }}">Tier {{ t }}</span>{%- endmacro %}
+{% macro cat_badges(p) -%}
+  {%- for t in p.tiers %}<span class="badge b-t{{ t }}" title="{{ tier_meaning[t|string] }}">Tier {{ t }}</span>{% endfor -%}
+  {%- if p.supplement.documented or p.supplement.routes %}<span class="badge b-sup" title="DrugBank annotations — not assigned a tier by X1">Supplementary</span>{% endif -%}
+  {%- if p.literature.passages %}<span class="badge b-lit" title="Passages from the Stockley's / openFDA index">Literature</span>{% endif -%}
+  {%- if not p.tiers and not p.supplement.documented and not p.supplement.routes and not p.literature.passages %}<span class="badge b-none">No evidence</span>{% endif -%}
+  {%- if p.effect_best %}<span class="badge b-eff" title="Effect grade {{ p.effect_best }}: {{ effect_grades[p.effect_best].label }}. A grade describes where an effect is stated; it is not a tier.">Effect {{ p.effect_best }}</span>{% endif -%}
+{%- endmacro %}
+{% macro one_line(p) -%}
+  {%- if p.findings -%}{% set f = p.findings[0] %}{{ f.perpetrator }} → {{ f.victim }} · {{ f.mechanism|replace('_',' ') }}{{ ' via ' ~ f.gene if f.gene else '' }}{{ ' (+%d more)'|format(p.findings|length - 1) if p.findings|length > 1 else '' }}
+  {%- elif 1 in p.tiers -%}Documented in DDInter; no mechanism derived
+  {%- elif p.supplement.routes -%}Supplementary route: {{ p.supplement.routes[0].perpetrator }} → {{ p.supplement.routes[0].victim }} via {{ p.supplement.routes[0].gene }}
+  {%- elif p.supplement.documented -%}Described in DrugBank (supplementary)
+  {%- elif p.literature.passages -%}Literature passages only
+  {%- else -%}No evidence found — see “why” below{%- endif -%}
+{%- endmacro %}
+{% macro cite_links(ns) -%}{%- if ns -%}<sup class="cite">{% for n in ns %}<a href="#src-{{ n }}" title="Source {{ n }}">[{{ n }}]</a>{% endfor %}</sup>{%- endif -%}{%- endmacro %}
+{% macro swatch(cls) -%}<svg class="sw" viewBox="0 0 44 10" width="44" height="10" aria-hidden="true"><line class="e-{{ cls }}" x1="3" y1="5" x2="41" y2="5"/></svg>{%- endmacro %}
+{% macro tiercard(t, title, count) -%}
+  <div class="tier"><div class="th"><span class="badge b-t{{ t }}">Tier {{ t }}</span><span class="count">{{ count }}</span></div><b>{{ title }}</b><p>{{ tier_meaning[t|string] }}</p></div>
+{%- endmacro %}
+{% macro section(id, title, hint='', is_open=True) -%}
+<details class="sec" id="sec-{{ id }}"{{ ' open' if is_open }}>
+  <summary><h2>{{ title }}</h2>{% if hint %}<span class="hint">{{ hint }}</span>{% endif %}<span class="car" aria-hidden="true"></span></summary>
+  <div class="secbody">{{ caller() }}</div>
+</details>
+{%- endmacro %}
+
+{% set names = network.nodes|map(attribute='name')|list if (network and network.nodes) else inputs|map(attribute='typed')|list %}
+{% set issues = inputs|rejectattr('status', 'in', ['verified', 'merged'])|list %}
+{#- Reading order matches the summary's "look at these first": a model-predicted premise (Tier 3), then Tier 2, then documented, then the rest by category. -#}
+{% set ranked = [] %}
+{% for p in pairs|sort(attribute='rank') if 3 in p.tiers %}{% set _ = ranked.append(p) %}{% endfor %}
+{% for p in pairs|sort(attribute='rank') if 2 in p.tiers and 3 not in p.tiers %}{% set _ = ranked.append(p) %}{% endfor %}
+{% for p in pairs|sort(attribute='rank') if 1 in p.tiers and 2 not in p.tiers and 3 not in p.tiers %}{% set _ = ranked.append(p) %}{% endfor %}
+{% for p in pairs|sort(attribute='rank') if p.idx not in ranked|map(attribute='idx')|list %}{% set _ = ranked.append(p) %}{% endfor %}
+{% set n = namespace(t1=0, t2=0, t3=0, t4=0, sup=0) %}
+{% for p in pairs %}
+  {% if 1 in p.tiers %}{% set n.t1 = n.t1 + 1 %}{% endif %}
+  {% if 2 in p.tiers %}{% set n.t2 = n.t2 + 1 %}{% endif %}
+  {% if 3 in p.tiers %}{% set n.t3 = n.t3 + 1 %}{% endif %}
+  {% if 4 in p.tiers %}{% set n.t4 = n.t4 + 1 %}{% endif %}
+  {% if p.supplement.documented or p.supplement.routes %}{% set n.sup = n.sup + 1 %}{% endif %}
+{% endfor %}
+
+<header class="rh">
+  <div class="rh-bar noprint">
+    {% if not standalone %}<button class="btn small text" type="button" data-new>← New analysis</button>{% endif %}
+    <span class="spacer"></span>
+    <button class="btn small text" type="button" data-expand="all">Expand all</button>
+    <button class="btn small text" type="button" data-expand="none">Collapse all</button>
+  </div>
+  <div class="kicker">DDI evidence report</div>
+  <h1 class="heroNames">{% for nm in names %}{{ nm }}{% if not loop.last %} <span class="x">×</span> {% endif %}{% endfor %}</h1>
+  <div class="metaline">
+    {% if pairs %}
+    <span><b>{{ counts.pairs }}</b> pair{{ 's' if counts.pairs != 1 }}</span>
+    <span><b>{{ counts.documented }}</b> documented</span>
+    <span><b>{{ counts.with_mechanism }}</b> derived mechanism{{ 's' if counts.with_mechanism != 1 }}</span>
+    <span><b>{{ n.sup }}</b> with DrugBank annotations</span>
+    {% endif %}
+    {% if issues %}<span class="warn"><a href="#sec-names" data-open="names">{{ issues|length }} name{{ 's' if issues|length != 1 }} to review</a></span>
+    {% else %}<span>all {{ inputs|length }} names verified</span>{% endif %}
+    <span class="muted">Report {{ request_id }} · {{ created_utc }}</span>
+  </div>
+  <div class="rh-actions noprint">
+    <span class="lbl">Export</span>
+    <div class="btngroup">
+      {% if not standalone %}<button class="btn small ghost" type="button" data-export="csv">CSV</button>
+      <button class="btn small ghost" type="button" data-export="html">HTML</button>{% endif %}
+      <button class="btn small ghost" type="button" onclick="window.print()">Print / PDF</button>
+    </div>
+  </div>
+</header>
+
+{% if error %}<div class="err"><b>{{ error }}</b><p class="small">Check the names below; nothing was guessed.</p></div>{% endif %}
+
+{% if digest and digest.groups %}
+{% call section('summary', 'Summary', 'plain-language, checked against the findings') %}
+  {% include '_summary.html' %}
+{% endcall %}
+{% endif %}
+
+{% call section('names', 'Names resolved', (issues|length ~ ' need attention') if issues else 'all verified', issues|length > 0) %}
+  <p class="small">Each typed name is resolved to one drug record. An unknown or ambiguous name is reported, never guessed.</p>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Typed</th><th>Resolved drug</th><th>Status</th><th></th></tr></thead>
+    <tbody>
+    {% for i in inputs %}
+      <tr>
+        <td>{{ i.typed }}</td>
+        <td>{% if i.canonical %}{% if i.typed|lower != i.canonical|lower %}<b>{{ i.typed }}</b> → {% endif %}{{ i.canonical }}{% else %}<span class="muted">—</span>{% endif %}</td>
+        <td><span class="badge {{ 'b-t2' if i.status == 'verified' else 'b-sup' if i.status == 'merged' else 'b-none' }}">{{ i.status }}</span></td>
+        <td class="small">{{ i.note }}
+          {% if i.suggestions %}<br>Did you mean: {% for s in i.suggestions %}<button class="fchip noprint" type="button" data-use="{{ i.typed }}|{{ s.name }}">{{ s.name }}</button> {% endfor %}{% endif %}
+        </td>
+      </tr>
+    {% endfor %}
+    </tbody>
+  </table></div>
+{% endcall %}
+
+{% if pairs %}
+{% call section('map', 'Evidence map', 'select a line or a cell to open that pair') %}
+  {% set pos = {} %}{% for nd in network.nodes %}{% set _ = pos.update({nd.name: nd}) %}{% endfor %}
+  {% set pm = {} %}{% for p in pairs %}{% set _ = pm.update({p.names[0] ~ '|' ~ p.names[1]: p, p.names[1] ~ '|' ~ p.names[0]: p}) %}{% endfor %}
+  {% set nodes = network.nodes %}{% set k = nodes|length %}{% set lab = 96 %}{% set cell = 70 %}{% set top = 26 %}
+  {% set mw = lab + cell * (k - 1) + 4 %}{% set mh = top + cell * (k - 1) + 4 %}
+  <div class="map">
+    <figure>
+      <div class="gl">Network</div>
+      <svg class="net" viewBox="0 0 380 350" role="img" aria-label="Evidence network: one line per pair, styled by evidence">
+        {% for p in pairs|sort(attribute='rank', reverse=true) %}{% set a = pos[p.names[0]] %}{% set b = pos[p.names[1]] %}<a href="#pair-{{ p.idx }}" data-goto="{{ p.idx }}"><line class="hit" x1="{{ a.x }}" y1="{{ a.y }}" x2="{{ b.x }}" y2="{{ b.y }}"/><line class="e e-{{ p.category }}" x1="{{ a.x }}" y1="{{ a.y }}" x2="{{ b.x }}" y2="{{ b.y }}"><title>{{ p.names[0] }} + {{ p.names[1] }} — {{ p.category|replace('tier', 'Tier ') }}</title></line></a>{% endfor %}
+        {% for nd in nodes %}<circle class="node" cx="{{ nd.x }}" cy="{{ nd.y }}" r="6.5"/><text x="{{ nd.lx }}" y="{{ nd.ly }}" text-anchor="{{ nd.anchor }}">{{ nd.name }}</text>{% endfor %}
+      </svg>
+      <figcaption>One line per pair, styled by its strongest evidence.</figcaption>
+    </figure>
+    <figure>
+      <div class="gl">Matrix</div>
+      <svg class="matrix" viewBox="0 0 {{ mw }} {{ mh }}" style="max-width:{{ (mw * 1.7)|int }}px" role="img" aria-label="Pair matrix: one cell per pair, styled by evidence">
+        <defs><pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" class="hatch-bg"/><line x1="0" y1="0" x2="0" y2="7" class="hatch-ln"/></pattern></defs>
+        {% for j in range(0, k - 1) %}<text class="lbl" x="{{ lab + cell * j + cell / 2 }}" y="15" text-anchor="middle">{{ nodes[j].name }}</text>{% endfor %}
+        {% for i in range(1, k) %}
+          <text class="lbl" x="{{ lab - 10 }}" y="{{ top + cell * (i - 1) + cell / 2 + 4 }}" text-anchor="end">{{ nodes[i].name }}</text>
+          {% for j in range(0, i) %}{% set p = pm.get(nodes[i].name ~ '|' ~ nodes[j].name) %}{% if p %}
+            <a class="cell m-{{ p.category }}" href="#pair-{{ p.idx }}" data-goto="{{ p.idx }}"><title>{{ p.names[0] }} + {{ p.names[1] }}</title><rect x="{{ lab + cell * j + 2 }}" y="{{ top + cell * (i - 1) + 2 }}" width="{{ cell - 4 }}" height="{{ cell - 4 }}"/><text x="{{ lab + cell * j + cell / 2 }}" y="{{ top + cell * (i - 1) + cell / 2 }}">{% if p.tiers %}{% for t in p.tiers %}T{{ t }}{{ '+' if not loop.last }}{% endfor %}{% elif p.category == 'supplementary' %}Sup{% elif p.category == 'literature' %}Lit{% else %}—{% endif %}</text></a>
+          {% endif %}{% endfor %}
+        {% endfor %}
+      </svg>
+      <figcaption>Every unordered pair once. “T1+T2” is a documented record and a derived mechanism.</figcaption>
+    </figure>
+    <div class="legend">
+      <h5>Line and cell legend</h5>
+      <ul>
+        <li>{{ swatch('documented') }}<span><b>Solid, thick blue</b> — documented in DDInter (Tier 1)</span></li>
+        <li>{{ swatch('tier2') }}<span><b>Solid, thick teal</b> — mechanism from retrieved facts (Tier 2)</span></li>
+        <li>{{ swatch('tier3') }}<span><b>Dashed violet</b> — mechanism with a model-predicted premise (Tier 3)</span></li>
+        <li>{{ swatch('tier4') }}<span><b>Dotted amber</b> — model-only (Tier 4)</span></li>
+        <li>{{ swatch('supplementary') }}<span><b>Dashed grey</b> — DrugBank supplement only, not tiered</span></li>
+        <li>{{ swatch('literature') }}<span><b>Dotted grey</b> — literature passages only, not tiered</span></li>
+        <li>{{ swatch('none') }}<span><b>Thin pale</b> — no evidence found in the sources searched</span></li>
+      </ul>
+      <p class="small">Solid lines are evidence a tier can stand on; dashed and dotted lines are weaker or untiered. Colour and line style never encode severity.</p>
+    </div>
+  </div>
+{% endcall %}
+
+{% call section('tiers', 'Evidence tiers', 'how good the evidence is, never how severe the interaction is') %}
+  <p class="small">The count on each card is the number of pairs in this report that carry it.</p>
+  <div class="tiers">
+    {{ tiercard(1, 'Documented', n.t1) }}
+    {{ tiercard(2, 'Mechanism from retrieved facts', n.t2) }}
+    {{ tiercard(3, 'Mechanism with a model-predicted premise', n.t3) }}
+    {{ tiercard(4, 'Model-only', n.t4) }}
+    <div class="tier beside"><div class="th"><span class="badge b-sup">Supplementary</span><span class="count">{{ counts.with_supplement }}</span></div><b>DrugBank annotations</b><p>DrugBank enzyme and transporter annotations. They admit a route but do not grade potency, so X1 gives them no tier.</p></div>
+    <div class="tier beside"><div class="th"><span class="badge b-lit">Literature</span><span class="count">{{ counts.with_literature }}</span></div><b>Passages that match the pair</b><p>Passages from the Stockley's / openFDA index. A passage that names a pair is not, by itself, a finding of this system.</p></div>
+    <div class="tier beside"><div class="th"><span class="badge b-none">No evidence</span><span class="count">{{ counts.none }}</span></div><b>Nothing in the sources searched</b><p>Nothing was found in the sources searched. This describes the sources, not the pharmacology.</p></div>
+  </div>
+  {% if effect_grades %}
+  <h3 class="subhead">Effect grades</h3>
+  <p class="small">A tier says how good the evidence is that an interaction exists. An effect grade says where a reported <i>effect</i> is stated. It is a separate label: it never changes a tier and is never averaged with one.</p>
+  <div class="tiers">
+    {% for g, d in effect_grades.items() %}<div class="tier beside"><div class="th"><span class="badge b-eff">{{ g }}</span><span class="count">{{ pairs|selectattr('effect_best', 'equalto', g)|list|length }}</span></div><b>{{ d.label }}</b><p>{{ d.meaning }}</p></div>{% endfor %}
+  </div>
+  {% endif %}
+  <div class="premises">
+    <span class="badge b-ret">retrieved</span><span class="small">The property comes from a cited source (FDA tables, Stockley's, DDInter).</span>
+    <span class="badge b-pred">predicted</span><span class="small">The property comes from the structure-based CYP3A4 model, shown with its probability. A ranking score, not the chance of an adverse reaction.</span>
+  </div>
+  <p class="small">Tiers are never merged into a score. Severity is not shown: this system does not grade or model it.</p>
+{% endcall %}
+
+{% call section('detail', 'Detailed report', pairs|length ~ ' pair' ~ ('s' if pairs|length != 1) ~ ', strongest evidence first') %}
+  <div class="filters noprint" id="filters">
+    <span class="small">Filter</span>
+    <button class="fchip on" type="button" data-f="all">All</button>
+    <button class="fchip" type="button" data-f="t1">Tier 1</button><button class="fchip" type="button" data-f="t2">Tier 2</button><button class="fchip" type="button" data-f="t3">Tier 3</button><button class="fchip" type="button" data-f="t4">Tier 4</button>
+    <button class="fchip" type="button" data-f="sup">Supplementary</button><button class="fchip" type="button" data-f="lit">Literature</button><button class="fchip" type="button" data-f="none">No evidence</button>
+    <select id="drugfilter" aria-label="Filter by drug"><option value="">All drugs</option>{% for nm in names %}<option>{{ nm }}</option>{% endfor %}</select>
+    <span class="spacer"></span>
+    <button class="btn small text" type="button" data-expand="all" data-scope="pair">Expand pairs</button><button class="btn small text" type="button" data-expand="none" data-scope="pair">Collapse pairs</button>
+  </div>
+
+  {% for p in ranked %}
+  {% set idx = p.idx %}
+  <details class="pair c-{{ p.category }}" id="pair-{{ idx }}" {{ 'open' if (pairs|length <= 2 or loop.first) }} data-tiers="{{ p.tiers|join(' ') }}" data-cat="{{ p.category }}"
+           data-sup="{{ 1 if (p.supplement.documented or p.supplement.routes) else 0 }}" data-lit="{{ 1 if p.literature.passages else 0 }}"
+           data-none="{{ 1 if (not p.tiers and not p.supplement.documented and not p.supplement.routes and not p.literature.passages) else 0 }}"
+           data-drugs="{{ p.names|join('|') }}" data-idx="{{ idx }}">
+    <summary>
+      <span class="num">{{ '%02d'|format(loop.index) }}</span>
+      <span class="head">
+        <span class="top"><span class="names">{{ p.names[0] }} <i>+</i> {{ p.names[1] }}</span><span class="badges">{{ cat_badges(p) }}</span></span>
+        <span class="sum">{{ one_line(p) }}{{ cite_links(p.cites) }}</span>
+      </span>
+      <span class="car" aria-hidden="true"></span>
+    </summary>
+    <div class="body">
+
+      {% set pred = namespace(any=False) %}
+      {% for f in p.findings %}{% for pr in f.premises %}{% if pr.kind == 'predicted' %}{% set pred.any = True %}{% endif %}{% endfor %}{% endfor %}
+      <div class="checks">
+        <div class="check c-doc {{ 'on' if 1 in p.tiers }}"><b>{{ '●' if 1 in p.tiers else '○' }} DDInter record</b><span>{{ 'documented' if 1 in p.tiers else 'no record found in the sources searched' }}</span></div>
+        <div class="check c-mech {{ 'on' if p.findings }} {{ 'pred' if pred.any }}"><b>{{ '●' if p.findings else '○' }} Mechanism rule</b><span>{% if p.findings %}fired · {{ 'a premise is predicted' if pred.any else 'every premise retrieved' }}{% else %}no rule fired{% endif %}</span></div>
+        <div class="check c-sup {{ 'on' if (p.supplement.documented or p.supplement.routes) }}"><b>{{ '●' if (p.supplement.documented or p.supplement.routes) else '○' }} DrugBank</b><span>{{ 'annotation present (untiered)' if (p.supplement.documented or p.supplement.routes) else 'no annotation' }}</span></div>
+        <div class="check c-lit {{ 'on' if p.literature.passages }}"><b>{{ '●' if p.literature.passages else '○' }} Literature</b><span>{% if p.literature.passages %}{{ p.literature.levels.pair }} pair-specific · {{ p.literature.levels.class }} class-level{% else %}none matched{% endif %}</span></div>
+      </div>
+
+      <div class="blk">
+        <h4>Evidence tier</h4>
+        {% for t in p.tiers %}<div class="tierline">{{ tier_badge(t) }} <span class="small">{{ tier_meaning[t|string] }}</span></div>{% endfor %}
+        {% if not p.tiers %}<div class="absence">{% for a in p.absence %}<p>{{ a }}</p>{% endfor %}
+          {% if p.supplement.documented or p.supplement.routes or p.literature.passages %}<p class="small">Other evidence below is not tiered.</p>{% endif %}</div>{% endif %}
+        {% if p.summary %}<p class="small">{{ p.summary }}</p>{% endif %}
+      </div>
+
+      {% if p.findings %}
+      <div class="blk">
+        <h4>Derived mechanism</h4>
+        {% for n in p.direction_notes or [] %}<p class="small note-opposite">{{ n }}</p>{% endfor %}
+        {% for f in p.findings %}
+        <div class="finding {{ 'pred' if f.weakest == 'predicted' }}">
+          <div class="fhead">
+            <span class="dir">{{ f.perpetrator }}<span class="arr">→</span>{{ f.victim }}</span>
+            <span class="badges">{% if f.tier %}{{ tier_badge(f.tier) }}{% endif %}<span class="badge b-none">{{ f.rule_id }} · {{ f.mechanism|replace('_',' ') }}{{ ' · ' ~ f.gene if f.gene else '' }}</span>{% if f.framing == 'intended_effect' %}<span class="badge b-sup">intended effect</span>{% endif %}</span>
+          </div>
+          <div class="small">perpetrator → victim · rule source: {{ f.citation }}</div>
+          {% if f.intended %}<div class="small">Intended effect: {{ f.intended.rationale }} · {{ f.intended.citation }} · {{ f.intended.curated_by }}</div>{% endif %}
+          {% for pr in f.premises %}
+          <div class="premise">
+            {% if pr.kind == 'predicted' %}<span class="badge b-pred">predicted{% if pr.probability is not none %} · p = {{ pr.probability }}{% endif %}</span>{% else %}<span class="badge b-ret">retrieved{% if pr.strength and pr.strength != 'unknown' %} · {{ pr.strength }}{% endif %}</span>{% endif %}
+            <span>{{ pr.statement }}</span>
+            <span class="src">{{ pr.source }}{{ ' · as of ' ~ pr.as_of if pr.as_of }}</span>
+          </div>
+          {% endfor %}
+          {% if f.exceptions %}<details class="inner"><summary>Source exceptions ({{ f.exceptions|length }})</summary><ul class="small">{% for x in f.exceptions %}<li>{{ x }}</li>{% endfor %}</ul></details>{% endif %}
+        </div>
+        {% endfor %}
+      </div>
+      {% endif %}
+
+      <div class="blk">
+        <h4>Documented record (DDInter)</h4>
+        {% for ln in p.documented.lines %}<p>{{ ln }}</p>{% endfor %}
+        {% if p.documented.mechanism_text and 'verbatim' not in p.documented.mechanism_text %}<p class="small">Source mechanism text: {{ p.documented.mechanism_text }}</p>{% endif %}
+        <p class="small">Severity is not shown: this system never grades or models it.</p>
+      </div>
+
+      {% if p.effect_grades %}
+      <div class="blk">
+        <h4>Effects, and how well each is supported <span class="badge b-none">grade, not a tier</span></h4>
+        <div class="gradelist">
+        {% for c in p.effect_grades %}<details class="effline"><summary><span class="eh">{{ c.headline }}</span><span class="badge b-eff" title="{{ effect_grades[c.grade].label }}">{{ c.grade }}</span><span class="esrc">{{ effect_grades[c.grade].label }} · {{ c.source }}{% for n in c.cites %} <sup class="cite"><a href="#src-{{ n }}">[{{ n }}]</a></sup>{% endfor %}</span></summary>
+          <div class="effbody"><div class="verbatim">{% if c.kind == 'stated' %}“{{ c.text }}”{% else %}{{ c.text }}{% endif %}</div>
+          {% if c.grade == 'G3' %}<p class="small">A hypothesis from the rule's cited conclusion. No source states it for this pair, and it is not a reported effect.</p>{% endif %}</div></details>{% endfor %}
+        </div>
+        <p class="small">A grade says where an effect is stated, not how likely or how severe it is. It never changes a tier, and two claims that agree are not graded higher for agreeing.</p>
+      </div>
+      {% endif %}
+
+      {% if p.effects %}
+      <div class="blk">
+        <h4>Reported in the cited literature <span class="badge b-lit">verbatim quote</span></h4>
+        {% for e in p.effects %}<div class="passage"><div class="verbatim">“{{ e.quote }}” {% if e.cite %}<sup class="cite"><a href="#src-{{ e.cite }}">[{{ e.cite }}]</a></sup>{% endif %}</div><div class="meta">{{ e.citation }}{% if e.section %} · {{ e.section }}{% endif %} — <i>matched because: {{ e.why }}</i></div></div>{% endfor %}
+        <p class="small">Quoted from the source, not generated or predicted by this system. It does not change a tier and does not grade severity.</p>
+      </div>
+      {% endif %}
+
+      {% if p.supplement.documented or p.supplement.routes or p.literature.passages %}
+      <div class="blk beside">
+        <h4>Beside the tiers <span class="badge b-none">never changes a tier</span></h4>
+        {% if p.supplement.documented or p.supplement.routes %}
+        <div class="subblk">
+          <b>Supplementary — DrugBank annotations</b>
+          <p class="small">{{ p.supplement.source }}. Shown beside, never inside, the tiered evidence above.</p>
+          {% if p.supplement.documented %}<div class="verbatim">{{ p.supplement.documented }}</div>{% endif %}
+          {% for r in p.supplement.routes %}<div class="route"><b>{{ r.perpetrator }} → {{ r.victim }}</b> <span class="badge b-lit">{{ r.gene }}</span> <span class="small">{{ r.mechanism|replace('_',' ') }}</span>
+            <div class="small">{{ r.text }}{% for fl in r.flags %}<br>Flag: {{ fl }}.{% endfor %}</div></div>{% endfor %}
+        </div>
+        {% endif %}
+        {% if p.literature.passages %}
+        <div class="subblk">
+          <b>Literature evidence</b>
+          <p class="small">Passages from the Stockley's / openFDA index that match this pair by name or by class. A passage that names a pair is not, by itself, a finding of this system.
+            {% if p.literature.corrected %}Names corrected for search: {% for k, v in p.literature.corrected.items() %}{{ k }} → {{ v }}{% endfor %}.{% endif %}</p>
+          {% for ps in p.literature.passages %}
+          <div class="passage">
+            <div class="meta"><span class="badge {{ 'b-t1' if ps.level == 'pair' else 'b-sup' }}">{{ 'pair-specific' if ps.level == 'pair' else 'class-level' }}</span> {{ ps.citation }}{% if ps.section %} · {{ ps.section }}{% endif %} — <i>{{ ps.why }}</i></div>
+            <div class="verbatim">{% if ps.withheld %}<span class="small">[excerpt withheld: it contains a phrasing this report does not emit]</span>{% else %}{{ ps.excerpt }}{% endif %}</div>
+          </div>
+          {% endfor %}
+          {% if p.literature.more %}<p class="small">+ {{ p.literature.more }} more passage{{ 's' if p.literature.more != 1 }} matched.</p>{% endif %}
+          <div class="narr" data-narr="{{ idx }}">
+            <div class="small"><b>In plain words</b> — rewritten by the language model from the passages above. Every sentence is checked against its passage; a sentence that cannot be checked is replaced by a quote.</div>
+            {% if p.narrations %}
+              <ul>{% for nr in p.narrations %}<li><span class="badge {{ 'b-t1' if nr.mode == 'biomistral' else 'b-none' }}">{{ 'Language-model rewrite · grounded' if nr.mode == 'biomistral' else 'Quoted from the passage' }}</span> {{ nr.text }} <span class="small">[{{ nr.pid }} · {{ nr.citation }}]</span></li>{% endfor %}</ul>
+            {% else %}<button class="btn small ghost noprint" type="button" data-narrate="{{ idx }}">Rewrite in plain words</button><div class="small spin" data-status></div>{% endif %}
+          </div>
+          {% if p.literature.related %}<details class="inner"><summary>Related reading ({{ p.literature.related|length }}) — similar text, no name evidence</summary>
+            {% for ps in p.literature.related %}<div class="passage"><div class="meta">{{ ps.citation }}</div><div class="verbatim small">{{ ps.excerpt or '[withheld]' }}</div></div>{% endfor %}</details>{% endif %}
+        </div>
+        {% endif %}
+      </div>
+      {% else %}
+      <div class="blk"><h4>Literature evidence</h4><p class="small">No passage matching this pair by name or class was found in the archived literature index.</p></div>
+      {% endif %}
+
+      <div class="blk">
+        <h4>Explanation <span class="badge b-none">template · deterministic</span></h4>
+        {% for ln in p.template %}<p class="small">{{ ln }}</p>{% endfor %}
+        {% if not p.template %}<p class="small">{{ p.summary or 'No derived mechanism to explain for this pair.' }}</p>{% endif %}
+        {% if p.p1 %}<details class="inner"><summary>Property-model checks (CYP3A4, gated)</summary><div class="tablewrap"><table><thead><tr><th>Drug</th><th>Status</th><th>Probability</th><th>Threshold</th><th>In domain</th></tr></thead><tbody>
+          {% for m in p.p1 %}<tr><td>{{ m.drug }}</td><td>{{ m.status|replace('_',' ') }}</td><td>{{ m.probability if m.probability is not none else '—' }}</td><td>{{ m.threshold if m.threshold is not none else '—' }}</td><td>{{ 'yes' if m.in_domain else ('no' if m.in_domain is false else '—') }}</td></tr>{% endfor %}</tbody></table></div>
+          <p class="small">A probability appears only for a model-predicted premise. It is a ranking score, not the probability of an adverse reaction.</p></details>{% endif %}
+      </div>
+
+      {% if p.why %}
+      <div class="blk why"><h4>Why is there no mechanism finding?</h4><ul>{% for w in p.why %}<li>{{ w.text }}</li>{% endfor %}</ul></div>
+      {% endif %}
+
+      <div class="blk">
+        <h4>Coverage</h4>
+        <div class="cov">{% for d, c in p.coverage.items() %}<span class="badge {{ 'b-none' if c == 'none' else 'b-ok' }}" title="{{ 'coverage: none means no record found, never that a property is absent' if c == 'none' else 'some properties retrieved' }}">{{ d }}: {{ 'coverage none' if c == 'none' else 'properties found' }}</span>{% endfor %}</div>
+        <p class="small">“Coverage none” means no record was found, never that a property is absent.{% if p.disagreements %} Sources disagree: {{ p.disagreements|join('; ') }}{% endif %}</p>
+      </div>
+
+    </div>
+  </details>
+  {% endfor %}
+{% endcall %}
+{% endif %}
+
+{% if sources or coverage %}
+{% call section('sources', 'Sources and citations', (sources|length ~ ' sources') if sources else '') %}
+  {% if sources %}
+  <ol class="refs">
+    {% for s in sources %}<li id="src-{{ s.n }}" value="{{ s.n }}"><b>{{ s.label }}</b> — {{ s.detail }}{% if s.as_of %}, as of {{ s.as_of }}{% endif %}{% if s.license %} <span class="small">· {{ s.license }}</span>{% endif %}{% if s.url %} <a class="small" href="{{ s.url }}" target="_blank" rel="noopener">{{ s.url|replace('https://', '') }}</a>{% endif %}</li>{% endfor %}
+  </ol>
+  {% endif %}
+  {% if coverage and coverage.interaction_sources %}
+  <p class="small">Sources searched for interaction records: {% for s in coverage.interaction_sources %}{{ s.source }} {{ s.version }} ({{ s.license }}){{ ', ' if not loop.last }}{% endfor %}.
+    Properties: {% for s in coverage.property_sources %}{{ s.source }} ({{ s.as_of }}){{ ', ' if not loop.last }}{% endfor %}. A missing record describes these sources, not the pharmacology.</p>
+  {% endif %}
+{% endcall %}
+{% endif %}
+
+{% if timeline %}
+{% call section('trace', 'How this report was built', 'pipeline trace', False) %}
+  <div class="tablewrap"><table class="timeline"><thead><tr><th>Step</th><th class="r">Seconds</th></tr></thead><tbody>
+    {% for s in timeline %}<tr><td>{{ s.stage }}</td><td class="r">{{ s.seconds }}</td></tr>{% endfor %}</tbody></table></div>
+  <p class="small">Order of evidence: documented record (Tier 1) → rules over retrieved properties (Tier 2) → a gated property model supplies a missing CYP3A4 premise (Tier 3) → model-only (Tier 4) → otherwise one of four permitted “no evidence” phrasings. Only X1 assigns a tier. Literature, plain-words rewrites and DrugBank annotations are added beside the tiers and never change one.</p>
+{% endcall %}
+{% endif %}
+
+<div class="foot">
+  Research prototype, not for clinical use. No output is a recommendation, and absence of a finding is never evidence that a combination is free of risk. DDInter is CC BY-NC-SA 4.0 (non-commercial);
+  Stockley's text and the DrugBank supplement stay local and are not redistributed.
+</div>

@@ -1,0 +1,34 @@
+/* Shared by every alternate design. Removes the patterns that read as "AI-generated UI":
+   uppercase letter-spaced labels, soft glow shadows, pill shapes, coloured left-stripe cards,
+   translate-on-press. Each theme file then sets its own type, colour and density. Loads nothing. */
+
+.eyebrow, .kicker, details.sec > summary h2, th, .blk h4, .gl, .legend h5,
+.rh-actions .lbl, h3.subhead, .factgroup h6 { text-transform: none; letter-spacing: 0; }
+
+.field, .field:focus-within, .suggest, details.pair[open] { box-shadow: none; }
+.btn:active:not(:disabled) { transform: none; }
+.btn:hover:not(:disabled) { opacity: 1; }
+
+/* pair rows: no coloured stripe; the tier shows in the number column instead */
+details.pair > summary,
+details.pair.c-supplementary > summary,
+details.pair.c-literature > summary { border-left: 0; border-radius: 0; }
+details.pair.c-documented .num { color: var(--t1); }
+details.pair.c-tier2 .num { color: var(--t2); }
+details.pair.c-tier3 .num { color: var(--t3); }
+details.pair.c-tier4 .num { color: var(--t4); }
+
+.finding, .finding.pred { border-left-width: 1px; border-left-color: var(--line); }
+.finding .dir { font-weight: 600; }
+
+/* summary line markers: plain text arrows instead of a drawn chevron */
+.car { border: 0; width: auto; height: auto; transform: none; color: var(--ink-3); font-size: 12px; line-height: 1; }
+.car::before { content: "Show"; }
+details[open] > summary > .car { transform: none; }
+details[open] > summary > .car::before { content: "Hide"; }
+details.pair > summary { grid-template-columns: 30px minmax(0, 1fr) auto; }
+
+.badge { border-radius: 3px; }
+.fchip { border-radius: 4px; }
+a.pref { border-radius: 3px; }
+svg.matrix .cell rect { rx: 2; }

@@ -1,0 +1,30 @@
+{% macro cites(ns) %}{% if ns %}<sup class="cite">{% for n in ns %}<a href="#src-{{ n }}" title="Source {{ n }}">[{{ n }}]</a>{% endfor %}</sup>{% endif %}{% endmacro %}
+{% macro sent(x) -%}
+  <span class="sent">{{ x.text|linkpairs(digest) }}</span><span class="dot {{ 'ai' if x.mode == 'biomistral' else 'tpl' }}" title="{{ 'Written by the language model and checked against the findings' if x.mode == 'biomistral' else 'Template sentence built from the findings' }}"></span>{{ cites(x.cites) }}
+{%- endmacro %}
+{#- The summary reads as a short briefing in connected paragraphs, no section labels:
+      1 what was analysed and what is documented   2 the mechanisms found, each followed by what the cited rule concludes from it
+      3 what the pair-specific literature says (quoted, never generated)   4 what is missing, and the permitted "no record" statement.
+    Every sentence is either model-written and checked against the findings, or a template sentence built from them. -#}
+{% set by = {} %}{% for x in summary.sentences %}{% set _ = by.update({x.group: x}) %}{% endfor %}
+{% set mechs = [] %}
+{% for x in summary.sentences if x.group.startswith('mech') or x.group.startswith('infer') %}{% if x.group != 'mechanism' %}{% set _ = mechs.append(x) %}{% endif %}{% endfor %}
+{% set p1 = ['scope', 'tally', 'documented']|select('in', by)|list %}
+{% set p3 = ['literature']|select('in', by)|list %}
+{% set efl = [] %}{% for g in digest.groups if g.id == 'effects' %}{% for l in (g.lines or []) %}{% set _ = efl.append(l) %}{% endfor %}{% endfor %}
+{% set p5 = ['other', 'absent', 'gaps']|select('in', by)|list %}
+<div id="narrative" class="narrative">
+  <div class="prose">
+    {% if p1 %}<p>{% for k in p1 %}{{ sent(by[k]) }} {% endfor %}</p>{% endif %}
+    {% if mechs %}<p>{% for x in mechs %}{{ sent(x) }} {% endfor %}</p>{% endif %}
+    {% if 'effects' in by %}<p>{{ sent(by['effects']) }}</p>
+    <div class="efflines">{% for l in efl %}<details class="effline"><summary><a class="pairlink" href="#pair-{{ l.idx }}" data-goto="{{ l.idx }}">{{ l.label }}</a><span class="eh">{{ l.headline }}</span><span class="badge b-eff" title="Effect grade {{ l.grade }}">{{ l.grade }}</span><span class="esrc">{{ l.source }}{{ cites(l.cites) }}</span></summary><div class="effbody"><div class="verbatim">“{{ l.text }}”</div><p class="small">Quoted from the source. This line names what is affected, not how likely or how severe it is, and it does not change a tier.</p></div></details>{% endfor %}</div>{% endif %}
+    {% if p3 %}<p>{% for k in p3 %}{{ sent(by[k]) }} {% endfor %}</p>{% endif %}
+    {% if p5 %}<p>{% for k in p5 %}{{ sent(by[k]) }} {% endfor %}</p>{% endif %}
+  </div>
+  <p class="provline" id="skimlabel">
+    {% if summary.rewritten %}<span><span class="dot ai"></span> written by the language model and checked against the findings ({{ summary.rewritten }} of {{ summary.total }} statements)</span><span><span class="dot tpl"></span> template sentence</span>
+    {% else %}<span><span class="dot tpl"></span> template sentences, built directly from the findings</span><span class="spin" id="skimwait"></span>{% endif %}
+    <span>A tier states how good the evidence is, not how severe an interaction is.</span>
+  </p>
+</div>

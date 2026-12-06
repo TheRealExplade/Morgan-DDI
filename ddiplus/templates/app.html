@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DDI Evidence Report</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="banner">Research prototype — not for clinical use. <small>Absence of a finding is never evidence that a combination is free of risk.</small></div>
+
+<main id="home" class="home">
+  <div class="home-top">
+    <h1 class="title">Drug interaction evidence</h1>
+  </div>
+
+  <div class="home-mid">
+    <div class="field" id="field">
+      <div class="tokens"><span id="chips"></span><input id="drugbox" type="text" placeholder="Add a drug" aria-label="Add a drug" autocomplete="off" spellcheck="false"></div>
+      <button class="btn" id="analyse" type="button" disabled>Analyse</button>
+      <div class="suggest" id="suggest" hidden></div>
+    </div>
+    <p class="hint" id="pairhint">Add at least two drugs, up to eight. Press Enter to add a name.</p>
+  </div>
+
+  <div class="home-bot">
+    <span class="small">Try</span>
+    <button class="fchip" type="button" data-example="warfarin, fluconazole, triazolam, econazole, apixaban">Five drugs</button>
+    <button class="fchip" type="button" data-example="econazole, triazolam">Model-predicted premise</button>
+    <button class="fchip" type="button" data-example="apixaban, fluconazole">Data gap</button>
+    <button class="fchip" type="button" data-example="darunavir, posaconazole">Derived, no record</button>
+  </div>
+</main>
+
+<main id="result" class="wrap" hidden>
+  <div id="report"></div>
+</main>
+
+<script src="/static/app.js"></script>
+</body>
+</html>
