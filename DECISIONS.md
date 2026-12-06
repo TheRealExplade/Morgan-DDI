@@ -576,3 +576,17 @@ The TDC dataset page (https://tdcommons.ai/single_pred_tasks/adme/, accessed 4 D
 **Reach (unvalidated hypotheses).** CYP2C9: 25 accepted predicted inhibitor claims from the whole-table model; 5 partners with an independent retrieved substrate premise (as the protocol expected); undocumented pairs a rule on CYP2C9 acts on: 93 before, 76 new pairs after, all rule R-007, 70 of them with a predicted drug that was not previously characterised. CYP1A2: 97 claims; 11 partners; 134 before; 714 new pairs after (R-007), 588 with a previously uncharacterised drug. No interaction is claimed for any of these pairs. Nothing was written to the store, the rules or any release file.
 
 **Deviations.** None from the plan. The step 3 design was this entry's counterpart in the protocol (section 8); the reach count is new code and has no committed counterpart to reproduce, so it has no regression check beyond its unit-level behaviour. The summary JSON's `a7_audit_all_passed` is true by construction: `audit_fit` raises on any violation. Wall time: CYP2C9 about 70 minutes, CYP1A2 about 60 minutes.
+
+## 2026-12-06 — P1 expansion E2: the four unrun split-dependence fits, run late (RECORDED DEVIATION)
+
+The split-dependence sub-study of E2 did not run on 2026-12-05: the six-hour hard stop arrived after a two-hour machine stall. They were run on 2026-12-06 with the existing runner (`python -m ddi.evalh.p1_expansion_e2 late`), under Amendment 1 of `docs/protocols/P1_expansion_E2.md` (committed `9fd7a9a`). Nothing else changed: design hash `076f3b22e1e1a5426d7ba19964c7fa23964bffbffe47d7596ff23f509c50ead0`, protocol hash `0350cb4582ba9aee8de16f0cd8800c49532cfbfdaeb78714213abdf0b9779a39`. Earlier E2 files are untouched; the late run wrote new `_late` files only.
+
+Result, from `results/p1_expansion_e2_cyp2d6_summary_late.json`:
+- Q1 (both folds) is identical to the earlier summary: "not explained by volume".
+- Q2 split-only passes by subsample size: 25% = 5, 50% = 2, 100% (from E1) = 3. The rule needs p100 >= p50 >= p25. With p25 = 5 and p100 = 3 it cannot be satisfied whatever the remaining verdicts are (none remain: `q2_pending_fits` = 0). The rule's own residual label applies: **"not shown to shrink with volume"**. No replacement label was invented.
+- CYP2D6 stays not admitted (split-dependent).
+
+SHA-256 of the new artefacts:
+- `results/p1_expansion_e2_cyp2d6_runs_late.csv` d26cd6bb2d4dda6e29680deacf911dabaefc529ef18399200c136b4678a410d2
+- `results/p1_expansion_e2_cyp2d6_summary_late.json` be8389aae7572f20c6b877efc0fe60ec0274fc0cc5ca37f3c893ca35da8c0d90
+- `results/p1_expansion_e2_cyp2d6_figure_data_late.csv` cfb186fbd8499fad9b6413db8732839736275264df4ebbcb229ac778cc118ecc
