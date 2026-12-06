@@ -612,3 +612,17 @@ SHA-256 (`results/p1_expansion_step3_cyp2c19_` prefix):
 - `p1_gate.csv` 2dcc026d809dd53b81ba7cea33d6de54c1261c3f0f3bb929961e208a6ef783a1
 - `reach.json` 0c9a199077dc654914e79df5ddc13b94ddeee13f1dd31209c9b967040e8c0b87
 - `summary.json` 600db244835ca7d4157dc3f4f9b37ffafcb59b99fbf4053f55fce41d6392bafb
+
+## 2026-12-06 — P1 expansion model artefacts (Job 4): final pooled models for CYP2D6, CYP2C9, CYP2C19, CYP1A2
+
+No fitted expansion model had been saved outside the step-3 cache, so each was taken from the S0 cell of step 3 (the pooled fit on the whole table at the committed settings and seed 20261123), copied to `models/p1-expansion-<enzyme>-v1/` with `provenance.json`, `evaluation.json` and `SHA256SUMS`. No selection, threshold or setting was changed. CYP2D6 needed one fresh S0 fit (ensemble family, 258 emitted); the other three reused the step-3 S0 artefacts. For every enzyme the S0 fit matches the committed E1 committed-split fit in emitted count and selected family (`matches_e1_committed_fit` true in the manifest). The depth-3 graph model is not bit-for-bit repeatable, so a refit can differ slightly.
+
+Models are NOT in git (`models/` is untracked). Only the builder `ddi/evalh/p1_expansion_artifacts.py` and the manifest `results/p1_expansion_model_artefacts.json` (hashes, provenance: protocol hash, ChEMBL export hash, Veith file hash, settings, seed, git sha) are committed. CYP2D6 is stored with `eligible_for_rule_hypotheses` false and labelled split-dependent, not admitted, for reference only. Verify with `python -m ddi.evalh.p1_expansion_artifacts verify`.
+
+`model.joblib` SHA-256:
+- CYP2D6 91e4954b5220d84d5568266edfb5789a2df5cf96e95efaead570a52810d277e0
+- CYP2C9 8327f471fffd007a87094b99846c89a7017ada466dbb5c57233e6e16d553efd6
+- CYP2C19 d806e8a2c7d7d509d12eb426ebbaa63ef30e195f20ffbaa3ea25676a95af37b2
+- CYP1A2 6c2c726d1e4fb0049c4d61a013e9d028d80b1e1721d1998509c3fbc38a06ee24
+
+Hashes of `provenance.json` and `evaluation.json` are in the manifest.

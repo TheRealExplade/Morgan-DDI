@@ -1,0 +1,189 @@
+{
+  "models_are_not_in_git": true,
+  "artefacts": {
+    "cyp2d6": {
+      "path": "models/p1-expansion-cyp2d6-v1",
+      "sha256": {
+        "evaluation.json": "44bf91a621603281f785923c3c5078a7ac402b5b858e9709176fda643999ccf2",
+        "model.joblib": "91e4954b5220d84d5568266edfb5789a2df5cf96e95efaead570a52810d277e0",
+        "provenance.json": "a61c619506298917a9d01a55e10917f3781ad886129b051d3ddcaeb9679650e8"
+      },
+      "provenance": {
+        "built": "2026-12-06",
+        "enzyme": "cyp2d6",
+        "git_sha": "07aa073d47eee09bbe1a2462f87fe5b598362140",
+        "protocol_sha256": "0350cb4582ba9aee8de16f0cd8800c49532cfbfdaeb78714213abdf0b9779a39",
+        "chembl_export_sha256": "fb3c4b43bf9f547eeeca77f89477be038702dbf14102260baec2c042a3f68d90",
+        "veith_file_sha256": "0db6dcb8a30d2961fd533cc69e910df1fde7b694d87a869f929e8bc725ca39c1",
+        "settings": "committed stage-4 family set (descriptor, RF, XGBoost, RBF SVM, D-MPNN depth 3 and 5, ensemble); validation-selected family, Platt calibrator and threshold; scaffold split seed 20261123; model, calibrator and graph seeds 20261123; gate unchanged",
+        "selected_family": "ensemble",
+        "threshold": 0.5531567790640427,
+        "gate_on_its_own_test_fold": {
+          "emitted": 258,
+          "precision": 0.7674418604651163,
+          "precision_lower": 0.7092078525549934,
+          "ap_gain_over_descriptor_lower": 0.1538368931717356,
+          "gate_pass": true
+        },
+        "chembl_only_test": {
+          "n": 781,
+          "n_in_domain": 690,
+          "auroc_in_domain": 0.8375473684210526,
+          "auprc_in_domain": 0.6963179476247482,
+          "emitted": 87,
+          "accepted_precision": 0.8160919540229885
+        },
+        "screen_only_test": {
+          "n": 2432,
+          "n_in_domain": 2256,
+          "auroc_in_domain": 0.821620496036874,
+          "auprc_in_domain": 0.5851190534130457,
+          "emitted": 171,
+          "accepted_precision": 0.7426900584795322
+        },
+        "label": "split-dependent: not admitted; stored for reference only",
+        "wired": "not admitted (split-dependent); never wired",
+        "graph_model_note": "the depth-3 graph model is not bit-for-bit repeatable; a refit can differ slightly"
+      },
+      "matches_e1_committed_fit": true
+    },
+    "cyp2c9": {
+      "path": "models/p1-expansion-cyp2c9-v1",
+      "sha256": {
+        "evaluation.json": "5e057a0822ab5f2f17f2028b15b868e0688bebc8717262c770003f68b3771694",
+        "model.joblib": "8327f471fffd007a87094b99846c89a7017ada466dbb5c57233e6e16d553efd6",
+        "provenance.json": "83a10f95a0400cb66d1cc661069b3903fdc9d3c3ed8e2c99cf3a35db19ec6a42"
+      },
+      "provenance": {
+        "built": "2026-12-06",
+        "enzyme": "cyp2c9",
+        "git_sha": "07aa073d47eee09bbe1a2462f87fe5b598362140",
+        "protocol_sha256": "0350cb4582ba9aee8de16f0cd8800c49532cfbfdaeb78714213abdf0b9779a39",
+        "chembl_export_sha256": "73fb0f4ad74db20cc146945c5865678b1d4d3aa5d8b33f7bcab1d15f164b3a88",
+        "veith_file_sha256": "7a9e96c1f1040d00c435ca75a3cf808ade045d3b06fd2f7aafc735cc876e8735",
+        "settings": "committed stage-4 family set (descriptor, RF, XGBoost, RBF SVM, D-MPNN depth 3 and 5, ensemble); validation-selected family, Platt calibrator and threshold; scaffold split seed 20261123; model, calibrator and graph seeds 20261123; gate unchanged",
+        "selected_family": "graph",
+        "threshold": 0.6492536136993325,
+        "gate_on_its_own_test_fold": {
+          "emitted": 537,
+          "precision": 0.8435754189944135,
+          "precision_lower": 0.7957661561801485,
+          "ap_gain_over_descriptor_lower": 0.15687163190727454,
+          "gate_pass": true
+        },
+        "chembl_only_test": {
+          "n": 827,
+          "n_in_domain": 730,
+          "auroc_in_domain": 0.7899175739630205,
+          "auprc_in_domain": 0.6539885695787404,
+          "emitted": 97,
+          "accepted_precision": 0.711340206185567
+        },
+        "screen_only_test": {
+          "n": 2409,
+          "n_in_domain": 2256,
+          "auroc_in_domain": 0.8927775128890292,
+          "auprc_in_domain": 0.8215027337050124,
+          "emitted": 440,
+          "accepted_precision": 0.8727272727272727
+        },
+        "label": "passes the gate with screen help",
+        "wired": "behind DDI_P1_EXPANSION on branch research/p1-expansion-wired only",
+        "graph_model_note": "the depth-3 graph model is not bit-for-bit repeatable; a refit can differ slightly"
+      },
+      "matches_e1_committed_fit": true
+    },
+    "cyp2c19": {
+      "path": "models/p1-expansion-cyp2c19-v1",
+      "sha256": {
+        "evaluation.json": "624acf4980251a3ededb872fa06a5e4475a4ab95ff4d2eed1c9372884511d951",
+        "model.joblib": "d806e8a2c7d7d509d12eb426ebbaa63ef30e195f20ffbaa3ea25676a95af37b2",
+        "provenance.json": "12953e3e2d92d41be1b9ef114331515fe406bb05375c47d07e15ab8800ece523"
+      },
+      "provenance": {
+        "built": "2026-12-06",
+        "enzyme": "cyp2c19",
+        "git_sha": "07aa073d47eee09bbe1a2462f87fe5b598362140",
+        "protocol_sha256": "0350cb4582ba9aee8de16f0cd8800c49532cfbfdaeb78714213abdf0b9779a39",
+        "chembl_export_sha256": "b118197c73f69db141284690bc3521bebb98731dc4ced673e223b3d96b053a40",
+        "veith_file_sha256": "53407bd5b4d126b26c5201ecceaf35b4fc4b43a3d31ee1f67f3629587d032d13",
+        "settings": "committed stage-4 family set (descriptor, RF, XGBoost, RBF SVM, D-MPNN depth 3 and 5, ensemble); validation-selected family, Platt calibrator and threshold; scaffold split seed 20261123; model, calibrator and graph seeds 20261123; gate unchanged",
+        "selected_family": "graph",
+        "threshold": 0.5007326514552191,
+        "gate_on_its_own_test_fold": {
+          "emitted": 1165,
+          "precision": 0.76137339055794,
+          "precision_lower": 0.7288835784313725,
+          "ap_gain_over_descriptor_lower": 0.11736518071726865,
+          "gate_pass": true
+        },
+        "chembl_only_test": {
+          "n": 562,
+          "n_in_domain": 496,
+          "auroc_in_domain": 0.6807477678571429,
+          "auprc_in_domain": 0.46952319980400137,
+          "emitted": 119,
+          "accepted_precision": 0.5378151260504201
+        },
+        "screen_only_test": {
+          "n": 2367,
+          "n_in_domain": 2197,
+          "auroc_in_domain": 0.8762147716229348,
+          "auprc_in_domain": 0.8366182719769405,
+          "emitted": 1046,
+          "accepted_precision": 0.7868068833652008
+        },
+        "label": "passes the gate with screen help",
+        "wired": "behind DDI_P1_EXPANSION on branch research/p1-expansion-wired only",
+        "graph_model_note": "the depth-3 graph model is not bit-for-bit repeatable; a refit can differ slightly"
+      },
+      "matches_e1_committed_fit": true
+    },
+    "cyp1a2": {
+      "path": "models/p1-expansion-cyp1a2-v1",
+      "sha256": {
+        "evaluation.json": "464d0072bdd5b0eff0c51b5faf76bfa8f3da551a3e5b7a26ea90ba9aa35d7f43",
+        "model.joblib": "6c2c726d1e4fb0049c4d61a013e9d028d80b1e1721d1998509c3fbc38a06ee24",
+        "provenance.json": "91e45b847933ca6bf9280a44b51c0bd4b700e650a9103dc15eb417eeaea69a99"
+      },
+      "provenance": {
+        "built": "2026-12-06",
+        "enzyme": "cyp1a2",
+        "git_sha": "07aa073d47eee09bbe1a2462f87fe5b598362140",
+        "protocol_sha256": "0350cb4582ba9aee8de16f0cd8800c49532cfbfdaeb78714213abdf0b9779a39",
+        "chembl_export_sha256": "74c146a604627c362a63ebaff8976d001a1f08ea67847ff6b7cf0c378c47512d",
+        "veith_file_sha256": "222c06b5503d88aac1f74765587035b93028299fc89d011923886abb27349a9b",
+        "settings": "committed stage-4 family set (descriptor, RF, XGBoost, RBF SVM, D-MPNN depth 3 and 5, ensemble); validation-selected family, Platt calibrator and threshold; scaffold split seed 20261123; model, calibrator and graph seeds 20261123; gate unchanged",
+        "selected_family": "ensemble",
+        "threshold": 0.5017115455749391,
+        "gate_on_its_own_test_fold": {
+          "emitted": 1311,
+          "precision": 0.8161708619374524,
+          "precision_lower": 0.7804891102010425,
+          "ap_gain_over_descriptor_lower": 0.06328602293974757,
+          "gate_pass": true
+        },
+        "chembl_only_test": {
+          "n": 703,
+          "n_in_domain": 632,
+          "auroc_in_domain": 0.885351207931853,
+          "auprc_in_domain": 0.782493581943246,
+          "emitted": 223,
+          "accepted_precision": 0.6816143497757847
+        },
+        "screen_only_test": {
+          "n": 2533,
+          "n_in_domain": 2351,
+          "auroc_in_domain": 0.9131058657313383,
+          "auprc_in_domain": 0.9131438037495119,
+          "emitted": 1088,
+          "accepted_precision": 0.84375
+        },
+        "label": "passes the gate with screen help",
+        "wired": "behind DDI_P1_EXPANSION on branch research/p1-expansion-wired only",
+        "graph_model_note": "the depth-3 graph model is not bit-for-bit repeatable; a refit can differ slightly"
+      },
+      "matches_e1_committed_fit": true
+    }
+  }
+}
