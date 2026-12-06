@@ -1,0 +1,2115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DDI evidence report — apixaban × econazole × fluconazole × triazolam × warfarin</title>
+<style>/* Evidence report. One stylesheet, inlined into downloaded reports, so it must not load anything.
+   Colour encodes the evidence tier only, never severity. */
+:root {
+  --bg: #f6f7f9; --surface: #ffffff; --surface-2: #f1f3f6; --ink: #16191f; --ink-2: #4a5160; --ink-3: #7a8191;
+  --line: #e2e5ea; --line-2: #cfd4dc; --accent: #2747c9;
+  --t1: #2f5bd3; --t1-bg: #e8eefc; --t2: #0f8a7e; --t2-bg: #e3f5f2; --t3: #7a4bd1; --t3-bg: #f0eafc;
+  --t4: #b7791f; --t4-bg: #fbf2e1; --sup: #5b6678; --sup-bg: #eceff3; --lit: #8a8f98; --lit-bg: #f1f2f4;
+  --none: #c4c9d2; --none-bg: #f5f6f8; --banner: #1d2230; --banner-ink: #f3f4f7; --err: #9b2c2c; --err-bg: #fbeeee;
+  --serif: ui-serif, "Iowan Old Style", "Charter", Georgia, serif;
+  --sans: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+  --mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+  --r: 10px; --content: 1180px;
+  --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s5: 24px; --s6: 32px; --s7: 48px; --h-btn: 40px; --h-sm: 32px; --h-chip: 30px;
+}
+@media screen and (prefers-color-scheme: dark) {
+  :root {
+    --bg: #12141a; --surface: #1a1d25; --surface-2: #222631; --ink: #eceef3; --ink-2: #b3b9c6; --ink-3: #868d9c;
+    --line: #2c313d; --line-2: #3a404e; --accent: #8ea4ff;
+    --t1: #7f9df0; --t1-bg: #1f2a47; --t2: #4cc2b4; --t2-bg: #15332f; --t3: #ad8cf0; --t3-bg: #2b2245;
+    --t4: #e0a94c; --t4-bg: #3a2d16; --sup: #9aa5b8; --sup-bg: #262b36; --lit: #9095a0; --lit-bg: #24272e;
+    --none: #4a505d; --none-bg: #1e2129; --banner: #0b0c10; --err: #f0a3a3; --err-bg: #3a1d1d;
+  }
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--surface); color: var(--ink); font: 15px/1.55 var(--sans); -webkit-font-smoothing: antialiased; }
+[hidden] { display: none !important; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+button { font: inherit; }
+code, .mono { font-family: var(--mono); font-size: .86em; }
+.small { font-size: 13px; color: var(--ink-2); }
+.muted { color: var(--ink-3); }
+.spacer { flex: 1; }
+.r { text-align: right; }
+.eyebrow, .kicker { font-size: 11.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-3); font-weight: 700; }
+
+.banner { position: sticky; top: 0; z-index: 50; background: var(--banner); color: var(--banner-ink); padding: 8px 20px; font-weight: 600; font-size: 13px; display: flex; gap: 14px; align-items: center; flex-wrap: wrap; }
+.banner small { font-weight: 400; opacity: .7; font-size: 13px; }
+
+/* ---------- buttons, chips, inputs ---------- */
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: var(--s2); height: var(--h-btn); padding: 0 var(--s5); border-radius: 10px; border: 1px solid var(--ink); background: var(--ink); color: var(--bg); font: 600 14px/1 var(--sans); cursor: pointer; white-space: nowrap; transition: background .12s, border-color .12s, opacity .12s; }
+.btn:hover:not(:disabled) { opacity: .88; }
+.btn:active:not(:disabled) { transform: translateY(1px); }
+.btn:disabled { opacity: .35; cursor: default; }
+.btn.ghost { background: var(--surface); color: var(--ink); border-color: var(--line-2); font-weight: 500; }
+.btn.ghost:hover:not(:disabled) { opacity: 1; background: var(--surface-2); border-color: var(--ink-3); }
+.btn.text { background: transparent; border-color: transparent; color: var(--ink-2); font-weight: 500; }
+.btn.text:hover:not(:disabled) { opacity: 1; background: var(--surface-2); color: var(--ink); }
+.btn.small { height: var(--h-sm); padding: 0 var(--s3); font-size: 13px; border-radius: 8px; }
+.btngroup { display: inline-flex; }
+.btngroup .btn { border-radius: 0; margin-left: -1px; position: relative; }
+.btngroup .btn:first-child { border-radius: 8px 0 0 8px; margin-left: 0; }
+.btngroup .btn:last-child { border-radius: 0 8px 8px 0; }
+.btngroup .btn:hover { z-index: 1; }
+.fchip { display: inline-flex; align-items: center; height: var(--h-chip); padding: 0 var(--s3); border: 1px solid var(--line); background: var(--surface); color: var(--ink-2); border-radius: 999px; font-size: 13px; cursor: pointer; white-space: nowrap; transition: border-color .12s, color .12s, background .12s; }
+.fchip:hover { border-color: var(--ink-3); color: var(--ink); }
+.fchip.on { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.row { display: flex; flex-wrap: wrap; gap: var(--s2); align-items: center; }
+.chip { display: inline-flex; align-items: center; gap: var(--s2); height: 34px; background: var(--surface-2); border: 1px solid var(--line); border-radius: 8px; padding: 0 var(--s2) 0 var(--s3); font-weight: 600; font-size: 14.5px; }
+.chip button { display: grid; place-items: center; width: 20px; height: 20px; border: 0; border-radius: 5px; background: none; color: var(--ink-3); cursor: pointer; font-size: 16px; line-height: 1; padding: 0; }
+.chip button:hover { background: var(--line); color: var(--ink); }
+select { height: var(--h-chip); border: 1px solid var(--line); background: var(--surface); color: var(--ink); border-radius: 8px; padding: 0 var(--s2); font-size: 13px; }
+
+/* ---------- home (input page): the field sits at the exact centre, the hint directly under it ---------- */
+.home { min-height: calc(100vh - 38px); display: grid; grid-template-rows: 1fr auto 1fr; justify-items: center; padding: var(--s6) var(--s4); background: var(--bg); }
+.home-top { align-self: end; text-align: center; padding-bottom: var(--s6); }
+h1.title { font: 600 clamp(30px, 4.4vw, 44px)/1.12 var(--serif); letter-spacing: -.02em; margin: var(--s2) 0 0; }
+.home-mid { width: min(720px, 100%); }
+.field { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--s3); align-items: center; background: var(--surface); border: 1.5px solid var(--line-2); border-radius: 16px; padding: var(--s3) var(--s3) var(--s3) var(--s4); box-shadow: 0 10px 34px -20px rgba(0, 0, 0, .45); transition: border-color .12s, box-shadow .12s; }
+.field:focus-within { border-color: var(--accent); box-shadow: 0 10px 34px -18px rgba(39, 71, 201, .45); }
+.field .btn { height: 44px; padding: 0 var(--s5); border-radius: 11px; font-size: 15px; }
+.tokens { display: flex; flex-wrap: wrap; gap: var(--s2); align-items: center; min-width: 0; min-height: 44px; }
+#chips { display: contents; }
+#drugbox { flex: 1; min-width: 140px; height: 34px; border: 0; outline: 0; background: none; color: var(--ink); font: inherit; font-size: 17px; padding: 0; }
+#drugbox::placeholder { color: var(--ink-3); }
+.suggest { position: absolute; left: 0; right: 0; top: calc(100% + var(--s2)); background: var(--surface); border: 1px solid var(--line); border-radius: 12px; box-shadow: 0 16px 40px -18px rgba(0, 0, 0, .5); z-index: 20; overflow: hidden; padding: var(--s1); }
+.suggest div { padding: 9px var(--s3); border-radius: 8px; cursor: pointer; display: flex; justify-content: space-between; gap: var(--s3); }
+.suggest div:hover, .suggest div.on { background: var(--surface-2); }
+.suggest .note { color: var(--ink-3); font-size: 13px; }
+.hint { font-size: 13.5px; color: var(--ink-3); text-align: center; margin: var(--s3) 0 0; min-height: 1.5em; }
+.home-bot { align-self: start; display: flex; flex-wrap: wrap; gap: var(--s2); align-items: center; justify-content: center; padding-top: var(--s7); }
+
+/* ---------- report page ---------- */
+.wrap { width: min(var(--content), calc(100vw - 40px)); margin: 0 auto; padding: 0 0 40px; }
+header.rh { padding: var(--s4) 0 var(--s5); }
+.rh-bar { display: flex; align-items: center; gap: var(--s1); margin: 0 calc(var(--s3) * -1) var(--s6); }
+.rh-bar .btn:first-child { padding-left: var(--s3); }
+.rh > .kicker, .heroNames, .metaline, .rh-actions { max-width: 860px; }
+.heroNames { font: 600 clamp(28px, 4.6vw, 46px)/1.14 var(--serif); letter-spacing: -.02em; margin: var(--s2) 0 var(--s4); }
+.heroNames .x { color: var(--ink-3); font-weight: 400; margin: 0 .1em; }
+.metaline { color: var(--ink-2); font-size: 14px; display: flex; gap: var(--s1) var(--s5); flex-wrap: wrap; }
+.metaline b { color: var(--ink); font-variant-numeric: tabular-nums; }
+.metaline .warn a { color: var(--t4); font-weight: 600; }
+.rh-actions { display: flex; align-items: center; gap: var(--s3); margin-top: var(--s5); }
+.rh-actions .lbl { font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-3); font-weight: 600; }
+.err { background: var(--err-bg); color: var(--err); border-radius: var(--r); padding: var(--s4) var(--s5); margin: var(--s2) 0 var(--s5); }
+
+/* ---------- collapsible sections ---------- */
+details.sec { border-top: 1px solid var(--line); }
+details.sec > summary, details.pair > summary { list-style: none; cursor: pointer; }
+details.sec > summary::-webkit-details-marker, details.pair > summary::-webkit-details-marker { display: none; }
+details.sec > summary { display: flex; align-items: baseline; gap: var(--s4); padding: var(--s5) 0; }
+details.sec > summary h2 { margin: 0; font: 700 13px/1 var(--sans); letter-spacing: .14em; text-transform: uppercase; color: var(--ink-2); }
+details.sec > summary .hint { margin: 0; font-size: 13px; color: var(--ink-3); flex: 1; min-width: 0; text-align: left; min-height: 0; }
+details.sec > summary:hover h2 { color: var(--ink); }
+.car { margin-left: auto; width: 9px; height: 9px; border-right: 2px solid var(--ink-3); border-bottom: 2px solid var(--ink-3); transform: rotate(-45deg); transition: transform .15s; flex: none; align-self: center; }
+details[open] > summary > .car { transform: rotate(45deg); }
+.secbody { padding: 0 0 var(--s6); }
+details.sec > summary:focus-visible, details.pair > summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 6px; }
+
+/* ---------- badges ---------- */
+.badge { display: inline-flex; align-items: center; gap: 4px; font-size: 11.5px; font-weight: 600; padding: 2px 8px; border-radius: 999px; white-space: nowrap; border: 1px solid transparent; }
+.b-t1 { color: var(--t1); background: var(--t1-bg); } .b-t2 { color: var(--t2); background: var(--t2-bg); }
+.b-t3 { color: var(--t3); background: var(--t3-bg); } .b-t4 { color: var(--t4); background: var(--t4-bg); }
+.b-sup { color: var(--sup); background: var(--sup-bg); border: 1px dashed var(--sup); }
+.b-lit { color: var(--lit); background: var(--lit-bg); border: 1px dotted var(--lit); }
+.b-none { color: var(--ink-3); background: var(--none-bg); }
+.b-pred { color: var(--t3); background: var(--t3-bg); } .b-ret, .b-ok { color: var(--t2); background: var(--t2-bg); }
+.badges { display: inline-flex; gap: 5px; flex-wrap: wrap; }
+
+/* ---------- summary prose ---------- */
+.prose { max-width: 820px; font: 18px/1.72 var(--serif); }
+.prose p { margin: 0 0 16px; }
+.dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin: 0 2px 0 5px; vertical-align: 1px; }
+.dot.ai { background: var(--accent); } .dot.tpl { border: 1.5px solid var(--ink-3); }
+sup.cite { font: 600 10.5px var(--sans); margin-left: 2px; } sup.cite a { padding: 0 1px; }
+a.pref { font: 12.5px var(--sans); border: 1px solid var(--line); border-radius: 999px; padding: 1px 8px; color: var(--ink-2); white-space: nowrap; }
+a.pref:hover { border-color: var(--accent); color: var(--accent); text-decoration: none; }
+.provline { font: 12.5px var(--sans); color: var(--ink-3); display: flex; gap: 6px 16px; flex-wrap: wrap; align-items: center; max-width: 820px; }
+a.pairlink { color: inherit; border-bottom: 1px dotted var(--ink-3); }
+a.pairlink:hover { color: var(--accent); border-color: var(--accent); text-decoration: none; }
+figure.quote { margin: 0 0 var(--s4); padding: 0; border: 0; background: none; }
+figure.quote blockquote { margin: 0; padding: var(--s1) 0 var(--s1) var(--s4); border-left: 3px solid var(--line-2); font: italic 16px/1.65 var(--serif); color: var(--ink-2); }
+figure.quote figcaption { margin: var(--s2) 0 0 var(--s4); font: 12.5px var(--sans); color: var(--ink-3); }
+details.inner { margin-top: 10px; }
+details.inner > summary { cursor: pointer; font-size: 13px; color: var(--ink-3); }
+details.inner > summary:hover { color: var(--ink); }
+details.bypair p { font: 15px/1.6 var(--serif); margin: 8px 0; max-width: 820px; }
+.factgroup h6 { margin: 12px 0 4px; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); }
+.factgroup ul { margin: 0; padding-left: 18px; font-size: 13.5px; color: var(--ink-2); }
+.spin { color: var(--ink-3); font-size: 12.5px; }
+.spin:not(:empty)::before { content: ""; display: inline-block; width: 9px; height: 9px; margin-right: 6px; border: 2px solid var(--line-2); border-top-color: var(--accent); border-radius: 50%; animation: spin .8s linear infinite; vertical-align: -1px; }
+@keyframes spin { to { transform: rotate(360deg); } }
+
+/* ---------- tables ---------- */
+.tablewrap { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: 14px; }
+th { text-align: left; font-size: 11.5px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); font-weight: 600; padding: 6px 10px; border-bottom: 1px solid var(--line-2); }
+td { padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+
+/* ---------- evidence map ---------- */
+.map { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) 250px; gap: 18px; align-items: start; }
+figure { margin: 0; border: 1px solid var(--line); border-radius: 12px; padding: 12px; background: var(--bg); }
+figcaption { font-size: 12px; color: var(--ink-3); margin-top: 6px; }
+.gl { font-size: 11.5px; color: var(--ink-3); text-transform: uppercase; letter-spacing: .1em; margin: 0 0 4px 2px; }
+svg.net, svg.matrix { width: 100%; height: auto; display: block; margin: 0 auto; font-family: var(--sans); }
+svg.net .hit { stroke: transparent; stroke-width: 14; cursor: pointer; }
+svg.net line.e { stroke-linecap: round; pointer-events: none; }
+svg.net a:hover line.e { stroke-width: 6; }
+svg.net circle.node { fill: var(--surface); stroke: var(--ink); stroke-width: 2; }
+svg.net text { font-size: 12.5px; fill: var(--ink); font-weight: 600; }
+.e-documented { stroke: var(--t1); stroke-width: 4; } .e-tier2 { stroke: var(--t2); stroke-width: 4; }
+.e-tier3 { stroke: var(--t3); stroke-width: 3; stroke-dasharray: 8 5; } .e-tier4 { stroke: var(--t4); stroke-width: 3; stroke-dasharray: 2 5; }
+.e-supplementary { stroke: var(--sup); stroke-width: 2; stroke-dasharray: 6 5; } .e-literature { stroke: var(--lit); stroke-width: 2; stroke-dasharray: 1 5; }
+.e-none { stroke: var(--none); stroke-width: 1.2; }
+svg.sw { vertical-align: middle; flex: none; } svg.sw line { stroke-linecap: round; }
+svg.matrix text { font-size: 12px; fill: var(--ink-2); }
+svg.matrix text.lbl { font-weight: 600; fill: var(--ink); font-size: 11.5px; }
+svg.matrix .cell { cursor: pointer; }
+svg.matrix .cell rect { stroke: var(--bg); stroke-width: 3; rx: 6; }
+svg.matrix .cell:hover rect { stroke: var(--ink); stroke-width: 2; }
+svg.matrix .cell text { font-size: 11px; font-weight: 700; text-anchor: middle; dominant-baseline: central; pointer-events: none; }
+.hatch-bg { fill: var(--sup-bg); } .hatch-ln { stroke: var(--sup); stroke-width: 1.2; opacity: .45; }
+.m-documented rect { fill: var(--t1-bg); } .m-documented text { fill: var(--t1); }
+.m-tier2 rect { fill: var(--t2-bg); } .m-tier2 text { fill: var(--t2); }
+.m-tier3 rect { fill: var(--t3-bg); } .m-tier3 text { fill: var(--t3); }
+.m-tier4 rect { fill: var(--t4-bg); } .m-tier4 text { fill: var(--t4); }
+.m-supplementary rect { fill: url(#hatch); } .m-supplementary text { fill: var(--sup); }
+.m-literature rect { fill: var(--lit-bg); } .m-literature text { fill: var(--lit); }
+.m-none rect { fill: var(--none-bg); } .m-none text { fill: var(--ink-3); }
+.legend h5 { margin: 0 0 8px; font-size: 11.5px; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-3); }
+.legend ul { list-style: none; margin: 0 0 10px; padding: 0; display: grid; gap: 6px; font-size: 12.5px; color: var(--ink-2); }
+.legend li { display: flex; gap: 8px; align-items: center; }
+
+/* ---------- tier cards ---------- */
+.tiers { display: grid; gap: 10px; grid-template-columns: repeat(4, minmax(0, 1fr)); margin: 14px 0; }
+.tier { border: 1px solid var(--line); border-radius: var(--r); padding: 12px 14px; background: var(--surface); display: grid; gap: 6px; align-content: start; }
+.tier.beside { background: var(--surface-2); grid-column: span 1; }
+.tier .th { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.tier .count { font-size: 24px; font-weight: 700; font-variant-numeric: tabular-nums; line-height: 1; }
+.tier b { font-size: 13.5px; }
+.tier p { margin: 0; font-size: 12.5px; line-height: 1.45; color: var(--ink-2); }
+.premises { display: grid; grid-template-columns: auto 1fr; gap: 8px 12px; align-items: center; margin: 4px 0 12px; }
+
+/* ---------- detailed report ---------- */
+.filters { display: flex; gap: var(--s2); flex-wrap: wrap; align-items: center; margin-bottom: var(--s4); }
+details.pair { border: 1px solid var(--line); border-radius: 12px; margin-bottom: var(--s3); background: var(--surface); scroll-margin-top: 52px; }
+details.pair[open] { box-shadow: 0 12px 32px -26px rgba(0, 0, 0, .6); }
+details.pair > summary { display: grid; grid-template-columns: 30px minmax(0, 1fr) 14px; gap: 12px; align-items: center; padding: 13px 16px; border-left: 4px solid var(--none); border-radius: 12px 0 0 12px; }
+details.pair.c-documented > summary { border-left-color: var(--t1); } details.pair.c-tier2 > summary { border-left-color: var(--t2); }
+details.pair.c-tier3 > summary { border-left-color: var(--t3); } details.pair.c-tier4 > summary { border-left-color: var(--t4); }
+details.pair.c-supplementary > summary { border-left: 4px dashed var(--sup); } details.pair.c-literature > summary { border-left: 4px dotted var(--lit); }
+details.pair .num { font: 600 12px var(--mono); color: var(--ink-3); }
+details.pair .head { display: grid; gap: 3px; min-width: 0; }
+details.pair .top { display: flex; gap: 10px; align-items: center; justify-content: space-between; flex-wrap: wrap; }
+details.pair .names { font-weight: 650; font-size: 16px; } details.pair .names i { font-style: normal; color: var(--ink-3); font-weight: 400; margin: 0 4px; }
+details.pair .sum { font-size: 13px; color: var(--ink-2); }
+details.pair > .body { padding: var(--s2) var(--s5) var(--s5) 58px; border-top: 1px solid var(--line); display: grid; gap: var(--s5); }
+details.pair > .body > :first-child { margin-top: 16px; }
+.blk h4 { margin: 0 0 8px; font-size: 11.5px; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-3); display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.blk p { margin: 0 0 6px; }
+.checks { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+.check { border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; font-size: 12.5px; color: var(--ink-3); background: var(--surface); display: grid; gap: 1px; align-content: start; }
+.check b { font-size: 13px; }
+.check.on { border-color: transparent; }
+.check.on.c-doc { background: var(--t1-bg); } .check.on.c-doc b { color: var(--t1); }
+.check.on.c-mech { background: var(--t2-bg); } .check.on.c-mech b { color: var(--t2); }
+.check.on.c-mech.pred { background: var(--t3-bg); } .check.on.c-mech.pred b { color: var(--t3); }
+.check.on.c-sup { background: var(--sup-bg); } .check.on.c-sup b { color: var(--sup); }
+.check.on.c-lit { background: var(--lit-bg); } .check.on.c-lit b { color: var(--ink-2); }
+.tierline { margin: 3px 0; }
+.absence p { margin: 0 0 4px; font-weight: 600; }
+.finding { border: 1px solid var(--line); border-left: 4px solid var(--t2); border-radius: 8px; padding: 12px 14px; background: var(--surface); margin-bottom: 8px; }
+.finding.pred { border-left-color: var(--t3); }
+.fhead { display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; align-items: center; margin-bottom: 2px; }
+.finding .dir { font-weight: 700; font-size: 15px; } .finding .dir .arr { color: var(--ink-3); margin: 0 6px; }
+.premise { display: grid; grid-template-columns: auto 1fr; gap: 3px 10px; padding: 8px 0; border-top: 1px solid var(--line); font-size: 13.5px; margin-top: 6px; align-items: start; }
+.premise + .premise { margin-top: 0; }
+.premise .src { grid-column: 2; font: 12px var(--mono); color: var(--ink-3); }
+.verbatim { font-family: var(--serif); font-size: 14.5px; border-left: 3px solid var(--line-2); padding: 2px 0 2px 12px; margin: 6px 0; }
+.beside { background: var(--surface-2); border: 1px dashed var(--line-2); border-radius: var(--r); padding: 14px 16px; }
+.subblk + .subblk { margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--line); }
+.route { margin: 6px 0; }
+.passage { padding: 8px 0; border-top: 1px solid var(--line); } .passage:first-of-type { border-top: 0; }
+.passage .meta { font-size: 12px; color: var(--ink-3); }
+.narr ul { margin: 8px 0 0; padding-left: 18px; font-size: 13.5px; } .narr li { margin: 4px 0; }
+.why ul { margin: 0; padding-left: 18px; font-size: 13.5px; color: var(--ink-2); } .why li { margin: 3px 0; }
+.cov { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 6px; }
+pre.json { font: 11.5px/1.45 var(--mono); background: var(--surface-2); padding: 10px; border-radius: 8px; max-height: 280px; overflow: auto; white-space: pre-wrap; word-break: break-word; }
+
+/* ---------- sources ---------- */
+ol.refs { margin: 0 0 14px; padding-left: 26px; font-size: 13.5px; columns: 2; column-gap: 36px; }
+ol.refs li { margin: 0 0 9px; padding-left: 4px; break-inside: avoid; scroll-margin-top: 56px; }
+ol.refs li:target, ol.refs li.flash { background: var(--t1-bg); border-radius: 6px; }
+
+.foot { font-size: 12.5px; color: var(--ink-3); border-top: 1px solid var(--line); padding: 18px 0 20px; max-width: 860px; }
+
+/* ---------- responsive ---------- */
+@media (max-width: 1080px) { .map { grid-template-columns: 1fr 1fr; } .map .legend { grid-column: 1 / -1; } .tiers { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 760px) {
+  .field { grid-template-columns: 1fr; } .field .btn { width: 100%; } .rh-actions { flex-wrap: wrap; }
+  .map, .checks { grid-template-columns: 1fr 1fr; } .map { grid-template-columns: 1fr; }
+  ol.refs { columns: 1; } .prose { font-size: 17px; }
+  details.pair > .body { padding-left: 18px; } details.pair > summary { grid-template-columns: 24px minmax(0, 1fr) 14px; padding: 12px; }
+  details.sec > summary .hint { display: none; }
+}
+@media (max-width: 520px) { .tiers, .checks { grid-template-columns: 1fr; } }
+
+/* ---------- print: light, everything open, no controls ---------- */
+@media print {
+  .noprint, .banner, .actions, .filters { display: none !important; }
+  body { background: #fff; color: #000; }
+  .wrap { width: auto; }
+  details.sec > summary .car, details.pair > summary .car { display: none; }
+  details.pair { break-inside: avoid-page; box-shadow: none !important; }
+  pre.json { max-height: none; }
+}
+
+/* effect grades: a provenance label, deliberately neutral so colour keeps meaning "tier" only */
+.b-eff { color: var(--ink-2, #444); background: transparent; border: 1px solid var(--line-2, #bbb); }
+.grade { font-variant-numeric: tabular-nums; letter-spacing: .01em; }
+ul.gradelist { list-style: none; margin: 0 0 8px; padding: 0; display: grid; gap: 10px; }
+ul.gradelist li { display: grid; grid-template-columns: auto 1fr; gap: 4px 10px; align-items: baseline; }
+ul.gradelist .gtext { font-family: var(--serif, Georgia, serif); }
+ul.gradelist .gsrc { grid-column: 2; font-size: 12.5px; color: var(--ink-3, #777); }
+h3.subhead { font-size: 13px; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-3, #777); margin: 22px 0 6px; font-weight: 600; }
+
+/* effect lines: headline first, source text behind the toggle */
+.efflines { display: grid; gap: 6px; margin: 4px 0 14px; }
+details.effline { border: 1px solid var(--line); border-radius: 8px; background: var(--surface); }
+details.effline > summary { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; padding: 8px 12px; cursor: pointer; list-style: none; font-size: 14px; }
+details.effline > summary::-webkit-details-marker { display: none; }
+details.effline > summary::before { content: "▸"; color: var(--ink-3); font-size: 11px; width: 10px; }
+details.effline[open] > summary::before { content: "▾"; }
+details.effline .eh { font-weight: 600; color: var(--ink); }
+details.effline .esrc { font-size: 12.5px; color: var(--ink-3); }
+details.effline .effbody { padding: 2px 12px 10px 32px; }
+details.effline .effbody .verbatim { font-family: var(--serif); font-size: 14.5px; color: var(--ink-2); border-left: 2px solid var(--line-2); padding-left: 10px; }
+.gradelist { display: grid; gap: 6px; margin: 0 0 8px; }
+
+/* ===== Ledger design (chosen) ===== */
+/* Shared by every alternate design. Removes the patterns that read as "AI-generated UI":
+   uppercase letter-spaced labels, soft glow shadows, pill shapes, coloured left-stripe cards,
+   translate-on-press. Each theme file then sets its own type, colour and density. Loads nothing. */
+
+.eyebrow, .kicker, details.sec > summary h2, th, .blk h4, .gl, .legend h5,
+.rh-actions .lbl, h3.subhead, .factgroup h6 { text-transform: none; letter-spacing: 0; }
+
+.field, .field:focus-within, .suggest, details.pair[open] { box-shadow: none; }
+.btn:active:not(:disabled) { transform: none; }
+.btn:hover:not(:disabled) { opacity: 1; }
+
+/* pair rows: no coloured stripe; the tier shows in the number column instead */
+details.pair > summary,
+details.pair.c-supplementary > summary,
+details.pair.c-literature > summary { border-left: 0; border-radius: 0; }
+details.pair.c-documented .num { color: var(--t1); }
+details.pair.c-tier2 .num { color: var(--t2); }
+details.pair.c-tier3 .num { color: var(--t3); }
+details.pair.c-tier4 .num { color: var(--t4); }
+
+.finding, .finding.pred { border-left-width: 1px; border-left-color: var(--line); }
+.finding .dir { font-weight: 600; }
+
+/* summary line markers: plain text arrows instead of a drawn chevron */
+.car { border: 0; width: auto; height: auto; transform: none; color: var(--ink-3); font-size: 12px; line-height: 1; }
+.car::before { content: "Show"; }
+details[open] > summary > .car { transform: none; }
+details[open] > summary > .car::before { content: "Hide"; }
+details.pair > summary { grid-template-columns: 30px minmax(0, 1fr) auto; }
+
+.badge { border-radius: 3px; }
+.fchip { border-radius: 4px; }
+a.pref { border-radius: 3px; }
+svg.matrix .cell rect { rx: 2; }
+
+/* B · Ledger — a dense working tool, the way lab and pharmacy software looks when it is made well.
+   Grey chrome, white panels with 1px borders, 4px corners, compact rows, monospace for IDs and counts. */
+:root {
+  --bg: #f3f4f5; --surface: #ffffff; --surface-2: #f6f7f8; --ink: #1d2125; --ink-2: #4d5560; --ink-3: #6b737d;
+  --line: #e1e4e7; --line-2: #cdd2d7; --accent: #1d5fb8;
+  --t1: #1d5fb8; --t1-bg: #e9f0fa; --t2: #0c7a6c; --t2-bg: #e6f3f0; --t3: #6c45b4; --t3-bg: #f0ebf8;
+  --t4: #a2660c; --t4-bg: #f7efe1; --sup: #5c6672; --sup-bg: #eef0f2; --lit: #87909a; --lit-bg: #f1f2f3;
+  --none: #c9ced4; --none-bg: #f7f8f9; --banner: #2b3036; --banner-ink: #e9ebee;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --serif: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --mono: "SF Mono", ui-monospace, Menlo, Consolas, monospace;
+  --r: 4px; --content: 1240px;
+}
+@media screen and (prefers-color-scheme: dark) {
+  :root {
+    --bg: #15181b; --surface: #1c2024; --surface-2: #23282d; --ink: #e4e7ea; --ink-2: #a9b0b8; --ink-3: #7b838c;
+    --line: #2c3238; --line-2: #3a4148; --accent: #7eaaf0;
+    --t1: #7eaaf0; --t1-bg: #1c2838; --t2: #56bfae; --t2-bg: #162a27; --t3: #ad92ea; --t3-bg: #251f34;
+    --t4: #dca956; --t4-bg: #2f2616; --sup: #9aa3ae; --sup-bg: #242a30; --lit: #8a929b; --lit-bg: #20252a;
+    --none: #3d444b; --none-bg: #1a1e22; --banner: #0e1012; --banner-ink: #c9ced3;
+  }
+  .btn { color: #0f1419; }
+}
+body { font: 13.5px/1.5 var(--sans); background: var(--bg); }
+
+.banner { font-weight: 600; font-size: 12px; padding: 6px 16px; }
+.banner small { font-size: 12px; }
+
+/* home */
+.eyebrow { font: 600 12px var(--mono); color: var(--ink-3); }
+h1.title { font: 600 26px/1.2 var(--sans); letter-spacing: -.01em; }
+.field { border: 1px solid var(--line-2); border-radius: 4px; padding: 5px 5px 5px 10px; }
+.field:focus-within { border-color: var(--accent); outline: 3px solid color-mix(in srgb, var(--accent) 18%, transparent); }
+.field .btn { height: 34px; border-radius: 3px; font-size: 13.5px; padding: 0 18px; }
+.tokens { min-height: 34px; }
+#drugbox { font-size: 15px; height: 30px; }
+.chip { height: 26px; border-radius: 3px; font-size: 13px; font-weight: 600; padding: 0 4px 0 8px; }
+.suggest { border-radius: 4px; padding: 0; border-color: var(--line-2); }
+.suggest div { border-radius: 0; padding: 7px 10px; border-bottom: 1px solid var(--line); }
+.suggest .note { font-family: var(--mono); font-size: 11.5px; }
+.hint { font-size: 12.5px; }
+.home-bot { gap: 6px; padding-top: 32px; }
+.home-bot .small { font-size: 12.5px; }
+
+/* buttons */
+.btn { border-radius: 3px; font-weight: 600; font-size: 13px; background: var(--accent); border-color: var(--accent); color: #fff; }
+.btn:not(.ghost):not(.text):hover:not(:disabled) { filter: brightness(.92); }
+.btn.ghost { background: var(--surface); }
+.btn.text { color: var(--ink-2); }
+.btn.small { height: 28px; border-radius: 3px; font-size: 12.5px; }
+.btngroup .btn:first-child { border-radius: 3px 0 0 3px; } .btngroup .btn:last-child { border-radius: 0 3px 3px 0; }
+.fchip { height: 26px; font-size: 12.5px; border-color: var(--line-2); background: var(--surface); padding: 0 10px; }
+.fchip.on { background: var(--ink); color: var(--surface); }
+select { border-radius: 3px; height: 26px; font-size: 12.5px; border-color: var(--line-2); }
+
+/* report header: a toolbar-style panel */
+.wrap { padding-top: 16px; }
+header.rh { background: var(--surface); border: 1px solid var(--line); border-radius: 4px; padding: 10px 20px 18px; margin-bottom: 16px; }
+.rh-bar { margin: 0 -10px 14px; border-bottom: 1px solid var(--line); padding-bottom: 8px; }
+.kicker { font: 600 11.5px var(--mono); color: var(--ink-3); }
+.heroNames { font: 600 clamp(22px, 2.6vw, 28px)/1.25 var(--sans); letter-spacing: -.01em; margin: 4px 0 10px; }
+.heroNames .x { font-weight: 400; }
+.metaline { font-size: 12.5px; gap: 2px 18px; }
+.metaline b { font-family: var(--mono); font-weight: 600; }
+.metaline .muted { font-family: var(--mono); font-size: 11.5px; }
+.rh-actions { margin-top: 14px; }
+.rh-actions .lbl { font-size: 12.5px; font-weight: 500; color: var(--ink-3); }
+
+/* sections as panels */
+details.sec { border: 1px solid var(--line); border-radius: 4px; background: var(--surface); margin-bottom: 12px; }
+details.sec > summary { padding: 12px 18px; gap: 12px; }
+details.sec[open] > summary { border-bottom: 1px solid var(--line); }
+details.sec > summary h2 { font: 600 14px/1.2 var(--sans); color: var(--ink); }
+details.sec > summary .hint { font-size: 12.5px; }
+.secbody { padding: 16px 18px 20px; }
+
+/* badges: compact, tinted, square */
+.badge { font-size: 11px; font-weight: 600; padding: 1px 6px; }
+.b-sup { border-width: 1px; } .b-lit { border-width: 1px; }
+
+/* summary prose stays sans, a touch larger than UI text */
+.prose { font: 15px/1.65 var(--sans); max-width: 860px; }
+.prose p { margin-bottom: 12px; }
+figure.quote blockquote, .verbatim, details.bypair p, ul.gradelist .gtext, details.effline .effbody .verbatim { font-family: var(--sans); font-style: normal; }
+.verbatim { font-size: 13.5px; color: var(--ink-2); background: var(--surface-2); border-left: 2px solid var(--line-2); padding: 6px 10px; }
+
+/* tables */
+table { font-size: 13px; }
+th { font-size: 12px; font-weight: 600; color: var(--ink-2); background: var(--surface-2); padding: 6px 10px; }
+td { padding: 6px 10px; }
+
+/* map */
+figure { border-radius: 4px; background: var(--surface-2); }
+.gl, .legend h5 { font-size: 12.5px; font-weight: 600; color: var(--ink-2); }
+svg.matrix .cell rect { stroke: var(--surface-2); }
+
+/* tier cards */
+.tiers { gap: 8px; }
+.tier { border-radius: 4px; padding: 10px 12px; }
+.tier .count { font: 600 20px var(--mono); }
+.tier b { font-size: 13px; }
+.tier p { font-size: 12px; }
+
+/* pairs: a compact list */
+details.pair { border-radius: 0; border: 1px solid var(--line); border-bottom-width: 0; margin: 0; }
+details.pair:last-of-type { border-bottom-width: 1px; }
+#sec-detail .filters + details.pair { border-radius: 4px 4px 0 0; }
+details.pair > summary { padding: 9px 12px; gap: 10px; }
+details.pair > summary:hover { background: var(--surface-2); }
+details.pair[open] > summary { background: var(--surface-2); border-bottom: 1px solid var(--line); }
+details.pair .num { font-size: 11.5px; }
+details.pair .names { font-weight: 600; font-size: 14px; }
+details.pair .sum { font-size: 12.5px; }
+details.pair > .body { border-top: 0; padding: 4px 18px 18px 52px; gap: 18px; }
+.blk h4 { font-size: 12.5px; font-weight: 600; color: var(--ink-2); }
+.check { border-radius: 3px; padding: 6px 8px; font-size: 12px; }
+.check b { font-size: 12.5px; }
+.finding { border-radius: 3px; padding: 10px 12px; }
+.premise { font-size: 13px; }
+.premise .src { font-size: 11.5px; }
+.beside { border-radius: 4px; border-style: solid; }
+pre.json { border-radius: 3px; font-size: 11px; }
+details.effline { border-radius: 3px; }
+details.effline > summary { font-size: 13px; padding: 6px 10px; }
+h3.subhead { font-size: 13px; color: var(--ink); }
+ol.refs { font-size: 12.5px; }
+ol.refs li:target, ol.refs li.flash { border-radius: 2px; }
+.foot { font-size: 12px; }
+.car::before { content: "▸"; font-size: 11px; }
+details[open] > summary > .car::before { content: "▾"; }
+
+/* narrow screens: restore the base layout's mobile spacing */
+@media (max-width: 760px) {
+  details.pair > .body { padding-left: 0; }
+  details.pair > summary { grid-template-columns: 26px minmax(0, 1fr) auto; }
+  .prose { font-size: 16px; }
+  .heroNames { font-size: 28px; }
+  details.sec > summary h2 { font-size: 17px; }
+}
+
+/* summary text runs the full width of its panel */
+.prose, .provline, .efflines, details.bypair p { max-width: none; }
+.prose { font-size: 15.5px; line-height: 1.7; }
+</style>
+</head>
+<body>
+<div class="banner">Research prototype — not for clinical use. <small>Absence of a finding is never evidence that a combination is free of risk.</small></div>
+<div class="wrap"><div id="report">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+  
+  
+  
+  
+
+  
+  
+  
+  
+  
+
+  
+  
+  
+  
+  
+
+  
+  
+  
+  
+  
+
+  
+  
+  
+  
+  
+
+  
+  
+  
+  
+  
+
+  
+  
+  
+  
+  
+
+  
+  
+  
+  
+  
+
+  
+  
+  
+  
+  
+
+  
+  
+  
+  
+  
+
+
+<header class="rh">
+  <div class="rh-bar noprint">
+    
+    <span class="spacer"></span>
+    <button class="btn small text" type="button" data-expand="all">Expand all</button>
+    <button class="btn small text" type="button" data-expand="none">Collapse all</button>
+  </div>
+  <div class="kicker">DDI evidence report</div>
+  <h1 class="heroNames">apixaban <span class="x">×</span> econazole <span class="x">×</span> fluconazole <span class="x">×</span> triazolam <span class="x">×</span> warfarin</h1>
+  <div class="metaline">
+    
+    <span><b>10</b> pairs</span>
+    <span><b>6</b> documented</span>
+    <span><b>3</b> derived mechanisms</span>
+    <span><b>9</b> with DrugBank annotations</span>
+    
+    <span>all 5 names verified</span>
+    <span class="muted">Report da0e91204a · 2026-12-05 17:44 UTC</span>
+  </div>
+  <div class="rh-actions noprint">
+    <span class="lbl">Export</span>
+    <div class="btngroup">
+      
+      <button class="btn small ghost" type="button" onclick="window.print()">Print / PDF</button>
+    </div>
+  </div>
+</header>
+
+
+
+
+<details class="sec" id="sec-summary" open>
+  <summary><h2>Summary</h2><span class="hint">plain-language, checked against the findings</span><span class="car" aria-hidden="true"></span></summary>
+  <div class="secbody">
+  
+
+
+
+
+
+
+
+<div id="narrative" class="narrative">
+  <div class="prose">
+    <p><span class="sent">5 drugs were analysed (warfarin, fluconazole, triazolam, econazole, apixaban), giving 10 pairs.</span><span class="dot tpl" title="Template sentence built from the findings"></span><sup class="cite"><a href="#src-1" title="Source 1">[1]</a><a href="#src-2" title="Source 2">[2]</a><a href="#src-3" title="Source 3">[3]</a></sup> <span class="sent">Of these, 6 are documented in DDInter and 3 have a derived mechanism.</span><span class="dot tpl" title="Template sentence built from the findings"></span><sup class="cite"><a href="#src-4" title="Source 4">[4]</a></sup> <span class="sent">By the action DDInter records, <a class="pairlink" href="#pair-0" data-goto="0">warfarin + fluconazole</a>, <a class="pairlink" href="#pair-4" data-goto="4">fluconazole + triazolam</a> and <a class="pairlink" href="#pair-6" data-goto="6">fluconazole + apixaban</a> fall under metabolism; <a class="pairlink" href="#pair-3" data-goto="3">warfarin + apixaban</a> falls under synergy; <a class="pairlink" href="#pair-1" data-goto="1">warfarin + triazolam</a> and <a class="pairlink" href="#pair-5" data-goto="5">fluconazole + econazole</a> have no action category specified.</span><span class="dot tpl" title="Template sentence built from the findings"></span><sup class="cite"><a href="#src-4" title="Source 4">[4]</a></sup> </p>
+    <p><span class="sent">Econazole is an inhibitor of CYP3A (model-predicted, p = 0.961), and triazolam is a substrate of CYP3A (retrieved from FDA), which gives a CYP inhibition mechanism (Tier 3).</span><span class="dot tpl" title="Template sentence built from the findings"></span><sup class="cite"><a href="#src-5" title="Source 5">[5]</a><a href="#src-7" title="Source 7">[7]</a><a href="#src-14" title="Source 14">[14]</a></sup> <span class="sent">The rule base derived from Stockley&#39;s Drug Interactions, 9th ed. (2010), ch.1 pp.5, 7 concludes that exposure to triazolam may increase, with risk of toxicity. This is an inference from the mechanism, not an observation (effect grade G3); the exceptions that go with the rule are listed under each pair in the report.</span><span class="dot tpl" title="Template sentence built from the findings"></span><sup class="cite"><a href="#src-5" title="Source 5">[5]</a><a href="#src-7" title="Source 7">[7]</a><a href="#src-14" title="Source 14">[14]</a></sup> <span class="sent">Fluconazole is an inhibitor of CYP3A (retrieved from FDA), and triazolam is a substrate of CYP3A (retrieved from FDA), which gives a CYP inhibition mechanism (Tier 2).</span><span class="dot tpl" title="Template sentence built from the findings"></span><sup class="cite"><a href="#src-5" title="Source 5">[5]</a><a href="#src-7" title="Source 7">[7]</a></sup> <span class="sent">The rule base (ch.1 pp.5, 7) likewise concludes that exposure to triazolam may increase, with risk of toxicity (effect grade G3).</span><span class="dot tpl" title="Template sentence built from the findings"></span><sup class="cite"><a href="#src-5" title="Source 5">[5]</a><a href="#src-7" title="Source 7">[7]</a></sup> <span class="sent">Fluconazole is an inhibitor of CYP2C9 (retrieved from FDA), and warfarin is a substrate of CYP2C9 (retrieved from FDA), which gives a CYP inhibition mechanism (Tier 2).</span><span class="dot tpl" title="Template sentence built from the findings"></span><sup class="cite"><a href="#src-5" title="Source 5">[5]</a><a href="#src-6" title="Source 6">[6]</a><a href="#src-7" title="Source 7">[7]</a></sup> <span class="sent">The rule base (ch.1 pp.5, 7) likewise concludes that exposure to warfarin may increase, with risk of toxicity (effect grade G3).</span><span class="dot tpl" title="Template sentence built from the findings"></span><sup class="cite"><a href="#src-5" title="Source 5">[5]</a><a href="#src-6" title="Source 6">[6]</a><a href="#src-7" title="Source 7">[7]</a></sup> </p>
+    <p><span class="sent">An effect is stated for 6 of the 10 pairs: 2 in a cited clinical text and 4 only in DrugBank, a supplementary source with no tier. None of this changes a tier. The strongest 3 are listed below; the other 3 are under each pair in the report.</span><span class="dot tpl" title="Template sentence built from the findings"></span><sup class="cite"><a href="#src-8" title="Source 8">[8]</a><a href="#src-9" title="Source 9">[9]</a></sup></p>
+    <div class="efflines"><details class="effline"><summary><a class="pairlink" href="#pair-4" data-goto="4">fluconazole + triazolam</a><span class="eh">reported effect on peak levels, exposure (AUC)</span><span class="badge b-eff" title="Effect grade G1">G1</span><span class="esrc">openFDA label text (fluconazole.md)<sup class="cite"><a href="#src-9" title="Source 9">[9]</a></sup></span></summary><div class="effbody"><div class="verbatim">“Fluconazole increases the AUC of triazolam (single dose) by approximately 50%, C max by 20% to 32%, and increases t ½ by 25% to 50% due to the inhibition of metabolism of triazolam.”</div><p class="small">Quoted from the source. This line names what is affected, not how likely or how severe it is, and it does not change a tier.</p></div></details><details class="effline"><summary><a class="pairlink" href="#pair-0" data-goto="0">warfarin + fluconazole</a><span class="eh">reported effect on bleeding, prothrombin time / INR</span><span class="badge b-eff" title="Effect grade G1">G1</span><span class="esrc">openFDA label text (fluconazole.md)<sup class="cite"><a href="#src-9" title="Source 9">[9]</a></sup></span></summary><div class="effbody"><div class="verbatim">“In post-marketing experience, as with other azole antifungals, bleeding events (bruising, epistaxis, gastrointestinal bleeding, hematuria, and melena) have been reported in association with increases in prothrombin time in patients receiving fluconazole concurrently with warfarin.”</div><p class="small">Quoted from the source. This line names what is affected, not how likely or how severe it is, and it does not change a tier.</p></div></details><details class="effline"><summary><a class="pairlink" href="#pair-6" data-goto="6">fluconazole + apixaban</a><span class="eh">decreased metabolism of Apixaban</span><span class="badge b-eff" title="Effect grade G2">G2</span><span class="esrc">DrugBank 5.1, supplementary<sup class="cite"><a href="#src-8" title="Source 8">[8]</a></sup></span></summary><div class="effbody"><div class="verbatim">“[text withheld from exports: source licence]”</div><p class="small">Quoted from the source. This line names what is affected, not how likely or how severe it is, and it does not change a tier.</p></div></details></div>
+    <p><span class="sent">Pair-specific literature was found for <a class="pairlink" href="#pair-0" data-goto="0">warfarin + fluconazole</a> and <a class="pairlink" href="#pair-4" data-goto="4">fluconazole + triazolam</a>.</span><span class="dot tpl" title="Template sentence built from the findings"></span><sup class="cite"><a href="#src-9" title="Source 9">[9]</a></sup> </p>
+    <p><span class="sent">Some pairs have no tier but do have other evidence: <a class="pairlink" href="#pair-2" data-goto="2">warfarin + econazole</a> (a DrugBank route via CYP3A4 and literature passages); <a class="pairlink" href="#pair-8" data-goto="8">triazolam + apixaban</a> (a DrugBank route via CYP2C8); <a class="pairlink" href="#pair-9" data-goto="9">econazole + apixaban</a> (a DrugBank route via CYP3A4).</span><span class="dot tpl" title="Template sentence built from the findings"></span><sup class="cite"><a href="#src-8" title="Source 8">[8]</a><a href="#src-12" title="Source 12">[12]</a></sup> <span class="sent">No property data was found for apixaban and econazole, which means no record was found, not that a property is absent.</span><span class="dot tpl" title="Template sentence built from the findings"></span><sup class="cite"><a href="#src-5" title="Source 5">[5]</a><a href="#src-6" title="Source 6">[6]</a></sup> </p>
+  </div>
+  <p class="provline" id="skimlabel">
+    <span><span class="dot tpl"></span> template sentences, built directly from the findings</span><span class="spin" id="skimwait"></span>
+    <span>A tier states how good the evidence is, not how severe an interaction is.</span>
+  </p>
+</div>
+</div>
+</details>
+
+
+<details class="sec" id="sec-names">
+  <summary><h2>Names resolved</h2><span class="hint">all verified</span><span class="car" aria-hidden="true"></span></summary>
+  <div class="secbody">
+  <p class="small">Each typed name is resolved to one drug record. An unknown or ambiguous name is reported, never guessed.</p>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Typed</th><th>Resolved drug</th><th>Status</th><th></th></tr></thead>
+    <tbody>
+    
+      <tr>
+        <td>warfarin</td>
+        <td>warfarin</td>
+        <td><span class="badge b-t2">verified</span></td>
+        <td class="small">
+          
+        </td>
+      </tr>
+    
+      <tr>
+        <td>fluconazole</td>
+        <td>fluconazole</td>
+        <td><span class="badge b-t2">verified</span></td>
+        <td class="small">
+          
+        </td>
+      </tr>
+    
+      <tr>
+        <td>triazolam</td>
+        <td>triazolam</td>
+        <td><span class="badge b-t2">verified</span></td>
+        <td class="small">
+          
+        </td>
+      </tr>
+    
+      <tr>
+        <td>econazole</td>
+        <td>econazole</td>
+        <td><span class="badge b-t2">verified</span></td>
+        <td class="small">
+          
+        </td>
+      </tr>
+    
+      <tr>
+        <td>apixaban</td>
+        <td>apixaban</td>
+        <td><span class="badge b-t2">verified</span></td>
+        <td class="small">
+          
+        </td>
+      </tr>
+    
+    </tbody>
+  </table></div>
+</div>
+</details>
+
+
+<details class="sec" id="sec-map" open>
+  <summary><h2>Evidence map</h2><span class="hint">select a line or a cell to open that pair</span><span class="car" aria-hidden="true"></span></summary>
+  <div class="secbody">
+  
+  
+  
+  
+  <div class="map">
+    <figure>
+      <div class="gl">Network</div>
+      <svg class="net" viewBox="0 0 380 350" role="img" aria-label="Evidence network: one line per pair, styled by evidence">
+        <a href="#pair-2" data-goto="2"><line class="hit" x1="83.5" y1="140.4" x2="296.5" y2="140.4"/><line class="e e-supplementary" x1="83.5" y1="140.4" x2="296.5" y2="140.4"><title>warfarin + econazole — supplementary</title></line></a><a href="#pair-8" data-goto="8"><line class="hit" x1="124.2" y1="265.6" x2="190.0" y2="63.0"/><line class="e e-supplementary" x1="124.2" y1="265.6" x2="190.0" y2="63.0"><title>triazolam + apixaban — supplementary</title></line></a><a href="#pair-9" data-goto="9"><line class="hit" x1="296.5" y1="140.4" x2="190.0" y2="63.0"/><line class="e e-supplementary" x1="296.5" y1="140.4" x2="190.0" y2="63.0"><title>econazole + apixaban — supplementary</title></line></a><a href="#pair-7" data-goto="7"><line class="hit" x1="124.2" y1="265.6" x2="296.5" y2="140.4"/><line class="e e-tier3" x1="124.2" y1="265.6" x2="296.5" y2="140.4"><title>triazolam + econazole — Tier 3</title></line></a><a href="#pair-0" data-goto="0"><line class="hit" x1="83.5" y1="140.4" x2="255.8" y2="265.6"/><line class="e e-documented" x1="83.5" y1="140.4" x2="255.8" y2="265.6"><title>warfarin + fluconazole — documented</title></line></a><a href="#pair-1" data-goto="1"><line class="hit" x1="83.5" y1="140.4" x2="124.2" y2="265.6"/><line class="e e-documented" x1="83.5" y1="140.4" x2="124.2" y2="265.6"><title>warfarin + triazolam — documented</title></line></a><a href="#pair-3" data-goto="3"><line class="hit" x1="83.5" y1="140.4" x2="190.0" y2="63.0"/><line class="e e-documented" x1="83.5" y1="140.4" x2="190.0" y2="63.0"><title>warfarin + apixaban — documented</title></line></a><a href="#pair-4" data-goto="4"><line class="hit" x1="255.8" y1="265.6" x2="124.2" y2="265.6"/><line class="e e-documented" x1="255.8" y1="265.6" x2="124.2" y2="265.6"><title>fluconazole + triazolam — documented</title></line></a><a href="#pair-5" data-goto="5"><line class="hit" x1="255.8" y1="265.6" x2="296.5" y2="140.4"/><line class="e e-documented" x1="255.8" y1="265.6" x2="296.5" y2="140.4"><title>fluconazole + econazole — documented</title></line></a><a href="#pair-6" data-goto="6"><line class="hit" x1="255.8" y1="265.6" x2="190.0" y2="63.0"/><line class="e e-documented" x1="255.8" y1="265.6" x2="190.0" y2="63.0"><title>fluconazole + apixaban — documented</title></line></a>
+        <circle class="node" cx="190.0" cy="63.0" r="6.5"/><text x="190.0" y="47.0" text-anchor="middle">apixaban</text><circle class="node" cx="296.5" cy="140.4" r="6.5"/><text x="309.8" y="138.2" text-anchor="start">econazole</text><circle class="node" cx="255.8" cy="265.6" r="6.5"/><text x="264.1" y="285.8" text-anchor="start">fluconazole</text><circle class="node" cx="124.2" cy="265.6" r="6.5"/><text x="115.9" y="285.8" text-anchor="end">triazolam</text><circle class="node" cx="83.5" cy="140.4" r="6.5"/><text x="70.2" y="138.2" text-anchor="end">warfarin</text>
+      </svg>
+      <figcaption>One line per pair, styled by its strongest evidence.</figcaption>
+    </figure>
+    <figure>
+      <div class="gl">Matrix</div>
+      <svg class="matrix" viewBox="0 0 380 310" style="max-width:646px" role="img" aria-label="Pair matrix: one cell per pair, styled by evidence">
+        <defs><pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" class="hatch-bg"/><line x1="0" y1="0" x2="0" y2="7" class="hatch-ln"/></pattern></defs>
+        <text class="lbl" x="131.0" y="15" text-anchor="middle">apixaban</text><text class="lbl" x="201.0" y="15" text-anchor="middle">econazole</text><text class="lbl" x="271.0" y="15" text-anchor="middle">fluconazole</text><text class="lbl" x="341.0" y="15" text-anchor="middle">triazolam</text>
+        
+          <text class="lbl" x="86" y="65.0" text-anchor="end">econazole</text>
+          
+            <a class="cell m-supplementary" href="#pair-9" data-goto="9"><title>econazole + apixaban</title><rect x="98" y="28" width="66" height="66"/><text x="131.0" y="61.0">Sup</text></a>
+          
+        
+          <text class="lbl" x="86" y="135.0" text-anchor="end">fluconazole</text>
+          
+            <a class="cell m-documented" href="#pair-6" data-goto="6"><title>fluconazole + apixaban</title><rect x="98" y="98" width="66" height="66"/><text x="131.0" y="131.0">T1</text></a>
+          
+            <a class="cell m-documented" href="#pair-5" data-goto="5"><title>fluconazole + econazole</title><rect x="168" y="98" width="66" height="66"/><text x="201.0" y="131.0">T1</text></a>
+          
+        
+          <text class="lbl" x="86" y="205.0" text-anchor="end">triazolam</text>
+          
+            <a class="cell m-supplementary" href="#pair-8" data-goto="8"><title>triazolam + apixaban</title><rect x="98" y="168" width="66" height="66"/><text x="131.0" y="201.0">Sup</text></a>
+          
+            <a class="cell m-tier3" href="#pair-7" data-goto="7"><title>triazolam + econazole</title><rect x="168" y="168" width="66" height="66"/><text x="201.0" y="201.0">T3</text></a>
+          
+            <a class="cell m-documented" href="#pair-4" data-goto="4"><title>fluconazole + triazolam</title><rect x="238" y="168" width="66" height="66"/><text x="271.0" y="201.0">T1+T2</text></a>
+          
+        
+          <text class="lbl" x="86" y="275.0" text-anchor="end">warfarin</text>
+          
+            <a class="cell m-documented" href="#pair-3" data-goto="3"><title>warfarin + apixaban</title><rect x="98" y="238" width="66" height="66"/><text x="131.0" y="271.0">T1</text></a>
+          
+            <a class="cell m-supplementary" href="#pair-2" data-goto="2"><title>warfarin + econazole</title><rect x="168" y="238" width="66" height="66"/><text x="201.0" y="271.0">Sup</text></a>
+          
+            <a class="cell m-documented" href="#pair-0" data-goto="0"><title>warfarin + fluconazole</title><rect x="238" y="238" width="66" height="66"/><text x="271.0" y="271.0">T1+T2</text></a>
+          
+            <a class="cell m-documented" href="#pair-1" data-goto="1"><title>warfarin + triazolam</title><rect x="308" y="238" width="66" height="66"/><text x="341.0" y="271.0">T1</text></a>
+          
+        
+      </svg>
+      <figcaption>Every unordered pair once. “T1+T2” is a documented record and a derived mechanism.</figcaption>
+    </figure>
+    <div class="legend">
+      <h5>Line and cell legend</h5>
+      <ul>
+        <li><svg class="sw" viewBox="0 0 44 10" width="44" height="10" aria-hidden="true"><line class="e-documented" x1="3" y1="5" x2="41" y2="5"/></svg><span><b>Solid, thick blue</b> — documented in DDInter (Tier 1)</span></li>
+        <li><svg class="sw" viewBox="0 0 44 10" width="44" height="10" aria-hidden="true"><line class="e-tier2" x1="3" y1="5" x2="41" y2="5"/></svg><span><b>Solid, thick teal</b> — mechanism from retrieved facts (Tier 2)</span></li>
+        <li><svg class="sw" viewBox="0 0 44 10" width="44" height="10" aria-hidden="true"><line class="e-tier3" x1="3" y1="5" x2="41" y2="5"/></svg><span><b>Dashed violet</b> — mechanism with a model-predicted premise (Tier 3)</span></li>
+        <li><svg class="sw" viewBox="0 0 44 10" width="44" height="10" aria-hidden="true"><line class="e-tier4" x1="3" y1="5" x2="41" y2="5"/></svg><span><b>Dotted amber</b> — model-only (Tier 4)</span></li>
+        <li><svg class="sw" viewBox="0 0 44 10" width="44" height="10" aria-hidden="true"><line class="e-supplementary" x1="3" y1="5" x2="41" y2="5"/></svg><span><b>Dashed grey</b> — DrugBank supplement only, not tiered</span></li>
+        <li><svg class="sw" viewBox="0 0 44 10" width="44" height="10" aria-hidden="true"><line class="e-literature" x1="3" y1="5" x2="41" y2="5"/></svg><span><b>Dotted grey</b> — literature passages only, not tiered</span></li>
+        <li><svg class="sw" viewBox="0 0 44 10" width="44" height="10" aria-hidden="true"><line class="e-none" x1="3" y1="5" x2="41" y2="5"/></svg><span><b>Thin pale</b> — no evidence found in the sources searched</span></li>
+      </ul>
+      <p class="small">Solid lines are evidence a tier can stand on; dashed and dotted lines are weaker or untiered. Colour and line style never encode severity.</p>
+    </div>
+  </div>
+</div>
+</details>
+
+<details class="sec" id="sec-tiers" open>
+  <summary><h2>Evidence tiers</h2><span class="hint">how good the evidence is, never how severe the interaction is</span><span class="car" aria-hidden="true"></span></summary>
+  <div class="secbody">
+  <p class="small">The count on each card is the number of pairs in this report that carry it.</p>
+  <div class="tiers">
+    <div class="tier"><div class="th"><span class="badge b-t1">Tier 1</span><span class="count">6</span></div><b>Documented</b><p>Interaction documented in DDInter. The record is shown as written; no model is involved.</p></div>
+    <div class="tier"><div class="th"><span class="badge b-t2">Tier 2</span><span class="count">2</span></div><b>Mechanism from retrieved facts</b><p>A mechanism rule fired and every premise was retrieved from a cited source.</p></div>
+    <div class="tier"><div class="th"><span class="badge b-t3">Tier 3</span><span class="count">1</span></div><b>Mechanism with a model-predicted premise</b><p>A rule fired but a premise is model-predicted (p ≥ 0.5), or the rule is a group-class rule.</p></div>
+    <div class="tier"><div class="th"><span class="badge b-t4">Tier 4</span><span class="count">0</span></div><b>Model-only</b><p>Model-only prediction. A weak baseline that does not beat a degree-only baseline.</p></div>
+    <div class="tier beside"><div class="th"><span class="badge b-sup">Supplementary</span><span class="count">9</span></div><b>DrugBank annotations</b><p>DrugBank enzyme and transporter annotations. They admit a route but do not grade potency, so X1 gives them no tier.</p></div>
+    <div class="tier beside"><div class="th"><span class="badge b-lit">Literature</span><span class="count">4</span></div><b>Passages that match the pair</b><p>Passages from the Stockley's / openFDA index. A passage that names a pair is not, by itself, a finding of this system.</p></div>
+    <div class="tier beside"><div class="th"><span class="badge b-none">No evidence</span><span class="count">0</span></div><b>Nothing in the sources searched</b><p>Nothing was found in the sources searched. This describes the sources, not the pharmacology.</p></div>
+  </div>
+  
+  <h3 class="subhead">Effect grades</h3>
+  <p class="small">A tier says how good the evidence is that an interaction exists. An effect grade says where a reported <i>effect</i> is stated. It is a separate label: it never changes a tier and is never averaged with one.</p>
+  <div class="tiers">
+    <div class="tier beside"><div class="th"><span class="badge b-eff">G1</span><span class="count">2</span></div><b>Stated in a cited clinical text</b><p>Quoted from a Stockley&#39;s monograph or a drug label that names both drugs.</p></div><div class="tier beside"><div class="th"><span class="badge b-eff">G2</span><span class="count">4</span></div><b>Stated in DrugBank only</b><p>Quoted from a DrugBank annotation. DrugBank is supplementary and is given no tier.</p></div><div class="tier beside"><div class="th"><span class="badge b-eff">G3</span><span class="count">1</span></div><b>Expected from a mechanism rule</b><p>Follows from a derived mechanism under a cited rule. No source states it for this pair; treat it as a hypothesis, not a reported effect.</p></div>
+  </div>
+  
+  <div class="premises">
+    <span class="badge b-ret">retrieved</span><span class="small">The property comes from a cited source (FDA tables, Stockley's, DDInter).</span>
+    <span class="badge b-pred">predicted</span><span class="small">The property comes from the structure-based CYP3A4 model, shown with its probability. A ranking score, not the chance of an adverse reaction.</span>
+  </div>
+  <p class="small">Tiers are never merged into a score. Severity is not shown: this system does not grade or model it.</p>
+</div>
+</details>
+
+<details class="sec" id="sec-detail" open>
+  <summary><h2>Detailed report</h2><span class="hint">10 pairs, strongest evidence first</span><span class="car" aria-hidden="true"></span></summary>
+  <div class="secbody">
+  <div class="filters noprint" id="filters">
+    <span class="small">Filter</span>
+    <button class="fchip on" type="button" data-f="all">All</button>
+    <button class="fchip" type="button" data-f="t1">Tier 1</button><button class="fchip" type="button" data-f="t2">Tier 2</button><button class="fchip" type="button" data-f="t3">Tier 3</button><button class="fchip" type="button" data-f="t4">Tier 4</button>
+    <button class="fchip" type="button" data-f="sup">Supplementary</button><button class="fchip" type="button" data-f="lit">Literature</button><button class="fchip" type="button" data-f="none">No evidence</button>
+    <select id="drugfilter" aria-label="Filter by drug"><option value="">All drugs</option><option>apixaban</option><option>econazole</option><option>fluconazole</option><option>triazolam</option><option>warfarin</option></select>
+    <span class="spacer"></span>
+    <button class="btn small text" type="button" data-expand="all" data-scope="pair">Expand pairs</button><button class="btn small text" type="button" data-expand="none" data-scope="pair">Collapse pairs</button>
+  </div>
+
+  
+  
+  <details class="pair c-tier3" id="pair-7" open data-tiers="3" data-cat="tier3"
+           data-sup="1" data-lit="0"
+           data-none="0"
+           data-drugs="triazolam|econazole" data-idx="7">
+    <summary>
+      <span class="num">01</span>
+      <span class="head">
+        <span class="top"><span class="names">triazolam <i>+</i> econazole</span><span class="badges"><span class="badge b-t3" title="A rule fired but a premise is model-predicted (p ≥ 0.5), or the rule is a group-class rule.">Tier 3</span><span class="badge b-sup" title="DrugBank annotations — not assigned a tier by X1">Supplementary</span><span class="badge b-eff" title="Effect grade G3: Expected from a mechanism rule. A grade describes where an effect is stated; it is not a tier.">Effect G3</span></span></span>
+        <span class="sum">econazole → triazolam · cyp inhibition via CYP3A<sup class="cite"><a href="#src-5" title="Source 5">[5]</a><a href="#src-7" title="Source 7">[7]</a><a href="#src-8" title="Source 8">[8]</a><a href="#src-14" title="Source 14">[14]</a></sup></span>
+      </span>
+      <span class="car" aria-hidden="true"></span>
+    </summary>
+    <div class="body">
+
+      
+      
+      <div class="checks">
+        <div class="check c-doc "><b>○ DDInter record</b><span>no record found in the sources searched</span></div>
+        <div class="check c-mech on pred"><b>● Mechanism rule</b><span>fired · a premise is predicted</span></div>
+        <div class="check c-sup on"><b>● DrugBank</b><span>annotation present (untiered)</span></div>
+        <div class="check c-lit "><b>○ Literature</b><span>none matched</span></div>
+      </div>
+
+      <div class="blk">
+        <h4>Evidence tier</h4>
+        <div class="tierline"><span class="badge b-t3" title="A rule fired but a premise is model-predicted (p ≥ 0.5), or the rule is a group-class rule.">Tier 3</span> <span class="small">A rule fired but a premise is model-predicted (p ≥ 0.5), or the rule is a group-class rule.</span></div>
+        
+        <p class="small">★ DERIVED ONLY — mechanism R-007 (tier 3) from retrieved and experimental predicted drug properties. No interaction record found in the sources searched (DDInter2).</p>
+      </div>
+
+      
+      <div class="blk">
+        <h4>Derived mechanism</h4>
+        
+        <div class="finding pred">
+          <div class="fhead">
+            <span class="dir">econazole<span class="arr">→</span>triazolam</span>
+            <span class="badges"><span class="badge b-t3" title="A rule fired but a premise is model-predicted (p ≥ 0.5), or the rule is a group-class rule.">Tier 3</span><span class="badge b-none">R-007 · cyp inhibition · CYP3A</span></span>
+          </div>
+          <div class="small">perpetrator → victim · rule source: Stockley&#39;s Drug Interactions, 9th ed. (2010), ch.1 pp.5, 7</div>
+          
+          <div class="premise">
+            <span class="badge b-pred">predicted · p = 0.961</span>
+            <span>econazole: cyp_inhibitor = CYP3A</span>
+            <span class="src">model:p1-chembl-cyp3a4-v1:ChEMBL:CHEMBL340 · as of 2026-11-23</span>
+          </div>
+          
+          <div class="premise">
+            <span class="badge b-ret">retrieved · strong</span>
+            <span>triazolam: cyp_substrate = CYP3A (strong); also recorded by FDA:examples</span>
+            <span class="src">FDA:dd_index:T2-1 · as of 2023-06-05</span>
+          </div>
+          
+          <details class="inner"><summary>Source exceptions (4)</summary><ul class="small"><li>Onset is fast — two to three days — unlike induction, so toxicity can appear quickly.</li><li>Significance depends on how far levels rise. If they stay inside the therapeutic range the interaction may not matter clinically.</li><li>If the substrate is cleared by more than one isoenzyme, another route may take up the slack and blunt the effect.</li><li>Knowing the isoenzyme is a good start but not a prediction: the text is explicit that in vitro findings do not always hold clinically, and gives a case where the observed direction was the opposite of the predicted one.</li></ul></details>
+        </div>
+        
+      </div>
+      
+
+      <div class="blk">
+        <h4>Documented record (DDInter)</h4>
+        <p>No interaction record found in the sources searched (DDInter2).</p>
+        
+        <p class="small">Severity is not shown: this system never grades or models it.</p>
+      </div>
+
+      
+      <div class="blk">
+        <h4>Effects, and how well each is supported <span class="badge b-none">grade, not a tier</span></h4>
+        <div class="gradelist">
+        <details class="effline"><summary><span class="eh">expected from the mechanism (hypothesis)</span><span class="badge b-eff" title="Expected from a mechanism rule">G3</span><span class="esrc">Expected from a mechanism rule · Stockley&#39;s Drug Interactions, 9th ed. (2010), ch.1 pp.5, 7 <sup class="cite"><a href="#src-14">[14]</a></sup> <sup class="cite"><a href="#src-5">[5]</a></sup> <sup class="cite"><a href="#src-7">[7]</a></sup></span></summary>
+          <div class="effbody"><div class="verbatim">Exposure to triazolam may increase, with risk of toxicity</div>
+          <p class="small">A hypothesis from the rule's cited conclusion. No source states it for this pair, and it is not a reported effect.</p></div></details>
+        </div>
+        <p class="small">A grade says where an effect is stated, not how likely or how severe it is. It never changes a tier, and two claims that agree are not graded higher for agreeing.</p>
+      </div>
+      
+
+      
+
+      
+      <div class="blk beside">
+        <h4>Beside the tiers <span class="badge b-none">never changes a tier</span></h4>
+        
+        <div class="subblk">
+          <b>Supplementary — DrugBank annotations</b>
+          <p class="small">DrugBank 5.1 annotation (academic export); potency not graded. Shown beside, never inside, the tiered evidence above.</p>
+          
+          <div class="route"><b>econazole → triazolam</b> <span class="badge b-lit">CYP3A4</span> <span class="small">cyp inhibition</span>
+            <div class="small">econazole is annotated as an inhibitor of CYP3A4 and triazolam as a substrate: a possible route from econazole to triazolam. DrugBank does not grade potency, so this is a route the annotations admit, not a quantified effect.</div></div>
+        </div>
+        
+        
+      </div>
+      
+
+      <div class="blk">
+        <h4>Explanation <span class="badge b-none">template · deterministic</span></h4>
+        <p class="small">Mechanism derived by the rule engine (R2): 1 finding</p><p class="small">[tier 3 — mechanistic (predicted premise or class-level rule); confidence low]</p><p class="small">econazole → triazolam: econazole: cyp_inhibitor = CYP3A; triazolam: cyp_substrate = CYP3A (strong); also recorded by FDA:examples. exposure to triazolam may increase, with risk of toxicity [R-007, mechanism; Stockley&#39;s Drug Interactions, 9th ed. (2010), ch.1 pp.5, 7]  [model:p1-chembl-cyp3a4-v1:ChEMBL:CHEMBL340 · confidence 0.96 · as of 2026-11-23; FDA:dd_index:T2-1 · as of 2023-06-05; rule:R-007]</p><p class="small">P1 triazolam · experimental CYP3A4 inhibition (IC50 ≤ 10000 nM). The partner lacks an independently retrieved FDA substrate premise. [p1-chembl-cyp3a4-v1; ChEMBL:CHEMBL340; as of 2026-11-23]</p><p class="small">P1 econazole · experimental CYP3A4 inhibition (IC50 ≤ 10000 nM). Accepted as an ungraded experimental premise. Calibrated property probability 0.9609. Nearest training Tanimoto 0.7143. [p1-chembl-cyp3a4-v1; ChEMBL:CHEMBL340; as of 2026-11-23]</p><p class="small">exception (R-007): Onset is fast — two to three days — unlike induction, so toxicity can appear quickly.</p><p class="small">exception (R-007): Significance depends on how far levels rise. If they stay inside the therapeutic range the interaction may not matter clinically.</p><p class="small">exception (R-007): If the substrate is cleared by more than one isoenzyme, another route may take up the slack and blunt the effect.</p><p class="small">exception (R-007): Knowing the isoenzyme is a good start but not a prediction: the text is explicit that in vitro findings do not always hold clinically, and gives a case where the observed direction was the opposite of the predicted one.</p><p class="small">grades: Premise grades (within-field, not comparable to each other): cyp_substrate strong</p>
+        
+        <details class="inner"><summary>Property-model checks (CYP3A4, gated)</summary><div class="tablewrap"><table><thead><tr><th>Drug</th><th>Status</th><th>Probability</th><th>Threshold</th><th>In domain</th></tr></thead><tbody>
+          <tr><td>triazolam</td><td>missing independent substrate</td><td>—</td><td>0.644</td><td>—</td></tr><tr><td>econazole</td><td>accepted</td><td>0.961</td><td>0.644</td><td>yes</td></tr></tbody></table></div>
+          <p class="small">A probability appears only for a model-predicted premise. It is a ranking score, not the probability of an adverse reaction.</p></details>
+      </div>
+
+      
+
+      <div class="blk">
+        <h4>Coverage</h4>
+        <div class="cov"><span class="badge b-none" title="coverage: none means no record found, never that a property is absent">econazole: coverage none</span><span class="badge b-ok" title="some properties retrieved">triazolam: properties found</span></div>
+        <p class="small">“Coverage none” means no record was found, never that a property is absent.</p>
+      </div>
+
+    </div>
+  </details>
+  
+  
+  <details class="pair c-documented" id="pair-0"  data-tiers="1 2" data-cat="documented"
+           data-sup="1" data-lit="1"
+           data-none="0"
+           data-drugs="warfarin|fluconazole" data-idx="0">
+    <summary>
+      <span class="num">02</span>
+      <span class="head">
+        <span class="top"><span class="names">warfarin <i>+</i> fluconazole</span><span class="badges"><span class="badge b-t1" title="Interaction documented in DDInter. The record is shown as written; no model is involved.">Tier 1</span><span class="badge b-t2" title="A mechanism rule fired and every premise was retrieved from a cited source.">Tier 2</span><span class="badge b-sup" title="DrugBank annotations — not assigned a tier by X1">Supplementary</span><span class="badge b-lit" title="Passages from the Stockley's / openFDA index">Literature</span><span class="badge b-eff" title="Effect grade G1: Stated in a cited clinical text. A grade describes where an effect is stated; it is not a tier.">Effect G1</span></span></span>
+        <span class="sum">fluconazole → warfarin · cyp inhibition via CYP2C9<sup class="cite"><a href="#src-4" title="Source 4">[4]</a><a href="#src-5" title="Source 5">[5]</a><a href="#src-6" title="Source 6">[6]</a><a href="#src-7" title="Source 7">[7]</a><a href="#src-8" title="Source 8">[8]</a><a href="#src-9" title="Source 9">[9]</a><a href="#src-10" title="Source 10">[10]</a></sup></span>
+      </span>
+      <span class="car" aria-hidden="true"></span>
+    </summary>
+    <div class="body">
+
+      
+      
+      <div class="checks">
+        <div class="check c-doc on"><b>● DDInter record</b><span>documented</span></div>
+        <div class="check c-mech on "><b>● Mechanism rule</b><span>fired · every premise retrieved</span></div>
+        <div class="check c-sup on"><b>● DrugBank</b><span>annotation present (untiered)</span></div>
+        <div class="check c-lit on"><b>● Literature</b><span>2 pair-specific · 40 class-level</span></div>
+      </div>
+
+      <div class="blk">
+        <h4>Evidence tier</h4>
+        <div class="tierline"><span class="badge b-t1" title="Interaction documented in DDInter. The record is shown as written; no model is involved.">Tier 1</span> <span class="small">Interaction documented in DDInter. The record is shown as written; no model is involved.</span></div><div class="tierline"><span class="badge b-t2" title="A mechanism rule fired and every premise was retrieved from a cited source.">Tier 2</span> <span class="small">A mechanism rule fired and every premise was retrieved from a cited source.</span></div>
+        
+        <p class="small">RETRIEVED record (tier 1) and DERIVED mechanism R-007 (tier 2), reported side by side; neither raises the other&#39;s tier.</p>
+      </div>
+
+      
+      <div class="blk">
+        <h4>Derived mechanism</h4>
+        
+        <div class="finding ">
+          <div class="fhead">
+            <span class="dir">fluconazole<span class="arr">→</span>warfarin</span>
+            <span class="badges"><span class="badge b-t2" title="A mechanism rule fired and every premise was retrieved from a cited source.">Tier 2</span><span class="badge b-none">R-007 · cyp inhibition · CYP2C9</span></span>
+          </div>
+          <div class="small">perpetrator → victim · rule source: Stockley&#39;s Drug Interactions, 9th ed. (2010), ch.1 pp.5, 7</div>
+          
+          <div class="premise">
+            <span class="badge b-ret">retrieved · moderate</span>
+            <span>fluconazole: cyp_inhibitor = CYP2C9 (moderate); also recorded by FDA:examples</span>
+            <span class="src">FDA:dd_index:T2-2 · as of 2023-06-05</span>
+          </div>
+          
+          <div class="premise">
+            <span class="badge b-ret">retrieved · moderate</span>
+            <span>warfarin: cyp_substrate = CYP2C9 (moderate)</span>
+            <span class="src">FDA:examples · as of 2026-05-29</span>
+          </div>
+          
+          <details class="inner"><summary>Source exceptions (4)</summary><ul class="small"><li>Onset is fast — two to three days — unlike induction, so toxicity can appear quickly.</li><li>Significance depends on how far levels rise. If they stay inside the therapeutic range the interaction may not matter clinically.</li><li>If the substrate is cleared by more than one isoenzyme, another route may take up the slack and blunt the effect.</li><li>Knowing the isoenzyme is a good start but not a prediction: the text is explicit that in vitro findings do not always hold clinically, and gives a case where the observed direction was the opposite of the predicted one.</li></ul></details>
+        </div>
+        
+      </div>
+      
+
+      <div class="blk">
+        <h4>Documented record (DDInter)</h4>
+        <p>Documented interaction (DDInter2)</p><p>source mechanism text (verbatim): DDInter actions: metabolism</p><p>record: DDInter2:DDInter1951-DDInter743:csv+json, as of 2026-12-04</p>
+        <p class="small">Source mechanism text: DDInter actions: metabolism</p>
+        <p class="small">Severity is not shown: this system never grades or models it.</p>
+      </div>
+
+      
+      <div class="blk">
+        <h4>Effects, and how well each is supported <span class="badge b-none">grade, not a tier</span></h4>
+        <div class="gradelist">
+        <details class="effline"><summary><span class="eh">reported effect on bleeding, prothrombin time / INR</span><span class="badge b-eff" title="Stated in a cited clinical text">G1</span><span class="esrc">Stated in a cited clinical text · openFDA label text (fluconazole.md) <sup class="cite"><a href="#src-9">[9]</a></sup></span></summary>
+          <div class="effbody"><div class="verbatim">“In post-marketing experience, as with other azole antifungals, bleeding events (bruising, epistaxis, gastrointestinal bleeding, hematuria, and melena) have been reported in association with increases in prothrombin time in patients receiving fluconazole concurrently with warfarin.”</div>
+          </div></details><details class="effline"><summary><span class="eh">increased therapeutic efficacy of Warfarin</span><span class="badge b-eff" title="Stated in DrugBank only">G2</span><span class="esrc">Stated in DrugBank only · DrugBank 5.1, supplementary <sup class="cite"><a href="#src-8">[8]</a></sup></span></summary>
+          <div class="effbody"><div class="verbatim">“[text withheld from exports: source licence]”</div>
+          </div></details><details class="effline"><summary><span class="eh">expected from the mechanism (hypothesis)</span><span class="badge b-eff" title="Expected from a mechanism rule">G3</span><span class="esrc">Expected from a mechanism rule · Stockley&#39;s Drug Interactions, 9th ed. (2010), ch.1 pp.5, 7 <sup class="cite"><a href="#src-5">[5]</a></sup> <sup class="cite"><a href="#src-6">[6]</a></sup> <sup class="cite"><a href="#src-7">[7]</a></sup></span></summary>
+          <div class="effbody"><div class="verbatim">Exposure to warfarin may increase, with risk of toxicity</div>
+          <p class="small">A hypothesis from the rule's cited conclusion. No source states it for this pair, and it is not a reported effect.</p></div></details>
+        </div>
+        <p class="small">A grade says where an effect is stated, not how likely or how severe it is. It never changes a tier, and two claims that agree are not graded higher for agreeing.</p>
+      </div>
+      
+
+      
+      <div class="blk">
+        <h4>Reported in the cited literature <span class="badge b-lit">verbatim quote</span></h4>
+        <div class="passage"><div class="verbatim">“In post-marketing experience, as with other azole antifungals, bleeding events (bruising, epistaxis, gastrointestinal bleeding, hematuria, and melena) have been reported in association with increases in prothrombin time in patients receiving fluconazole concurrently with warfarin.” <sup class="cite"><a href="#src-9">[9]</a></sup></div><div class="meta">openFDA label text (fluconazole.md) — <i>matched because: label of one drug names the other</i></div></div>
+        <p class="small">Quoted from the source, not generated or predicted by this system. It does not change a tier and does not grade severity.</p>
+      </div>
+      
+
+      
+      <div class="blk beside">
+        <h4>Beside the tiers <span class="badge b-none">never changes a tier</span></h4>
+        
+        <div class="subblk">
+          <b>Supplementary — DrugBank annotations</b>
+          <p class="small">DrugBank 5.1 annotation (academic export); potency not graded. Shown beside, never inside, the tiered evidence above.</p>
+          <div class="verbatim">[text withheld from exports: source licence]</div>
+          <div class="route"><b>fluconazole → warfarin</b> <span class="badge b-lit">CYP2C19</span> <span class="small">cyp inhibition</span>
+            <div class="small">fluconazole is annotated as an inhibitor of CYP2C19 and warfarin as a substrate: a possible route from fluconazole to warfarin. DrugBank does not grade potency, so this is a route the annotations admit, not a quantified effect.</div></div><div class="route"><b>fluconazole → warfarin</b> <span class="badge b-lit">CYP2C9</span> <span class="small">cyp inhibition</span>
+            <div class="small">fluconazole is annotated as an inhibitor of CYP2C9 and warfarin as a substrate: a possible route from fluconazole to warfarin. DrugBank does not grade potency, so this is a route the annotations admit, not a quantified effect.</div></div><div class="route"><b>fluconazole → warfarin</b> <span class="badge b-lit">CYP3A4</span> <span class="small">cyp inhibition</span>
+            <div class="small">fluconazole is annotated as an inhibitor of CYP3A4 and warfarin as a substrate: a possible route from fluconazole to warfarin. DrugBank does not grade potency, so this is a route the annotations admit, not a quantified effect.</div></div>
+        </div>
+        
+        
+        <div class="subblk">
+          <b>Literature evidence</b>
+          <p class="small">Passages from the Stockley's / openFDA index that match this pair by name or by class. A passage that names a pair is not, by itself, a finding of this system.
+            </p>
+          
+          <div class="passage">
+            <div class="meta"><span class="badge b-t1">pair-specific</span> openFDA label text (fluconazole.md) — <i>label of one drug names the other</i></div>
+            <div class="verbatim">Fluconazole half-life decreased from 33.4 ± 4.4 hours to 26.8 ± 3.9 hours. (See PRECAUTIONS .) Warfarin: There was a significant increase in prothrombin time response (area under the prothrombin time-time curve) following a single dose of warfarin (15 mg) administered to 13 normal male volunteers following oral fluconazole 200 mg administered daily for 14 days as compared to ...</div>
+          </div>
+          
+          <div class="passage">
+            <div class="meta"><span class="badge b-t1">pair-specific</span> openFDA label text (fluconazole.md) — <i>label of one drug names the other</i></div>
+            <div class="verbatim">In post-marketing experience, as with other azole antifungals, bleeding events (bruising, epistaxis, gastrointestinal bleeding, hematuria, and melena) have been reported in association with increases in prothrombin time in patients receiving fluconazole concurrently with warfarin. Careful monitoring of prothrombin time in patients receiving fluconazole and coumarin-type ...</div>
+          </div>
+          
+          <div class="passage">
+            <div class="meta"><span class="badge b-sup">class-level</span> Stockley&#39;s Drug Interactions 9th ed., p.446, &#34;Coumarins + Azoles; Fluconazole&#34; · summary — <i>monograph title names one drug and the other&#39;s class</i></div>
+            <div class="verbatim">[text withheld from exports: source licence]</div>
+          </div>
+          
+          <p class="small">+ 39 more passages matched.</p>
+          <div class="narr" data-narr="0">
+            <div class="small"><b>In plain words</b> — rewritten by the language model from the passages above. Every sentence is checked against its passage; a sentence that cannot be checked is replaced by a quote.</div>
+            <button class="btn small ghost noprint" type="button" data-narrate="0">Rewrite in plain words</button><div class="small spin" data-status></div>
+          </div>
+          
+        </div>
+        
+      </div>
+      
+
+      <div class="blk">
+        <h4>Explanation <span class="badge b-none">template · deterministic</span></h4>
+        <p class="small">Mechanism derived by the rule engine (R2): 1 finding</p><p class="small">[tier 2 — mechanistic (retrieved premises); confidence moderate]</p><p class="small">fluconazole → warfarin: fluconazole: cyp_inhibitor = CYP2C9 (moderate); also recorded by FDA:examples; warfarin: cyp_substrate = CYP2C9 (moderate). exposure to warfarin may increase, with risk of toxicity [R-007, mechanism; Stockley&#39;s Drug Interactions, 9th ed. (2010), ch.1 pp.5, 7]  [FDA:dd_index:T2-2 · as of 2023-06-05; FDA:examples · as of 2026-05-29; rule:R-007]</p><p class="small">exception (R-007): Onset is fast — two to three days — unlike induction, so toxicity can appear quickly.</p><p class="small">exception (R-007): Significance depends on how far levels rise. If they stay inside the therapeutic range the interaction may not matter clinically.</p><p class="small">exception (R-007): If the substrate is cleared by more than one isoenzyme, another route may take up the slack and blunt the effect.</p><p class="small">exception (R-007): Knowing the isoenzyme is a good start but not a prediction: the text is explicit that in vitro findings do not always hold clinically, and gives a case where the observed direction was the opposite of the predicted one.</p><p class="small">grades: Premise grades (within-field, not comparable to each other): cyp_inhibitor moderate, cyp_substrate moderate</p>
+        
+        
+      </div>
+
+      
+
+      <div class="blk">
+        <h4>Coverage</h4>
+        <div class="cov"><span class="badge b-ok" title="some properties retrieved">fluconazole: properties found</span><span class="badge b-ok" title="some properties retrieved">warfarin: properties found</span></div>
+        <p class="small">“Coverage none” means no record was found, never that a property is absent.</p>
+      </div>
+
+    </div>
+  </details>
+  
+  
+  <details class="pair c-documented" id="pair-4"  data-tiers="1 2" data-cat="documented"
+           data-sup="1" data-lit="1"
+           data-none="0"
+           data-drugs="fluconazole|triazolam" data-idx="4">
+    <summary>
+      <span class="num">03</span>
+      <span class="head">
+        <span class="top"><span class="names">fluconazole <i>+</i> triazolam</span><span class="badges"><span class="badge b-t1" title="Interaction documented in DDInter. The record is shown as written; no model is involved.">Tier 1</span><span class="badge b-t2" title="A mechanism rule fired and every premise was retrieved from a cited source.">Tier 2</span><span class="badge b-sup" title="DrugBank annotations — not assigned a tier by X1">Supplementary</span><span class="badge b-lit" title="Passages from the Stockley's / openFDA index">Literature</span><span class="badge b-eff" title="Effect grade G1: Stated in a cited clinical text. A grade describes where an effect is stated; it is not a tier.">Effect G1</span></span></span>
+        <span class="sum">fluconazole → triazolam · cyp inhibition via CYP3A<sup class="cite"><a href="#src-4" title="Source 4">[4]</a><a href="#src-5" title="Source 5">[5]</a><a href="#src-7" title="Source 7">[7]</a><a href="#src-8" title="Source 8">[8]</a><a href="#src-9" title="Source 9">[9]</a><a href="#src-13" title="Source 13">[13]</a></sup></span>
+      </span>
+      <span class="car" aria-hidden="true"></span>
+    </summary>
+    <div class="body">
+
+      
+      
+      <div class="checks">
+        <div class="check c-doc on"><b>● DDInter record</b><span>documented</span></div>
+        <div class="check c-mech on "><b>● Mechanism rule</b><span>fired · every premise retrieved</span></div>
+        <div class="check c-sup on"><b>● DrugBank</b><span>annotation present (untiered)</span></div>
+        <div class="check c-lit on"><b>● Literature</b><span>1 pair-specific · 29 class-level</span></div>
+      </div>
+
+      <div class="blk">
+        <h4>Evidence tier</h4>
+        <div class="tierline"><span class="badge b-t1" title="Interaction documented in DDInter. The record is shown as written; no model is involved.">Tier 1</span> <span class="small">Interaction documented in DDInter. The record is shown as written; no model is involved.</span></div><div class="tierline"><span class="badge b-t2" title="A mechanism rule fired and every premise was retrieved from a cited source.">Tier 2</span> <span class="small">A mechanism rule fired and every premise was retrieved from a cited source.</span></div>
+        
+        <p class="small">RETRIEVED record (tier 1) and DERIVED mechanism R-007 (tier 2), reported side by side; neither raises the other&#39;s tier.</p>
+      </div>
+
+      
+      <div class="blk">
+        <h4>Derived mechanism</h4>
+        
+        <div class="finding ">
+          <div class="fhead">
+            <span class="dir">fluconazole<span class="arr">→</span>triazolam</span>
+            <span class="badges"><span class="badge b-t2" title="A mechanism rule fired and every premise was retrieved from a cited source.">Tier 2</span><span class="badge b-none">R-007 · cyp inhibition · CYP3A</span></span>
+          </div>
+          <div class="small">perpetrator → victim · rule source: Stockley&#39;s Drug Interactions, 9th ed. (2010), ch.1 pp.5, 7</div>
+          
+          <div class="premise">
+            <span class="badge b-ret">retrieved · moderate</span>
+            <span>fluconazole: cyp_inhibitor = CYP3A (moderate); also recorded by FDA:examples</span>
+            <span class="src">FDA:dd_index:T2-2 · as of 2023-06-05</span>
+          </div>
+          
+          <div class="premise">
+            <span class="badge b-ret">retrieved · strong</span>
+            <span>triazolam: cyp_substrate = CYP3A (strong); also recorded by FDA:examples</span>
+            <span class="src">FDA:dd_index:T2-1 · as of 2023-06-05</span>
+          </div>
+          
+          <details class="inner"><summary>Source exceptions (4)</summary><ul class="small"><li>Onset is fast — two to three days — unlike induction, so toxicity can appear quickly.</li><li>Significance depends on how far levels rise. If they stay inside the therapeutic range the interaction may not matter clinically.</li><li>If the substrate is cleared by more than one isoenzyme, another route may take up the slack and blunt the effect.</li><li>Knowing the isoenzyme is a good start but not a prediction: the text is explicit that in vitro findings do not always hold clinically, and gives a case where the observed direction was the opposite of the predicted one.</li></ul></details>
+        </div>
+        
+      </div>
+      
+
+      <div class="blk">
+        <h4>Documented record (DDInter)</h4>
+        <p>Documented interaction (DDInter2)</p><p>source mechanism text (verbatim): DDInter actions: metabolism</p><p>record: DDInter2:DDInter1860-DDInter743:csv+json, as of 2026-12-04</p>
+        <p class="small">Source mechanism text: DDInter actions: metabolism</p>
+        <p class="small">Severity is not shown: this system never grades or models it.</p>
+      </div>
+
+      
+      <div class="blk">
+        <h4>Effects, and how well each is supported <span class="badge b-none">grade, not a tier</span></h4>
+        <div class="gradelist">
+        <details class="effline"><summary><span class="eh">reported effect on peak levels, exposure (AUC)</span><span class="badge b-eff" title="Stated in a cited clinical text">G1</span><span class="esrc">Stated in a cited clinical text · openFDA label text (fluconazole.md) <sup class="cite"><a href="#src-9">[9]</a></sup></span></summary>
+          <div class="effbody"><div class="verbatim">“Fluconazole increases the AUC of triazolam (single dose) by approximately 50%, C max by 20% to 32%, and increases t ½ by 25% to 50% due to the inhibition of metabolism of triazolam.”</div>
+          </div></details><details class="effline"><summary><span class="eh">decreased metabolism of Triazolam</span><span class="badge b-eff" title="Stated in DrugBank only">G2</span><span class="esrc">Stated in DrugBank only · DrugBank 5.1, supplementary <sup class="cite"><a href="#src-8">[8]</a></sup></span></summary>
+          <div class="effbody"><div class="verbatim">“[text withheld from exports: source licence]”</div>
+          </div></details><details class="effline"><summary><span class="eh">expected from the mechanism (hypothesis)</span><span class="badge b-eff" title="Expected from a mechanism rule">G3</span><span class="esrc">Expected from a mechanism rule · Stockley&#39;s Drug Interactions, 9th ed. (2010), ch.1 pp.5, 7 <sup class="cite"><a href="#src-5">[5]</a></sup> <sup class="cite"><a href="#src-7">[7]</a></sup></span></summary>
+          <div class="effbody"><div class="verbatim">Exposure to triazolam may increase, with risk of toxicity</div>
+          <p class="small">A hypothesis from the rule's cited conclusion. No source states it for this pair, and it is not a reported effect.</p></div></details>
+        </div>
+        <p class="small">A grade says where an effect is stated, not how likely or how severe it is. It never changes a tier, and two claims that agree are not graded higher for agreeing.</p>
+      </div>
+      
+
+      
+      <div class="blk">
+        <h4>Reported in the cited literature <span class="badge b-lit">verbatim quote</span></h4>
+        <div class="passage"><div class="verbatim">“Fluconazole increases the AUC of triazolam (single dose) by approximately 50%, C max by 20% to 32%, and increases t ½ by 25% to 50% due to the inhibition of metabolism of triazolam.” <sup class="cite"><a href="#src-9">[9]</a></sup></div><div class="meta">openFDA label text (fluconazole.md) — <i>matched because: label of one drug names the other</i></div></div>
+        <p class="small">Quoted from the source, not generated or predicted by this system. It does not change a tier and does not grade severity.</p>
+      </div>
+      
+
+      
+      <div class="blk beside">
+        <h4>Beside the tiers <span class="badge b-none">never changes a tier</span></h4>
+        
+        <div class="subblk">
+          <b>Supplementary — DrugBank annotations</b>
+          <p class="small">DrugBank 5.1 annotation (academic export); potency not graded. Shown beside, never inside, the tiered evidence above.</p>
+          <div class="verbatim">[text withheld from exports: source licence]</div>
+          <div class="route"><b>triazolam → fluconazole</b> <span class="badge b-lit">CYP3A4</span> <span class="small">cyp inhibition</span>
+            <div class="small">triazolam is annotated as an inhibitor of CYP3A4 and fluconazole as a substrate: a possible route from triazolam to fluconazole. DrugBank does not grade potency, so this is a route the annotations admit, not a quantified effect.</div></div><div class="route"><b>triazolam → fluconazole</b> <span class="badge b-lit">CYP3A5</span> <span class="small">cyp inhibition</span>
+            <div class="small">triazolam is annotated as an inhibitor of CYP3A5 and fluconazole as a substrate: a possible route from triazolam to fluconazole. DrugBank does not grade potency, so this is a route the annotations admit, not a quantified effect.</div></div>
+        </div>
+        
+        
+        <div class="subblk">
+          <b>Literature evidence</b>
+          <p class="small">Passages from the Stockley's / openFDA index that match this pair by name or by class. A passage that names a pair is not, by itself, a finding of this system.
+            </p>
+          
+          <div class="passage">
+            <div class="meta"><span class="badge b-t1">pair-specific</span> openFDA label text (fluconazole.md) — <i>label of one drug names the other</i></div>
+            <div class="verbatim">Triazolam: Fluconazole increases the AUC of triazolam (single dose) by approximately 50%, C max by 20% to 32%, and increases t ½ by 25% to 50% due to the inhibition of metabolism of triazolam. Dosage adjustments of triazolam may be necessary. Vinca alkaloids : Although not studied, fluconazole may increase the plasma levels of the vinca alkaloids (e.g., vincristine and ...</div>
+          </div>
+          
+          <div class="passage">
+            <div class="meta"><span class="badge b-sup">class-level</span> Stockley&#39;s Drug Interactions 9th ed., p.850, &#34;Benzodiazepines and related drugs + Azoles&#34; · Clinical evidence — <i>monograph title names the drugs&#39; classes</i></div>
+            <div class="verbatim">[text withheld from exports: source licence]</div>
+          </div>
+          
+          <div class="passage">
+            <div class="meta"><span class="badge b-sup">class-level</span> Stockley&#39;s Drug Interactions 9th ed., p.850, &#34;Benzodiazepines and related drugs + Azoles&#34; · summary — <i>monograph title names the drugs&#39; classes</i></div>
+            <div class="verbatim">[text withheld from exports: source licence]</div>
+          </div>
+          
+          <p class="small">+ 27 more passages matched.</p>
+          <div class="narr" data-narr="4">
+            <div class="small"><b>In plain words</b> — rewritten by the language model from the passages above. Every sentence is checked against its passage; a sentence that cannot be checked is replaced by a quote.</div>
+            <button class="btn small ghost noprint" type="button" data-narrate="4">Rewrite in plain words</button><div class="small spin" data-status></div>
+          </div>
+          <details class="inner"><summary>Related reading (1) — similar text, no name evidence</summary>
+            <div class="passage"><div class="meta">Stockley&#39;s Drug Interactions 9th ed., p.1507, &#34;Tricyclic and related antidepressants + Azoles; Fluconazole&#34;</div><div class="verbatim small">[text withheld from exports: source licence]</div></div></details>
+        </div>
+        
+      </div>
+      
+
+      <div class="blk">
+        <h4>Explanation <span class="badge b-none">template · deterministic</span></h4>
+        <p class="small">Mechanism derived by the rule engine (R2): 1 finding</p><p class="small">[tier 2 — mechanistic (retrieved premises); confidence moderate]</p><p class="small">fluconazole → triazolam: fluconazole: cyp_inhibitor = CYP3A (moderate); also recorded by FDA:examples; triazolam: cyp_substrate = CYP3A (strong); also recorded by FDA:examples. exposure to triazolam may increase, with risk of toxicity [R-007, mechanism; Stockley&#39;s Drug Interactions, 9th ed. (2010), ch.1 pp.5, 7]  [FDA:dd_index:T2-2 · as of 2023-06-05; FDA:dd_index:T2-1 · as of 2023-06-05; rule:R-007]</p><p class="small">exception (R-007): Onset is fast — two to three days — unlike induction, so toxicity can appear quickly.</p><p class="small">exception (R-007): Significance depends on how far levels rise. If they stay inside the therapeutic range the interaction may not matter clinically.</p><p class="small">exception (R-007): If the substrate is cleared by more than one isoenzyme, another route may take up the slack and blunt the effect.</p><p class="small">exception (R-007): Knowing the isoenzyme is a good start but not a prediction: the text is explicit that in vitro findings do not always hold clinically, and gives a case where the observed direction was the opposite of the predicted one.</p><p class="small">grades: Premise grades (within-field, not comparable to each other): cyp_inhibitor moderate, cyp_substrate strong</p>
+        
+        
+      </div>
+
+      
+
+      <div class="blk">
+        <h4>Coverage</h4>
+        <div class="cov"><span class="badge b-ok" title="some properties retrieved">fluconazole: properties found</span><span class="badge b-ok" title="some properties retrieved">triazolam: properties found</span></div>
+        <p class="small">“Coverage none” means no record was found, never that a property is absent.</p>
+      </div>
+
+    </div>
+  </details>
+  
+  
+  <details class="pair c-documented" id="pair-1"  data-tiers="1" data-cat="documented"
+           data-sup="1" data-lit="1"
+           data-none="0"
+           data-drugs="warfarin|triazolam" data-idx="1">
+    <summary>
+      <span class="num">04</span>
+      <span class="head">
+        <span class="top"><span class="names">warfarin <i>+</i> triazolam</span><span class="badges"><span class="badge b-t1" title="Interaction documented in DDInter. The record is shown as written; no model is involved.">Tier 1</span><span class="badge b-sup" title="DrugBank annotations — not assigned a tier by X1">Supplementary</span><span class="badge b-lit" title="Passages from the Stockley's / openFDA index">Literature</span><span class="badge b-eff" title="Effect grade G2: Stated in DrugBank only. A grade describes where an effect is stated; it is not a tier.">Effect G2</span></span></span>
+        <span class="sum">Documented in DDInter; no mechanism derived<sup class="cite"><a href="#src-4" title="Source 4">[4]</a><a href="#src-8" title="Source 8">[8]</a><a href="#src-11" title="Source 11">[11]</a></sup></span>
+      </span>
+      <span class="car" aria-hidden="true"></span>
+    </summary>
+    <div class="body">
+
+      
+      
+      <div class="checks">
+        <div class="check c-doc on"><b>● DDInter record</b><span>documented</span></div>
+        <div class="check c-mech  "><b>○ Mechanism rule</b><span>no rule fired</span></div>
+        <div class="check c-sup on"><b>● DrugBank</b><span>annotation present (untiered)</span></div>
+        <div class="check c-lit on"><b>● Literature</b><span>0 pair-specific · 9 class-level</span></div>
+      </div>
+
+      <div class="blk">
+        <h4>Evidence tier</h4>
+        <div class="tierline"><span class="badge b-t1" title="Interaction documented in DDInter. The record is shown as written; no model is involved.">Tier 1</span> <span class="small">Interaction documented in DDInter. The record is shown as written; no model is involved.</span></div>
+        
+        <p class="small">RETRIEVED record only (tier 1); no mechanism derived — the reason is stated below.</p>
+      </div>
+
+      
+
+      <div class="blk">
+        <h4>Documented record (DDInter)</h4>
+        <p>Documented interaction (DDInter2)</p><p>source mechanism text (verbatim): DDInter actions: unknown</p><p>record: DDInter2:DDInter1860-DDInter1951:csv+json, as of 2026-12-04</p>
+        <p class="small">Source mechanism text: DDInter actions: unknown</p>
+        <p class="small">Severity is not shown: this system never grades or models it.</p>
+      </div>
+
+      
+      <div class="blk">
+        <h4>Effects, and how well each is supported <span class="badge b-none">grade, not a tier</span></h4>
+        <div class="gradelist">
+        <details class="effline"><summary><span class="eh">decreased excretion rate of Warfarin</span><span class="badge b-eff" title="Stated in DrugBank only">G2</span><span class="esrc">Stated in DrugBank only · DrugBank 5.1, supplementary <sup class="cite"><a href="#src-8">[8]</a></sup></span></summary>
+          <div class="effbody"><div class="verbatim">“[text withheld from exports: source licence]”</div>
+          </div></details>
+        </div>
+        <p class="small">A grade says where an effect is stated, not how likely or how severe it is. It never changes a tier, and two claims that agree are not graded higher for agreeing.</p>
+      </div>
+      
+
+      
+
+      
+      <div class="blk beside">
+        <h4>Beside the tiers <span class="badge b-none">never changes a tier</span></h4>
+        
+        <div class="subblk">
+          <b>Supplementary — DrugBank annotations</b>
+          <p class="small">DrugBank 5.1 annotation (academic export); potency not graded. Shown beside, never inside, the tiered evidence above.</p>
+          <div class="verbatim">[text withheld from exports: source licence]</div>
+          <div class="route"><b>warfarin → triazolam</b> <span class="badge b-lit">CYP2C8</span> <span class="small">cyp inhibition</span>
+            <div class="small">warfarin is annotated as an inhibitor of CYP2C8 and triazolam as a substrate: a possible route from warfarin to triazolam. DrugBank does not grade potency, so this is a route the annotations admit, not a quantified effect.</div></div><div class="route"><b>triazolam → warfarin</b> <span class="badge b-lit">CYP3A4</span> <span class="small">cyp induction</span>
+            <div class="small">triazolam is annotated as an inducer of CYP3A4 and warfarin as a substrate: a possible route from triazolam to warfarin. DrugBank does not grade potency, so this is a route the annotations admit, not a quantified effect.<br>Flag: perpetrator is also annotated a substrate of this protein.</div></div>
+        </div>
+        
+        
+        <div class="subblk">
+          <b>Literature evidence</b>
+          <p class="small">Passages from the Stockley's / openFDA index that match this pair by name or by class. A passage that names a pair is not, by itself, a finding of this system.
+            </p>
+          
+          <div class="passage">
+            <div class="meta"><span class="badge b-sup">class-level</span> Stockley&#39;s Drug Interactions 9th ed., p.450, &#34;Coumarins + Benzodiazepines and related drugs&#34; · summary — <i>monograph title names the drugs&#39; classes</i></div>
+            <div class="verbatim">[text withheld from exports: source licence]</div>
+          </div>
+          
+          <div class="passage">
+            <div class="meta"><span class="badge b-sup">class-level</span> Stockley&#39;s Drug Interactions 9th ed., p.450, &#34;Coumarins + Benzodiazepines and related drugs&#34; · Mechanism — <i>monograph title names the drugs&#39; classes</i></div>
+            <div class="verbatim">[text withheld from exports: source licence]</div>
+          </div>
+          
+          <div class="passage">
+            <div class="meta"><span class="badge b-sup">class-level</span> Stockley&#39;s Drug Interactions 9th ed., p.450, &#34;Coumarins + Benzodiazepines and related drugs&#34; · Clinical evidence — <i>monograph title names the drugs&#39; classes</i></div>
+            <div class="verbatim">[text withheld from exports: source licence]</div>
+          </div>
+          
+          <p class="small">+ 6 more passages matched.</p>
+          <div class="narr" data-narr="1">
+            <div class="small"><b>In plain words</b> — rewritten by the language model from the passages above. Every sentence is checked against its passage; a sentence that cannot be checked is replaced by a quote.</div>
+            <button class="btn small ghost noprint" type="button" data-narrate="1">Rewrite in plain words</button><div class="small spin" data-status></div>
+          </div>
+          
+        </div>
+        
+      </div>
+      
+
+      <div class="blk">
+        <h4>Explanation <span class="badge b-none">template · deterministic</span></h4>
+        <p class="small">No mechanistic route identified from the available properties. 2 rule(s) matched in part and were discarded as incomplete.</p><p class="small">Why no mechanism — the state that applies is marked [x]:</p><p class="small">[ ] 1. no rule matched any part of these drugs&#39; properties</p><p class="small">[x] 2. matched in part, then discarded as incomplete: R-007, R-008</p><p class="small">[ ] 3. matched fully, but the weakest predicted premise is below TAU_RULE (0.50) — cannot apply here: every property claim on this pair is retrieved, and TAU_RULE gates predicted premises only</p>
+        
+        
+      </div>
+
+      
+      <div class="blk why"><h4>Why is there no mechanism finding?</h4><ul><li>Matched in part, then discarded as incomplete: R-007, R-008.</li><li>The pair is covered only at class level: the literature monograph names the drugs&#39; classes, not the two drugs.</li></ul></div>
+      
+
+      <div class="blk">
+        <h4>Coverage</h4>
+        <div class="cov"><span class="badge b-ok" title="some properties retrieved">triazolam: properties found</span><span class="badge b-ok" title="some properties retrieved">warfarin: properties found</span></div>
+        <p class="small">“Coverage none” means no record was found, never that a property is absent.</p>
+      </div>
+
+    </div>
+  </details>
+  
+  
+  <details class="pair c-documented" id="pair-3"  data-tiers="1" data-cat="documented"
+           data-sup="1" data-lit="0"
+           data-none="0"
+           data-drugs="warfarin|apixaban" data-idx="3">
+    <summary>
+      <span class="num">05</span>
+      <span class="head">
+        <span class="top"><span class="names">warfarin <i>+</i> apixaban</span><span class="badges"><span class="badge b-t1" title="Interaction documented in DDInter. The record is shown as written; no model is involved.">Tier 1</span><span class="badge b-sup" title="DrugBank annotations — not assigned a tier by X1">Supplementary</span><span class="badge b-eff" title="Effect grade G2: Stated in DrugBank only. A grade describes where an effect is stated; it is not a tier.">Effect G2</span></span></span>
+        <span class="sum">Documented in DDInter; no mechanism derived<sup class="cite"><a href="#src-4" title="Source 4">[4]</a><a href="#src-8" title="Source 8">[8]</a></sup></span>
+      </span>
+      <span class="car" aria-hidden="true"></span>
+    </summary>
+    <div class="body">
+
+      
+      
+      <div class="checks">
+        <div class="check c-doc on"><b>● DDInter record</b><span>documented</span></div>
+        <div class="check c-mech  "><b>○ Mechanism rule</b><span>no rule fired</span></div>
+        <div class="check c-sup on"><b>● DrugBank</b><span>annotation present (untiered)</span></div>
+        <div class="check c-lit "><b>○ Literature</b><span>none matched</span></div>
+      </div>
+
+      <div class="blk">
+        <h4>Evidence tier</h4>
+        <div class="tierline"><span class="badge b-t1" title="Interaction documented in DDInter. The record is shown as written; no model is involved.">Tier 1</span> <span class="small">Interaction documented in DDInter. The record is shown as written; no model is involved.</span></div>
+        
+        <p class="small">RETRIEVED record only (tier 1); no mechanism derived — the reason is stated below.</p>
+      </div>
+
+      
+
+      <div class="blk">
+        <h4>Documented record (DDInter)</h4>
+        <p>Documented interaction (DDInter2)</p><p>source mechanism text (verbatim): DDInter actions: synergy</p><p>record: DDInter2:DDInter108-DDInter1951:csv+json, as of 2026-12-04</p>
+        <p class="small">Source mechanism text: DDInter actions: synergy</p>
+        <p class="small">Severity is not shown: this system never grades or models it.</p>
+      </div>
+
+      
+      <div class="blk">
+        <h4>Effects, and how well each is supported <span class="badge b-none">grade, not a tier</span></h4>
+        <div class="gradelist">
+        <details class="effline"><summary><span class="eh">increased anticoagulant activity of Warfarin</span><span class="badge b-eff" title="Stated in DrugBank only">G2</span><span class="esrc">Stated in DrugBank only · DrugBank 5.1, supplementary <sup class="cite"><a href="#src-8">[8]</a></sup></span></summary>
+          <div class="effbody"><div class="verbatim">“[text withheld from exports: source licence]”</div>
+          </div></details>
+        </div>
+        <p class="small">A grade says where an effect is stated, not how likely or how severe it is. It never changes a tier, and two claims that agree are not graded higher for agreeing.</p>
+      </div>
+      
+
+      
+
+      
+      <div class="blk beside">
+        <h4>Beside the tiers <span class="badge b-none">never changes a tier</span></h4>
+        
+        <div class="subblk">
+          <b>Supplementary — DrugBank annotations</b>
+          <p class="small">DrugBank 5.1 annotation (academic export); potency not graded. Shown beside, never inside, the tiered evidence above.</p>
+          <div class="verbatim">[text withheld from exports: source licence]</div>
+          <div class="route"><b>warfarin → apixaban</b> <span class="badge b-lit">CYP2C19</span> <span class="small">cyp inhibition</span>
+            <div class="small">warfarin is annotated as an inhibitor of CYP2C19 and apixaban as a substrate: a possible route from warfarin to apixaban. DrugBank does not grade potency, so this is a route the annotations admit, not a quantified effect.<br>Flag: perpetrator is also annotated a substrate of this protein.</div></div><div class="route"><b>warfarin → apixaban</b> <span class="badge b-lit">CYP2C9</span> <span class="small">cyp induction</span>
+            <div class="small">warfarin is annotated as an inducer of CYP2C9 and apixaban as a substrate: a possible route from warfarin to apixaban. DrugBank does not grade potency, so this is a route the annotations admit, not a quantified effect.<br>Flag: perpetrator is also annotated a substrate of this protein.</div></div><div class="route"><b>warfarin → apixaban</b> <span class="badge b-lit">CYP3A4</span> <span class="small">cyp induction</span>
+            <div class="small">warfarin is annotated as an inducer of CYP3A4 and apixaban as a substrate: a possible route from warfarin to apixaban. DrugBank does not grade potency, so this is a route the annotations admit, not a quantified effect.<br>Flag: perpetrator is also annotated a substrate of this protein.</div></div>
+        </div>
+        
+        
+      </div>
+      
+
+      <div class="blk">
+        <h4>Explanation <span class="badge b-none">template · deterministic</span></h4>
+        <p class="small">No mechanistic route identified from the available properties. 2 rule(s) matched in part and were discarded as incomplete.</p><p class="small">Data gap: apixaban has 0 property claims in the property sources (FDA:dd_index, FDA:examples). Its enzyme and transporter properties are uncharacterised here, not shown to be absent, so no rule can bind on its side.</p><p class="small">Why no mechanism — the state that applies is marked [x]:</p><p class="small">[ ] 1. no rule matched any part of these drugs&#39; properties</p><p class="small">[x] 2. matched in part, then discarded as incomplete: R-007, R-008</p><p class="small">[ ] 3. matched fully, but the weakest predicted premise is below TAU_RULE (0.50) — cannot apply here: every property claim on this pair is retrieved, and TAU_RULE gates predicted premises only</p>
+        
+        
+      </div>
+
+      
+      <div class="blk why"><h4>Why is there no mechanism finding?</h4><ul><li>No property data for apixaban: no enzyme, transporter, target or class claim was retrieved. Coverage “none” means no record found, not absence of the property.</li><li>Matched in part, then discarded as incomplete: R-007, R-008.</li></ul></div>
+      
+
+      <div class="blk">
+        <h4>Coverage</h4>
+        <div class="cov"><span class="badge b-none" title="coverage: none means no record found, never that a property is absent">apixaban: coverage none</span><span class="badge b-ok" title="some properties retrieved">warfarin: properties found</span></div>
+        <p class="small">“Coverage none” means no record was found, never that a property is absent.</p>
+      </div>
+
+    </div>
+  </details>
+  
+  
+  <details class="pair c-documented" id="pair-5"  data-tiers="1" data-cat="documented"
+           data-sup="0" data-lit="0"
+           data-none="0"
+           data-drugs="fluconazole|econazole" data-idx="5">
+    <summary>
+      <span class="num">06</span>
+      <span class="head">
+        <span class="top"><span class="names">fluconazole <i>+</i> econazole</span><span class="badges"><span class="badge b-t1" title="Interaction documented in DDInter. The record is shown as written; no model is involved.">Tier 1</span></span></span>
+        <span class="sum">Documented in DDInter; no mechanism derived<sup class="cite"><a href="#src-4" title="Source 4">[4]</a></sup></span>
+      </span>
+      <span class="car" aria-hidden="true"></span>
+    </summary>
+    <div class="body">
+
+      
+      
+      <div class="checks">
+        <div class="check c-doc on"><b>● DDInter record</b><span>documented</span></div>
+        <div class="check c-mech  "><b>○ Mechanism rule</b><span>no rule fired</span></div>
+        <div class="check c-sup "><b>○ DrugBank</b><span>no annotation</span></div>
+        <div class="check c-lit "><b>○ Literature</b><span>none matched</span></div>
+      </div>
+
+      <div class="blk">
+        <h4>Evidence tier</h4>
+        <div class="tierline"><span class="badge b-t1" title="Interaction documented in DDInter. The record is shown as written; no model is involved.">Tier 1</span> <span class="small">Interaction documented in DDInter. The record is shown as written; no model is involved.</span></div>
+        
+        <p class="small">RETRIEVED record only (tier 1); no mechanism derived — the reason is stated below.</p>
+      </div>
+
+      
+
+      <div class="blk">
+        <h4>Documented record (DDInter)</h4>
+        <p>Documented interaction (DDInter2)</p><p>source mechanism text (verbatim): DDInter actions: unknown</p><p>record: DDInter2:DDInter616-DDInter743:csv+json, as of 2026-12-04</p>
+        <p class="small">Source mechanism text: DDInter actions: unknown</p>
+        <p class="small">Severity is not shown: this system never grades or models it.</p>
+      </div>
+
+      
+
+      
+
+      
+      <div class="blk"><h4>Literature evidence</h4><p class="small">No passage matching this pair by name or class was found in the archived literature index.</p></div>
+      
+
+      <div class="blk">
+        <h4>Explanation <span class="badge b-none">template · deterministic</span></h4>
+        <p class="small">No mechanistic route identified from the available properties. 1 rule(s) matched in part and were discarded as incomplete.</p><p class="small">Data gap: econazole has 0 property claims in the property sources (FDA:dd_index, FDA:examples). Its enzyme and transporter properties are uncharacterised here, not shown to be absent, so no rule can bind on its side.</p><p class="small">Why no mechanism — the state that applies is marked [x]:</p><p class="small">[ ] 1. no rule matched any part of these drugs&#39; properties</p><p class="small">[x] 2. matched in part, then discarded as incomplete: R-007</p><p class="small">[ ] 3. matched fully, but the weakest predicted premise is below TAU_RULE (0.50) — cannot apply here: every property claim on this pair is retrieved, and TAU_RULE gates predicted premises only</p>
+        
+        
+      </div>
+
+      
+      <div class="blk why"><h4>Why is there no mechanism finding?</h4><ul><li>No property data for econazole: no enzyme, transporter, target or class claim was retrieved. Coverage “none” means no record found, not absence of the property.</li><li>Matched in part, then discarded as incomplete: R-007.</li></ul></div>
+      
+
+      <div class="blk">
+        <h4>Coverage</h4>
+        <div class="cov"><span class="badge b-none" title="coverage: none means no record found, never that a property is absent">econazole: coverage none</span><span class="badge b-ok" title="some properties retrieved">fluconazole: properties found</span></div>
+        <p class="small">“Coverage none” means no record was found, never that a property is absent.</p>
+      </div>
+
+    </div>
+  </details>
+  
+  
+  <details class="pair c-documented" id="pair-6"  data-tiers="1" data-cat="documented"
+           data-sup="1" data-lit="0"
+           data-none="0"
+           data-drugs="fluconazole|apixaban" data-idx="6">
+    <summary>
+      <span class="num">07</span>
+      <span class="head">
+        <span class="top"><span class="names">fluconazole <i>+</i> apixaban</span><span class="badges"><span class="badge b-t1" title="Interaction documented in DDInter. The record is shown as written; no model is involved.">Tier 1</span><span class="badge b-sup" title="DrugBank annotations — not assigned a tier by X1">Supplementary</span><span class="badge b-eff" title="Effect grade G2: Stated in DrugBank only. A grade describes where an effect is stated; it is not a tier.">Effect G2</span></span></span>
+        <span class="sum">Documented in DDInter; no mechanism derived<sup class="cite"><a href="#src-4" title="Source 4">[4]</a><a href="#src-8" title="Source 8">[8]</a></sup></span>
+      </span>
+      <span class="car" aria-hidden="true"></span>
+    </summary>
+    <div class="body">
+
+      
+      
+      <div class="checks">
+        <div class="check c-doc on"><b>● DDInter record</b><span>documented</span></div>
+        <div class="check c-mech  "><b>○ Mechanism rule</b><span>no rule fired</span></div>
+        <div class="check c-sup on"><b>● DrugBank</b><span>annotation present (untiered)</span></div>
+        <div class="check c-lit "><b>○ Literature</b><span>none matched</span></div>
+      </div>
+
+      <div class="blk">
+        <h4>Evidence tier</h4>
+        <div class="tierline"><span class="badge b-t1" title="Interaction documented in DDInter. The record is shown as written; no model is involved.">Tier 1</span> <span class="small">Interaction documented in DDInter. The record is shown as written; no model is involved.</span></div>
+        
+        <p class="small">RETRIEVED record only (tier 1); no mechanism derived — the reason is stated below.</p>
+      </div>
+
+      
+
+      <div class="blk">
+        <h4>Documented record (DDInter)</h4>
+        <p>Documented interaction (DDInter2)</p><p>source mechanism text (verbatim): DDInter actions: metabolism</p><p>record: DDInter2:DDInter108-DDInter743:csv+json, as of 2026-12-04</p>
+        <p class="small">Source mechanism text: DDInter actions: metabolism</p>
+        <p class="small">Severity is not shown: this system never grades or models it.</p>
+      </div>
+
+      
+      <div class="blk">
+        <h4>Effects, and how well each is supported <span class="badge b-none">grade, not a tier</span></h4>
+        <div class="gradelist">
+        <details class="effline"><summary><span class="eh">decreased metabolism of Apixaban</span><span class="badge b-eff" title="Stated in DrugBank only">G2</span><span class="esrc">Stated in DrugBank only · DrugBank 5.1, supplementary <sup class="cite"><a href="#src-8">[8]</a></sup></span></summary>
+          <div class="effbody"><div class="verbatim">“[text withheld from exports: source licence]”</div>
+          </div></details>
+        </div>
+        <p class="small">A grade says where an effect is stated, not how likely or how severe it is. It never changes a tier, and two claims that agree are not graded higher for agreeing.</p>
+      </div>
+      
+
+      
+
+      
+      <div class="blk beside">
+        <h4>Beside the tiers <span class="badge b-none">never changes a tier</span></h4>
+        
+        <div class="subblk">
+          <b>Supplementary — DrugBank annotations</b>
+          <p class="small">DrugBank 5.1 annotation (academic export); potency not graded. Shown beside, never inside, the tiered evidence above.</p>
+          <div class="verbatim">[text withheld from exports: source licence]</div>
+          <div class="route"><b>apixaban → fluconazole</b> <span class="badge b-lit">CYP2C19</span> <span class="small">cyp inhibition</span>
+            <div class="small">apixaban is annotated as an inhibitor of CYP2C19 and fluconazole as a substrate: a possible route from apixaban to fluconazole. DrugBank does not grade potency, so this is a route the annotations admit, not a quantified effect.</div></div><div class="route"><b>apixaban → fluconazole</b> <span class="badge b-lit">CYP2C9</span> <span class="small">cyp inhibition</span>
+            <div class="small">apixaban is annotated as an inhibitor of CYP2C9 and fluconazole as a substrate: a possible route from apixaban to fluconazole. DrugBank does not grade potency, so this is a route the annotations admit, not a quantified effect.</div></div><div class="route"><b>apixaban → fluconazole</b> <span class="badge b-lit">CYP3A4</span> <span class="small">cyp inhibition</span>
+            <div class="small">apixaban is annotated as an inhibitor of CYP3A4 and fluconazole as a substrate: a possible route from apixaban to fluconazole. DrugBank does not grade potency, so this is a route the annotations admit, not a quantified effect.</div></div><div class="route"><b>apixaban → fluconazole</b> <span class="badge b-lit">CYP3A5</span> <span class="small">cyp inhibition</span>
+            <div class="small">apixaban is annotated as an inhibitor of CYP3A5 and fluconazole as a substrate: a possible route from apixaban to fluconazole. DrugBank does not grade potency, so this is a route the annotations admit, not a quantified effect.</div></div><div class="route"><b>apixaban → fluconazole</b> <span class="badge b-lit">ABCB1</span> <span class="small">transporter inhibition</span>
+            <div class="small">apixaban is annotated as an inhibitor of ABCB1 and fluconazole as a substrate: a possible route from apixaban to fluconazole. DrugBank does not grade potency, so this is a route the annotations admit, not a quantified effect.</div></div>
+        </div>
+        
+        
+      </div>
+      
+
+      <div class="blk">
+        <h4>Explanation <span class="badge b-none">template · deterministic</span></h4>
+        <p class="small">No mechanistic route identified from the available properties. 1 rule(s) matched in part and were discarded as incomplete.</p><p class="small">Data gap: apixaban has 0 property claims in the property sources (FDA:dd_index, FDA:examples). Its enzyme and transporter properties are uncharacterised here, not shown to be absent, so no rule can bind on its side.</p><p class="small">Why no mechanism — the state that applies is marked [x]:</p><p class="small">[ ] 1. no rule matched any part of these drugs&#39; properties</p><p class="small">[x] 2. matched in part, then discarded as incomplete: R-007</p><p class="small">[ ] 3. matched fully, but the weakest predicted premise is below TAU_RULE (0.50) — cannot apply here: every property claim on this pair is retrieved, and TAU_RULE gates predicted premises only</p>
+        
+        
+      </div>
+
+      
+      <div class="blk why"><h4>Why is there no mechanism finding?</h4><ul><li>No property data for apixaban: no enzyme, transporter, target or class claim was retrieved. Coverage “none” means no record found, not absence of the property.</li><li>Matched in part, then discarded as incomplete: R-007.</li></ul></div>
+      
+
+      <div class="blk">
+        <h4>Coverage</h4>
+        <div class="cov"><span class="badge b-none" title="coverage: none means no record found, never that a property is absent">apixaban: coverage none</span><span class="badge b-ok" title="some properties retrieved">fluconazole: properties found</span></div>
+        <p class="small">“Coverage none” means no record was found, never that a property is absent.</p>
+      </div>
+
+    </div>
+  </details>
+  
+  
+  <details class="pair c-supplementary" id="pair-2"  data-tiers="" data-cat="supplementary"
+           data-sup="1" data-lit="1"
+           data-none="0"
+           data-drugs="warfarin|econazole" data-idx="2">
+    <summary>
+      <span class="num">08</span>
+      <span class="head">
+        <span class="top"><span class="names">warfarin <i>+</i> econazole</span><span class="badges"><span class="badge b-sup" title="DrugBank annotations — not assigned a tier by X1">Supplementary</span><span class="badge b-lit" title="Passages from the Stockley's / openFDA index">Literature</span></span></span>
+        <span class="sum">Supplementary route: warfarin → econazole via CYP3A4<sup class="cite"><a href="#src-8" title="Source 8">[8]</a><a href="#src-12" title="Source 12">[12]</a></sup></span>
+      </span>
+      <span class="car" aria-hidden="true"></span>
+    </summary>
+    <div class="body">
+
+      
+      
+      <div class="checks">
+        <div class="check c-doc "><b>○ DDInter record</b><span>no record found in the sources searched</span></div>
+        <div class="check c-mech  "><b>○ Mechanism rule</b><span>no rule fired</span></div>
+        <div class="check c-sup on"><b>● DrugBank</b><span>annotation present (untiered)</span></div>
+        <div class="check c-lit on"><b>● Literature</b><span>0 pair-specific · 3 class-level</span></div>
+      </div>
+
+      <div class="blk">
+        <h4>Evidence tier</h4>
+        
+        <div class="absence"><p>No interaction record found in the sources searched (DDInter2).</p><p>No mechanistic route identified from the available properties.</p>
+          <p class="small">Other evidence below is not tiered.</p></div>
+        <p class="small">nothing retrieved and no mechanism derived — the reasons are stated below.</p>
+      </div>
+
+      
+
+      <div class="blk">
+        <h4>Documented record (DDInter)</h4>
+        <p>No interaction record found in the sources searched (DDInter2).</p>
+        
+        <p class="small">Severity is not shown: this system never grades or models it.</p>
+      </div>
+
+      
+
+      
+
+      
+      <div class="blk beside">
+        <h4>Beside the tiers <span class="badge b-none">never changes a tier</span></h4>
+        
+        <div class="subblk">
+          <b>Supplementary — DrugBank annotations</b>
+          <p class="small">DrugBank 5.1 annotation (academic export); potency not graded. Shown beside, never inside, the tiered evidence above.</p>
+          
+          <div class="route"><b>warfarin → econazole</b> <span class="badge b-lit">CYP3A4</span> <span class="small">cyp inhibition</span>
+            <div class="small">warfarin is annotated as an inhibitor of CYP3A4 and econazole as a substrate: a possible route from warfarin to econazole. DrugBank does not grade potency, so this is a route the annotations admit, not a quantified effect.</div></div>
+        </div>
+        
+        
+        <div class="subblk">
+          <b>Literature evidence</b>
+          <p class="small">Passages from the Stockley's / openFDA index that match this pair by name or by class. A passage that names a pair is not, by itself, a finding of this system.
+            </p>
+          
+          <div class="passage">
+            <div class="meta"><span class="badge b-sup">class-level</span> Stockley&#39;s Drug Interactions 9th ed., p.445, &#34;Coumarins + Azoles; Econazole&#34; · summary — <i>monograph title names one drug and the other&#39;s class</i></div>
+            <div class="verbatim">[text withheld from exports: source licence]</div>
+          </div>
+          
+          <div class="passage">
+            <div class="meta"><span class="badge b-sup">class-level</span> Stockley&#39;s Drug Interactions 9th ed., p.445, &#34;Coumarins + Azoles; Econazole&#34; · Clinical evidence, mechanism, importance and management — <i>monograph title names one drug and the other&#39;s class</i></div>
+            <div class="verbatim">[text withheld from exports: source licence]</div>
+          </div>
+          
+          <div class="passage">
+            <div class="meta"><span class="badge b-sup">class-level</span> Stockley&#39;s Drug Interactions 9th ed., p.445, &#34;Coumarins + Azoles; Econazole&#34; · Clinical evidence, mechanism, importance and management — <i>monograph title names one drug and the other&#39;s class</i></div>
+            <div class="verbatim">[text withheld from exports: source licence]</div>
+          </div>
+          
+          
+          <div class="narr" data-narr="2">
+            <div class="small"><b>In plain words</b> — rewritten by the language model from the passages above. Every sentence is checked against its passage; a sentence that cannot be checked is replaced by a quote.</div>
+            <button class="btn small ghost noprint" type="button" data-narrate="2">Rewrite in plain words</button><div class="small spin" data-status></div>
+          </div>
+          
+        </div>
+        
+      </div>
+      
+
+      <div class="blk">
+        <h4>Explanation <span class="badge b-none">template · deterministic</span></h4>
+        <p class="small">No mechanistic route identified from the available properties. 2 rule(s) matched in part and were discarded as incomplete.</p><p class="small">Data gap: econazole has 0 property claims in the property sources (FDA:dd_index, FDA:examples). Its enzyme and transporter properties are uncharacterised here, not shown to be absent, so no rule can bind on its side.</p><p class="small">P1 warfarin · experimental CYP3A4 inhibition (IC50 ≤ 10000 nM). The partner lacks an independently retrieved FDA substrate premise. [p1-chembl-cyp3a4-v1; ChEMBL:CHEMBL340; as of 2026-11-23]</p><p class="small">P1 econazole · experimental CYP3A4 inhibition (IC50 ≤ 10000 nM). The partner lacks an independently retrieved FDA substrate premise. [p1-chembl-cyp3a4-v1; ChEMBL:CHEMBL340; as of 2026-11-23]</p><p class="small">Why no mechanism — the state that applies is marked [x]:</p><p class="small">[ ] 1. no rule matched any part of these drugs&#39; properties</p><p class="small">[x] 2. matched in part, then discarded as incomplete: R-007, R-008</p><p class="small">[ ] 3. matched fully, but the weakest predicted premise is below TAU_RULE (0.50) — cannot apply here: every property claim on this pair is retrieved, and TAU_RULE gates predicted premises only</p>
+        
+        <details class="inner"><summary>Property-model checks (CYP3A4, gated)</summary><div class="tablewrap"><table><thead><tr><th>Drug</th><th>Status</th><th>Probability</th><th>Threshold</th><th>In domain</th></tr></thead><tbody>
+          <tr><td>warfarin</td><td>missing independent substrate</td><td>—</td><td>0.644</td><td>—</td></tr><tr><td>econazole</td><td>missing independent substrate</td><td>—</td><td>0.644</td><td>—</td></tr></tbody></table></div>
+          <p class="small">A probability appears only for a model-predicted premise. It is a ranking score, not the probability of an adverse reaction.</p></details>
+      </div>
+
+      
+      <div class="blk why"><h4>Why is there no mechanism finding?</h4><ul><li>No property data for econazole: no enzyme, transporter, target or class claim was retrieved. Coverage “none” means no record found, not absence of the property.</li><li>The CYP3A4 model was run for warfarin, but the pair has no independently retrieved CYP3A substrate premise, so the prediction cannot enter a rule.</li><li>The CYP3A4 model was run for econazole, but the pair has no independently retrieved CYP3A substrate premise, so the prediction cannot enter a rule.</li><li>Matched in part, then discarded as incomplete: R-007, R-008.</li><li>The pair is covered only at class level: the literature monograph names the drugs&#39; classes, not the two drugs.</li></ul></div>
+      
+
+      <div class="blk">
+        <h4>Coverage</h4>
+        <div class="cov"><span class="badge b-none" title="coverage: none means no record found, never that a property is absent">econazole: coverage none</span><span class="badge b-ok" title="some properties retrieved">warfarin: properties found</span></div>
+        <p class="small">“Coverage none” means no record was found, never that a property is absent.</p>
+      </div>
+
+    </div>
+  </details>
+  
+  
+  <details class="pair c-supplementary" id="pair-8"  data-tiers="" data-cat="supplementary"
+           data-sup="1" data-lit="0"
+           data-none="0"
+           data-drugs="triazolam|apixaban" data-idx="8">
+    <summary>
+      <span class="num">09</span>
+      <span class="head">
+        <span class="top"><span class="names">triazolam <i>+</i> apixaban</span><span class="badges"><span class="badge b-sup" title="DrugBank annotations — not assigned a tier by X1">Supplementary</span><span class="badge b-eff" title="Effect grade G2: Stated in DrugBank only. A grade describes where an effect is stated; it is not a tier.">Effect G2</span></span></span>
+        <span class="sum">Supplementary route: triazolam → apixaban via CYP2C8<sup class="cite"><a href="#src-8" title="Source 8">[8]</a></sup></span>
+      </span>
+      <span class="car" aria-hidden="true"></span>
+    </summary>
+    <div class="body">
+
+      
+      
+      <div class="checks">
+        <div class="check c-doc "><b>○ DDInter record</b><span>no record found in the sources searched</span></div>
+        <div class="check c-mech  "><b>○ Mechanism rule</b><span>no rule fired</span></div>
+        <div class="check c-sup on"><b>● DrugBank</b><span>annotation present (untiered)</span></div>
+        <div class="check c-lit "><b>○ Literature</b><span>none matched</span></div>
+      </div>
+
+      <div class="blk">
+        <h4>Evidence tier</h4>
+        
+        <div class="absence"><p>No interaction record found in the sources searched (DDInter2).</p><p>No mechanistic route identified from the available properties.</p>
+          <p class="small">Other evidence below is not tiered.</p></div>
+        <p class="small">nothing retrieved and no mechanism derived — the reasons are stated below.</p>
+      </div>
+
+      
+
+      <div class="blk">
+        <h4>Documented record (DDInter)</h4>
+        <p>No interaction record found in the sources searched (DDInter2).</p>
+        
+        <p class="small">Severity is not shown: this system never grades or models it.</p>
+      </div>
+
+      
+      <div class="blk">
+        <h4>Effects, and how well each is supported <span class="badge b-none">grade, not a tier</span></h4>
+        <div class="gradelist">
+        <details class="effline"><summary><span class="eh">decreased metabolism of Apixaban</span><span class="badge b-eff" title="Stated in DrugBank only">G2</span><span class="esrc">Stated in DrugBank only · DrugBank 5.1, supplementary <sup class="cite"><a href="#src-8">[8]</a></sup></span></summary>
+          <div class="effbody"><div class="verbatim">“[text withheld from exports: source licence]”</div>
+          </div></details>
+        </div>
+        <p class="small">A grade says where an effect is stated, not how likely or how severe it is. It never changes a tier, and two claims that agree are not graded higher for agreeing.</p>
+      </div>
+      
+
+      
+
+      
+      <div class="blk beside">
+        <h4>Beside the tiers <span class="badge b-none">never changes a tier</span></h4>
+        
+        <div class="subblk">
+          <b>Supplementary — DrugBank annotations</b>
+          <p class="small">DrugBank 5.1 annotation (academic export); potency not graded. Shown beside, never inside, the tiered evidence above.</p>
+          <div class="verbatim">[text withheld from exports: source licence]</div>
+          <div class="route"><b>triazolam → apixaban</b> <span class="badge b-lit">CYP2C8</span> <span class="small">cyp inhibition</span>
+            <div class="small">triazolam is annotated as an inhibitor of CYP2C8 and apixaban as a substrate: a possible route from triazolam to apixaban. DrugBank does not grade potency, so this is a route the annotations admit, not a quantified effect.</div></div>
+        </div>
+        
+        
+      </div>
+      
+
+      <div class="blk">
+        <h4>Explanation <span class="badge b-none">template · deterministic</span></h4>
+        <p class="small">No mechanistic route identified from the available properties. 2 rule(s) matched in part and were discarded as incomplete.</p><p class="small">Data gap: apixaban has 0 property claims in the property sources (FDA:dd_index, FDA:examples). Its enzyme and transporter properties are uncharacterised here, not shown to be absent, so no rule can bind on its side.</p><p class="small">P1 triazolam · experimental CYP3A4 inhibition (IC50 ≤ 10000 nM). The partner lacks an independently retrieved FDA substrate premise. [p1-chembl-cyp3a4-v1; ChEMBL:CHEMBL340; as of 2026-11-23]</p><p class="small">P1 apixaban · experimental CYP3A4 inhibition (IC50 ≤ 10000 nM). Outside the model&#39;s applicability domain — not assessed. [p1-chembl-cyp3a4-v1; ChEMBL:CHEMBL340; as of 2026-11-23]</p><p class="small">Why no mechanism — the state that applies is marked [x]:</p><p class="small">[ ] 1. no rule matched any part of these drugs&#39; properties</p><p class="small">[x] 2. matched in part, then discarded as incomplete: R-007, R-008</p><p class="small">[ ] 3. matched fully, but the weakest predicted premise is below TAU_RULE (0.50) — cannot apply here: every property claim on this pair is retrieved, and TAU_RULE gates predicted premises only</p>
+        
+        <details class="inner"><summary>Property-model checks (CYP3A4, gated)</summary><div class="tablewrap"><table><thead><tr><th>Drug</th><th>Status</th><th>Probability</th><th>Threshold</th><th>In domain</th></tr></thead><tbody>
+          <tr><td>triazolam</td><td>missing independent substrate</td><td>—</td><td>0.644</td><td>—</td></tr><tr><td>apixaban</td><td>outside domain</td><td>—</td><td>0.644</td><td>no</td></tr></tbody></table></div>
+          <p class="small">A probability appears only for a model-predicted premise. It is a ranking score, not the probability of an adverse reaction.</p></details>
+      </div>
+
+      
+      <div class="blk why"><h4>Why is there no mechanism finding?</h4><ul><li>No property data for apixaban: no enzyme, transporter, target or class claim was retrieved. Coverage “none” means no record found, not absence of the property.</li><li>The CYP3A4 model was run for triazolam, but the pair has no independently retrieved CYP3A substrate premise, so the prediction cannot enter a rule.</li><li>apixaban: Outside the model&#39;s applicability domain — not assessed.</li><li>Matched in part, then discarded as incomplete: R-007, R-008.</li></ul></div>
+      
+
+      <div class="blk">
+        <h4>Coverage</h4>
+        <div class="cov"><span class="badge b-none" title="coverage: none means no record found, never that a property is absent">apixaban: coverage none</span><span class="badge b-ok" title="some properties retrieved">triazolam: properties found</span></div>
+        <p class="small">“Coverage none” means no record was found, never that a property is absent.</p>
+      </div>
+
+    </div>
+  </details>
+  
+  
+  <details class="pair c-supplementary" id="pair-9"  data-tiers="" data-cat="supplementary"
+           data-sup="1" data-lit="0"
+           data-none="0"
+           data-drugs="econazole|apixaban" data-idx="9">
+    <summary>
+      <span class="num">10</span>
+      <span class="head">
+        <span class="top"><span class="names">econazole <i>+</i> apixaban</span><span class="badges"><span class="badge b-sup" title="DrugBank annotations — not assigned a tier by X1">Supplementary</span></span></span>
+        <span class="sum">Supplementary route: econazole → apixaban via CYP3A4<sup class="cite"><a href="#src-8" title="Source 8">[8]</a></sup></span>
+      </span>
+      <span class="car" aria-hidden="true"></span>
+    </summary>
+    <div class="body">
+
+      
+      
+      <div class="checks">
+        <div class="check c-doc "><b>○ DDInter record</b><span>no record found in the sources searched</span></div>
+        <div class="check c-mech  "><b>○ Mechanism rule</b><span>no rule fired</span></div>
+        <div class="check c-sup on"><b>● DrugBank</b><span>annotation present (untiered)</span></div>
+        <div class="check c-lit "><b>○ Literature</b><span>none matched</span></div>
+      </div>
+
+      <div class="blk">
+        <h4>Evidence tier</h4>
+        
+        <div class="absence"><p>No interaction record found in the sources searched (DDInter2).</p><p>No mechanistic route identified from the available properties.</p>
+          <p class="small">Other evidence below is not tiered.</p></div>
+        <p class="small">nothing retrieved and no mechanism derived — the reasons are stated below.</p>
+      </div>
+
+      
+
+      <div class="blk">
+        <h4>Documented record (DDInter)</h4>
+        <p>No interaction record found in the sources searched (DDInter2).</p>
+        
+        <p class="small">Severity is not shown: this system never grades or models it.</p>
+      </div>
+
+      
+
+      
+
+      
+      <div class="blk beside">
+        <h4>Beside the tiers <span class="badge b-none">never changes a tier</span></h4>
+        
+        <div class="subblk">
+          <b>Supplementary — DrugBank annotations</b>
+          <p class="small">DrugBank 5.1 annotation (academic export); potency not graded. Shown beside, never inside, the tiered evidence above.</p>
+          
+          <div class="route"><b>econazole → apixaban</b> <span class="badge b-lit">CYP3A4</span> <span class="small">cyp inhibition</span>
+            <div class="small">econazole is annotated as an inhibitor of CYP3A4 and apixaban as a substrate: a possible route from econazole to apixaban. DrugBank does not grade potency, so this is a route the annotations admit, not a quantified effect.</div></div>
+        </div>
+        
+        
+      </div>
+      
+
+      <div class="blk">
+        <h4>Explanation <span class="badge b-none">template · deterministic</span></h4>
+        <p class="small">No mechanistic route identified from the available properties.</p><p class="small">Data gap: econazole has 0 property claims in the property sources (FDA:dd_index, FDA:examples). Its enzyme and transporter properties are uncharacterised here, not shown to be absent, so no rule can bind on its side.</p><p class="small">Data gap: apixaban has 0 property claims in the property sources (FDA:dd_index, FDA:examples). Its enzyme and transporter properties are uncharacterised here, not shown to be absent, so no rule can bind on its side.</p><p class="small">P1 econazole · experimental CYP3A4 inhibition (IC50 ≤ 10000 nM). The partner lacks an independently retrieved FDA substrate premise. [p1-chembl-cyp3a4-v1; ChEMBL:CHEMBL340; as of 2026-11-23]</p><p class="small">P1 apixaban · experimental CYP3A4 inhibition (IC50 ≤ 10000 nM). The partner lacks an independently retrieved FDA substrate premise. [p1-chembl-cyp3a4-v1; ChEMBL:CHEMBL340; as of 2026-11-23]</p><p class="small">Why no mechanism — the state that applies is marked [x]:</p><p class="small">[x] 1. no rule matched any part of these drugs&#39; properties</p><p class="small">[ ] 2. matched in part, then discarded as incomplete</p><p class="small">[ ] 3. matched fully, but the weakest predicted premise is below TAU_RULE (0.50) — cannot apply here: every property claim on this pair is retrieved, and TAU_RULE gates predicted premises only</p>
+        
+        <details class="inner"><summary>Property-model checks (CYP3A4, gated)</summary><div class="tablewrap"><table><thead><tr><th>Drug</th><th>Status</th><th>Probability</th><th>Threshold</th><th>In domain</th></tr></thead><tbody>
+          <tr><td>econazole</td><td>missing independent substrate</td><td>—</td><td>0.644</td><td>—</td></tr><tr><td>apixaban</td><td>missing independent substrate</td><td>—</td><td>0.644</td><td>—</td></tr></tbody></table></div>
+          <p class="small">A probability appears only for a model-predicted premise. It is a ranking score, not the probability of an adverse reaction.</p></details>
+      </div>
+
+      
+      <div class="blk why"><h4>Why is there no mechanism finding?</h4><ul><li>No property data for econazole: no enzyme, transporter, target or class claim was retrieved. Coverage “none” means no record found, not absence of the property.</li><li>No property data for apixaban: no enzyme, transporter, target or class claim was retrieved. Coverage “none” means no record found, not absence of the property.</li><li>The CYP3A4 model was run for econazole, but the pair has no independently retrieved CYP3A substrate premise, so the prediction cannot enter a rule.</li><li>The CYP3A4 model was run for apixaban, but the pair has no independently retrieved CYP3A substrate premise, so the prediction cannot enter a rule.</li><li>No rule matched any part of these drugs&#39; properties.</li></ul></div>
+      
+
+      <div class="blk">
+        <h4>Coverage</h4>
+        <div class="cov"><span class="badge b-none" title="coverage: none means no record found, never that a property is absent">apixaban: coverage none</span><span class="badge b-none" title="coverage: none means no record found, never that a property is absent">econazole: coverage none</span></div>
+        <p class="small">“Coverage none” means no record was found, never that a property is absent.</p>
+      </div>
+
+    </div>
+  </details>
+  
+</div>
+</details>
+
+
+
+<details class="sec" id="sec-sources" open>
+  <summary><h2>Sources and citations</h2><span class="hint">14 sources</span><span class="car" aria-hidden="true"></span></summary>
+  <div class="secbody">
+  
+  <ol class="refs">
+    <li id="src-1" value="1"><b>PubChem (NCBI)</b> — structure and compound identifier <a class="small" href="https://pubchem.ncbi.nlm.nih.gov" target="_blank" rel="noopener">pubchem.ncbi.nlm.nih.gov</a></li><li id="src-2" value="2"><b>RxClass (US National Library of Medicine)</b> — drug classes <a class="small" href="https://rxnav.nlm.nih.gov" target="_blank" rel="noopener">rxnav.nlm.nih.gov</a></li><li id="src-3" value="3"><b>RxNorm (US National Library of Medicine)</b> — drug identity and ingredient names <a class="small" href="https://rxnav.nlm.nih.gov" target="_blank" rel="noopener">rxnav.nlm.nih.gov</a></li><li id="src-4" value="4"><b>DDInter2 2.0</b> — documented interactions, as of 2026-12-04 <span class="small">· CC BY-NC-SA 4.0 (non-commercial)</span> <a class="small" href="https://ddinter2.scbdd.com" target="_blank" rel="noopener">ddinter2.scbdd.com</a></li><li id="src-5" value="5"><b>FDA:dd_index 2023-06-05</b> — retrieved enzyme / transporter properties, as of 2023-06-05 <span class="small">· Public domain (US federal government work)</span> <a class="small" href="https://www.fda.gov/drugs/drug-interactions-labeling/drug-development-and-drug-interactions-table-substrates-inhibitors-and-inducers" target="_blank" rel="noopener">www.fda.gov/drugs/drug-interactions-labeling/drug-development-and-drug-interactions-table-substrates-inhibitors-and-inducers</a></li><li id="src-6" value="6"><b>FDA:examples 2026-05-29</b> — retrieved enzyme / transporter properties, as of 2026-05-29 <span class="small">· Public domain (US federal government work)</span> <a class="small" href="https://www.fda.gov/drugs/drug-interactions-labeling/healthcare-professionals-fdas-examples-drugs-interact-cyp-enzymes-and-transporter-systems" target="_blank" rel="noopener">www.fda.gov/drugs/drug-interactions-labeling/healthcare-professionals-fdas-examples-drugs-interact-cyp-enzymes-and-transporter-systems</a></li><li id="src-7" value="7"><b>Stockley&#39;s Drug Interactions, 9th ed. (2010), ch.1 pp.5, 7</b> — mechanism rule R-007 <span class="small">· All rights reserved; derived rule only</span></li><li id="src-8" value="8"><b>DrugBank 5.1 annotation (academic export)</b> — enzyme / transporter annotations; potency not graded <span class="small">· Local only; not redistributed</span></li><li id="src-9" value="9"><b>openFDA label text (fluconazole.md)</b> — openFDA label text (pair-level)</li><li id="src-10" value="10"><b>Stockley&#39;s Drug Interactions 9th ed., p.446, &#34;Coumarins + Azoles; Fluconazole&#34;</b> — Stockley&#39;s monograph (class-level)</li><li id="src-11" value="11"><b>Stockley&#39;s Drug Interactions 9th ed., p.450, &#34;Coumarins + Benzodiazepines and related drugs&#34;</b> — Stockley&#39;s monograph (class-level)</li><li id="src-12" value="12"><b>Stockley&#39;s Drug Interactions 9th ed., p.445, &#34;Coumarins + Azoles; Econazole&#34;</b> — Stockley&#39;s monograph (class-level)</li><li id="src-13" value="13"><b>Stockley&#39;s Drug Interactions 9th ed., p.850, &#34;Benzodiazepines and related drugs + Azoles&#34;</b> — Stockley&#39;s monograph (class-level)</li><li id="src-14" value="14"><b>Structure-based CYP3A4 property model (gated)</b> — model p1-chembl-cyp3a4-v1:ChEMBL:CHEMBL340</li>
+  </ol>
+  
+  
+  <p class="small">Sources searched for interaction records: DDInter2 2.0 (CC BY-NC-SA 4.0 (non-commercial)).
+    Properties: FDA:dd_index (2023-06-05), FDA:examples (2026-05-29). A missing record describes these sources, not the pharmacology.</p>
+  
+</div>
+</details>
+
+
+
+<details class="sec" id="sec-trace">
+  <summary><h2>How this report was built</h2><span class="hint">pipeline trace</span><span class="car" aria-hidden="true"></span></summary>
+  <div class="secbody">
+  <div class="tablewrap"><table class="timeline"><thead><tr><th>Step</th><th class="r">Seconds</th></tr></thead><tbody>
+    <tr><td>Identity resolution (D1)</td><td class="r">0.02</td></tr><tr><td>DDInter lookup, retrieved properties, gated P1, rules, X1 tiers (Morgan-DDI)</td><td class="r">0.68</td></tr><tr><td>Literature retrieval and DrugBank supplement</td><td class="r">1.81</td></tr><tr><td>Total</td><td class="r">2.51</td></tr></tbody></table></div>
+  <p class="small">Order of evidence: documented record (Tier 1) → rules over retrieved properties (Tier 2) → a gated property model supplies a missing CYP3A4 premise (Tier 3) → model-only (Tier 4) → otherwise one of four permitted “no evidence” phrasings. Only X1 assigns a tier. Literature, plain-words rewrites and DrugBank annotations are added beside the tiers and never change one.</p>
+</div>
+</details>
+
+
+<div class="foot">
+  Research prototype, not for clinical use. No output is a recommendation, and absence of a finding is never evidence that a combination is free of risk. DDInter is CC BY-NC-SA 4.0 (non-commercial);
+  Stockley's text and the DrugBank supplement stay local and are not redistributed.
+</div></div></div>
+<script>/* Client script shared by the app and by downloaded reports (works without a server except autocomplete / narration). */
+(function () {
+  const $ = (s, r = document) => r.querySelector(s);
+  const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
+  const SERVER = location.protocol.startsWith("http");
+  let LAST = window.__REPORT__ || null;
+
+  // ---------- collapsible sections ----------
+  const openChain = (el) => { for (let d = el.closest("details"); d; d = d.parentElement && d.parentElement.closest("details")) d.open = true; };
+  function setAll(open, scope) {
+    const sel = scope === "pair" ? "details.pair" : "details.sec, details.pair";
+    $$(sel).forEach((d) => { if (d.style.display !== "none") d.open = open; });
+  }
+  // A closed <details> prints as a heading only, so open everything for the print and put it back afterwards.
+  let closedBeforePrint = [];
+  window.addEventListener("beforeprint", () => { closedBeforePrint = $$("details").filter((d) => !d.open); closedBeforePrint.forEach((d) => (d.open = true)); });
+  window.addEventListener("afterprint", () => { closedBeforePrint.forEach((d) => (d.open = false)); closedBeforePrint = []; });
+
+  // ---------- filters (detailed report) ----------
+  function applyFilters() {
+    const on = ($(".fchip.on[data-f]") || {}).dataset?.f || "all";
+    const drug = ($("#drugfilter") || {}).value || "";
+    $$("details.pair").forEach((d) => {
+      let ok = true;
+      if (/^t\d$/.test(on)) ok = (d.dataset.tiers || "").split(" ").includes(on.slice(1));
+      else if (on === "sup") ok = d.dataset.sup === "1";
+      else if (on === "lit") ok = d.dataset.lit === "1";
+      else if (on === "none") ok = d.dataset.none === "1";
+      if (ok && drug) ok = (d.dataset.drugs || "").split("|").includes(drug);
+      d.style.display = ok ? "" : "none";
+    });
+  }
+
+  document.addEventListener("click", (e) => {
+    const f = e.target.closest(".fchip[data-f]");
+    if (f) { $$(".fchip[data-f]").forEach((x) => x.classList.remove("on")); f.classList.add("on"); applyFilters(); return; }
+    const ex = e.target.closest("[data-export]");
+    if (ex) { doExport(ex.dataset.export); return; }
+    const nr = e.target.closest("[data-narrate]");
+    if (nr) { narrate(nr); return; }
+    const use = e.target.closest("[data-use]");
+    if (use && window.__useName) { const [typed, name] = use.dataset.use.split("|"); window.__useName(typed, name); return; }
+    const x = e.target.closest("[data-expand]");
+    if (x) { setAll(x.dataset.expand === "all", x.dataset.scope); return; }
+    const g = e.target.closest("[data-goto]");
+    if (g) {
+      const d = document.getElementById("pair-" + g.dataset.goto);
+      if (d) { e.preventDefault(); d.style.display = ""; openChain(d); d.open = true; d.scrollIntoView({ behavior: "smooth", block: "start" }); history.replaceState(history.state, "", "#pair-" + g.dataset.goto); }
+      return;
+    }
+    const o = e.target.closest("[data-open]");
+    if (o) { const s = document.getElementById("sec-" + o.dataset.open); if (s) { e.preventDefault(); s.open = true; s.scrollIntoView({ behavior: "smooth", block: "start" }); } return; }
+    const c = e.target.closest('a[href^="#src-"]');
+    if (c) {
+      const li = document.getElementById(c.getAttribute("href").slice(1));
+      if (li) { e.preventDefault(); openChain(li); li.scrollIntoView({ behavior: "smooth", block: "center" }); li.classList.add("flash"); setTimeout(() => li.classList.remove("flash"), 1600); }
+    }
+  });
+  document.addEventListener("change", (e) => { if (e.target.id === "drugfilter") applyFilters(); });
+
+  // ---------- narration on demand ----------
+  async function narrate(btn) {
+    if (!SERVER) return;
+    const idx = +btn.dataset.narrate, p = LAST.pairs[idx], box = btn.closest(".narr"), st = $("[data-status]", box);
+    btn.disabled = true; st.textContent = " The language model is reading the passages… (about 10 s per passage)";
+    try {
+      const r = await fetch("/api/narrate", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ a: p.names[0], b: p.names[1] }) });
+      const j = await r.json();
+      p.narrations = j.narrations || [];
+      const ul = document.createElement("ul");
+      p.narrations.forEach((n) => {
+        const li = document.createElement("li");
+        const b = document.createElement("span"); b.className = "badge " + (n.mode === "biomistral" ? "b-t1" : "b-none"); b.textContent = n.mode === "biomistral" ? "Language-model rewrite · grounded" : "Quoted from the passage";
+        li.append(b, " " + n.text + " ");
+        const s = document.createElement("span"); s.className = "small"; s.textContent = `[${n.pid} · ${n.citation}]`; li.append(s); ul.append(li);
+      });
+      btn.remove(); st.remove(); box.append(ul);
+      if (!p.narrations.length) box.append(Object.assign(document.createElement("p"), { className: "small", textContent: "No sentence could be produced and checked for this pair." }));
+    } catch (err) { st.textContent = " Could not reach the language model: " + err; btn.disabled = false; }
+  }
+
+  // ---------- exports ----------
+  function download(name, text, type) {
+    const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([text], { type })); a.download = name; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+  }
+  async function doExport(kind) {
+    if (!LAST) return;
+    const stamp = (LAST.request_id || "report");
+    let DATA = LAST;                                     // exports never carry Stockley's or DrugBank text: the server withholds it
+    if ((kind === "json" || kind === "csv") && SERVER) {
+      try { const r = await fetch("/api/redact", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(LAST) }); if (r.ok) DATA = await r.json(); else return; } catch (e) { return; }
+    }
+    if (kind === "json") return download(`ddi-report-${stamp}.json`, JSON.stringify(DATA, null, 2), "application/json");
+    if (kind === "csv") {
+      const q = (s) => '"' + String(s ?? "").replace(/"/g, '""') + '"';
+      const rows = [["drug_a", "drug_b", "category", "tiers", "finding", "premises (kind: source)", "documented_record", "supplementary_drugbank", "literature_citations", "plain_words"]];
+      DATA.pairs.forEach((p) => rows.push([p.names[0], p.names[1], p.category, p.tiers.join(" "),
+        p.findings.map((f) => `${f.rule_id} ${f.perpetrator} -> ${f.victim} (${f.mechanism})`).join(" | "),
+        p.findings.flatMap((f) => f.premises.map((x) => `${x.kind}${x.probability != null ? " p=" + x.probability : ""}: ${x.source}`)).join(" | "),
+        p.documented.lines.join(" "), [p.supplement.documented, ...p.supplement.routes.map((r) => r.text)].filter(Boolean).join(" | "),
+        p.literature.passages.map((x) => x.citation).join(" | "), p.narrations.map((n) => `[${n.mode}] ${n.text}`).join(" | ")]));
+      return download(`ddi-report-${stamp}.csv`, rows.map((r) => r.map(q).join(",")).join("\n"), "text/csv");
+    }
+    if (kind === "html") {
+      if (SERVER) {
+        const r = await fetch("/api/render", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(LAST) });
+        return download(`ddi-report-${stamp}.html`, await r.text(), "text/html");
+      }
+      return download(`ddi-report-${stamp}.html`, "<!doctype html>" + document.documentElement.outerHTML, "text/html");
+    }
+  }
+
+  // ---------- app shell: two views (input page, report page) ----------
+  const box = $("#drugbox"); if (!box) { applyFilters(); return; }
+  const home = $("#home"), result = $("#result"), out = $("#report");
+  const chipsEl = $("#chips"), sugEl = $("#suggest"), go = $("#analyse"), hint = $("#pairhint");
+  let names = [], timer = null, sel = -1, items = [], suggestSeq = 0;
+
+  function showHome() { result.hidden = true; home.hidden = false; go.disabled = names.length < 2; scrollTo(0, 0); box.focus(); }
+  function showResult() { home.hidden = true; result.hidden = false; scrollTo(0, 0); }
+  addEventListener("popstate", (e) => { if (e.state && e.state.v === "r") showResult(); else showHome(); });
+  document.addEventListener("click", (e) => {
+    if (!e.target.closest("[data-new]")) return;
+    if (history.state && history.state.v === "r") history.back(); else showHome();
+  });
+
+  function drawChips() {
+    chipsEl.innerHTML = "";
+    names.forEach((n, i) => { const c = document.createElement("span"); c.className = "chip"; c.textContent = n; const x = document.createElement("button"); x.type = "button"; x.textContent = "×"; x.title = "remove"; x.onclick = () => { names.splice(i, 1); drawChips(); }; c.append(x); chipsEl.append(c); });
+    const k = names.length; go.disabled = k < 2;
+    hint.textContent = k < 2 ? "Add at least two drugs, up to eight. Press Enter to add a name." : `${k} drugs → ${(k * (k - 1)) / 2} pair${k === 2 ? "" : "s"} will be analysed.${k >= 8 ? " Eight is the maximum." : ""}`;
+  }
+  function add(n) {
+    n = n.trim(); suggestSeq++; clearTimeout(timer);                       // a lookup still in flight must not repaint the list
+    if (n && !names.some((x) => x.toLowerCase() === n.toLowerCase()) && names.length < 8) { names.push(n); drawChips(); }
+    box.value = ""; sugEl.hidden = true; items = []; sel = -1; box.focus();
+  }
+  window.__useName = (typed, name) => { names = names.map((n) => (n.toLowerCase() === typed.toLowerCase() ? name : n)); drawChips(); run(true); };
+  box.addEventListener("input", () => {
+    clearTimeout(timer); const q = box.value.trim(); if (q.length < 2) { sugEl.hidden = true; items = []; return; }
+    timer = setTimeout(async () => {
+      const seq = ++suggestSeq;
+      const r = await fetch("/api/suggest?q=" + encodeURIComponent(q)); const got = (await r.json()).suggestions || [];
+      if (seq !== suggestSeq || box.value.trim() !== q) return;                // the box changed (or a name was added) while this was in flight
+      items = got; sel = -1; sugEl.innerHTML = "";
+      items.forEach((s) => { const d = document.createElement("div"); const a = document.createElement("span"), b = document.createElement("span"); a.textContent = s.input; b.className = "note"; b.textContent = s.note || ""; d.append(a, b); d.onmousedown = (ev) => { ev.preventDefault(); add(s.canonical); }; sugEl.append(d); });
+      sugEl.hidden = !items.length;
+    }, 120);
+  });
+  box.addEventListener("keydown", (e) => {
+    const rows = $$("#suggest div");
+    if (e.key === "ArrowDown" && rows.length) { sel = (sel + 1) % rows.length; rows.forEach((r, i) => r.classList.toggle("on", i === sel)); e.preventDefault(); }
+    else if (e.key === "ArrowUp" && rows.length) { sel = (sel - 1 + rows.length) % rows.length; rows.forEach((r, i) => r.classList.toggle("on", i === sel)); e.preventDefault(); }
+    else if (e.key === "Enter" || e.key === "," || e.key === "Tab") {
+      const text = box.value.trim();
+      if (e.key === "Tab" && !text) return;                                    // Tab only completes while something is typed
+      e.preventDefault();
+      if (text && !sugEl.hidden && items.length) add(items[Math.max(sel, 0)].canonical);   // a name is picked from the list; Enter takes the top one
+      else if (text) add(text);
+      else if (e.key === "Enter" && names.length >= 2) run();
+    }
+    else if (e.key === "Backspace" && !box.value && names.length) { names.pop(); drawChips(); }
+  });
+  box.addEventListener("blur", () => setTimeout(() => (sugEl.hidden = true), 120));
+  $$("[data-example]").forEach((b) => b.addEventListener("click", () => { names = b.dataset.example.split(",").map((s) => s.trim()); drawChips(); run(); }));
+  go.addEventListener("click", () => run());
+
+  const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const back = '<button class="btn small text" type="button" data-new>← New analysis</button>';
+  async function upgradeSummary() {
+    if (!LAST || !LAST.digest || !$("#narrative")) return;
+    const wait = $("#skimwait"); if (wait) wait.textContent = " The language model is writing the summary… (about 1–2 min)";
+    try {
+      const r = await fetch("/api/summary", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ digest: LAST.digest }) });
+      const j = await r.json(); if (!j.summary || !j.html) return;
+      LAST.summary = j.summary;
+      const cur = $("#narrative"); if (cur) cur.outerHTML = j.html;
+    } catch (err) { if (wait) wait.textContent = " (the language model could not be reached; the template summary stays)"; }
+  }
+  async function run(replace) {
+    if (names.length < 2) return;
+    const asked = names.slice();
+    // The report page opens at once, headed by the drugs being analysed, and fills in when the analysis returns.
+    out.innerHTML = `<header class="rh"><div class="rh-bar">${back}</div><div class="kicker">DDI evidence report</div><h1 class="heroNames">${asked.map(esc).join(' <span class="x">×</span> ')}</h1><p class="spin">Analysing… the first request loads the models and can take about a minute.</p></header>`;
+    history[replace && history.state && history.state.v === "r" ? "replaceState" : "pushState"]({ v: "r" }, "", "#report");
+    showResult(); go.disabled = true;
+    try {
+      const r = await fetch("/api/report", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ names: asked }) });
+      const j = await r.json();
+      if (!r.ok || !j.html) throw new Error(j.error || r.statusText);
+      LAST = j.data; out.innerHTML = j.html; applyFilters(); scrollTo(0, 0);
+      upgradeSummary();
+    } catch (err) { out.innerHTML = `<div class="err"><b>The report could not be built.</b><p class="small">${esc(err.message || err)}</p></div><div class="rh-bar" style="margin-top:24px">${back}</div>`; }
+    go.disabled = names.length < 2;
+  }
+  drawChips();
+})();
+</script>
+</body>
+</html>
