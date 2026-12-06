@@ -1,0 +1,572 @@
+[
+ {
+  "list": "L3a",
+  "pair": "warfarin + fluconazole",
+  "importance": "major",
+  "kind": "pk_up",
+  "detected": "found",
+  "mechanism": "right",
+  "tiers": [
+   1,
+   2
+  ]
+ },
+ {
+  "list": "L3a",
+  "pair": "warfarin + aspirin",
+  "importance": "major",
+  "kind": "pd",
+  "detected": "found",
+  "mechanism": "PD (no PD rules by design)",
+  "tiers": [
+   1
+  ]
+ },
+ {
+  "list": "L3b",
+  "pair": "simvastatin + clarithromycin",
+  "importance": "major",
+  "kind": "pk_up",
+  "detected": "found",
+  "mechanism": "right",
+  "tiers": [
+   1,
+   2
+  ]
+ },
+ {
+  "list": "L3b",
+  "pair": "simvastatin + amlodipine",
+  "importance": "moderate",
+  "kind": "pk_up",
+  "detected": "found",
+  "mechanism": "no mechanism",
+  "tiers": [
+   1
+  ]
+ },
+ {
+  "list": "L3b",
+  "pair": "clarithromycin + amlodipine",
+  "importance": "moderate",
+  "kind": "pk_up",
+  "detected": "found",
+  "mechanism": "no mechanism",
+  "tiers": [
+   1
+  ]
+ },
+ {
+  "list": "L3c",
+  "pair": "fluoxetine + tramadol",
+  "importance": "major",
+  "kind": "pd",
+  "detected": "found",
+  "mechanism": "PD (no PD rules by design)",
+  "tiers": [
+   1,
+   2
+  ]
+ },
+ {
+  "list": "L3c",
+  "pair": "fluoxetine + metoprolol",
+  "importance": "moderate",
+  "kind": "pk_up",
+  "detected": "found",
+  "mechanism": "right",
+  "tiers": [
+   1,
+   2
+  ]
+ },
+ {
+  "list": "L4a",
+  "pair": "digoxin + amiodarone",
+  "importance": "major",
+  "kind": "pk_up",
+  "detected": "found",
+  "mechanism": "right",
+  "tiers": [
+   1,
+   2
+  ]
+ },
+ {
+  "list": "L4a",
+  "pair": "digoxin + verapamil",
+  "importance": "major",
+  "kind": "pk_up",
+  "detected": "found",
+  "mechanism": "right",
+  "tiers": [
+   1,
+   2
+  ]
+ },
+ {
+  "list": "L4a",
+  "pair": "digoxin + furosemide",
+  "importance": "moderate",
+  "kind": "pd",
+  "detected": "found",
+  "mechanism": "PD (no PD rules by design)",
+  "tiers": [
+   1
+  ]
+ },
+ {
+  "list": "L4a",
+  "pair": "amiodarone + verapamil",
+  "importance": "major",
+  "kind": "pd",
+  "detected": "found",
+  "mechanism": "PD (no PD rules by design)",
+  "tiers": [
+   1
+  ]
+ },
+ {
+  "list": "L4a",
+  "pair": "amiodarone + furosemide",
+  "importance": "moderate",
+  "kind": "pd",
+  "detected": "found",
+  "mechanism": "PD (no PD rules by design)",
+  "tiers": [
+   1
+  ]
+ },
+ {
+  "list": "L4b",
+  "pair": "lisinopril + spironolactone",
+  "importance": "major",
+  "kind": "pd",
+  "detected": "found",
+  "mechanism": "PD (no PD rules by design)",
+  "tiers": [
+   1
+  ]
+ },
+ {
+  "list": "L4b",
+  "pair": "lisinopril + ibuprofen",
+  "importance": "moderate",
+  "kind": "pd",
+  "detected": "found",
+  "mechanism": "PD (no PD rules by design)",
+  "tiers": [
+   1
+  ]
+ },
+ {
+  "list": "L4b",
+  "pair": "spironolactone + ibuprofen",
+  "importance": "moderate",
+  "kind": "pd",
+  "detected": "found",
+  "mechanism": "PD (no PD rules by design)",
+  "tiers": [
+   1
+  ]
+ },
+ {
+  "list": "L5a",
+  "pair": "clopidogrel + omeprazole",
+  "importance": "major",
+  "kind": "prodrug_down",
+  "detected": "found",
+  "mechanism": "no mechanism",
+  "tiers": [
+   1
+  ]
+ },
+ {
+  "list": "L5a",
+  "pair": "clopidogrel + aspirin",
+  "importance": "moderate",
+  "kind": "pd",
+  "detected": "found",
+  "mechanism": "PD (no PD rules by design)",
+  "tiers": [
+   1
+  ]
+ },
+ {
+  "list": "L5a",
+  "pair": "clopidogrel + warfarin",
+  "importance": "major",
+  "kind": "pd",
+  "detected": "found",
+  "mechanism": "PD (no PD rules by design)",
+  "tiers": [
+   1
+  ]
+ },
+ {
+  "list": "L3a",
+  "pair": "aspirin + warfarin",
+  "importance": "major",
+  "kind": "pd",
+  "detected": "found",
+  "mechanism": "PD (no PD rules by design)",
+  "tiers": [
+   1
+  ]
+ },
+ {
+  "list": "L5a",
+  "pair": "warfarin + omeprazole",
+  "importance": "minor",
+  "kind": "pk_up",
+  "detected": "found",
+  "mechanism": "no mechanism",
+  "tiers": [
+   1
+  ]
+ },
+ {
+  "list": "L5b",
+  "pair": "carbamazepine + clarithromycin",
+  "importance": "major",
+  "kind": "pk_up",
+  "detected": "found",
+  "mechanism": "no mechanism",
+  "tiers": [
+   1
+  ]
+ },
+ {
+  "list": "L5b",
+  "pair": "carbamazepine + simvastatin",
+  "importance": "moderate",
+  "kind": "pk_down",
+  "detected": "found",
+  "mechanism": "right",
+  "tiers": [
+   1,
+   2
+  ]
+ },
+ {
+  "list": "L5b",
+  "pair": "carbamazepine + midazolam",
+  "importance": "moderate",
+  "kind": "pk_down",
+  "detected": "found",
+  "mechanism": "right",
+  "tiers": [
+   1,
+   2
+  ]
+ },
+ {
+  "list": "L5b",
+  "pair": "carbamazepine + phenytoin",
+  "importance": "moderate",
+  "kind": "pk_down",
+  "detected": "found",
+  "mechanism": "right",
+  "tiers": [
+   1,
+   2
+  ]
+ },
+ {
+  "list": "L3b",
+  "pair": "clarithromycin + simvastatin",
+  "importance": "major",
+  "kind": "pk_up",
+  "detected": "found",
+  "mechanism": "right",
+  "tiers": [
+   1,
+   2
+  ]
+ },
+ {
+  "list": "L5b",
+  "pair": "clarithromycin + midazolam",
+  "importance": "major",
+  "kind": "pk_up",
+  "detected": "found",
+  "mechanism": "right",
+  "tiers": [
+   1,
+   2
+  ]
+ },
+ {
+  "list": "L5b",
+  "pair": "phenytoin + simvastatin",
+  "importance": "moderate",
+  "kind": "pk_down",
+  "detected": "found",
+  "mechanism": "right",
+  "tiers": [
+   1,
+   2
+  ]
+ },
+ {
+  "list": "L5b",
+  "pair": "phenytoin + midazolam",
+  "importance": "moderate",
+  "kind": "pk_down",
+  "detected": "found",
+  "mechanism": "right",
+  "tiers": [
+   1,
+   2
+  ]
+ },
+ {
+  "list": "L5b",
+  "pair": "phenytoin + clarithromycin",
+  "importance": "minor",
+  "kind": "pk_down",
+  "detected": "found",
+  "mechanism": "no mechanism",
+  "tiers": [
+   1
+  ]
+ },
+ {
+  "list": "L6",
+  "pair": "ritonavir + darunavir",
+  "importance": "major",
+  "kind": "intended",
+  "detected": "found",
+  "mechanism": "framed as risk",
+  "tiers": [
+   2
+  ]
+ },
+ {
+  "list": "L6",
+  "pair": "ritonavir + simvastatin",
+  "importance": "major",
+  "kind": "pk_up",
+  "detected": "found",
+  "mechanism": "right",
+  "tiers": [
+   1,
+   2
+  ]
+ },
+ {
+  "list": "L6",
+  "pair": "ritonavir + sildenafil",
+  "importance": "major",
+  "kind": "pk_up",
+  "detected": "found",
+  "mechanism": "right",
+  "tiers": [
+   1,
+   2
+  ]
+ },
+ {
+  "list": "L6",
+  "pair": "ritonavir + midazolam",
+  "importance": "major",
+  "kind": "pk_up",
+  "detected": "found",
+  "mechanism": "right",
+  "tiers": [
+   1,
+   2
+  ]
+ },
+ {
+  "list": "L6",
+  "pair": "ritonavir + rifampicin",
+  "importance": "major",
+  "kind": "pk_down",
+  "detected": "found",
+  "mechanism": "no mechanism",
+  "tiers": [
+   1
+  ]
+ },
+ {
+  "list": "L6",
+  "pair": "darunavir + rifampicin",
+  "importance": "major",
+  "kind": "pk_down",
+  "detected": "found",
+  "mechanism": "right",
+  "tiers": [
+   1,
+   2
+  ]
+ },
+ {
+  "list": "L6",
+  "pair": "darunavir + simvastatin",
+  "importance": "major",
+  "kind": "pk_up",
+  "detected": "found",
+  "mechanism": "no mechanism",
+  "tiers": [
+   1
+  ]
+ },
+ {
+  "list": "L6",
+  "pair": "darunavir + sildenafil",
+  "importance": "major",
+  "kind": "pk_up",
+  "detected": "found",
+  "mechanism": "no mechanism",
+  "tiers": [
+   1
+  ]
+ },
+ {
+  "list": "L6",
+  "pair": "darunavir + midazolam",
+  "importance": "major",
+  "kind": "pk_up",
+  "detected": "found",
+  "mechanism": "no mechanism",
+  "tiers": [
+   1
+  ]
+ },
+ {
+  "list": "L6",
+  "pair": "rifampicin + simvastatin",
+  "importance": "moderate",
+  "kind": "pk_down",
+  "detected": "found",
+  "mechanism": "right + opposite finding",
+  "tiers": [
+   1,
+   2
+  ]
+ },
+ {
+  "list": "L6",
+  "pair": "rifampicin + sildenafil",
+  "importance": "moderate",
+  "kind": "pk_down",
+  "detected": "found",
+  "mechanism": "right",
+  "tiers": [
+   1,
+   2
+  ]
+ },
+ {
+  "list": "L6",
+  "pair": "rifampicin + midazolam",
+  "importance": "major",
+  "kind": "pk_down",
+  "detected": "found",
+  "mechanism": "right",
+  "tiers": [
+   1,
+   2
+  ]
+ },
+ {
+  "list": "L7",
+  "pair": "warfarin + amiodarone",
+  "importance": "major",
+  "kind": "pk_up",
+  "detected": "found",
+  "mechanism": "right",
+  "tiers": [
+   1,
+   2
+  ]
+ },
+ {
+  "list": "L7",
+  "pair": "warfarin + ciprofloxacin",
+  "importance": "moderate",
+  "kind": "pk_up",
+  "detected": "found",
+  "mechanism": "no mechanism",
+  "tiers": [
+   1
+  ]
+ },
+ {
+  "list": "L7",
+  "pair": "warfarin + paracetamol",
+  "importance": "moderate",
+  "kind": "pd",
+  "detected": "NOT ANALYSED (name unresolved)",
+  "mechanism": "",
+  "tiers": []
+ },
+ {
+  "list": "L7",
+  "pair": "warfarin + sertraline",
+  "importance": "moderate",
+  "kind": "pd",
+  "detected": "found",
+  "mechanism": "PD (no PD rules by design)",
+  "tiers": [
+   1
+  ]
+ },
+ {
+  "list": "L7",
+  "pair": "amiodarone + fluconazole",
+  "importance": "major",
+  "kind": "pd",
+  "detected": "found",
+  "mechanism": "PD (no PD rules by design)",
+  "tiers": [
+   1
+  ]
+ },
+ {
+  "list": "L7",
+  "pair": "amiodarone + ciprofloxacin",
+  "importance": "moderate",
+  "kind": "pd",
+  "detected": "found",
+  "mechanism": "PD (no PD rules by design)",
+  "tiers": [
+   1
+  ]
+ },
+ {
+  "list": "L7",
+  "pair": "amiodarone + sertraline",
+  "importance": "minor",
+  "kind": "pd",
+  "detected": "found",
+  "mechanism": "PD (no PD rules by design)",
+  "tiers": [
+   1
+  ]
+ },
+ {
+  "list": "L7",
+  "pair": "fluconazole + ciprofloxacin",
+  "importance": "moderate",
+  "kind": "pd",
+  "detected": "found",
+  "mechanism": "PD (no PD rules by design)",
+  "tiers": [
+   1
+  ]
+ },
+ {
+  "list": "L7",
+  "pair": "fluconazole + omeprazole",
+  "importance": "minor",
+  "kind": "pk_up",
+  "detected": "found",
+  "mechanism": "right",
+  "tiers": [
+   1,
+   2
+  ]
+ }
+]

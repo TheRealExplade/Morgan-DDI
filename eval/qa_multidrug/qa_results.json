@@ -1,0 +1,2254 @@
+{
+ "lists": {
+  "L3a": {
+   "drugs": [
+    "warfarin",
+    "fluconazole",
+    "aspirin"
+   ],
+   "n": 3,
+   "seconds": 0.6,
+   "pairs_expected": 3,
+   "pairs_returned": 3,
+   "missing_pairs": [],
+   "invariant_violations": [],
+   "expected": [
+    {
+     "pair": "warfarin + fluconazole",
+     "importance": "major",
+     "kind": "pk_up",
+     "tiers": [
+      1,
+      2
+     ],
+     "category": "documented",
+     "detected": true,
+     "mechanism": "right",
+     "findings": [
+      "fluconazole->warfarin cyp_inhibition CYP2C9 T2 [risk] exposure to warfarin may increase, with risk of toxicity"
+     ],
+     "lit_top": [
+      "openFDA label text (fluconazole.md)",
+      "openFDA label text (fluconazole.md)",
+      "'s Drug Interactions 9th ed., p.446, \"Coumarins + Azoles; Fluconazole\""
+     ]
+    },
+    {
+     "pair": "aspirin + warfarin",
+     "importance": "major",
+     "kind": "pd",
+     "tiers": [
+      1
+     ],
+     "category": "documented",
+     "detected": true,
+     "mechanism": "pd (rules for PD inactive by design)",
+     "findings": [],
+     "lit_top": [
+      "openFDA label text (warfarin.md)",
+      "openFDA label text (warfarin.md)",
+      "., p.443, \"Coumarins and related drugs + Aspirin or other Salicylates\""
+     ]
+    }
+   ],
+   "other_pairs": [
+    {
+     "pair": "fluconazole + aspirin",
+     "tiers": [
+      1
+     ],
+     "category": "documented",
+     "findings": [],
+     "lit_top": []
+    }
+   ]
+  },
+  "L3b": {
+   "drugs": [
+    "simvastatin",
+    "clarithromycin",
+    "amlodipine"
+   ],
+   "n": 3,
+   "seconds": 0.5,
+   "pairs_expected": 3,
+   "pairs_returned": 3,
+   "missing_pairs": [],
+   "invariant_violations": [],
+   "expected": [
+    {
+     "pair": "clarithromycin + simvastatin",
+     "importance": "major",
+     "kind": "pk_up",
+     "tiers": [
+      1,
+      2
+     ],
+     "category": "documented",
+     "detected": true,
+     "mechanism": "right",
+     "findings": [
+      "clarithromycin->simvastatin transporter_inhibition OATP1B1 T2 [risk] exposure to simvastatin may increase",
+      "clarithromycin->simvastatin transporter_inhibition OATP1B3 T2 [risk] exposure to simvastatin may increase",
+      "clarithromycin->simvastatin cyp_inhibition CYP3A T2 [risk] exposure to simvastatin may increase, with risk of toxicity"
+     ],
+     "lit_top": [
+      "openFDA label text (clarithromycin.md)",
+      "openFDA label text (clarithromycin.md)",
+      "Stockley's Drug Interactions 9th ed., p.1346, \"Statins + Macrolides\""
+     ]
+    },
+    {
+     "pair": "simvastatin + amlodipine",
+     "importance": "moderate",
+     "kind": "pk_up",
+     "tiers": [
+      1
+     ],
+     "category": "documented",
+     "detected": true,
+     "mechanism": "no mechanism finding",
+     "findings": [],
+     "lit_top": [
+      "openFDA label text (amlodipine.md)",
+      "openFDA label text (simvastatin.md)",
+      "rug Interactions 9th ed., p.1333, \"Statins + Calcium-channel blockers\""
+     ]
+    },
+    {
+     "pair": "clarithromycin + amlodipine",
+     "importance": "moderate",
+     "kind": "pk_up",
+     "tiers": [
+      1
+     ],
+     "category": "documented",
+     "detected": true,
+     "mechanism": "no mechanism finding",
+     "findings": [],
+     "lit_top": [
+      "openFDA label text (clarithromycin.md)",
+      "openFDA label text (clarithromycin.md)",
+      " Interactions 9th ed., p.1047, \"Calcium-channel blockers + Macrolides\""
+     ]
+    }
+   ],
+   "other_pairs": []
+  },
+  "L3c": {
+   "drugs": [
+    "fluoxetine",
+    "tramadol",
+    "metoprolol"
+   ],
+   "n": 3,
+   "seconds": 0.5,
+   "pairs_expected": 3,
+   "pairs_returned": 3,
+   "missing_pairs": [],
+   "invariant_violations": [],
+   "expected": [
+    {
+     "pair": "fluoxetine + tramadol",
+     "importance": "major",
+     "kind": "pd",
+     "tiers": [
+      1,
+      2
+     ],
+     "category": "documented",
+     "detected": true,
+     "mechanism": "pd (rules for PD inactive by design)",
+     "findings": [
+      "fluoxetine->tramadol cyp_inhibition CYP2D6 T2 [risk] exposure to tramadol may increase, with risk of toxicity"
+     ],
+     "lit_top": [
+      "openFDA label text (tramadol.md)",
+      "openFDA label text (fluoxetine.md)",
+      "ckley's Drug Interactions 9th ed., p.1498, \"SSRIs + Opioids; Tramadol\""
+     ]
+    },
+    {
+     "pair": "fluoxetine + metoprolol",
+     "importance": "moderate",
+     "kind": "pk_up",
+     "tiers": [
+      1,
+      2
+     ],
+     "category": "documented",
+     "detected": true,
+     "mechanism": "right",
+     "findings": [
+      "fluoxetine->metoprolol cyp_inhibition CYP2D6 T2 [risk] exposure to metoprolol may increase, with risk of toxicity"
+     ],
+     "lit_top": [
+      "openFDA label text (metoprolol.md)",
+      "Stockley's Drug Interactions 9th ed., p.1028, \"Beta blockers + SSRIs\"",
+      "Stockley's Drug Interactions 9th ed., p.1028, \"Beta blockers + SSRIs\""
+     ]
+    }
+   ],
+   "other_pairs": [
+    {
+     "pair": "tramadol + metoprolol",
+     "tiers": [
+      1
+     ],
+     "category": "documented",
+     "findings": [],
+     "lit_top": []
+    }
+   ]
+  },
+  "L4a": {
+   "drugs": [
+    "digoxin",
+    "amiodarone",
+    "verapamil",
+    "furosemide"
+   ],
+   "n": 4,
+   "seconds": 0.8,
+   "pairs_expected": 6,
+   "pairs_returned": 6,
+   "missing_pairs": [],
+   "invariant_violations": [],
+   "expected": [
+    {
+     "pair": "digoxin + amiodarone",
+     "importance": "major",
+     "kind": "pk_up",
+     "tiers": [
+      1,
+      2
+     ],
+     "category": "documented",
+     "detected": true,
+     "mechanism": "right",
+     "findings": [
+      "amiodarone->digoxin transporter_inhibition P-gp T2 [risk] exposure to digoxin may increase"
+     ],
+     "lit_top": [
+      "Interactions 9th ed., p.1090, \"Digoxin and related drugs + Amiodarone\"",
+      "Interactions 9th ed., p.1090, \"Digoxin and related drugs + Amiodarone\"",
+      "Interactions 9th ed., p.1090, \"Digoxin and related drugs + Amiodarone\""
+     ]
+    },
+    {
+     "pair": "digoxin + verapamil",
+     "importance": "major",
+     "kind": "pk_up",
+     "tiers": [
+      1,
+      2
+     ],
+     "category": "documented",
+     "detected": true,
+     "mechanism": "right",
+     "findings": [
+      "verapamil->digoxin transporter_inhibition P-gp T2 [risk] exposure to digoxin may increase"
+     ],
+     "lit_top": [
+      "100, \"Digoxin and related drugs + Calcium-channel blockers; Verapamil\"",
+      "100, \"Digoxin and related drugs + Calcium-channel blockers; Verapamil\"",
+      "100, \"Digoxin and related drugs + Calcium-channel blockers; Verapamil\""
+     ]
+    },
+    {
+     "pair": "digoxin + furosemide",
+     "importance": "moderate",
+     "kind": "pd",
+     "tiers": [
+      1
+     ],
+     "category": "documented",
+     "detected": true,
+     "mechanism": "pd (rules for PD inactive by design)",
+     "findings": [],
+     "lit_top": [
+      ", p.1106, \"Digoxin and related drugs + Diuretics; Potassium-depleting\"",
+      ", p.1106, \"Digoxin and related drugs + Diuretics; Potassium-depleting\"",
+      ", p.1106, \"Digoxin and related drugs + Diuretics; Potassium-depleting\""
+     ]
+    },
+    {
+     "pair": "amiodarone + verapamil",
+     "importance": "major",
+     "kind": "pd",
+     "tiers": [
+      1
+     ],
+     "category": "documented",
+     "detected": true,
+     "mechanism": "pd (rules for PD inactive by design)",
+     "findings": [],
+     "lit_top": [
+      "openFDA label text (amiodarone.md)",
+      "g Interactions 9th ed., p.286, \"Amiodarone + Calcium-channel blockers\"",
+      "g Interactions 9th ed., p.286, \"Amiodarone + Calcium-channel blockers\""
+     ]
+    },
+    {
+     "pair": "amiodarone + furosemide",
+     "importance": "moderate",
+     "kind": "pd",
+     "tiers": [
+      1
+     ],
+     "category": "documented",
+     "detected": true,
+     "mechanism": "pd (rules for PD inactive by design)",
+     "findings": [],
+     "lit_top": []
+    }
+   ],
+   "other_pairs": [
+    {
+     "pair": "verapamil + furosemide",
+     "tiers": [
+      1
+     ],
+     "category": "documented",
+     "findings": [],
+     "lit_top": [
+      "g Interactions 9th ed., p.1041, \"Calcium-channel blockers + Diuretics\"",
+      "g Interactions 9th ed., p.1041, \"Calcium-channel blockers + Diuretics\"",
+      "g Interactions 9th ed., p.1041, \"Calcium-channel blockers + Diuretics\""
+     ]
+    }
+   ]
+  },
+  "L4b": {
+   "drugs": [
+    "lisinopril",
+    "spironolactone",
+    "ibuprofen",
+    "metformin"
+   ],
+   "n": 4,
+   "seconds": 0.8,
+   "pairs_expected": 6,
+   "pairs_returned": 6,
+   "missing_pairs": [],
+   "invariant_violations": [],
+   "expected": [
+    {
+     "pair": "lisinopril + spironolactone",
+     "importance": "major",
+     "kind": "pd",
+     "tiers": [
+      1
+     ],
+     "category": "documented",
+     "detected": true,
+     "mechanism": "pd (rules for PD inactive by design)",
+     "findings": [],
+     "lit_top": [
+      "th ed., p.32, \"ACE inhibitors + Diuretics; Loop, Thiazide and related\"",
+      "th ed., p.32, \"ACE inhibitors + Diuretics; Loop, Thiazide and related\"",
+      "th ed., p.32, \"ACE inhibitors + Diuretics; Loop, Thiazide and related\""
+     ]
+    },
+    {
+     "pair": "lisinopril + ibuprofen",
+     "importance": "moderate",
+     "kind": "pd",
+     "tiers": [
+      1
+     ],
+     "category": "documented",
+     "detected": true,
+     "mechanism": "pd (rules for PD inactive by design)",
+     "findings": [],
+     "lit_top": [
+      "Stockley's Drug Interactions 9th ed., p.41, \"ACE inhibitors + NSAIDs\"",
+      "Stockley's Drug Interactions 9th ed., p.41, \"ACE inhibitors + NSAIDs\"",
+      "Stockley's Drug Interactions 9th ed., p.41, \"ACE inhibitors + NSAIDs\""
+     ]
+    },
+    {
+     "pair": "spironolactone + ibuprofen",
+     "importance": "moderate",
+     "kind": "pd",
+     "tiers": [
+      1
+     ],
+     "category": "documented",
+     "detected": true,
+     "mechanism": "pd (rules for PD inactive by design)",
+     "findings": [],
+     "lit_top": [
+      "g Interactions 9th ed., p.1141, \"Potassium-sparing diuretics + NSAIDs\"",
+      "g Interactions 9th ed., p.1141, \"Potassium-sparing diuretics + NSAIDs\"",
+      "g Interactions 9th ed., p.1141, \"Potassium-sparing diuretics + NSAIDs\""
+     ]
+    }
+   ],
+   "other_pairs": [
+    {
+     "pair": "lisinopril + metformin",
+     "tiers": [
+      1
+     ],
+     "category": "documented",
+     "findings": [],
+     "lit_top": [
+      "y's Drug Interactions 9th ed., p.545, \"Antidiabetics + ACE inhibitors\"",
+      "y's Drug Interactions 9th ed., p.545, \"Antidiabetics + ACE inhibitors\"",
+      "y's Drug Interactions 9th ed., p.545, \"Antidiabetics + ACE inhibitors\""
+     ]
+    },
+    {
+     "pair": "spironolactone + metformin",
+     "tiers": [
+      1
+     ],
+     "category": "documented",
+     "findings": [],
+     "lit_top": [
+      "ions 9th ed., p.562, \"Antidiabetics + Diuretics; Thiazide and related\"",
+      "ions 9th ed., p.562, \"Antidiabetics + Diuretics; Thiazide and related\"",
+      "ions 9th ed., p.562, \"Antidiabetics + Diuretics; Thiazide and related\""
+     ]
+    },
+    {
+     "pair": "ibuprofen + metformin",
+     "tiers": [
+      1
+     ],
+     "category": "documented",
+     "findings": [],
+     "lit_top": [
+      "Stockley's Drug Interactions 9th ed., p.572, \"Antidiabetics + NSAIDs\"",
+      "Stockley's Drug Interactions 9th ed., p.572, \"Antidiabetics + NSAIDs\"",
+      "Stockley's Drug Interactions 9th ed., p.572, \"Antidiabetics + NSAIDs\""
+     ]
+    }
+   ]
+  },
+  "L5a": {
+   "drugs": [
+    "clopidogrel",
+    "omeprazole",
+    "aspirin",
+    "warfarin",
+    "atorvastatin"
+   ],
+   "n": 5,
+   "seconds": 1.3,
+   "pairs_expected": 10,
+   "pairs_returned": 10,
+   "missing_pairs": [],
+   "invariant_violations": [],
+   "expected": [
+    {
+     "pair": "aspirin + warfarin",
+     "importance": "major",
+     "kind": "pd",
+     "tiers": [
+      1
+     ],
+     "category": "documented",
+     "detected": true,
+     "mechanism": "pd (rules for PD inactive by design)",
+     "findings": [],
+     "lit_top": [
+      "openFDA label text (warfarin.md)",
+      "openFDA label text (warfarin.md)",
+      "., p.443, \"Coumarins and related drugs + Aspirin or other Salicylates\""
+     ]
+    },
+    {
+     "pair": "clopidogrel + omeprazole",
+     "importance": "major",
+     "kind": "prodrug_down",
+     "tiers": [
+      1
+     ],
+     "category": "documented",
+     "detected": true,
+     "mechanism": "no mechanism finding",
+     "findings": [],
+     "lit_top": [
+      "openFDA label text (clopidogrel.md)",
+      "openFDA label text (clopidogrel.md)",
+      "0, \"Clopidogrel + Proton pump inhibitors and other CYP2C19 inhibitors\""
+     ]
+    },
+    {
+     "pair": "clopidogrel + aspirin",
+     "importance": "moderate",
+     "kind": "pd",
+     "tiers": [
+      1
+     ],
+     "category": "documented",
+     "detected": true,
+     "mechanism": "pd (rules for PD inactive by design)",
+     "findings": [],
+     "lit_top": [
+      "openFDA label text (clopidogrel.md)",
+      "openFDA label text (clopidogrel.md)",
+      "ley's Drug Interactions 9th ed., p.823, \"Antiplatelet drugs + Aspirin\""
+     ]
+    },
+    {
+     "pair": "clopidogrel + warfarin",
+     "importance": "major",
+     "kind": "pd",
+     "tiers": [
+      1
+     ],
+     "category": "documented",
+     "detected": true,
+     "mechanism": "pd (rules for PD inactive by design)",
+     "findings": [],
+     "lit_top": [
+      "openFDA label text (clopidogrel.md)",
+      "openFDA label text (clopidogrel.md)",
+      "teractions 9th ed., p.457, \"Coumarins and related drugs + Clopidogrel\""
+     ]
+    },
+    {
+     "pair": "warfarin + omeprazole",
+     "importance": "minor",
+     "kind": "pk_up",
+     "tiers": [
+      1
+     ],
+     "category": "documented",
+     "detected": true,
+     "mechanism": "no mechanism finding",
+     "findings": [],
+     "lit_top": [
+      "Drug Interactions 9th ed., p.508, \"Coumarins + Proton pump inhibitors\"",
+      "Drug Interactions 9th ed., p.508, \"Coumarins + Proton pump inhibitors\"",
+      "Drug Interactions 9th ed., p.508, \"Coumarins + Proton pump inhibitors\""
+     ]
+    }
+   ],
+   "other_pairs": [
+    {
+     "pair": "clopidogrel + atorvastatin",
+     "tiers": [
+      1
+     ],
+     "category": "documented",
+     "findings": [],
+     "lit_top": [
+      "Stockley's Drug Interactions 9th ed., p.832, \"Clopidogrel + Statins\"",
+      "Stockley's Drug Interactions 9th ed., p.832, \"Clopidogrel + Statins\"",
+      "Stockley's Drug Interactions 9th ed., p.832, \"Clopidogrel + Statins\""
+     ]
+    },
+    {
+     "pair": "omeprazole + aspirin",
+     "tiers": [
+      1
+     ],
+     "category": "documented",
+     "findings": [],
+     "lit_top": [
+      "eractions 9th ed., p.180, \"NSAIDs or Aspirin + Proton pump inhibitors\"",
+      "eractions 9th ed., p.180, \"NSAIDs or Aspirin + Proton pump inhibitors\"",
+      "eractions 9th ed., p.180, \"NSAIDs or Aspirin + Proton pump inhibitors\""
+     ]
+    },
+    {
+     "pair": "omeprazole + atorvastatin",
+     "tiers": [
+      1
+     ],
+     "category": "documented",
+     "findings": [],
+     "lit_top": [
+      " p.1345, \"Statins + H2-receptor antagonists or Proton pump inhibitors\"",
+      " p.1345, \"Statins + H2-receptor antagonists or Proton pump inhibitors\"",
+      " p.1345, \"Statins + H2-receptor antagonists or Proton pump inhibitors\""
+     ]
+    },
+    {
+     "pair": "aspirin + atorvastatin",
+     "tiers": [
+      1
+     ],
+     "category": "documented",
+     "findings": [],
+     "lit_top": [
+      "Stockley's Drug Interactions 9th ed., p.1330, \"Statins + Aspirin\""
+     ]
+    },
+    {
+     "pair": "warfarin + atorvastatin",
+     "tiers": [
+      1
+     ],
+     "category": "documented",
+     "findings": [],
+     "lit_top": [
+      "g Interactions 9th ed., p.515, \"Coumarins and related drugs + Statins\"",
+      "g Interactions 9th ed., p.515, \"Coumarins and related drugs + Statins\"",
+      "g Interactions 9th ed., p.515, \"Coumarins and related drugs + Statins\""
+     ]
+    }
+   ]
+  },
+  "L5b": {
+   "drugs": [
+    "carbamazepine",
+    "clarithromycin",
+    "simvastatin",
+    "midazolam",
+    "phenytoin"
+   ],
+   "n": 5,
+   "seconds": 1.3,
+   "pairs_expected": 10,
+   "pairs_returned": 10,
+   "missing_pairs": [],
+   "invariant_violations": [],
+   "expected": [
+    {
+     "pair": "clarithromycin + simvastatin",
+     "importance": "major",
+     "kind": "pk_up",
+     "tiers": [
+      1,
+      2
+     ],
+     "category": "documented",
+     "detected": true,
+     "mechanism": "right",
+     "findings": [
+      "clarithromycin->simvastatin transporter_inhibition OATP1B1 T2 [risk] exposure to simvastatin may increase",
+      "clarithromycin->simvastatin transporter_inhibition OATP1B3 T2 [risk] exposure to simvastatin may increase",
+      "clarithromycin->simvastatin cyp_inhibition CYP3A T2 [risk] exposure to simvastatin may increase, with risk of toxicity"
+     ],
+     "lit_top": [
+      "openFDA label text (clarithromycin.md)",
+      "openFDA label text (clarithromycin.md)",
+      "Stockley's Drug Interactions 9th ed., p.1346, \"Statins + Macrolides\""
+     ]
+    },
+    {
+     "pair": "carbamazepine + clarithromycin",
+     "importance": "major",
+     "kind": "pk_up",
+     "tiers": [
+      1
+     ],
+     "category": "documented",
+     "detected": true,
+     "mechanism": "no mechanism finding",
+     "findings": [],
+     "lit_top": [
+      "openFDA label text (clarithromycin.md)",
+      "openFDA label text (clarithromycin.md)",
+      "ckley's Drug Interactions 9th ed., p.616, \"Carbamazepine + Macrolides\""
+     ]
+    },
+    {
+     "pair": "carbamazepine + simvastatin",
+     "importance": "moderate",
+     "kind": "pk_down",
+     "tiers": [
+      1,
+      2
+     ],
+     "category": "documented",
+     "detected": true,
+     "mechanism": "right",
+     "findings": [
+      "carbamazepine->simvastatin cyp_induction CYP3A T2 [risk] exposure to simvastatin may decrease, with loss of effect"
+     ],
+     "lit_top": [
+      "tockley's Drug Interactions 9th ed., p.1335, \"Statins + Carbamazepine\"",
+      "tockley's Drug Interactions 9th ed., p.1335, \"Statins + Carbamazepine\"",
+      "tockley's Drug Interactions 9th ed., p.1335, \"Statins + Carbamazepine\""
+     ]
+    },
+    {
+     "pair": "carbamazepine + midazolam",
+     "importance": "moderate",
+     "kind": "pk_down",
+     "tiers": [
+      1,
+      2
+     ],
+     "category": "documented",
+     "detected": true,
+     "mechanism": "right",
+     "findings": [
+      "carbamazepine->midazolam cyp_induction CYP3A T2 [risk] exposure to midazolam may decrease, with loss of effect"
+     ],
+     "lit_top": [
+      "openFDA label text (carbamazepine.md)",
+      "ns 9th ed., p.855, \"Benzodiazepines and related drugs + Carbamazepine\"",
+      "ns 9th ed., p.855, \"Benzodiazepines and related drugs + Carbamazepine\""
+     ]
+    },
+    {
+     "pair": "carbamazepine + phenytoin",
+     "importance": "moderate",
+     "kind": "pk_down",
+     "tiers": [
+      1,
+      2
+     ],
+     "category": "documented",
+     "detected": true,
+     "mechanism": "right",
+     "findings": [
+      "carbamazepine->phenytoin cyp_induction CYP2C9 T2 [risk] exposure to phenytoin may decrease, with loss of effect"
+     ],
+     "lit_top": [
+      "ockley's Drug Interactions 9th ed., p.641, \"Phenytoin + Carbamazepine\"",
+      "ockley's Drug Interactions 9th ed., p.641, \"Phenytoin + Carbamazepine\"",
+      "ockley's Drug Interactions 9th ed., p.641, \"Phenytoin + Carbamazepine\""
+     ]
+    },
+    {
+     "pair": "clarithromycin + midazolam",
+     "importance": "major",
+     "kind": "pk_up",
+     "tiers": [
+      1,
+      2
+     ],
+     "category": "documented",
+     "detected": true,
+     "mechanism": "right",
+     "findings": [
+      "clarithromycin->midazolam cyp_inhibition CYP3A T2 [risk] exposure to midazolam may increase, with risk of toxicity"
+     ],
+     "lit_top": [
+      "openFDA label text (clarithromycin.md)",
+      "openFDA label text (clarithromycin.md)",
+      "tions 9th ed., p.861, \"Benzodiazepines and related drugs + Macrolides\""
+     ]
+    },
+    {
+     "pair": "phenytoin + simvastatin",
+     "importance": "moderate",
+     "kind": "pk_down",
+     "tiers": [
+      1,
+      2
+     ],
+     "category": "documented",
+     "detected": true,
+     "mechanism": "right",
+     "findings": [
+      "phenytoin->simvastatin cyp_induction CYP3A T2 [risk] exposure to simvastatin may decrease, with loss of effect"
+     ],
+     "lit_top": [
+      "openFDA label text (phenytoin.md)",
+      "Stockley's Drug Interactions 9th ed., p.1350, \"Statins + Phenytoin\"",
+      "Stockley's Drug Interactions 9th ed., p.1350, \"Statins + Phenytoin\""
+     ]
+    },
+    {
+     "pair": "phenytoin + midazolam",
+     "importance": "moderate",
+     "kind": "pk_down",
+     "tiers": [
+      1,
+      2
+     ],
+     "category": "documented",
+     "detected": true,
+     "mechanism": "right",
+     "findings": [
+      "phenytoin->midazolam cyp_induction CYP3A T2 [risk] exposure to midazolam may decrease, with loss of effect"
+     ],
+     "lit_top": [
+      "ctions 9th ed., p.867, \"Benzodiazepines and related drugs + Phenytoin\"",
+      "ctions 9th ed., p.867, \"Benzodiazepines and related drugs + Phenytoin\"",
+      "ctions 9th ed., p.867, \"Benzodiazepines and related drugs + Phenytoin\""
+     ]
+    },
+    {
+     "pair": "phenytoin + clarithromycin",
+     "importance": "minor",
+     "kind": "pk_down",
+     "tiers": [
+      1
+     ],
+     "category": "documented",
+     "detected": true,
+     "mechanism": "no mechanism finding",
+     "findings": [],
+     "lit_top": [
+      "openFDA label text (clarithromycin.md)",
+      "Stockley's Drug Interactions 9th ed., p.648, \"Phenytoin + Macrolides\"",
+      "Stockley's Drug Interactions 9th ed., p.648, \"Phenytoin + Macrolides\""
+     ]
+    }
+   ],
+   "other_pairs": [
+    {
+     "pair": "simvastatin + midazolam",
+     "tiers": [
+      1
+     ],
+     "category": "documented",
+     "findings": [],
+     "lit_top": [
+      "ockley's Drug Interactions 9th ed., p.875, \"Benzodiazepines + Statins\"",
+      "ockley's Drug Interactions 9th ed., p.875, \"Benzodiazepines + Statins\""
+     ]
+    }
+   ]
+  },
+  "L6": {
+   "drugs": [
+    "ritonavir",
+    "darunavir",
+    "simvastatin",
+    "sildenafil",
+    "midazolam",
+    "rifampicin"
+   ],
+   "n": 6,
+   "seconds": 2.0,
+   "pairs_expected": 15,
+   "pairs_returned": 15,
+   "missing_pairs": [
+    "ritonavir + rifampicin",
+    "darunavir + rifampicin",
+    "simvastatin + rifampicin",
+    "sildenafil + rifampicin",
+    "midazolam + rifampicin"
+   ],
+   "invariant_violations": [],
+   "expected": [
+    {
+     "pair": "ritonavir + darunavir",
+     "importance": "major",
+     "kind": "intended",
+     "tiers": [
+      2
+     ],
+     "category": "tier2",
+     "detected": true,
+     "mechanism": "framed as intended",
+     "findings": [
+      "ritonavir->darunavir cyp_inhibition CYP3A T2 [intended_effect] exposure to darunavir may increase, with risk of toxicity"
+     ],
+     "lit_top": [
+      "teractions 9th ed., p.987, \"Protease inhibitors + Protease inhibitors\"",
+      "teractions 9th ed., p.987, \"Protease inhibitors + Protease inhibitors\"",
+      "teractions 9th ed., p.987, \"Protease inhibitors + Protease inhibitors\""
+     ]
+    },
+    {
+     "pair": "ritonavir + simvastatin",
+     "importance": "major",
+     "kind": "pk_up",
+     "tiers": [
+      1,
+      2
+     ],
+     "category": "documented",
+     "detected": true,
+     "mechanism": "right",
+     "findings": [
+      "ritonavir->simvastatin cyp_inhibition CYP3A T2 [risk] exposure to simvastatin may increase, with risk of toxicity"
+     ],
+     "lit_top": [
+      "openFDA label text (simvastatin.md)",
+      "openFDA label text (lopinavir.md,ritonavir.md)",
+      "y's Drug Interactions 9th ed., p.1350, \"Statins + Protease inhibitors\""
+     ]
+    },
+    {
+     "pair": "ritonavir + sildenafil",
+     "importance": "major",
+     "kind": "pk_up",
+     "tiers": [
+      1,
+      2
+     ],
+     "category": "documented",
+     "detected": true,
+     "mechanism": "right",
+     "findings": [
+      "ritonavir->sildenafil cyp_inhibition CYP3A T2 [risk] exposure to sildenafil may increase, with risk of toxicity"
+     ],
+     "lit_top": [
+      "openFDA label text (lopinavir.md,ritonavir.md)",
+      "openFDA label text (lopinavir.md,ritonavir.md)",
+      "., p.1548, \"Phosphodiesterase type-5 inhibitors + Protease inhibitors\""
+     ]
+    },
+    {
+     "pair": "ritonavir + midazolam",
+     "importance": "major",
+     "kind": "pk_up",
+     "tiers": [
+      1,
+      2
+     ],
+     "category": "documented",
+     "detected": true,
+     "mechanism": "right",
+     "findings": [
+      "ritonavir->midazolam cyp_inhibition CYP3A T2 [risk] exposure to midazolam may increase, with risk of toxicity"
+     ],
+     "lit_top": [
+      "openFDA label text (lopinavir.md,ritonavir.md)",
+      "openFDA label text (lopinavir.md,ritonavir.md)",
+      " ed., p.868, \"Benzodiazepines and related drugs + Protease inhibitors\""
+     ]
+    },
+    {
+     "pair": "darunavir + simvastatin",
+     "importance": "major",
+     "kind": "pk_up",
+     "tiers": [
+      1
+     ],
+     "category": "documented",
+     "detected": true,
+     "mechanism": "no mechanism finding",
+     "findings": [],
+     "lit_top": [
+      "openFDA label text (simvastatin.md)",
+      "y's Drug Interactions 9th ed., p.1350, \"Statins + Protease inhibitors\"",
+      "y's Drug Interactions 9th ed., p.1350, \"Statins + Protease inhibitors\""
+     ]
+    },
+    {
+     "pair": "darunavir + sildenafil",
+     "importance": "major",
+     "kind": "pk_up",
+     "tiers": [
+      1
+     ],
+     "category": "documented",
+     "detected": true,
+     "mechanism": "no mechanism finding",
+     "findings": [],
+     "lit_top": [
+      "., p.1548, \"Phosphodiesterase type-5 inhibitors + Protease inhibitors\"",
+      "., p.1548, \"Phosphodiesterase type-5 inhibitors + Protease inhibitors\"",
+      "., p.1548, \"Phosphodiesterase type-5 inhibitors + Protease inhibitors\""
+     ]
+    },
+    {
+     "pair": "darunavir + midazolam",
+     "importance": "major",
+     "kind": "pk_up",
+     "tiers": [
+      1
+     ],
+     "category": "documented",
+     "detected": true,
+     "mechanism": "no mechanism finding",
+     "findings": [],
+     "lit_top": [
+      " ed., p.868, \"Benzodiazepines and related drugs + Protease inhibitors\"",
+      " ed., p.868, \"Benzodiazepines and related drugs + Protease inhibitors\"",
+      " ed., p.868, \"Benzodiazepines and related drugs + Protease inhibitors\""
+     ]
+    }
+   ],
+   "other_pairs": [
+    {
+     "pair": "ritonavir + rifampin",
+     "tiers": [
+      1
+     ],
+     "category": "documented",
+     "findings": [],
+     "lit_top": [
+      "openFDA label text (rifampin.md)",
+      "openFDA label text (rifampin.md)",
+      "ractions 9th ed., p.991, \"Protease inhibitors + Rifampicin (Rifampin)\""
+     ]
+    },
+    {
+     "pair": "darunavir + rifampin",
+     "tiers": [
+      1,
+      2
+     ],
+     "category": "documented",
+     "findings": [
+      "rifampin->darunavir cyp_induction CYP3A T2 exposure to darunavir may decrease, with loss of effect"
+     ],
+     "lit_top": [
+      "openFDA label text (rifampin.md)",
+      "openFDA label text (rifampin.md)",
+      "ractions 9th ed., p.991, \"Protease inhibitors + Rifampicin (Rifampin)\""
+     ]
+    },
+    {
+     "pair": "simvastatin + sildenafil",
+     "tiers": [
+      1
+     ],
+     "category": "documented",
+     "findings": [],
+     "lit_top": [
+      "tions 9th ed., p.1350, \"Statins + Phosphodiesterase type-5 inhibitors\"",
+      "tions 9th ed., p.1350, \"Statins + Phosphodiesterase type-5 inhibitors\"",
+      "tions 9th ed., p.1350, \"Statins + Phosphodiesterase type-5 inhibitors\""
+     ]
+    },
+    {
+     "pair": "simvastatin + midazolam",
+     "tiers": [
+      1
+     ],
+     "category": "documented",
+     "findings": [],
+     "lit_top": [
+      "ockley's Drug Interactions 9th ed., p.875, \"Benzodiazepines + Statins\"",
+      "ockley's Drug Interactions 9th ed., p.875, \"Benzodiazepines + Statins\""
+     ]
+    },
+    {
+     "pair": "simvastatin + rifampin",
+     "tiers": [
+      1,
+      2
+     ],
+     "category": "documented",
+     "findings": [
+      "rifampin->simvastatin transporter_inhibition OATP1B1 T2 exposure to simvastatin may increase",
+      "rifampin->simvastatin transporter_inhibition OATP1B3 T2 exposure to simvastatin may increase",
+      "rifampin->simvastatin cyp_induction CYP3A T2 exposure to simvastatin may decrease, with loss of effect"
+     ],
+     "lit_top": [
+      "openFDA label text (rifampin.md)",
+      "s Drug Interactions 9th ed., p.1352, \"Statins + Rifampicin (Rifampin)\"",
+      "s Drug Interactions 9th ed., p.1352, \"Statins + Rifampicin (Rifampin)\""
+     ]
+    },
+    {
+     "pair": "sildenafil + midazolam",
+     "tiers": [],
+     "category": "supplementary",
+     "findings": [],
+     "lit_top": []
+    },
+    {
+     "pair": "sildenafil + rifampin",
+     "tiers": [
+      1,
+      2
+     ],
+     "category": "documented",
+     "findings": [
+      "rifampin->sildenafil cyp_induction CYP3A T2 exposure to sildenafil may decrease, with loss of effect"
+     ],
+     "lit_top": [
+      "h ed., p.1543, \"Phosphodiesterase type-5 inhibitors + CYP3A4 inducers\"",
+      "h ed., p.1543, \"Phosphodiesterase type-5 inhibitors + CYP3A4 inducers\"",
+      "h ed., p.1543, \"Phosphodiesterase type-5 inhibitors + CYP3A4 inducers\""
+     ]
+    },
+    {
+     "pair": "midazolam + rifampin",
+     "tiers": [
+      1,
+      2
+     ],
+     "category": "documented",
+     "findings": [
+      "rifampin->midazolam cyp_induction CYP3A T2 exposure to midazolam may decrease, with loss of effect"
+     ],
+     "lit_top": [
+      "d., p.871, \"Benzodiazepines and related drugs + Rifampicin (Rifampin)\"",
+      "d., p.871, \"Benzodiazepines and related drugs + Rifampicin (Rifampin)\"",
+      "d., p.871, \"Benzodiazepines and related drugs + Rifampicin (Rifampin)\""
+     ]
+    }
+   ]
+  },
+  "L7": {
+   "drugs": [
+    "warfarin",
+    "amiodarone",
+    "fluconazole",
+    "ciprofloxacin",
+    "paracetamol",
+    "omeprazole",
+    "sertraline"
+   ],
+   "n": 7,
+   "seconds": 2.6,
+   "pairs_expected": 21,
+   "pairs_returned": 21,
+   "missing_pairs": [
+    "warfarin + paracetamol",
+    "amiodarone + paracetamol",
+    "fluconazole + paracetamol",
+    "ciprofloxacin + paracetamol",
+    "paracetamol + omeprazole",
+    "paracetamol + sertraline"
+   ],
+   "invariant_violations": [],
+   "expected": [
+    {
+     "pair": "warfarin + fluconazole",
+     "importance": "major",
+     "kind": "pk_up",
+     "tiers": [
+      1,
+      2
+     ],
+     "category": "documented",
+     "detected": true,
+     "mechanism": "right",
+     "findings": [
+      "fluconazole->warfarin cyp_inhibition CYP2C9 T2 [risk] exposure to warfarin may increase, with risk of toxicity"
+     ],
+     "lit_top": [
+      "openFDA label text (fluconazole.md)",
+      "openFDA label text (fluconazole.md)",
+      "'s Drug Interactions 9th ed., p.446, \"Coumarins + Azoles; Fluconazole\""
+     ]
+    },
+    {
+     "pair": "warfarin + omeprazole",
+     "importance": "minor",
+     "kind": "pk_up",
+     "tiers": [
+      1
+     ],
+     "category": "documented",
+     "detected": true,
+     "mechanism": "no mechanism finding",
+     "findings": [],
+     "lit_top": [
+      "Drug Interactions 9th ed., p.508, \"Coumarins + Proton pump inhibitors\"",
+      "Drug Interactions 9th ed., p.508, \"Coumarins + Proton pump inhibitors\"",
+      "Drug Interactions 9th ed., p.508, \"Coumarins + Proton pump inhibitors\""
+     ]
+    },
+    {
+     "pair": "warfarin + amiodarone",
+     "importance": "major",
+     "kind": "pk_up",
+     "tiers": [
+      1,
+      2
+     ],
+     "category": "documented",
+     "detected": true,
+     "mechanism": "right",
+     "findings": [
+      "amiodarone->warfarin cyp_inhibition CYP2C9 T2 [risk] exposure to warfarin may increase, with risk of toxicity"
+     ],
+     "lit_top": [
+      "openFDA label text (amiodarone.md)",
+      "openFDA label text (warfarin.md)",
+      "nteractions 9th ed., p.420, \"Coumarins and related drugs + Amiodarone\""
+     ]
+    },
+    {
+     "pair": "warfarin + ciprofloxacin",
+     "importance": "moderate",
+     "kind": "pk_up",
+     "tiers": [
+      1
+     ],
+     "category": "documented",
+     "detected": true,
+     "mechanism": "no mechanism finding",
+     "findings": [],
+     "lit_top": [
+      "openFDA label text (ciprofloxacin.md)",
+      "openFDA label text (warfarin.md)",
+      " Interactions 9th ed., p.431, \"Coumarins + Antibacterials; Quinolones\""
+     ]
+    },
+    {
+     "pair": "warfarin + sertraline",
+     "importance": "moderate",
+     "kind": "pd",
+     "tiers": [
+      1
+     ],
+     "category": "documented",
+     "detected": true,
+     "mechanism": "pd (rules for PD inactive by design)",
+     "findings": [],
+     "lit_top": [
+      "openFDA label text (sertraline.md)",
+      "openFDA label text (warfarin.md)",
+      "rug Interactions 9th ed., p.513, \"Coumarins and related drugs + SSRIs\""
+     ]
+    },
+    {
+     "pair": "amiodarone + fluconazole",
+     "importance": "major",
+     "kind": "pd",
+     "tiers": [
+      1
+     ],
+     "category": "documented",
+     "detected": true,
+     "mechanism": "pd (rules for PD inactive by design)",
+     "findings": [],
+     "lit_top": [
+      "openFDA label text (fluconazole.md)"
+     ]
+    },
+    {
+     "pair": "amiodarone + ciprofloxacin",
+     "importance": "moderate",
+     "kind": "pd",
+     "tiers": [
+      1
+     ],
+     "category": "documented",
+     "detected": true,
+     "mechanism": "pd (rules for PD inactive by design)",
+     "findings": [],
+     "lit_top": [
+      "Stockley's Drug Interactions 9th ed., p.290, \"Amiodarone + Quinolones\"",
+      "Stockley's Drug Interactions 9th ed., p.290, \"Amiodarone + Quinolones\"",
+      "Stockley's Drug Interactions 9th ed., p.290, \"Amiodarone + Quinolones\""
+     ]
+    },
+    {
+     "pair": "amiodarone + sertraline",
+     "importance": "minor",
+     "kind": "pd",
+     "tiers": [
+      1
+     ],
+     "category": "documented",
+     "detected": true,
+     "mechanism": "pd (rules for PD inactive by design)",
+     "findings": [],
+     "lit_top": [
+      "Stockley's Drug Interactions 9th ed., p.290, \"Amiodarone + Sertraline\"",
+      "Stockley's Drug Interactions 9th ed., p.290, \"Amiodarone + Sertraline\""
+     ]
+    },
+    {
+     "pair": "fluconazole + ciprofloxacin",
+     "importance": "moderate",
+     "kind": "pd",
+     "tiers": [
+      1
+     ],
+     "category": "documented",
+     "detected": true,
+     "mechanism": "pd (rules for PD inactive by design)",
+     "findings": [],
+     "lit_top": []
+    },
+    {
+     "pair": "fluconazole + omeprazole",
+     "importance": "minor",
+     "kind": "pk_up",
+     "tiers": [
+      1,
+      2
+     ],
+     "category": "documented",
+     "detected": true,
+     "mechanism": "right",
+     "findings": [
+      "fluconazole->omeprazole cyp_inhibition CYP2C19 T2 [risk] exposure to omeprazole may increase, with risk of toxicity"
+     ],
+     "lit_top": [
+      "'s Drug Interactions 9th ed., p.255, \"Azoles + Proton pump inhibitors\"",
+      "'s Drug Interactions 9th ed., p.255, \"Azoles + Proton pump inhibitors\"",
+      "'s Drug Interactions 9th ed., p.255, \"Azoles + Proton pump inhibitors\""
+     ]
+    }
+   ],
+   "other_pairs": [
+    {
+     "pair": "warfarin + acetaminophen",
+     "tiers": [
+      1
+     ],
+     "category": "documented",
+     "findings": [],
+     "lit_top": [
+      "d., p.501, \"Coumarins and related drugs + Paracetamol (Acetaminophen)\"",
+      "d., p.501, \"Coumarins and related drugs + Paracetamol (Acetaminophen)\"",
+      "d., p.501, \"Coumarins and related drugs + Paracetamol (Acetaminophen)\""
+     ]
+    },
+    {
+     "pair": "amiodarone + acetaminophen",
+     "tiers": [
+      1
+     ],
+     "category": "documented",
+     "findings": [],
+     "lit_top": []
+    },
+    {
+     "pair": "amiodarone + omeprazole",
+     "tiers": [
+      1
+     ],
+     "category": "documented",
+     "findings": [],
+     "lit_top": []
+    },
+    {
+     "pair": "fluconazole + acetaminophen",
+     "tiers": [
+      1
+     ],
+     "category": "documented",
+     "findings": [],
+     "lit_top": []
+    },
+    {
+     "pair": "fluconazole + sertraline",
+     "tiers": [
+      1
+     ],
+     "category": "documented",
+     "findings": [],
+     "lit_top": [
+      "Stockley's Drug Interactions 9th ed., p.1490, \"SSRIs + Azoles\"",
+      "Stockley's Drug Interactions 9th ed., p.1490, \"SSRIs + Azoles\"",
+      "Stockley's Drug Interactions 9th ed., p.1490, \"SSRIs + Azoles\""
+     ]
+    },
+    {
+     "pair": "ciprofloxacin + acetaminophen",
+     "tiers": [
+      1
+     ],
+     "category": "documented",
+     "findings": [],
+     "lit_top": [
+      " ed., p.393, \"Quinolones; Ciprofloxacin + Paracetamol (Acetaminophen)\"",
+      " ed., p.393, \"Quinolones; Ciprofloxacin + Paracetamol (Acetaminophen)\""
+     ]
+    },
+    {
+     "pair": "ciprofloxacin + omeprazole",
+     "tiers": [
+      1
+     ],
+     "category": "documented",
+     "findings": [],
+     "lit_top": [
+      "Stockley's Drug Interactions 9th ed., p.389, \"Quinolones + Omeprazole\"",
+      "Stockley's Drug Interactions 9th ed., p.389, \"Quinolones + Omeprazole\"",
+      "Stockley's Drug Interactions 9th ed., p.389, \"Quinolones + Omeprazole\""
+     ]
+    },
+    {
+     "pair": "ciprofloxacin + sertraline",
+     "tiers": [
+      1
+     ],
+     "category": "documented",
+     "findings": [],
+     "lit_top": []
+    },
+    {
+     "pair": "acetaminophen + omeprazole",
+     "tiers": [
+      1
+     ],
+     "category": "documented",
+     "findings": [],
+     "lit_top": [
+      "9th ed., p.226, \"Paracetamol (Acetaminophen) + Proton pump inhibitors\"",
+      "9th ed., p.226, \"Paracetamol (Acetaminophen) + Proton pump inhibitors\"",
+      "9th ed., p.226, \"Paracetamol (Acetaminophen) + Proton pump inhibitors\""
+     ]
+    },
+    {
+     "pair": "acetaminophen + sertraline",
+     "tiers": [
+      1
+     ],
+     "category": "documented",
+     "findings": [],
+     "lit_top": []
+    },
+    {
+     "pair": "omeprazole + sertraline",
+     "tiers": [
+      1
+     ],
+     "category": "documented",
+     "findings": [],
+     "lit_top": [
+      "'s Drug Interactions 9th ed., p.1170, \"Proton pump inhibitors + SSRIs\"",
+      "'s Drug Interactions 9th ed., p.1170, \"Proton pump inhibitors + SSRIs\"",
+      "'s Drug Interactions 9th ed., p.1170, \"Proton pump inhibitors + SSRIs\""
+     ]
+    }
+   ]
+  }
+ },
+ "robustness": {
+  "order:L5a": {
+   "order": [
+    "atorvastatin",
+    "clopidogrel",
+    "warfarin",
+    "omeprazole",
+    "aspirin"
+   ],
+   "identical": true,
+   "diffs": []
+  },
+  "order:L7": {
+   "order": [
+    "amiodarone",
+    "omeprazole",
+    "ciprofloxacin",
+    "fluconazole",
+    "sertraline",
+    "paracetamol",
+    "warfarin"
+   ],
+   "identical": true,
+   "diffs": []
+  },
+  "duplicate": {
+   "input": [
+    "warfarin",
+    "warfarin",
+    "aspirin"
+   ],
+   "status": 200,
+   "seconds": 0.2,
+   "pairs": 1,
+   "pair_names": [
+    "warfarin + aspirin"
+   ],
+   "inputs": "[{\"canonical\": \"warfarin\", \"key\": \"dk_PJVWKTKQMONHTI-UHFFFAOYSA-N\", \"note\": \"\", \"sources\": [\"PubChem\", \"RxClass\", \"RxNorm\"], \"status\": \"verified\", \"suggestions\": [], \"typed\": \"warfarin\"}, {\"canonical\": \"warfarin\", \"key\": \"dk_PJVWKTKQMONHTI-UHFFFAOYSA-N\", \"note\": \"same drug as \\u201cwarfarin\\u201d\", \"sources\": [\"PubChem\", \"RxClass\", \"RxNorm\"], \"status\": \"merged\", \"suggestions\": [], \"typed\": \"warfarin\"}, {\"canonical\": \"aspirin\", \"key\": \"dk_BSYNRYMUTXBXSQ-UHFFFAOYSA-N\", \"note\": \"\", \"sources\": [\"PubChem\", \"RxClass\", \"RxNorm\"], \"status\": \"verified\", \"suggestions\": [], \"typed\": \"aspirin\"}]",
+   "violations": [],
+   "tiers": {
+    "warfarin + aspirin": [
+     1
+    ]
+   }
+  },
+  "case": {
+   "input": [
+    "WARFARIN",
+    "Aspirin"
+   ],
+   "status": 200,
+   "seconds": 0.2,
+   "pairs": 1,
+   "pair_names": [
+    "warfarin + aspirin"
+   ],
+   "inputs": "[{\"canonical\": \"warfarin\", \"key\": \"dk_PJVWKTKQMONHTI-UHFFFAOYSA-N\", \"note\": \"\", \"sources\": [\"PubChem\", \"RxClass\", \"RxNorm\"], \"status\": \"verified\", \"suggestions\": [], \"typed\": \"WARFARIN\"}, {\"canonical\": \"aspirin\", \"key\": \"dk_BSYNRYMUTXBXSQ-UHFFFAOYSA-N\", \"note\": \"\", \"sources\": [\"PubChem\", \"RxClass\", \"RxNorm\"], \"status\": \"verified\", \"suggestions\": [], \"typed\": \"Aspirin\"}]",
+   "violations": [],
+   "tiers": {
+    "warfarin + aspirin": [
+     1
+    ]
+   }
+  },
+  "typo": {
+   "input": [
+    "warfrin",
+    "fluconazol"
+   ],
+   "status": 200,
+   "seconds": 0.0,
+   "pairs": 0,
+   "pair_names": [],
+   "inputs": "[{\"canonical\": null, \"key\": null, \"note\": \"Not in the local name index, and live lookups are off, so no identity was invented for it.\", \"status\": \"unknown\", \"suggestions\": [{\"name\": \"warfarin\"}], \"typed\": \"warfrin\"}, {\"canonical\": null, \"key\": null, \"note\": \"Not in the local name index, and live lookups are off, so no identity was invented for it.\", \"status\": \"unknown\", \"suggestions\": [{\"name\": \"fluconazole\"}], \"typed\": \"fluconazol\"}]",
+   "violations": [],
+   "tiers": {}
+  },
+  "synonym_acetaminophen": {
+   "input": [
+    "acetaminophen",
+    "warfarin"
+   ],
+   "status": 200,
+   "seconds": 0.2,
+   "pairs": 1,
+   "pair_names": [
+    "acetaminophen + warfarin"
+   ],
+   "inputs": "[{\"canonical\": \"acetaminophen\", \"key\": \"dk_RZVAJINKPMORJF-UHFFFAOYSA-N\", \"note\": \"\", \"sources\": [\"PubChem\", \"RxClass\", \"RxNorm\"], \"status\": \"verified\", \"suggestions\": [], \"typed\": \"acetaminophen\"}, {\"canonical\": \"warfarin\", \"key\": \"dk_PJVWKTKQMONHTI-UHFFFAOYSA-N\", \"note\": \"\", \"sources\": [\"PubChem\", \"RxClass\", \"RxNorm\"], \"status\": \"verified\", \"suggestions\": [], \"typed\": \"warfarin\"}]",
+   "violations": [],
+   "tiers": {
+    "acetaminophen + warfarin": [
+     1
+    ]
+   }
+  },
+  "synonym_cyclosporin": {
+   "input": [
+    "cyclosporine",
+    "rosuvastatin"
+   ],
+   "status": 200,
+   "seconds": 0.2,
+   "pairs": 1,
+   "pair_names": [
+    "cyclosporine + rosuvastatin"
+   ],
+   "inputs": "[{\"canonical\": \"cyclosporine\", \"key\": \"dk_PMATZTZNYRCHOR-CGLBZJNRSA-N\", \"note\": \"\", \"sources\": [\"PubChem\", \"RxClass\", \"RxNorm\"], \"status\": \"verified\", \"suggestions\": [], \"typed\": \"cyclosporine\"}, {\"canonical\": \"rosuvastatin\", \"key\": \"dk_BPRHUIZQVSMCRT-VEUZHWNKSA-N\", \"note\": \"\", \"sources\": [\"PubChem\", \"RxClass\", \"RxNorm\"], \"status\": \"verified\", \"suggestions\": [], \"typed\": \"rosuvastatin\"}]",
+   "violations": [],
+   "tiers": {
+    "cyclosporine + rosuvastatin": [
+     1,
+     2
+    ]
+   }
+  },
+  "unknown_drug": {
+   "input": [
+    "notadrugxyz",
+    "warfarin",
+    "aspirin"
+   ],
+   "status": 200,
+   "seconds": 0.2,
+   "pairs": 1,
+   "pair_names": [
+    "warfarin + aspirin"
+   ],
+   "inputs": "[{\"canonical\": null, \"key\": null, \"note\": \"Not in the local name index, and live lookups are off, so no identity was invented for it.\", \"status\": \"unknown\", \"suggestions\": [], \"typed\": \"notadrugxyz\"}, {\"canonical\": \"warfarin\", \"key\": \"dk_PJVWKTKQMONHTI-UHFFFAOYSA-N\", \"note\": \"\", \"sources\": [\"PubChem\", \"RxClass\", \"RxNorm\"], \"status\": \"verified\", \"suggestions\": [], \"typed\": \"warfarin\"}, {\"canonical\": \"aspirin\", \"key\": \"dk_BSYNRYMUTXBXSQ-UHFFFAOYSA-N\", \"note\": \"\", \"sources\": [\"PubChem\", \"RxClass\", \"RxNorm\"], \"status\": \"verified\", \"suggestions\": [], \"typed\": \"aspirin\"}]",
+   "violations": [],
+   "tiers": {
+    "warfarin + aspirin": [
+     1
+    ]
+   }
+  },
+  "biologic": {
+   "input": [
+    "insulin",
+    "metformin",
+    "warfarin"
+   ],
+   "status": 200,
+   "seconds": 0.2,
+   "pairs": 1,
+   "pair_names": [
+    "metformin + warfarin"
+   ],
+   "inputs": "[{\"canonical\": null, \"key\": null, \"note\": \"Not in the local name index, and live lookups are off, so no identity was invented for it.\", \"status\": \"unknown\", \"suggestions\": [{\"name\": \"insulin aspart protamine, human\"}, {\"name\": \"insulin aspart, human\"}, {\"name\": \"insulin degludec\"}, {\"name\": \"insulin detemir\"}], \"typed\": \"insulin\"}, {\"canonical\": \"metformin\", \"key\": \"dk_XZWYZXLIPXDOLR-UHFFFAOYSA-N\", \"note\": \"\", \"sources\": [\"PubChem\", \"RxClass\", \"RxNorm\"], \"status\": \"verified\", \"suggestions\": [], \"typed\": \"metformin\"}, {\"canonical\": \"warfarin\", \"key\": \"dk_PJVWKTKQMONHTI-UHFFFAOYSA-N\", \"note\": \"\"",
+   "violations": [],
+   "tiers": {
+    "metformin + warfarin": [
+     1
+    ]
+   }
+  },
+  "mixture": {
+   "input": [
+    "co-trimoxazole",
+    "warfarin",
+    "methotrexate"
+   ],
+   "status": 200,
+   "seconds": 0.2,
+   "pairs": 1,
+   "pair_names": [
+    "warfarin + methotrexate"
+   ],
+   "inputs": "[{\"canonical\": null, \"key\": null, \"note\": \"\\u201cco-trimoxazole\\u201d is a combination of trimethoprim and sulfamethoxazole; enter the ingredients to analyse them.\", \"status\": \"unknown\", \"suggestions\": [{\"name\": \"trimethoprim\"}, {\"name\": \"sulfamethoxazole\"}], \"typed\": \"co-trimoxazole\"}, {\"canonical\": \"warfarin\", \"key\": \"dk_PJVWKTKQMONHTI-UHFFFAOYSA-N\", \"note\": \"\", \"sources\": [\"PubChem\", \"RxClass\", \"RxNorm\"], \"status\": \"verified\", \"suggestions\": [], \"typed\": \"warfarin\"}, {\"canonical\": \"methotrexate\", \"key\": \"dk_FBOZXECLQNJBKD-ZDUSSCGKSA-N\", \"note\": \"\", \"sources\": [\"PubChem\", \"RxClass\", \"RxNorm\"",
+   "violations": [],
+   "tiers": {
+    "warfarin + methotrexate": [
+     1
+    ]
+   }
+  },
+  "eight": {
+   "input": [
+    "warfarin",
+    "aspirin",
+    "fluconazole",
+    "simvastatin",
+    "clarithromycin",
+    "digoxin",
+    "amiodarone",
+    "omeprazole"
+   ],
+   "status": 200,
+   "seconds": 3.4,
+   "pairs": 28,
+   "pair_names": [
+    "warfarin + aspirin",
+    "warfarin + fluconazole",
+    "warfarin + simvastatin",
+    "warfarin + clarithromycin",
+    "warfarin + digoxin",
+    "warfarin + amiodarone",
+    "warfarin + omeprazole",
+    "aspirin + fluconazole",
+    "aspirin + simvastatin",
+    "aspirin + clarithromycin",
+    "aspirin + digoxin",
+    "aspirin + amiodarone"
+   ],
+   "inputs": "[{\"canonical\": \"warfarin\", \"key\": \"dk_PJVWKTKQMONHTI-UHFFFAOYSA-N\", \"note\": \"\", \"sources\": [\"PubChem\", \"RxClass\", \"RxNorm\"], \"status\": \"verified\", \"suggestions\": [], \"typed\": \"warfarin\"}, {\"canonical\": \"aspirin\", \"key\": \"dk_BSYNRYMUTXBXSQ-UHFFFAOYSA-N\", \"note\": \"\", \"sources\": [\"PubChem\", \"RxClass\", \"RxNorm\"], \"status\": \"verified\", \"suggestions\": [], \"typed\": \"aspirin\"}, {\"canonical\": \"fluconazole\", \"key\": \"dk_RFHAOTPXVQNOHP-UHFFFAOYSA-N\", \"note\": \"\", \"sources\": [\"PubChem\", \"RxClass\", \"RxNorm\"], \"status\": \"verified\", \"suggestions\": [], \"typed\": \"fluconazole\"}, {\"canonical\": \"simvastatin\", \"key\"",
+   "violations": [],
+   "tiers": {
+    "warfarin + aspirin": [
+     1
+    ],
+    "warfarin + fluconazole": [
+     1,
+     2
+    ],
+    "warfarin + simvastatin": [
+     1
+    ],
+    "warfarin + clarithromycin": [
+     1
+    ],
+    "warfarin + digoxin": [
+     1
+    ],
+    "warfarin + amiodarone": [
+     1,
+     2
+    ],
+    "warfarin + omeprazole": [
+     1
+    ],
+    "aspirin + fluconazole": [
+     1
+    ],
+    "aspirin + simvastatin": [
+     1
+    ],
+    "aspirin + clarithromycin": [
+     1
+    ],
+    "aspirin + digoxin": [
+     1
+    ],
+    "aspirin + amiodarone": [
+     1
+    ],
+    "aspirin + omeprazole": [
+     1
+    ],
+    "fluconazole + simvastatin": [
+     1,
+     2
+    ],
+    "fluconazole + clarithromycin": [
+     1
+    ],
+    "fluconazole + digoxin": [
+     1
+    ],
+    "fluconazole + amiodarone": [
+     1
+    ],
+    "fluconazole + omeprazole": [
+     1,
+     2
+    ],
+    "simvastatin + clarithromycin": [
+     1,
+     2
+    ],
+    "simvastatin + digoxin": [
+     1
+    ],
+    "simvastatin + amiodarone": [
+     1,
+     2
+    ],
+    "simvastatin + omeprazole": [
+     1
+    ],
+    "clarithromycin + digoxin": [
+     1,
+     2
+    ],
+    "clarithromycin + amiodarone": [
+     1
+    ],
+    "clarithromycin + omeprazole": [
+     1
+    ],
+    "digoxin + amiodarone": [
+     1,
+     2
+    ],
+    "digoxin + omeprazole": [
+     1
+    ],
+    "amiodarone + omeprazole": [
+     1
+    ]
+   }
+  },
+  "nine_over_limit": {
+   "input": [
+    "warfarin",
+    "aspirin",
+    "fluconazole",
+    "simvastatin",
+    "clarithromycin",
+    "digoxin",
+    "amiodarone",
+    "omeprazole",
+    "sertraline"
+   ],
+   "status": 200,
+   "seconds": 3.4,
+   "pairs": 28,
+   "pair_names": [
+    "warfarin + aspirin",
+    "warfarin + fluconazole",
+    "warfarin + simvastatin",
+    "warfarin + clarithromycin",
+    "warfarin + digoxin",
+    "warfarin + amiodarone",
+    "warfarin + omeprazole",
+    "aspirin + fluconazole",
+    "aspirin + simvastatin",
+    "aspirin + clarithromycin",
+    "aspirin + digoxin",
+    "aspirin + amiodarone"
+   ],
+   "inputs": "[{\"canonical\": \"warfarin\", \"key\": \"dk_PJVWKTKQMONHTI-UHFFFAOYSA-N\", \"note\": \"\", \"sources\": [\"PubChem\", \"RxClass\", \"RxNorm\"], \"status\": \"verified\", \"suggestions\": [], \"typed\": \"warfarin\"}, {\"canonical\": \"aspirin\", \"key\": \"dk_BSYNRYMUTXBXSQ-UHFFFAOYSA-N\", \"note\": \"\", \"sources\": [\"PubChem\", \"RxClass\", \"RxNorm\"], \"status\": \"verified\", \"suggestions\": [], \"typed\": \"aspirin\"}, {\"canonical\": \"fluconazole\", \"key\": \"dk_RFHAOTPXVQNOHP-UHFFFAOYSA-N\", \"note\": \"\", \"sources\": [\"PubChem\", \"RxClass\", \"RxNorm\"], \"status\": \"verified\", \"suggestions\": [], \"typed\": \"fluconazole\"}, {\"canonical\": \"simvastatin\", \"key\"",
+   "violations": [],
+   "tiers": {
+    "warfarin + aspirin": [
+     1
+    ],
+    "warfarin + fluconazole": [
+     1,
+     2
+    ],
+    "warfarin + simvastatin": [
+     1
+    ],
+    "warfarin + clarithromycin": [
+     1
+    ],
+    "warfarin + digoxin": [
+     1
+    ],
+    "warfarin + amiodarone": [
+     1,
+     2
+    ],
+    "warfarin + omeprazole": [
+     1
+    ],
+    "aspirin + fluconazole": [
+     1
+    ],
+    "aspirin + simvastatin": [
+     1
+    ],
+    "aspirin + clarithromycin": [
+     1
+    ],
+    "aspirin + digoxin": [
+     1
+    ],
+    "aspirin + amiodarone": [
+     1
+    ],
+    "aspirin + omeprazole": [
+     1
+    ],
+    "fluconazole + simvastatin": [
+     1,
+     2
+    ],
+    "fluconazole + clarithromycin": [
+     1
+    ],
+    "fluconazole + digoxin": [
+     1
+    ],
+    "fluconazole + amiodarone": [
+     1
+    ],
+    "fluconazole + omeprazole": [
+     1,
+     2
+    ],
+    "simvastatin + clarithromycin": [
+     1,
+     2
+    ],
+    "simvastatin + digoxin": [
+     1
+    ],
+    "simvastatin + amiodarone": [
+     1,
+     2
+    ],
+    "simvastatin + omeprazole": [
+     1
+    ],
+    "clarithromycin + digoxin": [
+     1,
+     2
+    ],
+    "clarithromycin + amiodarone": [
+     1
+    ],
+    "clarithromycin + omeprazole": [
+     1
+    ],
+    "digoxin + amiodarone": [
+     1,
+     2
+    ],
+    "digoxin + omeprazole": [
+     1
+    ],
+    "amiodarone + omeprazole": [
+     1
+    ]
+   }
+  },
+  "one_drug": {
+   "input": [
+    "warfarin"
+   ],
+   "status": 400,
+   "seconds": 0.0,
+   "body": "{\"error\": \"Enter at least two drug names.\"}"
+  }
+ },
+ "narration": [
+  {
+   "pair": "warfarin + fluconazole",
+   "status": 200,
+   "seconds": 31.4,
+   "items": [
+    {
+     "mode": "quoted",
+     "attempts": 4,
+     "cite": "openFDA label text (fluconazole.md)"
+    },
+    {
+     "mode": "biomistral",
+     "attempts": 2,
+     "cite": "'s Drug Interactions 9th ed., p.446, \"Coumarins + Azoles; Fluconazole\""
+    }
+   ]
+  },
+  {
+   "pair": "warfarin + aspirin",
+   "status": 200,
+   "seconds": 43.6,
+   "items": [
+    {
+     "mode": "quoted",
+     "attempts": 4,
+     "cite": "openFDA label text (warfarin.md)"
+    },
+    {
+     "mode": "quoted",
+     "attempts": 4,
+     "cite": "., p.443, \"Coumarins and related drugs + Aspirin or other Salicylates\""
+    }
+   ]
+  },
+  {
+   "pair": "simvastatin + clarithromycin",
+   "status": 200,
+   "seconds": 19.4,
+   "items": [
+    {
+     "mode": "quoted",
+     "attempts": 4,
+     "cite": "openFDA label text (clarithromycin.md)"
+    },
+    {
+     "mode": "biomistral",
+     "attempts": 1,
+     "cite": "Stockley's Drug Interactions 9th ed., p.1346, \"Statins + Macrolides\""
+    }
+   ]
+  },
+  {
+   "pair": "fluoxetine + tramadol",
+   "status": 200,
+   "seconds": 32.9,
+   "items": [
+    {
+     "mode": "quoted",
+     "attempts": 4,
+     "cite": "openFDA label text (tramadol.md)"
+    },
+    {
+     "mode": "quoted",
+     "attempts": 4,
+     "cite": "ckley's Drug Interactions 9th ed., p.1498, \"SSRIs + Opioids; Tramadol\""
+    }
+   ]
+  },
+  {
+   "pair": "digoxin + amiodarone",
+   "status": 200,
+   "seconds": 9.8,
+   "items": [
+    {
+     "mode": "quoted",
+     "attempts": 4,
+     "cite": "Interactions 9th ed., p.1090, \"Digoxin and related drugs + Amiodarone\""
+    },
+    {
+     "mode": "biomistral",
+     "attempts": 1,
+     "cite": "Interactions 9th ed., p.1090, \"Digoxin and related drugs + Amiodarone\""
+    }
+   ]
+  },
+  {
+   "pair": "digoxin + verapamil",
+   "status": 200,
+   "seconds": 27.1,
+   "items": [
+    {
+     "mode": "quoted",
+     "attempts": 4,
+     "cite": "100, \"Digoxin and related drugs + Calcium-channel blockers; Verapamil\""
+    },
+    {
+     "mode": "biomistral",
+     "attempts": 2,
+     "cite": "100, \"Digoxin and related drugs + Calcium-channel blockers; Verapamil\""
+    }
+   ]
+  },
+  {
+   "pair": "amiodarone + verapamil",
+   "status": 200,
+   "seconds": 14.0,
+   "items": [
+    {
+     "mode": "quoted",
+     "attempts": 4,
+     "cite": "openFDA label text (amiodarone.md)"
+    },
+    {
+     "mode": "biomistral",
+     "attempts": 1,
+     "cite": "g Interactions 9th ed., p.286, \"Amiodarone + Calcium-channel blockers\""
+    }
+   ]
+  },
+  {
+   "pair": "lisinopril + spironolactone",
+   "status": 200,
+   "seconds": 22.0,
+   "items": [
+    {
+     "mode": "quoted",
+     "attempts": 4,
+     "cite": "th ed., p.32, \"ACE inhibitors + Diuretics; Loop, Thiazide and related\""
+    }
+   ]
+  },
+  {
+   "pair": "clopidogrel + omeprazole",
+   "status": 200,
+   "seconds": 6.6,
+   "items": [
+    {
+     "mode": "biomistral",
+     "attempts": 1,
+     "cite": "openFDA label text (clopidogrel.md)"
+    },
+    {
+     "mode": "biomistral",
+     "attempts": 2,
+     "cite": "0, \"Clopidogrel + Proton pump inhibitors and other CYP2C19 inhibitors\""
+    }
+   ]
+  },
+  {
+   "pair": "clopidogrel + warfarin",
+   "status": 200,
+   "seconds": 31.7,
+   "items": [
+    {
+     "mode": "quoted",
+     "attempts": 4,
+     "cite": "openFDA label text (clopidogrel.md)"
+    },
+    {
+     "mode": "quoted",
+     "attempts": 4,
+     "cite": "teractions 9th ed., p.457, \"Coumarins and related drugs + Clopidogrel\""
+    }
+   ]
+  },
+  {
+   "pair": "aspirin + warfarin",
+   "status": 200,
+   "seconds": 41.9,
+   "items": [
+    {
+     "mode": "quoted",
+     "attempts": 4,
+     "cite": "openFDA label text (warfarin.md)"
+    },
+    {
+     "mode": "quoted",
+     "attempts": 4,
+     "cite": "., p.443, \"Coumarins and related drugs + Aspirin or other Salicylates\""
+    }
+   ]
+  },
+  {
+   "pair": "carbamazepine + clarithromycin",
+   "status": 200,
+   "seconds": 30.2,
+   "items": [
+    {
+     "mode": "biomistral",
+     "attempts": 1,
+     "cite": "openFDA label text (clarithromycin.md)"
+    },
+    {
+     "mode": "quoted",
+     "attempts": 4,
+     "cite": "ckley's Drug Interactions 9th ed., p.616, \"Carbamazepine + Macrolides\""
+    }
+   ]
+  },
+  {
+   "pair": "clarithromycin + simvastatin",
+   "status": 200,
+   "seconds": 19.9,
+   "items": [
+    {
+     "mode": "quoted",
+     "attempts": 4,
+     "cite": "openFDA label text (clarithromycin.md)"
+    },
+    {
+     "mode": "biomistral",
+     "attempts": 1,
+     "cite": "Stockley's Drug Interactions 9th ed., p.1346, \"Statins + Macrolides\""
+    }
+   ]
+  },
+  {
+   "pair": "clarithromycin + midazolam",
+   "status": 200,
+   "seconds": 10.2,
+   "items": [
+    {
+     "mode": "quoted",
+     "attempts": 4,
+     "cite": "openFDA label text (clarithromycin.md)"
+    }
+   ]
+  },
+  {
+   "pair": "ritonavir + darunavir",
+   "status": 200,
+   "seconds": 16.1,
+   "items": [
+    {
+     "mode": "biomistral",
+     "attempts": 1,
+     "cite": "teractions 9th ed., p.987, \"Protease inhibitors + Protease inhibitors\""
+    },
+    {
+     "mode": "biomistral",
+     "attempts": 2,
+     "cite": "teractions 9th ed., p.987, \"Protease inhibitors + Protease inhibitors\""
+    }
+   ]
+  },
+  {
+   "pair": "ritonavir + simvastatin",
+   "status": 200,
+   "seconds": 28.0,
+   "items": [
+    {
+     "mode": "quoted",
+     "attempts": 4,
+     "cite": "openFDA label text (simvastatin.md)"
+    },
+    {
+     "mode": "biomistral",
+     "attempts": 1,
+     "cite": "y's Drug Interactions 9th ed., p.1350, \"Statins + Protease inhibitors\""
+    }
+   ]
+  },
+  {
+   "pair": "ritonavir + sildenafil",
+   "status": 200,
+   "seconds": 18.9,
+   "items": [
+    {
+     "mode": "biomistral",
+     "attempts": 3,
+     "cite": "., p.1548, \"Phosphodiesterase type-5 inhibitors + Protease inhibitors\""
+    }
+   ]
+  },
+  {
+   "pair": "ritonavir + midazolam",
+   "status": 200,
+   "seconds": 13.8,
+   "items": [
+    {
+     "mode": "quoted",
+     "attempts": 4,
+     "cite": "openFDA label text (lopinavir.md,ritonavir.md)"
+    },
+    {
+     "mode": "biomistral",
+     "attempts": 1,
+     "cite": " ed., p.868, \"Benzodiazepines and related drugs + Protease inhibitors\""
+    }
+   ]
+  },
+  {
+   "pair": "ritonavir + rifampicin",
+   "status": 200,
+   "seconds": 22.7,
+   "items": [
+    {
+     "mode": "quoted",
+     "attempts": 4,
+     "cite": "openFDA label text (rifampin.md)"
+    },
+    {
+     "mode": "quoted",
+     "attempts": 4,
+     "cite": "ractions 9th ed., p.991, \"Protease inhibitors + Rifampicin (Rifampin)\""
+    }
+   ]
+  },
+  {
+   "pair": "darunavir + rifampicin",
+   "status": 200,
+   "seconds": 26.6,
+   "items": [
+    {
+     "mode": "quoted",
+     "attempts": 4,
+     "cite": "openFDA label text (rifampin.md)"
+    },
+    {
+     "mode": "biomistral",
+     "attempts": 1,
+     "cite": "ractions 9th ed., p.991, \"Protease inhibitors + Rifampicin (Rifampin)\""
+    }
+   ]
+  },
+  {
+   "pair": "darunavir + simvastatin",
+   "status": 200,
+   "seconds": 30.1,
+   "items": [
+    {
+     "mode": "quoted",
+     "attempts": 4,
+     "cite": "openFDA label text (simvastatin.md)"
+    },
+    {
+     "mode": "biomistral",
+     "attempts": 1,
+     "cite": "y's Drug Interactions 9th ed., p.1350, \"Statins + Protease inhibitors\""
+    }
+   ]
+  },
+  {
+   "pair": "darunavir + sildenafil",
+   "status": 200,
+   "seconds": 14.6,
+   "items": [
+    {
+     "mode": "biomistral",
+     "attempts": 1,
+     "cite": "., p.1548, \"Phosphodiesterase type-5 inhibitors + Protease inhibitors\""
+    },
+    {
+     "mode": "biomistral",
+     "attempts": 1,
+     "cite": "., p.1548, \"Phosphodiesterase type-5 inhibitors + Protease inhibitors\""
+    }
+   ]
+  },
+  {
+   "pair": "darunavir + midazolam",
+   "status": 200,
+   "seconds": 9.8,
+   "items": [
+    {
+     "mode": "biomistral",
+     "attempts": 1,
+     "cite": " ed., p.868, \"Benzodiazepines and related drugs + Protease inhibitors\""
+    },
+    {
+     "mode": "biomistral",
+     "attempts": 1,
+     "cite": " ed., p.868, \"Benzodiazepines and related drugs + Protease inhibitors\""
+    }
+   ]
+  },
+  {
+   "pair": "rifampicin + midazolam",
+   "status": 200,
+   "seconds": 25.1,
+   "items": [
+    {
+     "mode": "biomistral",
+     "attempts": 1,
+     "cite": "d., p.871, \"Benzodiazepines and related drugs + Rifampicin (Rifampin)\""
+    },
+    {
+     "mode": "quoted",
+     "attempts": 4,
+     "cite": "d., p.871, \"Benzodiazepines and related drugs + Rifampicin (Rifampin)\""
+    }
+   ]
+  },
+  {
+   "pair": "warfarin + amiodarone",
+   "status": 200,
+   "seconds": 23.3,
+   "items": [
+    {
+     "mode": "biomistral",
+     "attempts": 3,
+     "cite": "openFDA label text (amiodarone.md)"
+    },
+    {
+     "mode": "biomistral",
+     "attempts": 1,
+     "cite": "nteractions 9th ed., p.420, \"Coumarins and related drugs + Amiodarone\""
+    }
+   ]
+  },
+  {
+   "pair": "amiodarone + fluconazole",
+   "status": 200,
+   "seconds": 19.9,
+   "items": [
+    {
+     "mode": "quoted",
+     "attempts": 4,
+     "cite": "openFDA label text (fluconazole.md)"
+    }
+   ]
+  }
+ ]
+}
