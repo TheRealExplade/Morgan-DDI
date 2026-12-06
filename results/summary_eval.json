@@ -1,0 +1,146 @@
+{
+ "lists": 8,
+ "sentences": 31,
+ "rewritten_by_biomistral": 0.903,
+ "mean_words": 66.2,
+ "max_words": 146,
+ "mean_seconds": 14.2,
+ "ungrounded_sentences_shown": 0,
+ "incomplete_sentences_shown": 0,
+ "rows": [
+  {
+   "drugs": [
+    "warfarin",
+    "fluconazole",
+    "aspirin"
+   ],
+   "pairs": 3,
+   "sentences": 5,
+   "rewritten": 4,
+   "words": 74,
+   "seconds": 29.8,
+   "ungrounded_shown": 0,
+   "incomplete_shown": 0,
+   "rejected": {
+    "documented": [
+     "incomplete: mention of aspirin"
+    ]
+   },
+   "summary": "3 drugs were analysed (warfarin, fluconazole, aspirin), giving 3 pairs. 1 mechanism was derived: fluconazole \u2192 warfarin via CYP2C9 (Tier 2). Documented in DDInter (Tier 1): warfarin + aspirin, fluconazole + aspirin (no mechanism derived); warfarin + fluconazole (also with a derived mechanism). No property data was found for aspirin, which means no record was found, not that a property is absent. Pair-specific literature was found for warfarin + fluconazole and warfarin + aspirin."
+  },
+  {
+   "drugs": [
+    "econazole",
+    "triazolam"
+   ],
+   "pairs": 1,
+   "sentences": 3,
+   "rewritten": 3,
+   "words": 45,
+   "seconds": 11.7,
+   "ungrounded_shown": 0,
+   "incomplete_shown": 0,
+   "rejected": {},
+   "summary": "2 drugs were analysed (econazole, triazolam), giving 1 pair. 1 mechanism was derived: econazole \u2192 triazolam via CYP3A (Tier 3, with econazole model-predicted, p = 0.961). No property data was found for econazole, which means no record was found, not that a property is absent."
+  },
+  {
+   "drugs": [
+    "apixaban",
+    "fluconazole"
+   ],
+   "pairs": 1,
+   "sentences": 3,
+   "rewritten": 3,
+   "words": 41,
+   "seconds": 13.3,
+   "ungrounded_shown": 0,
+   "incomplete_shown": 0,
+   "rejected": {},
+   "summary": "2 drugs were analysed (apixaban, fluconazole), giving 1 pair. apixaban + fluconazole is documented in DDInter (Tier 1), with no mechanism derived. No property data was found for apixaban, which means no record was found, not that a property is absent."
+  },
+  {
+   "drugs": [
+    "darunavir",
+    "posaconazole"
+   ],
+   "pairs": 1,
+   "sentences": 2,
+   "rewritten": 2,
+   "words": 20,
+   "seconds": 13.0,
+   "ungrounded_shown": 0,
+   "incomplete_shown": 0,
+   "rejected": {},
+   "summary": "2 drugs were analysed (darunavir, posaconazole), giving 1 pair. 1 mechanism was derived: posaconazole \u2192 darunavir via CYP3A (Tier 2)."
+  },
+  {
+   "drugs": [
+    "warfarin",
+    "fluconazole",
+    "triazolam",
+    "econazole",
+    "apixaban"
+   ],
+   "pairs": 10,
+   "sentences": 6,
+   "rewritten": 5,
+   "words": 146,
+   "seconds": 17.4,
+   "ungrounded_shown": 0,
+   "incomplete_shown": 0,
+   "rejected": {},
+   "summary": "5 drugs were analysed (warfarin, fluconazole, triazolam, econazole, apixaban), giving 10 pairs. 3 mechanisms were derived: econazole \u2192 triazolam via CYP3A (Tier 3, with econazole model-predicted, p = 0.961); fluconazole \u2192 triazolam via CYP3A (Tier 2); fluconazole \u2192 warfarin via CYP2C9 (Tier 2). warfarin + triazolam, warfarin + apixaban, fluconazole + econazole, fluconazole + apixaban are documented in DDInter (Tier 1), with no mechanism derived. warfarin + fluconazole and fluconazole + triazolam are documented in DDInter (Tier 1) and also with a derived mechanism. Not tiered but with other evidence: warfarin + econazole (DrugBank route via CYP3A4 and literature); triazolam + apixaban (DrugBank route via CYP2C8); econazole + apixaban (DrugBank route via CYP3A4). No property data was found for apixaban and econazole, which means no record was found, not that a property is absent. Pair-specific literature was found for warfarin + fluconazole and fluconazole + triazolam."
+  },
+  {
+   "drugs": [
+    "clozapine",
+    "mexiletine",
+    "sildenafil",
+    "posaconazole"
+   ],
+   "pairs": 6,
+   "sentences": 5,
+   "rewritten": 4,
+   "words": 75,
+   "seconds": 8.7,
+   "ungrounded_shown": 0,
+   "incomplete_shown": 0,
+   "rejected": {},
+   "summary": "4 drugs were analysed (clozapine, mexiletine, sildenafil, posaconazole), giving 6 pairs. 2 mechanisms were derived: mexiletine \u2192 clozapine via CYP1A2 (Tier 2) and posaconazole \u2192 sildenafil via CYP3A (Tier 2). clozapine + posaconazole and mexiletine + sildenafil are documented in DDInter (Tier 1), with no mechanism derived. Not tiered but with other evidence: clozapine + sildenafil (DrugBank route via CYP2C19); mexiletine + posaconazole (DrugBank route via CYP3A4). Pair-specific literature was found for sildenafil + posaconazole."
+  },
+  {
+   "drugs": [
+    "tacrolimus",
+    "zanubrutinib",
+    "cobicistat",
+    "darunavir"
+   ],
+   "pairs": 6,
+   "sentences": 3,
+   "rewritten": 3,
+   "words": 69,
+   "seconds": 11.5,
+   "ungrounded_shown": 0,
+   "incomplete_shown": 0,
+   "rejected": {},
+   "summary": "4 drugs were analysed (tacrolimus, zanubrutinib, cobicistat, darunavir), giving 6 pairs. 5 mechanisms were derived: cobicistat \u2192 darunavir via CYP3A (Tier 2); cobicistat \u2192 tacrolimus via CYP3A (Tier 2); zanubrutinib \u2192 tacrolimus via CYP3A (Tier 2); cobicistat \u2192 zanubrutinib via CYP3A (Tier 2); and 1 more. tacrolimus + darunavir and tacrolimus + cobicistat, zanubrutinib + cobicistat, zanubrutinib + darunavir are documented in DDInter (Tier 1), with no mechanism derived."
+  },
+  {
+   "drugs": [
+    "warfarn",
+    "adrenaline",
+    "warfarin",
+    "fluconazole"
+   ],
+   "pairs": 1,
+   "sentences": 4,
+   "rewritten": 4,
+   "words": 60,
+   "seconds": 8.1,
+   "ungrounded_shown": 0,
+   "incomplete_shown": 0,
+   "rejected": {},
+   "summary": "2 drugs were analysed (warfarin, fluconazole), giving 1 pair. \u201cwarfarn\u201d was not analysed (unknown; did you mean warfarin?). \u201cadrenaline\u201d was not analysed (unknown; did you mean epinephrine?). 1 mechanism was derived: fluconazole \u2192 warfarin via CYP2C9 (Tier 2). warfarin + fluconazole is documented in DDInter (Tier 1), also with a derived mechanism. Pair-specific literature was found for warfarin + fluconazole."
+  }
+ ]
+}

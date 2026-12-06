@@ -1,0 +1,43 @@
+{
+ "baseline": {
+  "useful_evidence": 0.908,
+  "negatives_given_context": 0.535,
+  "irrelevant_chunk_share": 0.396
+ },
+ "new": {
+  "negatives_pair_level": 0.045,
+  "negatives_class_level": 0.077,
+  "useful_evidence": 0.999,
+  "any_evidence": 0.999,
+  "negatives_given_context": 0.122,
+  "top_level_counts": {
+   "pair": 812,
+   "class": 0
+  },
+  "by_outcome": {
+   "A": 0.998,
+   "B": 1.0,
+   "C": 1.0,
+   "D": 1.0
+  },
+  "median_passages": 3,
+  "latency_ms": {
+   "p50": 43,
+   "p95": 119
+  }
+ },
+ "robustness": {
+  "baseline": 0.968,
+  "typo_dense_baseline": 0.492,
+  "typo_new": 0.852,
+  "swapped_new": 0.996,
+  "unperturbed_new": 0.996
+ },
+ "class_level": {
+  "n": 600,
+  "new_hit": 1.0,
+  "baseline_hit": 0.285
+ },
+ "n_pos": 813,
+ "n_neg": 400
+}

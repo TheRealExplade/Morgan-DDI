@@ -1,0 +1,35 @@
+{
+ "checkable_pairs": 132,
+ "morgan": {
+  "right": 51,
+  "wrong": 3,
+  "silent": 78,
+  "recall": 0.386,
+  "precision": 0.944
+ },
+ "ddi_channels": {
+  "right": 110,
+  "wrong": 7,
+  "silent": 15,
+  "recall": 0.833,
+  "precision": 0.94
+ },
+ "union": {
+  "right": 110,
+  "wrong": 7,
+  "silent": 15,
+  "recall": 0.833,
+  "precision": 0.94
+ },
+ "gain_union_vs_morgan": {
+  "extra_right": 59,
+  "extra_wrong": 4,
+  "recall_delta": 0.447
+ },
+ "overall_reach_813": {
+  "morgan_documented": 0.764,
+  "morgan_mechanism": 0.117,
+  "ddi_documented": 0.811,
+  "ddi_mechanism": 0.705
+ }
+}
