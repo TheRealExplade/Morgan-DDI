@@ -300,7 +300,8 @@ def without_structures(P: dict, drop_keys: set[str]) -> dict:
             "molecules": [m for m, kp in zip(P["molecules"], keep) if kp]}
 
 
-def fit_cell(enz: Enzyme, cell: str, P: dict, run: str, seed: int = P1.P1_SEED, variant: str = "all") -> dict:
+def fit_cell(enz: Enzyme, cell: str, P: dict, run: str, seed: int = P1.P1_SEED, variant: str = "all",
+             export: Path | None = None) -> dict:
     """One pooled P1 fit for ``cell``: stage-4 ``fit_cell`` logic with leakage asserted,
     plus the ChEMBL-row and screen-row diagnostics of protocol 7.4. Returns the audit,
     the model report and the gate verdict with and without the graph family."""
@@ -363,6 +364,9 @@ def fit_cell(enz: Enzyme, cell: str, P: dict, run: str, seed: int = P1.P1_SEED, 
         -(report[k]["validation"]["in_domain"]["brier"] or 1)))
     # The winner rule over the same families without the graph model.
     passed_ng, _ = P1.gate(report[non_graph], report[non_graph]["test"])
+    if export is not None:               # step 3 only: the fitted model in the stage-4 artifact format
+        from ddi.evalh.p1_expansion_down import write_artifact
+        write_artifact(enz, cell, P, export, fit[winner], winner, report, passed, kept, parts, kept_skel)
     ti = parts["test"]
     chembl = V.chembl_only(y[ti], scored[winner], sim_test, k_origin[ti], row["threshold"])
     screen = _subset(y[ti], scored[winner], sim_test, k_origin[ti] == "veith", row["threshold"])
