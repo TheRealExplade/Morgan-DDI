@@ -321,6 +321,20 @@ def run() -> None:
     X.progress("e2:done")
 
 
+def run_late() -> None:
+    """Amendment 1: only the split-dependence fits that did not finish (first fits, then the
+    repeats of graph-dependent verdicts); nothing already on disk is recomputed or overwritten.
+    Writes ``*_late`` result files."""
+    _T0[:] = [time.time()]
+    X.progress("e2late:start")
+    ok = _batch([(a, l, s, 0) for a, l, s in sd_jobs()])
+    while ok and (todo := _pending_repeats(True)):
+        ok = _batch(todo)
+    X.progress("e2late:all-fits-done" if ok else "e2late:HARD-STOP")
+    summarise("_late")
+    X.progress("e2late:done")
+
+
 # --------------------------------------------------------- split-dependence sub-study
 
 def sd_jobs() -> list[tuple[str, str, int]]:
@@ -387,7 +401,7 @@ def label_q2(p25: int, p50: int, p100: int) -> str:
             else "not shown to shrink with volume")
 
 
-def summarise() -> dict:
+def summarise(suffix: str = "") -> dict:
     runs = load_runs()
     by: dict[tuple, list[dict]] = {}
     for r in runs:
@@ -411,7 +425,7 @@ def summarise() -> dict:
             r0 = next(r for r in rs if r["rep"] == 0)
             point.setdefault((arm, label, fold), []).append((r0["n_train"], r0["folds"][fold]["precision_lower"], v))
     RESULTS.mkdir(exist_ok=True)
-    A._write(RESULTS / "p1_expansion_e2_cyp2d6_runs.csv", rows)
+    A._write(RESULTS / f"p1_expansion_e2_cyp2d6_runs{suffix}.csv", rows)
     fig, curves = [], {f: {} for f in FOLDS}
     for (arm, label, fold), pts in sorted(point.items()):
         if arm.startswith("sd"):
@@ -426,7 +440,7 @@ def summarise() -> dict:
         for a in curves[f]:
             curves[f][a].sort()
     fig.sort(key=lambda r: (r["fold"], r["arm"], r["train_size_mean"]))
-    A._write(RESULTS / "p1_expansion_e2_cyp2d6_figure_data.csv", fig)
+    A._write(RESULTS / f"p1_expansion_e2_cyp2d6_figure_data{suffix}.csv", fig)
 
     sd_pass, sd_pending = {}, 0
     for (arm, label, fold), pts in point.items():
@@ -446,7 +460,7 @@ def summarise() -> dict:
                "q2_label": "pending" if sd_pending else label_q2(p25, p50, p100),
                "q2_pending_fits": sd_pending,
                "committed_chembl_only_lower_bound": COMMITTED_CHEMBL_ONLY_LB}
-    (RESULTS / "p1_expansion_e2_cyp2d6_summary.json").write_text(json.dumps(summary, indent=2, default=float))
+    (RESULTS / f"p1_expansion_e2_cyp2d6_summary{suffix}.json").write_text(json.dumps(summary, indent=2, default=float))
     return summary
 
 
@@ -459,6 +473,8 @@ def main(argv: list[str] | None = None) -> None:
         print(Counter((x[0], x[1]) for x in jobs()))
     elif a == ["run"]:
         run()
+    elif a == ["late"]:
+        run_late()
     elif len(a) == 5 and a[0] == "worker":
         arm, label, seed, rep = a[1], a[2], int(a[3]), int(a[4])
         path = result_path(arm, label, seed, rep)
