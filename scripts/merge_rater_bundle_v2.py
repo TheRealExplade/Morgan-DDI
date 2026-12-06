@@ -54,5 +54,6 @@ if excl:
     out["R2_person_excluded_relevant_share"] = dict(relevant=rel, rated=len(excl), rate=rate(rel, len(excl)), pass_max=0.20, hard_fail_above=0.40,
                                                     split={f"{k[0]}:{k[1]}": v for k, v in split.items()})
 out["unfilled_rows"] = sum(1 for x in src if not x[rc])
+(ROOT / "results").mkdir(exist_ok=True)      # the handoff zip has no results/ folder
 json.dump(out, open(ROOT / "results" / "x3_rater_v2.json", "w"), indent=1)
 print(json.dumps(out, indent=1))
