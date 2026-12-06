@@ -1,7 +1,8 @@
 """Stage-4 helpers: the graph model, the ensemble, the Veith loader's hash guard, the
 output redirect, the v2 predictor and the gate that must stay the committed one."""
 
-import io
+import subprocess
+import sys
 from pathlib import Path
 
 import joblib
@@ -35,25 +36,39 @@ def test_featurize_handles_a_molecule_without_bonds():
     assert len(x) == 1 and len(src) == 0 and ef.shape == (0, ef.shape[1])
 
 
-def test_graph_model_is_deterministic_and_survives_pickling():
-    y = _y()
-    kw = dict(depth=3, hidden=32, max_epochs=3, patience=3)
-    a = GraphClassifier(**kw).fit(SMILES[:48], y[:48], (SMILES[48:], y[48:]))
-    b = GraphClassifier(**kw).fit(SMILES[:48], y[:48], (SMILES[48:], y[48:]))
-    pa = a.predict_proba(SMILES[48:])
-    assert np.array_equal(pa, b.predict_proba(SMILES[48:]))
-    buf = io.BytesIO()
-    joblib.dump(a, buf)
-    buf.seek(0)
-    assert np.array_equal(joblib.load(buf).predict_proba(SMILES[48:]), pa)
-    assert np.allclose(pa.sum(axis=1), 1) and ((pa >= 0) & (pa <= 1)).all()
+# torch and xgboost each bundle an OpenMP runtime; on macOS, whichever loads second crashes the
+# interpreter (in either order). The graph-model tests therefore run in a fresh process that
+# never imports xgboost, with the same assertions as before.
+_GRAPH_CHECKS = """
+import io, sys
+import joblib, numpy as np
+sys.path.insert(0, ".")
+from ddi.property_ml.graph import GraphClassifier
+SMILES = %r
+y = np.array([int(("c1" in s) or ("N" in s)) for s in SMILES])
+kw = dict(depth=3, hidden=32, max_epochs=3, patience=3)
+a = GraphClassifier(**kw).fit(SMILES[:48], y[:48], (SMILES[48:], y[48:]))
+b = GraphClassifier(**kw).fit(SMILES[:48], y[:48], (SMILES[48:], y[48:]))
+pa = a.predict_proba(SMILES[48:])
+assert np.array_equal(pa, b.predict_proba(SMILES[48:]))
+buf = io.BytesIO()
+joblib.dump(a, buf)
+buf.seek(0)
+assert np.array_equal(joblib.load(buf).predict_proba(SMILES[48:]), pa)
+assert np.allclose(pa.sum(axis=1), 1) and ((pa >= 0) & (pa <= 1)).all()
+m = GraphClassifier(depth=3, hidden=16, max_epochs=4, patience=4).fit(
+    SMILES[:48], y[:48], (SMILES[48:], y[48:]))
+assert len(m.history) == 4 and m.best_epoch == int(np.argmax(m.history))
+print("graph-ok")
+"""
 
 
-def test_graph_model_selects_its_epoch_on_validation_only():
-    y = _y()
-    m = GraphClassifier(depth=3, hidden=16, max_epochs=4, patience=4).fit(
-        SMILES[:48], y[:48], (SMILES[48:], y[48:]))
-    assert len(m.history) == 4 and m.best_epoch == int(np.argmax(m.history))
+def test_graph_model_is_deterministic_pickles_and_selects_its_epoch_on_validation_only():
+    pytest.importorskip("torch")
+    root = Path(__file__).resolve().parents[1]
+    done = subprocess.run([sys.executable, "-I", "-c", _GRAPH_CHECKS % (SMILES,)], cwd=root,
+                          capture_output=True, text=True, timeout=300)
+    assert done.returncode == 0 and "graph-ok" in done.stdout, done.stdout + done.stderr
 
 
 def test_mean_ensemble_is_the_unweighted_mean():

@@ -13,6 +13,7 @@ from pathlib import Path
 
 import numpy as np
 from rdkit import Chem, rdBase
+from rdkit.Chem import rdMolHash
 from rdkit.Chem.Scaffolds import MurckoScaffold
 
 from ddi.data.chem.features import feature_smiles_from, representation_from_smiles
@@ -121,11 +122,24 @@ def structure(smiles: str) -> tuple[str, str]:
     return key, std
 
 
+def murcko_framework(mol) -> str:
+    """Achiral Murcko framework SMILES.
+
+    RDKit 2026.09.2 builds raise "bad any cast" from MurckoDecompose on some platforms; the
+    scaffold hash computes the same framework, so use it only when the standard call fails."""
+    try:
+        return MurckoScaffold.MurckoScaffoldSmiles(mol=mol, includeChirality=False)
+    except RuntimeError:
+        flat = Chem.Mol(mol)
+        Chem.RemoveStereochemistry(flat)
+        return rdMolHash.MolHash(flat, rdMolHash.HashFunction.MurckoScaffold)
+
+
 def fingerprint(key: str, std: str):
     feature_smiles = feature_smiles_from(std)
     rep = representation_from_smiles(key, feature_smiles)
     mol = Chem.MolFromSmiles(feature_smiles)
-    framework = MurckoScaffold.MurckoScaffoldSmiles(mol=mol, includeChirality=False)
+    framework = murcko_framework(mol)
     return rep.ecfp4_bits, rep.descriptors, framework
 
 
