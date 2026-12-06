@@ -1,4 +1,4 @@
-"""Build crosswalk/v3 from crosswalk/v2 by applying the seven pharmacist decisions.
+"""Build crosswalk/v3 from crosswalk/v2 by applying the seven decisions of a medical student, AI-assisted.
 
 Reads crosswalk/v2 and the store (read-only); writes crosswalk/v3. Runnable from a
 checkout that has data/ddi.sqlite. Nothing else changes: every other class and token is
@@ -101,7 +101,7 @@ def main():
         report[cls] = rec
     cm["_notes"] = {
         "version": "crosswalk-v3",
-        "decisions": "the seven pharmacist decisions (C1-C4, N1-N3) are applied; see pharmacist_decisions.csv",
+        "decisions": "the seven decisions of a medical student, AI-assisted (C1-C4, N1-N3) are applied; see medical_student_ai_assisted_decisions.csv",
         "choline_salicylate": cm["_notes"]["choline_salicylate"],
         "known_gaps": cm["_notes"]["known_gaps"],
     }

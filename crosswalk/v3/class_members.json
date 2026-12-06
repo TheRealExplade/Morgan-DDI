@@ -47,7 +47,7 @@
  },
  "_notes": {
   "choline_salicylate": "Not in the frozen salicylates class: its key dk_rx_20974 exists only in an unapplied candidate store. Add it when the store is rebuilt.",
-  "decisions": "the seven pharmacist decisions (C1-C4, N1-N3) are applied; see pharmacist_decisions.csv",
+  "decisions": "the seven decisions of a medical student, AI-assisted (C1-C4, N1-N3) are applied; see medical_student_ai_assisted_decisions.csv",
   "known_gaps": "ergoloid mesylates, tropisetron, cilazapril, spirapril, zofenopril, imidapril are not in the store",
   "version": "crosswalk-v3"
  },

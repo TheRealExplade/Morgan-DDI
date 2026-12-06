@@ -1,4 +1,4 @@
-"""Frozen crosswalk v3: the seven pharmacist decisions, applied to v2 and nothing else."""
+"""Frozen crosswalk v3: the seven decisions of a medical student, AI-assisted, applied to v2 and nothing else."""
 
 import csv
 import hashlib
@@ -57,7 +57,7 @@ def test_name_mappings():
 
 
 def test_decisions_file_has_id_choice_and_one_line_reason_only():
-    rows = list(csv.DictReader((V3 / "pharmacist_decisions.csv").open(encoding="utf-8", newline="")))
+    rows = list(csv.DictReader((V3 / "medical_student_ai_assisted_decisions.csv").open(encoding="utf-8", newline="")))
     assert [r["id"] for r in rows] == ["C1", "C2", "C3", "C4", "N1", "N2", "N3"]
     assert list(rows[0]) == ["id", "item", "choice", "reason"]
     assert all(r["choice"] and 0 < len(r["reason"]) < 300 and "\n" not in r["reason"] for r in rows)
