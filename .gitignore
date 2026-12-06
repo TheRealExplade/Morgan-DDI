@@ -42,3 +42,28 @@ __pycache__/
 .venv/
 venv/
 .ipynb_checkpoints/
+
+# Morgan-DDI+ local-only artefacts (licensed text and data: never push)
+data/literature/
+data/drugbank_supplement.sqlite
+data/ddi.sqlite
+.cache/
+
+# UI mockups: data.js holds verbatim Stockley excerpts and DrugBank text (local only)
+mockups/data.js
+
+# Morgan-DDI+ evaluation: records, rater sheets and run logs hold source text or derive from it (local only)
+data/x3_records*.jsonl
+data/x3_rater_sheet*.csv
+data/x3_v*.log
+data/handcheck_supplement_routes*.csv
+data/qa_multidrug/
+data/local_reports/
+# Result files that quote DrugBank or Stockley's text (found by a shingle scan against both sources)
+results/ddi_channels_813.json
+results/llm_eval.json
+results/llm_eval_v1_before_filter_fixes.json
+results/llm_eval_v2_after_filter_fixes.json
+# Machine-specific
+.claude/
+*.zip
