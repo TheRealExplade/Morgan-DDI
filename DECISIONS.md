@@ -541,3 +541,14 @@ The TDC dataset page (https://tdcommons.ai/single_pred_tasks/adme/, accessed 4 D
 **Exploratory (not part of the admission rule).** The pool builder resolves ChEMBL/screen conflicts by keeping the ChEMBL label. For CYP1A2 that touches 5 structures (ChEMBL inactive, screen active; none the other way). Dropping those 5 and refitting the committed split gives the same verdict, pass in all four fits (1,361 emitted, lower bound 0.7957). `results/p1_expansion_e1_cyp1a2_exploratory_drop_conflicts.json`.
 
 **Deviations.** None from the plan. The generalised pool builder was changed (it now also records which overlap structures disagree) after the CYP1A2 data card was written; the rebuilt table equals the card.
+
+## 2026-12-06 — P1 expansion CYP2C19 RESULT (E1 pipeline, nothing tuned afterwards)
+**What was run.** Pooled CYP2C19 table (15,331 structures; ChEMBL 2,684 labelled with 712 positives; Veith 12,661 cleaned structures; 14 shared, 9 agree and 5 disagree: 2 ChEMBL active/screen inactive, 3 ChEMBL inactive/screen active). Pool rule 500/75/75: pooled. Committed split, five split-only and five all-vary splits (nine distinct fits), three repeats for every graph-dependent verdict. Every verdict was graph-dependent (the selected family was the graph model in all nine first fits).
+
+**Result.** Committed split: graph model, 1,165 emitted, precision 0.7613, lower bound 0.7288, AP-gain lower bound 0.1173; pass, and the four fits agree. Split-only: committed plus seeds 20261124, 20261125 and 20261126 pass (4 of 5); seed 20261127 is **graph-unstable** (first fit fails precision at 0.7486; repeats disagree) and counts as not passing. All-vary: 4 of 5; seed 20261127 fails (precision 0.7085, lower bound 0.6634). Highest test-to-training Tanimoto 0.8491. Label under protocol section 9: **admitted** (committed split passes and at least 4 of 5 split-only pass), with the graph-unstable and failing splits recorded; the margin is exactly the minimum.
+
+**Source composition: "pass driven by screen rows".** On the committed fold the ChEMBL rows alone give precision 0.5378 on 119 emitted; the screen rows give 0.7868; 81 percent of the fold is screen rows. ChEMBL-row precision is under 0.75 in all nine distinct fits (range 0.29 to 0.66). This is the weakest result of the four so far on this check.
+
+**Exploratory (not part of the admission rule).** Dropping the 5 structures on which ChEMBL and the screen disagree and refitting the committed split gives a pass in all four fits (1,284 emitted, precision 0.771, lower bound 0.7318). `results/p1_expansion_e1_cyp2c19_exploratory_drop_conflicts.json`.
+
+**Deviations.** None from the plan. E1 took about 3 h 28 min (03:54 to 07:22 UTC), no stall.
