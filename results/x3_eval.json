@@ -1,0 +1,176 @@
+{
+ "reports": 50,
+ "by_stratum": {
+  "S1_documented": {
+   "reports": 14,
+   "no_passage_shown": 6,
+   "llm_summary_sentences": 41,
+   "narrations_llm": 8,
+   "recall": 0.429
+  },
+  "S2_mechanism": {
+   "reports": 12,
+   "no_passage_shown": 9,
+   "llm_summary_sentences": 33,
+   "narrations_llm": 3,
+   "recall": 0.25
+  },
+  "S3_class_level": {
+   "reports": 12,
+   "no_passage_shown": 0,
+   "llm_summary_sentences": 44,
+   "narrations_llm": 13,
+   "recall": 0.682
+  },
+  "S4_no_evidence": {
+   "reports": 12,
+   "no_passage_shown": 10,
+   "llm_summary_sentences": 22,
+   "narrations_llm": 2,
+   "recall": 0.6
+  }
+ },
+ "model": "cniongolo/biomistral:latest",
+ "judge_model": "medgemma:4b-it-q4_K_M",
+ "retrieval": {
+  "recall": {
+   "value": 0.533,
+   "lo": 0.401,
+   "hi": 0.673,
+   "reports": 24
+  },
+  "hit_at_3": {
+   "value": 0.625,
+   "lo": 0.417,
+   "hi": 0.792,
+   "reports": 24
+  },
+  "precision_strict": {
+   "value": 0.52,
+   "lo": 0.36,
+   "hi": 0.68,
+   "reports": 25
+  },
+  "precision_lenient": {
+   "value": 1.0,
+   "lo": 1.0,
+   "hi": 1.0,
+   "reports": 25
+  },
+  "reports_with_gold": 24,
+  "reports_with_shown": 25,
+  "reports_with_no_passage": 25,
+  "gold_sizes": {
+   "median": 0.0,
+   "max": 28
+  }
+ },
+ "citation": {
+  "quote_containment": {
+   "value": 1.0,
+   "lo": 1.0,
+   "hi": 1.0,
+   "num": 7,
+   "den": 7
+  },
+  "cite_resolution_x2": {
+   "value": 1.0,
+   "lo": 1.0,
+   "hi": 1.0,
+   "num": 695,
+   "den": 695
+  },
+  "cite_resolution_x3": {
+   "value": 1.0,
+   "lo": 1.0,
+   "hi": 1.0,
+   "num": 695,
+   "den": 695
+  },
+  "narration_support_x3_llm_written": {
+   "value": 0.808,
+   "lo": 0.655,
+   "hi": 0.938,
+   "num": 21,
+   "den": 26
+  },
+  "narration_support_x2_quoted": {
+   "value": 0.979,
+   "lo": 0.927,
+   "hi": 1.0,
+   "num": 46,
+   "den": 47
+  }
+ },
+ "unsupported_claim_rate": {
+  "x3_llm_written": {
+   "value": 0.03,
+   "lo": 0.011,
+   "hi": 0.054,
+   "num": 5,
+   "den": 166
+  },
+  "x3_all_shown_eligible": {
+   "value": 0.027,
+   "lo": 0.01,
+   "hi": 0.048,
+   "num": 5,
+   "den": 188
+  },
+  "x2_all_shown_eligible": {
+   "value": 0.005,
+   "lo": 0.0,
+   "hi": 0.017,
+   "num": 1,
+   "den": 188
+  }
+ },
+ "judge_verdicts_x3_llm_written": {
+  "SUPPORTED": 161,
+  "UNSUPPORTED": 5
+ },
+ "grounded_recheck": {
+  "llm_sentences_rechecked": 166,
+  "failing": 0
+ },
+ "fallback": {
+  "summary": {
+   "attempted": 141,
+   "first_attempt_passes": 138,
+   "second_attempt_passes": 2,
+   "fell_back_to_x2_template": 1,
+   "by_reason": {
+    "incomplete": 1
+   }
+  },
+  "narration": {
+   "attempted": 47,
+   "first_attempt_passes": 19,
+   "second_attempt_passes": 7,
+   "fell_back_to_quote": 21,
+   "by_reason": {
+    "unsupported words": 14,
+    "names neither drug": 4,
+    "length": 2,
+    "forbidden phrasing": 1
+   }
+  }
+ },
+ "absence": {
+  "permitted_phrasings_in_x2": 60,
+  "kept_verbatim_in_x3": 60,
+  "forbidden_phrase_hits_x3": 0,
+  "tier_mentions_not_assigned_by_x1": 0
+ },
+ "replaced": {
+  "summary_sentences_total": 271,
+  "summary_eligible": 141,
+  "summary_replaced_by_template": 1,
+  "narrations_total": 47,
+  "narrations_replaced_by_quote": 21
+ },
+ "seconds": {
+  "mean_report": 16.8,
+  "mean_x3_summary": 6.8
+ }
+}
