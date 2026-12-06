@@ -552,3 +552,14 @@ The TDC dataset page (https://tdcommons.ai/single_pred_tasks/adme/, accessed 4 D
 **Exploratory (not part of the admission rule).** Dropping the 5 structures on which ChEMBL and the screen disagree and refitting the committed split gives a pass in all four fits (1,284 emitted, precision 0.771, lower bound 0.7318). `results/p1_expansion_e1_cyp2c19_exploratory_drop_conflicts.json`.
 
 **Deviations.** None from the plan. E1 took about 3 h 28 min (03:54 to 07:22 UTC), no stall.
+
+## 2026-12-06 — P1 expansion CYP2C9 RESULT (E1 pipeline, nothing tuned afterwards)
+**What was run.** Pooled CYP2C9 table (16,177 structures; ChEMBL 4,108 labelled with 1,380 positives; Veith 12,088 cleaned structures; 19 shared, 13 agree and 6 disagree: 3 ChEMBL active/screen inactive, 3 ChEMBL inactive/screen active). Pool rule 500/75/75: pooled. Committed split, five split-only and five all-vary splits (nine distinct fits), three repeats for every graph-dependent verdict.
+
+**Result.** Committed split: graph model, 537 emitted, precision 0.8435, lower bound 0.7957, AP-gain lower bound 0.1568; pass, and the four fits agree. Split-only: 5 of 5 pass (committed plus seeds 20261124 to 20261127), all graph-dependent verdicts stable. All-vary: 4 of 5; seed 20261127 fails (precision 0.7419, lower bound 0.6939). Highest test-to-training Tanimoto 0.8491. Label under protocol section 9: **admitted**.
+
+**Source composition: "pass driven by screen rows".** On the committed fold the ChEMBL rows alone give precision 0.7113 on 97 emitted (under 0.75); the screen rows give 0.8727; 74 percent of the fold is screen rows. ChEMBL-row precision is under 0.75 in all nine distinct fits (range 0.63 to 0.74).
+
+**Exploratory (not part of the admission rule).** Dropping the 6 structures on which ChEMBL and the screen disagree and refitting the committed split gives a pass in all four fits (617 emitted, precision 0.7601, lower bound 0.7199). `results/p1_expansion_e1_cyp2c9_exploratory_drop_conflicts.json`.
+
+**Deviations.** None from the plan. E1 took about 3 h 40 min (08:00 to 11:40 UTC); the exploratory check took a further 38 min. No stall.

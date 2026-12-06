@@ -1,0 +1,84 @@
+{
+  "enzyme": "cyp2c9",
+  "verdicts": {
+    "all:20261124": {
+      "gate_r0": true,
+      "graph_dependent": true,
+      "complete": true,
+      "stable": true,
+      "passes": true,
+      "status": "pass"
+    },
+    "all:20261125": {
+      "gate_r0": true,
+      "graph_dependent": false,
+      "complete": true,
+      "stable": true,
+      "passes": true,
+      "status": "pass"
+    },
+    "all:20261126": {
+      "gate_r0": true,
+      "graph_dependent": true,
+      "complete": true,
+      "stable": true,
+      "passes": true,
+      "status": "pass"
+    },
+    "all:20261127": {
+      "gate_r0": false,
+      "graph_dependent": true,
+      "complete": true,
+      "stable": true,
+      "passes": false,
+      "status": "fail"
+    },
+    "both:20261123": {
+      "gate_r0": true,
+      "graph_dependent": true,
+      "complete": true,
+      "stable": true,
+      "passes": true,
+      "status": "pass"
+    },
+    "split:20261124": {
+      "gate_r0": true,
+      "graph_dependent": true,
+      "complete": true,
+      "stable": true,
+      "passes": true,
+      "status": "pass"
+    },
+    "split:20261125": {
+      "gate_r0": true,
+      "graph_dependent": false,
+      "complete": true,
+      "stable": true,
+      "passes": true,
+      "status": "pass"
+    },
+    "split:20261126": {
+      "gate_r0": true,
+      "graph_dependent": true,
+      "complete": true,
+      "stable": true,
+      "passes": true,
+      "status": "pass"
+    },
+    "split:20261127": {
+      "gate_r0": true,
+      "graph_dependent": true,
+      "complete": true,
+      "stable": true,
+      "passes": true,
+      "status": "pass"
+    }
+  },
+  "admission": {
+    "label": "admitted",
+    "committed_split_passes": true,
+    "splits_passed_split_only": 5,
+    "splits_passed_all_vary": 4,
+    "pass_driven_by_screen_rows": true
+  }
+}

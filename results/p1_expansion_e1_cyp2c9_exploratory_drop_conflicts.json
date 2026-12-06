@@ -1,0 +1,55 @@
+{
+  "label": "EXPLORATORY",
+  "enzyme": "cyp2c9",
+  "dropped_structures": 6,
+  "dropped_chembl_active_screen_inactive": 3,
+  "dropped_chembl_inactive_screen_active": 3,
+  "table_structures_after": 16171,
+  "runs": [
+    {
+      "rep": 0,
+      "selected_family": "graph",
+      "emitted": 617,
+      "precision": 0.7601296596434359,
+      "precision_lower": 0.7198582333002014,
+      "ap_gain_lower": 0.12494330920805652,
+      "gate_pass": true,
+      "graph_dependent": true,
+      "n_test": 3118
+    },
+    {
+      "rep": 1,
+      "selected_family": "graph",
+      "emitted": 617,
+      "precision": 0.7601296596434359,
+      "precision_lower": 0.7198582333002014,
+      "ap_gain_lower": 0.12494330920805652,
+      "gate_pass": true,
+      "graph_dependent": true,
+      "n_test": 3118
+    },
+    {
+      "rep": 2,
+      "selected_family": "graph",
+      "emitted": 617,
+      "precision": 0.7601296596434359,
+      "precision_lower": 0.7198582333002014,
+      "ap_gain_lower": 0.12494330920805652,
+      "gate_pass": true,
+      "graph_dependent": true,
+      "n_test": 3118
+    },
+    {
+      "rep": 3,
+      "selected_family": "graph",
+      "emitted": 617,
+      "precision": 0.7601296596434359,
+      "precision_lower": 0.7198582333002014,
+      "ap_gain_lower": 0.12494330920805652,
+      "gate_pass": true,
+      "graph_dependent": true,
+      "n_test": 3118
+    }
+  ],
+  "verdict": "pass"
+}
