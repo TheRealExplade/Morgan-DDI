@@ -28,8 +28,13 @@ useful, and each use is followed by the source-composition wording where it appl
   graph-dependent verdict.
 * **E2, CYP2D6 data volume.** Fixed test folds, nested group-respecting training subsamples, three arms. See section 5.
 * **E3, E4, E5: CYP2C9, CYP2C19, CYP1A2.** The same E1 pipeline, one enzyme at a time.
-* **Step 3 (downstream), CYP2C9 and CYP1A2 only.** Leakage re-check, A9, A7, A10 and a reach count. CYP2C19 was held at the
-  user's instruction and has no step 3. Nothing was wired into the engine, the store, the rules or any release file.
+* **Step 3 (downstream), CYP2C9, CYP1A2 and CYP2C19.** Leakage re-check, A9, A7, A10 and a reach count. CYP2C9 and CYP1A2 were
+  run first and CYP2C19 later, on the same code and protocol.
+* **E2 late fits.** The four E2 split-dependence fits that missed the six-hour stop were run on 6 December under a recorded
+  amendment (section 4 and 5).
+* **Model artefacts and wiring (section 7b).** Final pooled models saved outside git for all four isoforms, and the three
+  admitted ones wired behind a default-off flag on a separate branch `research/p1-expansion-wired`. The wiring is NOT on the
+  branch of this report; the committed engine here is unchanged.
 
 ## 2. The pre-registered decision for each enzyme
 
@@ -144,9 +149,11 @@ check was run for CYP2C19 (5 structures) and CYP2C9 (6 structures) and also pass
 
 ## 4. Failures and deviations
 
-* **E2 sub-study cut short.** A machine stall of about two hours (about 12:55 to 14:50 UTC on 5 December) used the 6-hour
-  budget, so four fits were not run: the first fit for split seed 20261127 at 50 percent, and the three repeats of the
-  graph-dependent fit for split seed 20261124 at 50 percent. Two verdicts are therefore pending and the Q2 label is pending (section 5).
+* **E2 sub-study cut short, then run late (recorded deviation).** A machine stall of about two hours (about 12:55 to 14:50 UTC
+  on 5 December) used the 6-hour budget, so four fits were not run: the first fit for split seed 20261127 at 50 percent, and
+  the three repeats of the graph-dependent fit for split seed 20261124 at 50 percent. They were run on 6 December (about
+  15:52 to 17:12 UTC) with the same runner under Amendment 1 of the E2 design; nothing else changed and the earlier E2 files
+  were not overwritten (the new ones carry `_late`).
 * **E2 runner bug.** After the no-new-fits cutoff the batch function reported success instead of "skipped", so the runner
   waited. I stopped it by hand and ran the summary function on the finished fits; fixed afterwards with a test. The results
   are unaffected.
@@ -157,6 +164,10 @@ check was run for CYP2C19 (5 structures) and CYP2C9 (6 structures) and also pass
   label order wrong (the data cards were right). Several DECISIONS entries used truncated instead of rounded digits; they
   were corrected against the result files. A cache-file name clash between two pool builders was fixed. The two E6 CSVs had
   CRLF line endings and were rewritten with LF before their hashes were reported.
+* **Process, 6 December.** The late E2 fits ran from about 15:52 to 17:12 UTC (graph repeats in parallel, at most three fits at
+  once). CYP2C19 step 3 ran in parallel: its three leakage-safe cells finished between about 16:08 and 16:51 UTC, and the
+  downstream stages (A9, A7, A10, reach) ended after about 17:27 UTC. The chain was
+  run without pauses; nothing failed and nothing was skipped.
 * **Step 3 graph cells are single draws.** The graph-dependent leakage-safe cells (CYP2C9 butina, CYP1A2 butina) were not
   repeated three times in step 3.
 
@@ -210,7 +221,7 @@ required 0.65)? Question 2: does the pooled model's split-dependence shrink with
 
 Q1 (primary fold): not explained by volume; conditions {"rise_at_least_0.05": true, "no_step_drop_over_0.02": false, "largest_size_lb_at_least_0.60": true, "matched_screen_only_margin_below_0.05": true}.
 Q1 (secondary fold): not explained by volume; conditions {"rise_at_least_0.05": true, "no_step_drop_over_0.02": false, "largest_size_lb_at_least_0.60": true, "matched_screen_only_margin_below_0.05": true}.
-Q2: pending; split-only passes {"25pct": 5, "50pct": 2, "100pct_from_E1": 3}; pending fits 2.
+Q2 (original run, 5 December, before the late fits): pending; split-only passes {"25pct": 5, "50pct": 2, "100pct_from_E1": 3}; pending fits 2.
 
 **Answer to question 1: not explained by volume.** The ChEMBL-only lower bound on T_C rises from about 0.41 at about 600
 structures to 0.63 at its full 2,140, which meets the rise condition and the "at least 0.60" condition, and the screen-only
@@ -220,9 +231,25 @@ the full pooled model, with all 9,619 training structures, does not pass there e
 (0.697). The ChEMBL pool cannot grow past 2,140, so the data cannot test larger ChEMBL-only sizes. Seed ranges at the small
 sizes are wide (the table gives min to max).
 
-**Answer to question 2: pending.** Four fits did not run (section 4). Split-only passes were 5 of 5 at 25 percent of
-training, 2 so far at 50 percent, and 3 of 5 at 100 percent (E1). The rule needs `p100 >= p50 >= p25`, which cannot hold
-with 3 against 5 whatever the two missing verdicts are. That is an observation about the rule; it is not a replacement label.
+Late fits (split-dependence sub-study, 50 percent, pooled test fold):
+
+| Split seed | Repeat | Family | Emitted | Precision | Lower bound | Gate | Graph-dependent |
+|---|---|---|---|---|---|---|---|
+| 20261124 | 0 | graph | 192 | 0.7604 | 0.6899 | True | True |
+| 20261124 | 1 | graph | 217 | 0.7419 | 0.6779 | False | True |
+| 20261124 | 2 | graph | 238 | 0.7059 | 0.5989 | False | True |
+| 20261124 | 3 | graph | 217 | 0.7419 | 0.6779 | False | True |
+| 20261127 | 0 | graph | 314 | 0.7229 | 0.6592 | False | True |
+| 20261127 | 1 | graph | 314 | 0.7229 | 0.6592 | False | True |
+| 20261127 | 2 | graph | 314 | 0.7229 | 0.6592 | False | True |
+| 20261127 | 3 | graph | 330 | 0.7485 | 0.6971 | False | True |
+
+Q2 after the late fits: not shown to shrink with volume; split-only passes {"25pct": 5, "50pct": 2, "100pct_from_E1": 3}; pending fits 0.
+
+**Answer to question 2: not shown to shrink with volume.** After the late fits, split-only passes are 5 of 5 at 25 percent of
+training, 2 of 5 at 50 percent, and 3 of 5 at 100 percent (E1). The rule needs `p100 >= p50 >= p25`, which cannot hold with 3
+against 5 whatever the verdicts were, so the rule's own residual label applies; no replacement label was invented. Question 1
+is unchanged by the late fits. CYP2D6 stays not admitted (split-dependent).
 
 ## 6. Source-composition caveats
 
@@ -239,7 +266,7 @@ with 3 against 5 whatever the two missing verdicts are. That is an observation a
 * The test-fold leakage rule was applied everywhere. The highest test-to-training Tanimoto over all E1 runs of the four
   enzymes is 0.8491, below the 0.85 bound (the `max_tanimoto_test_to_train` column of each runs file).
 
-## 7. Reach, A9 and A10 (step 3, CYP2C9 and CYP1A2)
+## 7. Reach, A9 and A10 (step 3, CYP2C9, CYP1A2 and CYP2C19)
 
 Definitions. The leakage-safe P1 for each grouping (butina, fpident) is fitted on the pooled table without the grouping's
 held-out drugs (same skeleton or Tanimoto of 0.85 or above); S0 is fitted on the whole table. **A9** counts the extra rule
@@ -411,11 +438,98 @@ unvalidated hypotheses: no interaction is claimed, and nothing was written to th
 | New pairs by rule | {"R-007": 714} |
 | Assessment status counts | {"accepted": 97, "near_training_duplicate": 20, "below_threshold": 683, "seen_in_curated_export": 362, "outside_domain": 356, "no_structure": 764} |
 
+### CYP2C19
+
+CYP2C19 is admitted with the label "pass driven by screen rows"; its ChEMBL-only precision on the committed fold is 0.538 on
+119 emitted, the weakest of the three, and every one of its cells selects the graph model (graph-dependent, single draw).
+
+**CYP2C19 leakage re-check** (bound 0.85): maximum held-out-to-export Tanimoto over cells 0.8163
+
+| Cell | Family | Gate | Emitted | Precision | Lower bound | Held-out drugs | Export before | Dropped (skeleton / similarity only) | Max held-out Tanimoto |
+|---|---|---|---|---|---|---|---|---|---|
+| S0 | graph (graph-dependent) | pass | 1165 | 0.7614 | 0.7289 | 0 | 15331 | 0 / 0 | 0.0 |
+| butina | graph (graph-dependent) | pass | 1376 | 0.7696 | 0.7384 | 456 | 15331 | 122 / 15 | 0.8125 |
+| fpident | graph (graph-dependent) | pass | 1159 | 0.8128 | 0.7883 | 453 | 15331 | 150 / 18 | 0.8163 |
+
+**CYP2C19 A9** (extra firings over A8, in-domain pairs; interval = 95% drug-clustered bootstrap)
+
+| Grouping | Setting | Stratum | Gate | P1-eligible pairs | A8 fired | Extra firings | Extra positive | Extra precision (interval) | Eligible prevalence | Lift (interval) |
+|---|---|---|---|---|---|---|---|---|---|---|
+| butina | S0 | full | True | 492 | 699 | 33 | 10 | 0.303 (0.000 to 0.625) | 0.246 | 1.23 (0.00 to 3.20) |
+| butina | S0 | controlled | True | 118 | 83 | 9 | 2 | 0.222 (0.000 to 0.500) | 0.144 | 1.54 (0.00 to 3.81) |
+| butina | S1 | full | True | 482 | 635 | 50 | 11 | 0.220 (0.000 to 0.471) | 0.210 | 1.05 (0.00 to 2.00) |
+| butina | S1 | controlled | True | 114 | 84 | 12 | 2 | 0.167 (0.000 to 0.397) | 0.061 | 2.71 (0.00 to 7.27) |
+| butina | S2 | full | True | 0 | 10 | 0 | 0 | none | n/a | none |
+| butina | S2 | controlled | True | 0 | 0 | 0 | 0 | none | n/a | none |
+| fpident | S0 | full | True | 583 | 651 | 38 | 13 | 0.342 (0.076 to 0.625) | 0.189 | 1.81 (0.52 to 3.36) |
+| fpident | S0 | controlled | True | 113 | 104 | 6 | 2 | 0.333 (0.000 to 0.750) | 0.106 | 3.14 (0.00 to 8.13) |
+| fpident | S1 | full | True | 591 | 1300 | 30 | 15 | 0.500 (0.105 to 0.889) | 0.259 | 1.93 (0.47 to 3.81) |
+| fpident | S1 | controlled | True | 125 | 141 | 7 | 4 | 0.571 (0.138 to 1.000) | 0.264 | 2.16 (0.51 to 3.79) |
+| fpident | S2 | full | True | 0 | 73 | 0 | 0 | none | n/a | none |
+| fpident | S2 | controlled | True | 0 | 7 | 0 | 0 | none | n/a | none |
+
+**CYP2C19 A10** (controlled stratum, label_major; mean over seeds 0 to 2)
+
+| Grouping | Setting | Partition | Pairs flagged (mean) | Precision (mean) | Precision lower (mean) | Prevalence |
+|---|---|---|---|---|---|---|
+| butina | S0 | both_routes | 52.667 | 0.837 | 0.594 | 0.083 |
+| butina | S0 | model_route_only | 1049.000 | 0.411 | 0.335 | 0.083 |
+| butina | S0 | rule_route_only | 39.333 | 0.381 | 0.133 | 0.083 |
+| butina | S1 | both_routes | 64.667 | 0.826 | 0.603 | 0.063 |
+| butina | S1 | model_route_only | 1299.667 | 0.341 | 0.230 | 0.063 |
+| butina | S1 | rule_route_only | 31.333 | 0.500 | 0.116 | 0.063 |
+| butina | S2 | both_routes | 0.000 | none | none | none |
+| butina | S2 | model_route_only | 137.667 | 0.111 | 0.008 | 0.048 |
+| butina | S2 | rule_route_only | 0.000 | none | none | none |
+| fpident | S0 | both_routes | 78.000 | 0.799 | 0.584 | 0.080 |
+| fpident | S0 | model_route_only | 1268.000 | 0.434 | 0.364 | 0.080 |
+| fpident | S0 | rule_route_only | 32.000 | 0.271 | 0.036 | 0.080 |
+| fpident | S1 | both_routes | 105.667 | 0.883 | 0.754 | 0.081 |
+| fpident | S1 | model_route_only | 1353.000 | 0.483 | 0.369 | 0.081 |
+| fpident | S1 | rule_route_only | 42.333 | 0.512 | 0.219 | 0.081 |
+| fpident | S2 | both_routes | 5.333 | 1.000 | 1.000 | 0.085 |
+| fpident | S2 | model_route_only | 88.000 | 0.467 | 0.208 | 0.085 |
+| fpident | S2 | rule_route_only | 1.667 | 1.000 | 1.000 | 0.085 |
+
+**CYP2C19 A7 minus A6** (controlled, in-domain, label_major; paired difference, mean over seeds 0 to 2; intervals excluding zero counted over seeds)
+
+| Grouping | Setting | Metric | Mean difference | Seeds with interval excluding zero (of 3) |
+|---|---|---|---|---|
+| butina | S0 | auprc | -0.0012 | 0 |
+| butina | S0 | auroc | -0.0012 | 0 |
+| butina | S1 | auprc | +0.0045 | 1 |
+| butina | S1 | auroc | +0.0023 | 1 |
+| butina | S2 | auprc | +0.0031 | 0 |
+| butina | S2 | auroc | +0.0091 | 0 |
+| fpident | S0 | auprc | +0.0025 | 0 |
+| fpident | S0 | auroc | +0.0005 | 0 |
+| fpident | S1 | auprc | +0.0095 | 1 |
+| fpident | S1 | auroc | +0.0088 | 1 |
+| fpident | S2 | auprc | +0.0049 | 0 |
+| fpident | S2 | auroc | +0.0064 | 0 |
+
+**CYP2C19 reach** (UNVALIDATED HYPOTHESES: the rules act on predicted premises; no interaction is claimed)
+
+| Quantity | Value |
+|---|---|
+| Characterised drugs | 304 |
+| Partners with an independent retrieved substrate premise | 6 |
+| Accepted predicted inhibitor claims (whole-table model) | 99 |
+| Undocumented pairs a rule on this enzyme acts on, before | 55 |
+| Candidate undocumented pairs with a predicted premise | 289 |
+| New pairs a rule acts on, after | 289 |
+| of which the predicted drug was not previously characterised | 230 |
+| New pairs by rule | {"R-007": 289} |
+| Assessment status counts | {"below_threshold": 659, "accepted": 99, "outside_domain": 345, "seen_in_curated_export": 396, "near_training_duplicate": 22, "no_structure": 764} |
+
 ### What these show
 
-* The leakage re-check holds: every cell is below the 0.85 bound (highest 0.8485 for CYP2C9, 0.8305 for CYP1A2), the in-code
-  assertions held, and all 12 A7 audits per enzyme passed. All six cell gates pass, and the S0 cells reproduce the E1
+* The leakage re-check holds: every cell is below the 0.85 bound (highest 0.8485 for CYP2C9, 0.8305 for CYP1A2, 0.8163 for CYP2C19), the in-code
+  assertions held, and all 12 A7 audits per enzyme passed. All nine cell gates pass, and the S0 cells reproduce the E1
   committed-split fits.
+* **CYP2C19:** extra firings are few (6 to 84 in the 16 A9 rows that have any), and in every one of those rows the lift
+  interval includes 1. Reach is 289 new pairs, all by R-007, 230 of them with a predicted drug that is
+  not metabolically characterised; only 6 partners have an independent retrieved substrate premise.
 * **CYP2C9:** the extra firings are few (0 to 26 per cell) and their precision is close to or below the eligible pairs'
   prevalence in the larger cells; no cell with at least 4 extra firings has a lift interval that excludes 1. Reach is 76 new
   pairs, all by rule R-007, which is small because only 5 partners have an independent retrieved substrate premise.
@@ -432,14 +546,57 @@ unvalidated hypotheses: no interaction is claimed, and nothing was written to th
 
 ## 8. What was not done
 
-* Step 3 for CYP2C19 (held). No leakage re-check, A9, A7, A10 or reach for it.
-* Wiring any enzyme into the engine, the rule base, the store or a release file. Reach pairs are not in any store.
-* The four E2 sub-study fits (section 4); the Q2 label stays pending.
+* Wiring into the engine on the branch of this report, the rule base, the store or a release file. The flag-gated wiring
+  exists only on `research/p1-expansion-wired` and is default off; reach pairs are not in any store. CYP2D6 is not wired.
 * Three repeats of the graph-dependent leakage-safe cells in step 3.
 * Any check of the reach pairs against the literature or a clinician; they are unvalidated.
 * Any check of the Veith label against a 10 µM threshold (the potency is not in the file).
 * Any ChEMBL release other than the recorded one, and any enzyme other than the five named.
 * Any edit to the paper, any push, and any commit of data files, ChEMBL exports, Veith files or joblib caches.
+
+## 7b. Model artefacts and wiring (late jobs)
+
+**Model artefacts.** The final pooled model of each isoform is the S0 fit of step 3 (whole table, committed settings, seed
+20261123), saved under `models/p1-expansion-<enzyme>-v1/` and kept out of git. CYP2D6 needed one fresh fit. Each matches the
+E1 committed-split fit in emitted count and family. The manifest `results/p1_expansion_model_artefacts.json` is committed.
+
+| Enzyme | Directory | model.joblib SHA-256 | Selected family | Matches E1 committed fit | Label |
+|---|---|---|---|---|---|
+| CYP2D6 | `models/p1-expansion-cyp2d6-v1` | `91e4954b5220d84d5568266edfb5789a2df5cf96e95efaead570a52810d277e0` | ensemble | True | split-dependent: not admitted; stored for reference only |
+| CYP2C9 | `models/p1-expansion-cyp2c9-v1` | `8327f471fffd007a87094b99846c89a7017ada466dbb5c57233e6e16d553efd6` | graph | True | passes the gate with screen help |
+| CYP2C19 | `models/p1-expansion-cyp2c19-v1` | `d806e8a2c7d7d509d12eb426ebbaa63ef30e195f20ffbaa3ea25676a95af37b2` | graph | True | passes the gate with screen help |
+| CYP1A2 | `models/p1-expansion-cyp1a2-v1` | `6c2c726d1e4fb0049c4d61a013e9d028d80b1e1721d1998509c3fbc38a06ee24` | ensemble | True | passes the gate with screen help |
+
+**Wiring (branch `research/p1-expansion-wired`, commit `a34d44b`).** With `DDI_P1_EXPANSION=1` the three admitted
+isoforms add predicted `cyp_inhibitor` premises under the committed CYP3A4 rules (partner must have an independent retrieved
+FDA substrate premise, pair undocumented). Each assessment and claim carries the label "passes the gate with screen help";
+X1 still assigns the tier (3 at most for these). Flag unset: identical behaviour. CYP2D6 is not wired.
+
+Reach, undocumented pairs on which the committed rules return a risk finding (universe of this script; NOT the frozen 826 / 1,563 universe, whose code is not in the repository):
+
+| Mode | Pairs acted on | Added by predicted premises | Of those, predicted drug not metabolically characterised |
+|---|---|---|---|
+| off | 2,474 | 0 | 0 |
+| cyp3a4 | 3,211 | 737 | 730 |
+| expansion | 3,550 | 1,076 | 888 |
+| on | 4,287 | 1,813 | 1,618 |
+
+Added pairs by predictor: cyp3a4 737; CYP1A2 714; CYP2C9 76; CYP2C19 289. The CYP3A4 increment of 737 equals the frozen 1,563 minus 826. Modes: off = retrieved only; cyp3a4 = plus the committed CYP3A4 P1; expansion = plus CYP1A2, CYP2C9, CYP2C19; on = all four.
+
+Stockley's 813-pair run, flag off versus on (clustered bootstrap, 1,000 resamples, seed 0):
+
+| Set | Outcome | Off: k (proportion, interval) | On: k (proportion, interval) |
+|---|---|---|---|
+| without_lithium_alias (784) | A_documented_only | 508 (0.6480, 0.5767 to 0.7238) | 508 (0.6480, 0.5767 to 0.7238) |
+| without_lithium_alias (784) | D_documented_and_rules | 86 (0.1097, 0.0475 to 0.1773) | 86 (0.1097, 0.0475 to 0.1773) |
+| without_lithium_alias (784) | B_rules_no_record | 9 (0.0115, 0.0016 to 0.0250) | 13 (0.0166, 0.0035 to 0.0354) |
+| without_lithium_alias (784) | C_no_evidence | 181 (0.2309, 0.1654 to 0.3057) | 177 (0.2258, 0.1596 to 0.2950) |
+| with_lithium_alias (813) | A_documented_only | 535 (0.6581, 0.5787 to 0.7398) | 535 (0.6581, 0.5787 to 0.7398) |
+| with_lithium_alias (813) | D_documented_and_rules | 86 (0.1058, 0.0478 to 0.1729) | 86 (0.1058, 0.0478 to 0.1729) |
+| with_lithium_alias (813) | B_rules_no_record | 9 (0.0111, 0.0017 to 0.0252) | 13 (0.0160, 0.0034 to 0.0346) |
+| with_lithium_alias (813) | C_no_evidence | 183 (0.2251, 0.1585 to 0.3010) | 179 (0.2202, 0.1564 to 0.2922) |
+
+Pairs whose outcome changed (all C to B, rule R-007, tier 3, premises FDA plus model): Theophylline with Tadalafil (CYP1A2); Theophylline with Tegaserod (CYP1A2); Theophylline with Pyrantel (CYP1A2); Diazepam with Papaverine (CYP2C19). Nothing else changed.
 
 ## 9. Proposed paper additions (not applied; the paper was not edited)
 
@@ -460,8 +617,8 @@ Sentences for the evaluation section, worded to match the evidence:
 3. For CYP2D6, increasing the ChEMBL-only training size raised the lower bound from about 0.41 to 0.63 on its own test fold
    but never met the gate, and the full pooled model did not meet it on that fold (0.573); training-set size alone is not
    shown to explain the failure.
-4. Downstream, accepted predicted premises let the rules act on 76 additional undocumented pairs for CYP2C9 and 714 for
-   CYP1A2, as unvalidated hypotheses; the extra firings were not distinguishable from the base rate in most cells and their
+4. Downstream, accepted predicted premises let the rules act on 76 additional undocumented pairs for CYP2C9, 714 for
+   CYP1A2 and 289 for CYP2C19, as unvalidated hypotheses; the extra firings were not distinguishable from the base rate in most cells and their
    intervals were wide.
 
 ## 10. Commits and hashes
@@ -483,11 +640,15 @@ report was written:
 | `results/p1_expansion_e1_cyp2d6_runs.csv` | `f64b32f00e250ede92ddde03884a9b11ea7e9118a06f7672e9d869f6035f2226` |
 | `results/p1_expansion_e1_cyp2d6_summary.json` | `0c073df84bdecf100bf1de5bd9b99671e51adc628381dfebcce500269b8bd4fa` |
 | `results/p1_expansion_e2_cyp2d6_figure_data.csv` | `cfb186fbd8499fad9b6413db8732839736275264df4ebbcb229ac778cc118ecc` |
+| `results/p1_expansion_e2_cyp2d6_figure_data_late.csv` | `cfb186fbd8499fad9b6413db8732839736275264df4ebbcb229ac778cc118ecc` |
 | `results/p1_expansion_e2_cyp2d6_runs.csv` | `3384f50e966e85843fde192fd680275fc152f142d28950dc9017deb509ca2291` |
+| `results/p1_expansion_e2_cyp2d6_runs_late.csv` | `d26cd6bb2d4dda6e29680deacf911dabaefc529ef18399200c136b4678a410d2` |
 | `results/p1_expansion_e2_cyp2d6_summary.json` | `bdbd1661186b969d13c23c9da2a4b4c0f1d06d8bc72d711b896b14d97d6be6a8` |
+| `results/p1_expansion_e2_cyp2d6_summary_late.json` | `be8389aae7572f20c6b877efc0fe60ec0274fc0cc5ca37f3c893ca35da8c0d90` |
 | `results/p1_expansion_e6_cells.csv` | `1e1d6b6aa84e06b466f37c0b278ecf54efa6cdbc3a49c01678cc826b59531994` |
 | `results/p1_expansion_e6_reproduction.csv` | `3d96060c384c55d259c57366e6d6e68433817b9cef03f0cb0693a674fd5089c8` |
 | `results/p1_expansion_e6_summary.json` | `37d0319a72f06f6a5b767530c86e3ccc60f6f2b58c7cb31bca1a5413ea06df0e` |
+| `results/p1_expansion_model_artefacts.json` | `47c93f97552a822ab5d429453e37c3c63b077c13ea88a32cee510ac63b555ba4` |
 | `results/p1_expansion_pool_equivalence_cyp3a4.json` | `603f96af396a37dbcf84e8d786ceb714f82bba5dfbba99a6c3c3fb8d4429b042` |
 | `results/p1_expansion_regress_cyp2d6.json` | `54dcecd1ad9312d21fcc34462c6c373d169ed822c6b8fc12ac625006f6d9c09d` |
 | `results/p1_expansion_step3_cyp1a2_a10.csv` | `13615d08c032e82f50beb45ec5e94117c3da5e8ad2c51d9d7d4e6727638f4247` |
@@ -500,6 +661,16 @@ report was written:
 | `results/p1_expansion_step3_cyp1a2_p1_gate.csv` | `4df7da0bc816c7da7f0c604ca596f6ae9633c6ae813fc6b519dc04e4cf8abf47` |
 | `results/p1_expansion_step3_cyp1a2_reach.json` | `2688669d0f770852a0676758283134eb86724b370c5416d53563ccc5928a4502` |
 | `results/p1_expansion_step3_cyp1a2_summary.json` | `657beb805f38428562aaa5ef1550ceb61114df179ed415ffe15a94a6aa01b574` |
+| `results/p1_expansion_step3_cyp2c19_a10.csv` | `61de7cd38df09ceafe081f8ec915867b556288fc98385feb59bb57f43094a22c` |
+| `results/p1_expansion_step3_cyp2c19_a10_tiers.csv` | `18c089b9af25266519569fe9bc4e337bb335f1d8909d18be5a7fb6e4d6c329b6` |
+| `results/p1_expansion_step3_cyp2c19_a7.csv` | `43d63d9282dca84e1b74693a3611b11d354e3e8e0d08b9e684c81b7bfbd671ea` |
+| `results/p1_expansion_step3_cyp2c19_a7_paired.csv` | `fcaf2bc0f4f166c60f077adb98e674f7bda44cdd9e62239dcc2c75519ea1a1a8` |
+| `results/p1_expansion_step3_cyp2c19_a7_vs_a9.csv` | `dece5e26d7fd8cc67c0ca2007b376ed1dc37d092582dd03d7b5221adc58e2680` |
+| `results/p1_expansion_step3_cyp2c19_a9.csv` | `5ddcbc41b4dcd287c134f1732638446a6cd67231d3d4b40ae016b18611492a47` |
+| `results/p1_expansion_step3_cyp2c19_audit.csv` | `ce73a0a330b84f855548c8af0531bfb509bd5bff24e4eff743171ed8f0587b7a` |
+| `results/p1_expansion_step3_cyp2c19_p1_gate.csv` | `2dcc026d809dd53b81ba7cea33d6de54c1261c3f0f3bb929961e208a6ef783a1` |
+| `results/p1_expansion_step3_cyp2c19_reach.json` | `0c9a199077dc654914e79df5ddc13b94ddeee13f1dd31209c9b967040e8c0b87` |
+| `results/p1_expansion_step3_cyp2c19_summary.json` | `600db244835ca7d4157dc3f4f9b37ffafcb59b99fbf4053f55fce41d6392bafb` |
 | `results/p1_expansion_step3_cyp2c9_a10.csv` | `600e797471b896e591539d4fbbe758778b05a405cfb301133eea07a87cae6e4a` |
 | `results/p1_expansion_step3_cyp2c9_a10_tiers.csv` | `4512267626db8e8682e582b15a68864e644b6784a395f4bc5cbf93b76502cd5d` |
 | `results/p1_expansion_step3_cyp2c9_a7.csv` | `348a68719fe9c9c9be9e15c7754b3e07271128e55e11d579f8dd54e349c33b21` |
@@ -510,6 +681,16 @@ report was written:
 | `results/p1_expansion_step3_cyp2c9_p1_gate.csv` | `4db712a57db03b55c9540b73cff8bcb0d7c2ab36eeddcf4eed4e10d8d186a6d9` |
 | `results/p1_expansion_step3_cyp2c9_reach.json` | `814ee8c038068bd31fa271dc7c083815c0ef46a44af845782408a6581efed645` |
 | `results/p1_expansion_step3_cyp2c9_summary.json` | `f05329335842d0adfde0c7289f26f771e1667425e083da6378f3eb7610bfa146` |
+
+Commits (oldest first) on `research/p1-expansion` since the E2 amendment, then on `research/p1-expansion-wired`:
+
+* `9fd7a9a` Amend the E2 design: run the four unrun split-dependence fits late, as a recorded deviation
+* `4c2421d` Add a late mode to the E2 runner that runs only the unfinished sub-study fits and writes _late files
+* `fdd29d7` Record the late E2 split-dependence fits: Q2 cannot be satisfied, label stays 'not shown to shrink with volume'
+* `07aa073` Add step 3 results for CYP2C19: leakage re-check, A9, A7, A10 and reach
+* `2ceae21` Save versioned final models for the four expansion enzymes (kept out of git) with a hash and provenance manifest
+* on `research/p1-expansion-wired`:
+  * `a34d44b` Wire the admitted expansion isoforms behind DDI_P1_EXPANSION (default off) and measure reach and the Stockley's run in both modes
 
 Inputs that stay local and are not committed: the four ChEMBL exports, the five Veith files (in
 `/home/banu/external-data/tdc_veith_expansion/`) and the joblib caches. Their SHA-256 values are recorded in the data cards

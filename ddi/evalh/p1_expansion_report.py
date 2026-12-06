@@ -89,7 +89,7 @@ def e2() -> str:
     q1, q1p = s["q1_primary_fold_chembl_test"], s["q1_secondary_fold_pooled_test"]
     out += [f"Q1 (primary fold): {q1['label']}; conditions {json.dumps(q1['conditions'])}.",
             f"Q1 (secondary fold): {q1p['label']}; conditions {json.dumps(q1p['conditions'])}.",
-            f"Q2: {s['q2_label']}; split-only passes {json.dumps(s['q2_split_only_passes'])}; pending fits {s['q2_pending_fits']}."]
+            f"Q2 (original run, 5 December, before the late fits): {s['q2_label']}; split-only passes {json.dumps(s['q2_split_only_passes'])}; pending fits {s['q2_pending_fits']}."]
     return "\n".join(out)
 
 
