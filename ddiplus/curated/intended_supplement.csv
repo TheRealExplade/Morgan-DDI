@@ -1,0 +1,11 @@
+# App-layer supplement to data/curated/intended_coadministration.csv (which is NOT changed; its evidence rule needs an RxNorm
+# two-ingredient product, which these pairs do not have). Used only by ddiplus to frame a matching rule finding as the intended
+# effect of a deliberate combination. Like the curated file it never hides a finding and never changes a tier.
+# Citation is a page reference only; no source text is stored here.
+# Seeded 2026-12-06 by the assistant at the team's request (multi-drug QA); AWAITING human review: curated_by says so until checked.
+enhancer,partner,mechanism,target,rationale,citation,curated_by
+ritonavir,darunavir,cyp_inhibition,CYP3A,low-dose ritonavir is given to raise darunavir levels through CYP3A inhibition (pharmacokinetic boosting); darunavir is not used without it,"Stockley's Drug Interactions 9th ed., p.987, ""Protease inhibitors + Protease inhibitors"", Importance and management",assistant-seeded; awaiting human review
+ritonavir,saquinavir,cyp_inhibition,CYP3A,low-dose ritonavir is given to raise saquinavir levels through CYP3A inhibition (pharmacokinetic boosting); saquinavir is not used without it,"Stockley's Drug Interactions 9th ed., p.987, ""Protease inhibitors + Protease inhibitors"", Importance and management",assistant-seeded; awaiting human review
+ritonavir,tipranavir,cyp_inhibition,CYP3A,low-dose ritonavir is given to raise tipranavir levels through CYP3A inhibition (pharmacokinetic boosting); tipranavir is not used without it,"Stockley's Drug Interactions 9th ed., p.987, ""Protease inhibitors + Protease inhibitors"", Importance and management",assistant-seeded; awaiting human review
+ritonavir,atazanavir,cyp_inhibition,CYP3A,low-dose ritonavir is given to raise atazanavir levels through CYP3A inhibition (pharmacokinetic boosting),"Stockley's Drug Interactions 9th ed., p.987, ""Protease inhibitors + Protease inhibitors"", Importance and management",assistant-seeded; awaiting human review
+ritonavir,fosamprenavir,cyp_inhibition,CYP3A,low-dose ritonavir is given to raise fosamprenavir (amprenavir) levels through CYP3A inhibition (pharmacokinetic boosting),"Stockley's Drug Interactions 9th ed., p.987, ""Protease inhibitors + Protease inhibitors"", Importance and management",assistant-seeded; awaiting human review
