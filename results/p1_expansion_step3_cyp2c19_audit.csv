@@ -1,0 +1,13 @@
+grouping,train_setting,p1_model,n_train_pairs,n_heldout_drugs,heldout_pairs_in_training,heldout_skeletons_in_p1_export,max_tanimoto_heldout_to_p1_reference,audit,seed,p1_gate_pass
+butina,S0,p1-expansion-cyp2c19-S0,111703,0,0,0,,passed,0,True
+butina,S0,p1-expansion-cyp2c19-S0,111721,0,0,0,,passed,1,True
+butina,S0,p1-expansion-cyp2c19-S0,111695,0,0,0,,passed,2,True
+butina,S1,p1-expansion-cyp2c19-butina,160298,456,0,0,0.7356,passed,0,True
+butina,S1,p1-expansion-cyp2c19-butina,160328,456,0,0,0.7356,passed,1,True
+butina,S1,p1-expansion-cyp2c19-butina,160271,456,0,0,0.7356,passed,2,True
+fpident,S0,p1-expansion-cyp2c19-S0,106324,0,0,0,,passed,0,True
+fpident,S0,p1-expansion-cyp2c19-S0,106342,0,0,0,,passed,1,True
+fpident,S0,p1-expansion-cyp2c19-S0,106355,0,0,0,,passed,2,True
+fpident,S1,p1-expansion-cyp2c19-fpident,153017,453,0,0,0.8125,passed,0,True
+fpident,S1,p1-expansion-cyp2c19-fpident,153051,453,0,0,0.8125,passed,1,True
+fpident,S1,p1-expansion-cyp2c19-fpident,153017,453,0,0,0.8125,passed,2,True

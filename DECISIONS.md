@@ -590,3 +590,25 @@ SHA-256 of the new artefacts:
 - `results/p1_expansion_e2_cyp2d6_runs_late.csv` d26cd6bb2d4dda6e29680deacf911dabaefc529ef18399200c136b4678a410d2
 - `results/p1_expansion_e2_cyp2d6_summary_late.json` be8389aae7572f20c6b877efc0fe60ec0274fc0cc5ca37f3c893ca35da8c0d90
 - `results/p1_expansion_e2_cyp2d6_figure_data_late.csv` cfb186fbd8499fad9b6413db8732839736275264df4ebbcb229ac778cc118ecc
+
+## 2026-12-06 — P1 expansion step 3 (downstream) for CYP2C19; nothing wired in this commit
+
+Same pipeline, protocol and gate as CYP2C9 and CYP1A2 (module `ddi/evalh/p1_expansion_down.py`, outputs `results/p1_expansion_step3_cyp2c19_*`). Label carried from E1: CYP2C19 is **admitted, "pass driven by screen rows"**; its ChEMBL-only precision is the weakest of the admitted enzymes, **0.538 on 119 emitted**, below the 0.75 floor.
+
+**Leakage re-check (bound 0.85).** Highest held-out-to-training Tanimoto over the cells: 0.8163 (fpident); butina 0.8125. All three cell gates pass (S0: 1,165 emitted, precision 0.761; butina: 1,376 emitted, 0.770; fpident: 1,159 emitted, 0.813), the in-code assertions held and `a7_audit_all_passed` is true. The S0 cell reproduces the E1 committed-split fit (1,165 emitted, graph family). All three cells select the graph model, so each is **graph-dependent** and is a single draw: step 3 did not repeat these fits.
+
+**A9 (extra firings over A8 on DDInter-labelled pairs).** In the first (full, all-pairs) rows: S0 butina 33 extra firings, 10 positive, lift 1.23 (interval 0.00 to 3.20); S0 fpident 38 extra, 13 positive, lift 1.81 (0.52 to 3.36); S1 butina 84 extra, 21 positive, lift 1.18 (0.51 to 1.84); S1 fpident 68 extra, 25 positive, lift 1.64 (0.63 to 3.17). Every one of these intervals includes 1. S2 has no extra firings. The A9 rows are in `results/p1_expansion_step3_cyp2c19_a9.csv`; A7 and A10 are in the files below and are not summarised further here.
+
+**Reach (rule R-007, rule value CYP2C19).** 99 accepted predicted claims; 55 undocumented pairs carry a CYP2C19 rule before, 289 candidate undocumented pairs after, of which 230 involve a predicted drug that is not metabolically characterised. These are unvalidated hypotheses; no interaction is claimed.
+
+SHA-256 (`results/p1_expansion_step3_cyp2c19_` prefix):
+- `a9.csv` 5ddcbc41b4dcd287c134f1732638446a6cd67231d3d4b40ae016b18611492a47
+- `a10.csv` 61de7cd38df09ceafe081f8ec915867b556288fc98385feb59bb57f43094a22c
+- `a10_tiers.csv` 18c089b9af25266519569fe9bc4e337bb335f1d8909d18be5a7fb6e4d6c329b6
+- `a7.csv` 43d63d9282dca84e1b74693a3611b11d354e3e8e0d08b9e684c81b7bfbd671ea
+- `a7_paired.csv` fcaf2bc0f4f166c60f077adb98e674f7bda44cdd9e62239dcc2c75519ea1a1a8
+- `a7_vs_a9.csv` dece5e26d7fd8cc67c0ca2007b376ed1dc37d092582dd03d7b5221adc58e2680
+- `audit.csv` ce73a0a330b84f855548c8af0531bfb509bd5bff24e4eff743171ed8f0587b7a
+- `p1_gate.csv` 2dcc026d809dd53b81ba7cea33d6de54c1261c3f0f3bb929961e208a6ef783a1
+- `reach.json` 0c9a199077dc654914e79df5ddc13b94ddeee13f1dd31209c9b967040e8c0b87
+- `summary.json` 600db244835ca7d4157dc3f4f9b37ffafcb59b99fbf4053f55fce41d6392bafb
