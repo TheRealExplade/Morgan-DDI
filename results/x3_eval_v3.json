@@ -1,0 +1,209 @@
+{
+ "reports": 48,
+ "by_stratum": {
+  "S1_documented": {
+   "reports": 14,
+   "no_passage_shown": 4,
+   "llm_summary_sentences": 41,
+   "narrations_llm": 4,
+   "recall": 0.294
+  },
+  "S2_mechanism": {
+   "reports": 10,
+   "no_passage_shown": 5,
+   "llm_summary_sentences": 23,
+   "narrations_llm": 2,
+   "recall": 0.286
+  },
+  "S3_class_level": {
+   "reports": 12,
+   "no_passage_shown": 0,
+   "llm_summary_sentences": 43,
+   "narrations_llm": 16,
+   "recall": 0.728
+  },
+  "S4_no_evidence": {
+   "reports": 12,
+   "no_passage_shown": 10,
+   "llm_summary_sentences": 22,
+   "narrations_llm": 1,
+   "recall": 0.226
+  }
+ },
+ "model": "cniongolo/biomistral:latest",
+ "judge_model": "medgemma:4b-it-q4_K_M",
+ "retrieval": {
+  "recall": {
+   "value": 0.442,
+   "lo": 0.31,
+   "hi": 0.578,
+   "reports": 33
+  },
+  "hit_at_3": {
+   "value": 0.606,
+   "lo": 0.455,
+   "hi": 0.758,
+   "reports": 33
+  },
+  "precision_strict": {
+   "value": 0.644,
+   "lo": 0.483,
+   "hi": 0.805,
+   "reports": 29
+  },
+  "precision_lenient": {
+   "value": 1.0,
+   "lo": 1.0,
+   "hi": 1.0,
+   "reports": 29
+  },
+  "reports_with_gold": 33,
+  "reports_with_shown": 29,
+  "reports_with_no_passage": 19,
+  "gold_sizes": {
+   "median": 2.0,
+   "max": 24
+  }
+ },
+ "citation": {
+  "quote_containment": {
+   "value": 1.0,
+   "lo": 1.0,
+   "hi": 1.0,
+   "num": 8,
+   "den": 8
+  },
+  "cite_resolution_x2": {
+   "value": 1.0,
+   "lo": 1.0,
+   "hi": 1.0,
+   "num": 665,
+   "den": 665
+  },
+  "cite_resolution_x3": {
+   "value": 1.0,
+   "lo": 1.0,
+   "hi": 1.0,
+   "num": 665,
+   "den": 665
+  },
+  "narration_support_x3_llm_written": {
+   "value": 0.826,
+   "lo": 0.636,
+   "hi": 0.958,
+   "num": 19,
+   "den": 23
+  },
+  "narration_support_x2_quoted": {
+   "value": 0.981,
+   "lo": 0.935,
+   "hi": 1.0,
+   "num": 53,
+   "den": 54
+  }
+ },
+ "unsupported_claim_rate": {
+  "x3_llm_written": {
+   "value": 0.026,
+   "lo": 0.006,
+   "hi": 0.053,
+   "num": 4,
+   "den": 152
+  },
+  "x3_all_shown_eligible": {
+   "value": 0.022,
+   "lo": 0.005,
+   "hi": 0.044,
+   "num": 4,
+   "den": 186
+  },
+  "x2_all_shown_eligible": {
+   "value": 0.005,
+   "lo": 0.0,
+   "hi": 0.017,
+   "num": 1,
+   "den": 186
+  }
+ },
+ "judge_verdicts_x3_llm_written": {
+  "SUPPORTED": 148,
+  "UNSUPPORTED": 4
+ },
+ "grounded_recheck": {
+  "llm_sentences_rechecked": 152,
+  "failing": 0
+ },
+ "fallback": {
+  "summary": {
+   "attempted": 132,
+   "first_attempt_passes": 128,
+   "second_attempt_passes": 1,
+   "fell_back_to_x2_template": 3,
+   "by_reason": {
+    "unsupported words": 2,
+    "incomplete": 1
+   }
+  },
+  "narration": {
+   "attempted": 54,
+   "first_attempt_passes": 15,
+   "second_attempt_passes": 8,
+   "fell_back_to_quote": 31,
+   "by_reason": {
+    "unsupported words": 16,
+    "names neither drug": 4,
+    "does not name the other drug or its class": 4,
+    "length": 2,
+    "does not name both drugs": 2,
+    "forbidden phrasing": 1
+   }
+  }
+ },
+ "absence": {
+  "permitted_phrasings_in_x2": 56,
+  "kept_verbatim_in_x3": 56,
+  "forbidden_phrase_hits_x3": 0,
+  "tier_mentions_not_assigned_by_x1": 0
+ },
+ "replaced": {
+  "summary_sentences_total": 268,
+  "summary_eligible": 132,
+  "summary_replaced_by_template": 3,
+  "narrations_total": 54,
+  "narrations_replaced_by_quote": 31
+ },
+ "retrieval_v2": {
+  "R1_relevance_precision_judge": {
+   "value": 0.859,
+   "lo": 0.753,
+   "hi": 0.941,
+   "num": 73,
+   "den": 85
+  },
+  "R2_excluded_relevant_share_judge": {
+   "value": 0.9,
+   "relevant": 36,
+   "sampled": 40,
+   "pool": 66
+  },
+  "shown_verdicts": {
+   "RELEVANT": 73,
+   "NOT_RELEVANT": 12
+  },
+  "coverage": {
+   "reports_with_passage": 29,
+   "reports": 48,
+   "by_stratum": {
+    "S1_documented": 10,
+    "S2_mechanism": 5,
+    "S3_class_level": 12,
+    "S4_no_evidence": 2
+   }
+  },
+  "note": "R1 and R2 judge figures are NOT usable for a verdict (PASS_CRITERIA_v3: the judge tracks name presence); the verdict is the person's. v1 recall/strict precision are under 'retrieval' (continuity)."
+ },
+ "seconds": {
+  "mean_report": 17.5,
+  "mean_x3_summary": 5.1
+ }
+}
