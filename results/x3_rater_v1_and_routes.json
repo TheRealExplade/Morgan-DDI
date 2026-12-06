@@ -1,0 +1,98 @@
+{
+ "source": "Returned sheets sheet_A.csv (114 rows) and sheet_B.csv (60 rows); filler not stated. Counts only, no source text. Judge = medgemma:4b-it-q4_K_M.",
+ "sheet_A_x3_v1": {
+  "sentences_rated": 81,
+  "person_judge_agreement": {
+   "agree": 76,
+   "rate": 0.938,
+   "kappa": 0.422,
+   "pass_threshold_P12": 0.8,
+   "reports_all_agree": 21,
+   "reports": 25
+  },
+  "person_verdicts_sentences": {
+   "SUPPORTED": 74,
+   "UNSUPPORTED": 5,
+   "PARTLY": 2
+  },
+  "person_unsupported_or_partly": {
+   "n": 7,
+   "of": 81,
+   "rate": 0.086
+  },
+  "disagreements_all_on_narrations": true,
+  "narrations": {
+   "n": 10,
+   "agreement": 5,
+   "person": {
+    "UNSUPPORTED": 5,
+    "SUPPORTED": 3,
+    "PARTLY": 2
+   },
+   "judge": {
+    "SUPPORTED": 8,
+    "UNSUPPORTED": 2
+   }
+  },
+  "passages": {
+   "rated": 33,
+   "relevant": 23,
+   "rate": 0.697,
+   "by_level": {
+    "class": "7/16",
+    "pair": "16/17"
+   }
+  }
+ },
+ "sheet_B_drugbank_routes": {
+  "routes": 60,
+  "perpetrator_action_correct": {
+   "n": 15,
+   "unsure": 13,
+   "y": 32
+  },
+  "victim_is_substrate": {
+   "y": 38,
+   "unsure": 11,
+   "n": 11
+  },
+  "overall": {
+   "at_least_one_wrong": 22,
+   "unsure": 15,
+   "both_correct": 23
+  },
+  "sample_composition_by_automatic_call": {
+   "silent": 33,
+   "wrong": 17,
+   "right": 10
+  },
+  "automatic_call_vs_person": {
+   "right:at_least_one_wrong": 4,
+   "right:both_correct": 4,
+   "right:unsure": 2,
+   "silent:at_least_one_wrong": 14,
+   "silent:both_correct": 14,
+   "silent:unsure": 5,
+   "wrong:at_least_one_wrong": 4,
+   "wrong:both_correct": 5,
+   "wrong:unsure": 8
+  },
+  "minor_role_victim_marked_y_rows": [
+   19,
+   57,
+   59
+  ],
+  "minor_role_victim_marked_n_or_unsure_rows": [
+   6,
+   11,
+   15,
+   20,
+   21,
+   23,
+   39,
+   41,
+   42,
+   47
+  ]
+ }
+}

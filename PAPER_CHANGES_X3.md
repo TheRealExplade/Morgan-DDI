@@ -38,3 +38,32 @@ All X3 numbers in the paper already match the results files. The edits below are
 - Second human rater on the 25-report sheet (`data/x3_rater_sheet.csv`), then `scripts/x3_rater_agreement.py`. All "supported" figures stay "judge-model estimates" until then.
 - DrugBank 60-route hand-check, by someone with pharmacology.
 - Improving X3 (narration step or retrieval) needs a NEW frozen test set (v2). Re-running the same 50 reports after tuning would be circular.
+
+## E. Returned rater sheets (v1 sheet A and the DrugBank route sheet B)
+
+Numbers: `results/x3_rater_v1_and_routes.json` (counts only, no source text). The sheets themselves hold Stockley's and DrugBank text
+and stay local. **Who filled them is not stated.** Sheet B contains a hedge ("I believe ...") and no source citations, so if an AI filled
+them the paper must say "second rater: AI model", and the human-confirmation row in Table XV stays pending. P12 and the route check name a person.
+
+**Sheet A (X3 v1, 114 rows).**
+* Person-judge agreement on sentences: 76 of 81 = 93.8%, kappa 0.42, 21 of 25 reports fully agree. This clears the 80% bar of P12 numerically.
+* **The agreement is inflated by easy rows.** The 71 summary sentences were all judged supported by both. All 5 disagreements are narrations,
+  so on narrations alone they agree on 5 of 10.
+* **On the 10 sampled narrations the rater was stricter, not looser:** judge 8 supported and 2 unsupported; rater 3 supported, 2 partly, 5 unsupported.
+  The v1 judged narration support (80.8%) is therefore likely optimistic. n is 10, so treat it as direction only.
+* What the rater caught that the judge missed: a sentence about pethidine under a morphine pair (R08, twice), levofloxacin evidence worded as
+  ciprofloxacin (R16), "appears not to" stated flatly (R39), and a condition dropped from a contraindication (R38). Three of these were checked
+  against the evidence text and are right.
+* Person's unsupported-or-partly rate over all 81 sentences: 7 of 81 = 8.6%.
+* Passage relevance (33 shown passages): 23 relevant = 69.7%; pair-level 16 of 17, class-level 7 of 16. v1 had no R1 criterion, so this is context for v2 and v3.
+* How to word it: the judge estimate and the second rater disagree mainly on narrations. Report both, with n.
+
+**Sheet B (60 DrugBank enzyme routes).**
+* Perpetrator action correct: 32 y, 15 n, 13 unsure. Victim is a substrate: 38 y, 11 n, 11 unsure. Both correct in 23 routes, at least one wrong in 22, unsure in 15.
+* **Do not quote these as a precision.** The 60 routes are not a random sample: by the system's own automatic call, 33 were silent, 17 wrong, 10 right.
+* **The automatic check does not establish correctness.** Of the 10 routes it called "right", the rater confirmed both claims in 4 and found an error in 4
+  (2 unsure). So the 94.4% / 93.2% / 89.1% figures stay out of the paper: they measure agreement with a monograph that names the same enzyme, not whether the route is true.
+* One reviewer standard is inconsistent: a minor-role victim is marked "y" in rows 19, 57 and 59 but "n" or "unsure" in rows 6, 11, 15, 20, 21, 23, 39, 41, 42 and 47.
+  A reviewer should fix one rule and reapply it before any figure is quoted.
+* The 13 and 11 "unsure" rows, and row 30 (hedged), need a person with pharmacology.
+* A spot-check of all 60 rows against general pharmacology knowledge (one AI reader, no references consulted) found nearly every y/n plausible; it is not a validation.
