@@ -136,3 +136,24 @@ computed from incomplete data except as "pending". A machine stall counts as ela
 (universe counts, the Q1 labels with the failed conditions, the Q2 counts and label) and
 `results/p1_expansion_e2_cyp2d6_figure_data.csv` (training size on x, lower bound on y, one line
 per arm and fold, with min and max). The data files, joblib caches and per-fit JSON stay local.
+
+## 10. Amendment 1 (written 6 December 2026, after the E2 results were committed and before any late fit)
+
+**Why.** Four split-dependence fits did not run (section 8): the first fit for split seed 20261127 at 50 percent of
+training, and the three graph repeats for split seed 20261124 at 50 percent. A machine stall of about two hours counted
+as elapsed time, so the 6-hour hard stop and the 5 h 35 min no-new-fits cutoff were reached first. The Q2 label was
+therefore reported as pending, as section 8 requires.
+
+**What is done.** These fits are run late, as a recorded deviation, with the existing runner and the unchanged fit
+code, seeds, arms, folds and graph-dependence rule. If the first fit for split seed 20261127 at 50 percent is
+graph-dependent, its three repeats are run too, as section 5 requires. Nothing else changes: no other fit is run or
+repeated, the gate, thresholds, leakage rule, labels (section 6) and the Q2 rule are unchanged, and the Q1 labels are not
+recomputed from any new data (the late fits belong to the sub-study only).
+
+**Outputs.** New files only, with the suffix `_late`: `results/p1_expansion_e2_cyp2d6_runs_late.csv`,
+`results/p1_expansion_e2_cyp2d6_summary_late.json`, `results/p1_expansion_e2_cyp2d6_figure_data_late.csv`. The earlier
+E2 files are not overwritten. The Q2 label is recomputed by the rule in section 6 and reported without a replacement
+label if the rule cannot be satisfied.
+
+**Hashes.** Design: `076f3b22e1e1a5426d7ba19964c7fa23964bffbffe47d7596ff23f509c50ead0` (sections 1 to 9, before this
+amendment). Protocol: `0350cb4582ba9aee8de16f0cd8800c49532cfbfdaeb78714213abdf0b9779a39`.
