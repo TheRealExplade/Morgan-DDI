@@ -1,0 +1,1092 @@
+{
+  "label": "UNVALIDATED HYPOTHESES: the rules act on predicted premises; no interaction is claimed",
+  "enzyme": "cyp2c9",
+  "rule_value": "CYP2C9",
+  "model": "p1-expansion-cyp2c9-S0",
+  "gate_pass": true,
+  "n_characterised_drugs": 304,
+  "n_partners_with_independent_substrate_premise": 5,
+  "assessment_status_counts": {
+    "below_threshold": 758,
+    "near_training_duplicate": 27,
+    "seen_in_curated_export": 393,
+    "accepted": 25,
+    "outside_domain": 317,
+    "no_structure": 764
+  },
+  "n_accepted_predicted_claims": 25,
+  "undocumented_pairs_with_a_rule_on_this_enzyme_before": 93,
+  "candidate_undocumented_pairs": 76,
+  "new_pairs_after": 76,
+  "new_pairs_where_the_predicted_drug_was_not_characterised": 70,
+  "new_pairs_ddinter_covers_both": 76,
+  "new_pairs_by_rule": {
+    "R-007": 76
+  },
+  "new_pairs": [
+    {
+      "predicted_drug": "dk_ACGUYXCXAPNIKK-UHFFFAOYSA-N",
+      "partner": "dk_CXOFVDLJLONNDW-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.8464239844526966,
+      "ddinter_covers_both": true,
+      "pair": [
+        "hexachlorophene",
+        "phenytoin"
+      ]
+    },
+    {
+      "predicted_drug": "dk_ACGUYXCXAPNIKK-UHFFFAOYSA-N",
+      "partner": "dk_JLRGJRBPOGGCBT-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.8464239844526966,
+      "ddinter_covers_both": true,
+      "pair": [
+        "hexachlorophene",
+        "tolbutamide"
+      ]
+    },
+    {
+      "predicted_drug": "dk_ACGUYXCXAPNIKK-UHFFFAOYSA-N",
+      "partner": "dk_PJVWKTKQMONHTI-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.8464239844526966,
+      "ddinter_covers_both": true,
+      "pair": [
+        "hexachlorophene",
+        "warfarin"
+      ]
+    },
+    {
+      "predicted_drug": "dk_ACGUYXCXAPNIKK-UHFFFAOYSA-N",
+      "partner": "dk_RZEKVGVHFLEQIL-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.8464239844526966,
+      "ddinter_covers_both": true,
+      "pair": [
+        "hexachlorophene",
+        "celecoxib"
+      ]
+    },
+    {
+      "predicted_drug": "dk_ACGUYXCXAPNIKK-UHFFFAOYSA-N",
+      "partner": "dk_WIGIZIANZCJQQY-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.8464239844526966,
+      "ddinter_covers_both": true,
+      "pair": [
+        "hexachlorophene",
+        "glimepiride"
+      ]
+    },
+    {
+      "predicted_drug": "dk_BGDKAVGWHJFAGW-UHFFFAOYSA-N",
+      "partner": "dk_CXOFVDLJLONNDW-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.8038061341484366,
+      "ddinter_covers_both": true,
+      "pair": [
+        "tropicamide",
+        "phenytoin"
+      ]
+    },
+    {
+      "predicted_drug": "dk_BGDKAVGWHJFAGW-UHFFFAOYSA-N",
+      "partner": "dk_JLRGJRBPOGGCBT-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.8038061341484366,
+      "ddinter_covers_both": true,
+      "pair": [
+        "tropicamide",
+        "tolbutamide"
+      ]
+    },
+    {
+      "predicted_drug": "dk_BGDKAVGWHJFAGW-UHFFFAOYSA-N",
+      "partner": "dk_RZEKVGVHFLEQIL-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.8038061341484366,
+      "ddinter_covers_both": true,
+      "pair": [
+        "tropicamide",
+        "celecoxib"
+      ]
+    },
+    {
+      "predicted_drug": "dk_BGDKAVGWHJFAGW-UHFFFAOYSA-N",
+      "partner": "dk_WIGIZIANZCJQQY-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.8038061341484366,
+      "ddinter_covers_both": true,
+      "pair": [
+        "tropicamide",
+        "glimepiride"
+      ]
+    },
+    {
+      "predicted_drug": "dk_GHMLBKRAJCXXBS-UHFFFAOYSA-N",
+      "partner": "dk_CXOFVDLJLONNDW-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.6903865806294879,
+      "ddinter_covers_both": true,
+      "pair": [
+        "phenytoin",
+        "resorcinol"
+      ]
+    },
+    {
+      "predicted_drug": "dk_IUVCFHHAEHNCFT-INIZCTEOSA-N",
+      "partner": "dk_CXOFVDLJLONNDW-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.6668568990023139,
+      "ddinter_covers_both": true,
+      "pair": [
+        "phenytoin",
+        "umbralisib"
+      ]
+    },
+    {
+      "predicted_drug": "dk_KHOITXIGCFIULA-UHFFFAOYSA-N",
+      "partner": "dk_CXOFVDLJLONNDW-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.6650437636405215,
+      "ddinter_covers_both": true,
+      "pair": [
+        "phenytoin",
+        "bisacodyl"
+      ]
+    },
+    {
+      "predicted_drug": "dk_KPBZROQVTHLCDU-UHFFFAOYSA-N",
+      "partner": "dk_CXOFVDLJLONNDW-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.8529685305469953,
+      "ddinter_covers_both": true,
+      "pair": [
+        "phenytoin",
+        "clevidipine"
+      ]
+    },
+    {
+      "predicted_drug": "dk_NCNRHFGMJRPRSK-MDZDMXLPSA-N",
+      "partner": "dk_CXOFVDLJLONNDW-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.6768285233761682,
+      "ddinter_covers_both": true,
+      "pair": [
+        "phenytoin",
+        "belinostat"
+      ]
+    },
+    {
+      "predicted_drug": "dk_NQPDXQQQCQDHHW-UHFFFAOYSA-N",
+      "partner": "dk_CXOFVDLJLONNDW-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.8225348285336471,
+      "ddinter_covers_both": true,
+      "pair": [
+        "phenytoin",
+        "triclabendazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_OGQICQVSFDPSEI-UHFFFAOYSA-N",
+      "partner": "dk_CXOFVDLJLONNDW-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.6711297838397798,
+      "ddinter_covers_both": true,
+      "pair": [
+        "phenytoin",
+        "tazarotene"
+      ]
+    },
+    {
+      "predicted_drug": "dk_OMPJBNCRMGITSC-UHFFFAOYSA-N",
+      "partner": "dk_CXOFVDLJLONNDW-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7186544035848785,
+      "ddinter_covers_both": true,
+      "pair": [
+        "phenytoin",
+        "benzoyl peroxide"
+      ]
+    },
+    {
+      "predicted_drug": "dk_QXHHHPZILQDDPS-UHFFFAOYSA-N",
+      "partner": "dk_CXOFVDLJLONNDW-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.87279042698517,
+      "ddinter_covers_both": true,
+      "pair": [
+        "phenytoin",
+        "tioconazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_VYMDGNCVAMGZFE-UHFFFAOYSA-N",
+      "partner": "dk_CXOFVDLJLONNDW-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.683158105883338,
+      "ddinter_covers_both": true,
+      "pair": [
+        "phenytoin",
+        "phenylbutazone"
+      ]
+    },
+    {
+      "predicted_drug": "dk_GHMLBKRAJCXXBS-UHFFFAOYSA-N",
+      "partner": "dk_JLRGJRBPOGGCBT-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.6903865806294879,
+      "ddinter_covers_both": true,
+      "pair": [
+        "resorcinol",
+        "tolbutamide"
+      ]
+    },
+    {
+      "predicted_drug": "dk_GHMLBKRAJCXXBS-UHFFFAOYSA-N",
+      "partner": "dk_PJVWKTKQMONHTI-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.6903865806294879,
+      "ddinter_covers_both": true,
+      "pair": [
+        "resorcinol",
+        "warfarin"
+      ]
+    },
+    {
+      "predicted_drug": "dk_GHMLBKRAJCXXBS-UHFFFAOYSA-N",
+      "partner": "dk_RZEKVGVHFLEQIL-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.6903865806294879,
+      "ddinter_covers_both": true,
+      "pair": [
+        "resorcinol",
+        "celecoxib"
+      ]
+    },
+    {
+      "predicted_drug": "dk_GHMLBKRAJCXXBS-UHFFFAOYSA-N",
+      "partner": "dk_WIGIZIANZCJQQY-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.6903865806294879,
+      "ddinter_covers_both": true,
+      "pair": [
+        "resorcinol",
+        "glimepiride"
+      ]
+    },
+    {
+      "predicted_drug": "dk_HTIQEAQVCYTUBX-KRWDZBQOSA-N",
+      "partner": "dk_JLRGJRBPOGGCBT-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.707215129546455,
+      "ddinter_covers_both": true,
+      "pair": [
+        "levamlodipine",
+        "tolbutamide"
+      ]
+    },
+    {
+      "predicted_drug": "dk_HTIQEAQVCYTUBX-KRWDZBQOSA-N",
+      "partner": "dk_PJVWKTKQMONHTI-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.707215129546455,
+      "ddinter_covers_both": true,
+      "pair": [
+        "levamlodipine",
+        "warfarin"
+      ]
+    },
+    {
+      "predicted_drug": "dk_HTIQEAQVCYTUBX-KRWDZBQOSA-N",
+      "partner": "dk_RZEKVGVHFLEQIL-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.707215129546455,
+      "ddinter_covers_both": true,
+      "pair": [
+        "levamlodipine",
+        "celecoxib"
+      ]
+    },
+    {
+      "predicted_drug": "dk_HTIQEAQVCYTUBX-KRWDZBQOSA-N",
+      "partner": "dk_WIGIZIANZCJQQY-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.707215129546455,
+      "ddinter_covers_both": true,
+      "pair": [
+        "levamlodipine",
+        "glimepiride"
+      ]
+    },
+    {
+      "predicted_drug": "dk_HTIQEAQVCYTUBX-UHFFFAOYSA-N",
+      "partner": "dk_JLRGJRBPOGGCBT-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7457400485576706,
+      "ddinter_covers_both": true,
+      "pair": [
+        "amlodipine",
+        "tolbutamide"
+      ]
+    },
+    {
+      "predicted_drug": "dk_IKMPWMZBZSAONZ-UHFFFAOYSA-N",
+      "partner": "dk_JLRGJRBPOGGCBT-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7012832033872377,
+      "ddinter_covers_both": true,
+      "pair": [
+        "quazepam",
+        "tolbutamide"
+      ]
+    },
+    {
+      "predicted_drug": "dk_IKMPWMZBZSAONZ-UHFFFAOYSA-N",
+      "partner": "dk_PJVWKTKQMONHTI-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7012832033872377,
+      "ddinter_covers_both": true,
+      "pair": [
+        "quazepam",
+        "warfarin"
+      ]
+    },
+    {
+      "predicted_drug": "dk_IKMPWMZBZSAONZ-UHFFFAOYSA-N",
+      "partner": "dk_RZEKVGVHFLEQIL-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7012832033872377,
+      "ddinter_covers_both": true,
+      "pair": [
+        "quazepam",
+        "celecoxib"
+      ]
+    },
+    {
+      "predicted_drug": "dk_IKMPWMZBZSAONZ-UHFFFAOYSA-N",
+      "partner": "dk_WIGIZIANZCJQQY-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7012832033872377,
+      "ddinter_covers_both": true,
+      "pair": [
+        "quazepam",
+        "glimepiride"
+      ]
+    },
+    {
+      "predicted_drug": "dk_IUVCFHHAEHNCFT-INIZCTEOSA-N",
+      "partner": "dk_JLRGJRBPOGGCBT-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.6668568990023139,
+      "ddinter_covers_both": true,
+      "pair": [
+        "umbralisib",
+        "tolbutamide"
+      ]
+    },
+    {
+      "predicted_drug": "dk_IUVCFHHAEHNCFT-INIZCTEOSA-N",
+      "partner": "dk_PJVWKTKQMONHTI-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.6668568990023139,
+      "ddinter_covers_both": true,
+      "pair": [
+        "umbralisib",
+        "warfarin"
+      ]
+    },
+    {
+      "predicted_drug": "dk_IUVCFHHAEHNCFT-INIZCTEOSA-N",
+      "partner": "dk_RZEKVGVHFLEQIL-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.6668568990023139,
+      "ddinter_covers_both": true,
+      "pair": [
+        "umbralisib",
+        "celecoxib"
+      ]
+    },
+    {
+      "predicted_drug": "dk_IUVCFHHAEHNCFT-INIZCTEOSA-N",
+      "partner": "dk_WIGIZIANZCJQQY-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.6668568990023139,
+      "ddinter_covers_both": true,
+      "pair": [
+        "umbralisib",
+        "glimepiride"
+      ]
+    },
+    {
+      "predicted_drug": "dk_JGWRKYUXBBNENE-UHFFFAOYSA-N",
+      "partner": "dk_JLRGJRBPOGGCBT-UHFFFAOYSA-N",
+      "x_was_characterised": true,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.6579843504381215,
+      "ddinter_covers_both": true,
+      "pair": [
+        "pexidartinib",
+        "tolbutamide"
+      ]
+    },
+    {
+      "predicted_drug": "dk_JGWRKYUXBBNENE-UHFFFAOYSA-N",
+      "partner": "dk_PJVWKTKQMONHTI-UHFFFAOYSA-N",
+      "x_was_characterised": true,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.6579843504381215,
+      "ddinter_covers_both": true,
+      "pair": [
+        "pexidartinib",
+        "warfarin"
+      ]
+    },
+    {
+      "predicted_drug": "dk_JGWRKYUXBBNENE-UHFFFAOYSA-N",
+      "partner": "dk_WIGIZIANZCJQQY-UHFFFAOYSA-N",
+      "x_was_characterised": true,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.6579843504381215,
+      "ddinter_covers_both": true,
+      "pair": [
+        "pexidartinib",
+        "glimepiride"
+      ]
+    },
+    {
+      "predicted_drug": "dk_KHOITXIGCFIULA-UHFFFAOYSA-N",
+      "partner": "dk_JLRGJRBPOGGCBT-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.6650437636405215,
+      "ddinter_covers_both": true,
+      "pair": [
+        "tolbutamide",
+        "bisacodyl"
+      ]
+    },
+    {
+      "predicted_drug": "dk_KPBZROQVTHLCDU-UHFFFAOYSA-N",
+      "partner": "dk_JLRGJRBPOGGCBT-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.8529685305469953,
+      "ddinter_covers_both": true,
+      "pair": [
+        "tolbutamide",
+        "clevidipine"
+      ]
+    },
+    {
+      "predicted_drug": "dk_LUMKNAVTFCDUIE-VHXPQNKSSA-N",
+      "partner": "dk_JLRGJRBPOGGCBT-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7083928526886888,
+      "ddinter_covers_both": true,
+      "pair": [
+        "tolbutamide",
+        "ospemifene"
+      ]
+    },
+    {
+      "predicted_drug": "dk_NCNRHFGMJRPRSK-MDZDMXLPSA-N",
+      "partner": "dk_JLRGJRBPOGGCBT-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.6768285233761682,
+      "ddinter_covers_both": true,
+      "pair": [
+        "tolbutamide",
+        "belinostat"
+      ]
+    },
+    {
+      "predicted_drug": "dk_NQPDXQQQCQDHHW-UHFFFAOYSA-N",
+      "partner": "dk_JLRGJRBPOGGCBT-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.8225348285336471,
+      "ddinter_covers_both": true,
+      "pair": [
+        "tolbutamide",
+        "triclabendazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_OGQICQVSFDPSEI-UHFFFAOYSA-N",
+      "partner": "dk_JLRGJRBPOGGCBT-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.6711297838397798,
+      "ddinter_covers_both": true,
+      "pair": [
+        "tolbutamide",
+        "tazarotene"
+      ]
+    },
+    {
+      "predicted_drug": "dk_OMPJBNCRMGITSC-UHFFFAOYSA-N",
+      "partner": "dk_JLRGJRBPOGGCBT-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7186544035848785,
+      "ddinter_covers_both": true,
+      "pair": [
+        "tolbutamide",
+        "benzoyl peroxide"
+      ]
+    },
+    {
+      "predicted_drug": "dk_QXHHHPZILQDDPS-UHFFFAOYSA-N",
+      "partner": "dk_JLRGJRBPOGGCBT-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.87279042698517,
+      "ddinter_covers_both": true,
+      "pair": [
+        "tolbutamide",
+        "tioconazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_RKWGIWYCVPQPMF-UHFFFAOYSA-N",
+      "partner": "dk_JLRGJRBPOGGCBT-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7570553239554898,
+      "ddinter_covers_both": true,
+      "pair": [
+        "tolbutamide",
+        "chlorpropamide"
+      ]
+    },
+    {
+      "predicted_drug": "dk_VKQFCGNPDRICFG-UHFFFAOYSA-N",
+      "partner": "dk_JLRGJRBPOGGCBT-UHFFFAOYSA-N",
+      "x_was_characterised": true,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7892810600119803,
+      "ddinter_covers_both": true,
+      "pair": [
+        "tolbutamide",
+        "nisoldipine"
+      ]
+    },
+    {
+      "predicted_drug": "dk_ZJJXGWJIGJFDTL-UHFFFAOYSA-N",
+      "partner": "dk_JLRGJRBPOGGCBT-UHFFFAOYSA-N",
+      "x_was_characterised": true,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7564379261491544,
+      "ddinter_covers_both": true,
+      "pair": [
+        "tolbutamide",
+        "glipizide"
+      ]
+    },
+    {
+      "predicted_drug": "dk_KHOITXIGCFIULA-UHFFFAOYSA-N",
+      "partner": "dk_PJVWKTKQMONHTI-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.6650437636405215,
+      "ddinter_covers_both": true,
+      "pair": [
+        "bisacodyl",
+        "warfarin"
+      ]
+    },
+    {
+      "predicted_drug": "dk_KHOITXIGCFIULA-UHFFFAOYSA-N",
+      "partner": "dk_RZEKVGVHFLEQIL-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.6650437636405215,
+      "ddinter_covers_both": true,
+      "pair": [
+        "bisacodyl",
+        "celecoxib"
+      ]
+    },
+    {
+      "predicted_drug": "dk_KHOITXIGCFIULA-UHFFFAOYSA-N",
+      "partner": "dk_WIGIZIANZCJQQY-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.6650437636405215,
+      "ddinter_covers_both": true,
+      "pair": [
+        "bisacodyl",
+        "glimepiride"
+      ]
+    },
+    {
+      "predicted_drug": "dk_KPBZROQVTHLCDU-UHFFFAOYSA-N",
+      "partner": "dk_PJVWKTKQMONHTI-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.8529685305469953,
+      "ddinter_covers_both": true,
+      "pair": [
+        "clevidipine",
+        "warfarin"
+      ]
+    },
+    {
+      "predicted_drug": "dk_KPBZROQVTHLCDU-UHFFFAOYSA-N",
+      "partner": "dk_RZEKVGVHFLEQIL-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.8529685305469953,
+      "ddinter_covers_both": true,
+      "pair": [
+        "clevidipine",
+        "celecoxib"
+      ]
+    },
+    {
+      "predicted_drug": "dk_KPBZROQVTHLCDU-UHFFFAOYSA-N",
+      "partner": "dk_WIGIZIANZCJQQY-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.8529685305469953,
+      "ddinter_covers_both": true,
+      "pair": [
+        "clevidipine",
+        "glimepiride"
+      ]
+    },
+    {
+      "predicted_drug": "dk_LUMKNAVTFCDUIE-VHXPQNKSSA-N",
+      "partner": "dk_PJVWKTKQMONHTI-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7083928526886888,
+      "ddinter_covers_both": true,
+      "pair": [
+        "ospemifene",
+        "warfarin"
+      ]
+    },
+    {
+      "predicted_drug": "dk_LUMKNAVTFCDUIE-VHXPQNKSSA-N",
+      "partner": "dk_RZEKVGVHFLEQIL-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7083928526886888,
+      "ddinter_covers_both": true,
+      "pair": [
+        "ospemifene",
+        "celecoxib"
+      ]
+    },
+    {
+      "predicted_drug": "dk_LUMKNAVTFCDUIE-VHXPQNKSSA-N",
+      "partner": "dk_WIGIZIANZCJQQY-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7083928526886888,
+      "ddinter_covers_both": true,
+      "pair": [
+        "ospemifene",
+        "glimepiride"
+      ]
+    },
+    {
+      "predicted_drug": "dk_NCNRHFGMJRPRSK-MDZDMXLPSA-N",
+      "partner": "dk_PJVWKTKQMONHTI-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.6768285233761682,
+      "ddinter_covers_both": true,
+      "pair": [
+        "belinostat",
+        "warfarin"
+      ]
+    },
+    {
+      "predicted_drug": "dk_NCNRHFGMJRPRSK-MDZDMXLPSA-N",
+      "partner": "dk_RZEKVGVHFLEQIL-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.6768285233761682,
+      "ddinter_covers_both": true,
+      "pair": [
+        "belinostat",
+        "celecoxib"
+      ]
+    },
+    {
+      "predicted_drug": "dk_NCNRHFGMJRPRSK-MDZDMXLPSA-N",
+      "partner": "dk_WIGIZIANZCJQQY-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.6768285233761682,
+      "ddinter_covers_both": true,
+      "pair": [
+        "belinostat",
+        "glimepiride"
+      ]
+    },
+    {
+      "predicted_drug": "dk_NQPDXQQQCQDHHW-UHFFFAOYSA-N",
+      "partner": "dk_PJVWKTKQMONHTI-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.8225348285336471,
+      "ddinter_covers_both": true,
+      "pair": [
+        "triclabendazole",
+        "warfarin"
+      ]
+    },
+    {
+      "predicted_drug": "dk_NQPDXQQQCQDHHW-UHFFFAOYSA-N",
+      "partner": "dk_RZEKVGVHFLEQIL-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.8225348285336471,
+      "ddinter_covers_both": true,
+      "pair": [
+        "triclabendazole",
+        "celecoxib"
+      ]
+    },
+    {
+      "predicted_drug": "dk_NQPDXQQQCQDHHW-UHFFFAOYSA-N",
+      "partner": "dk_WIGIZIANZCJQQY-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.8225348285336471,
+      "ddinter_covers_both": true,
+      "pair": [
+        "triclabendazole",
+        "glimepiride"
+      ]
+    },
+    {
+      "predicted_drug": "dk_OGQICQVSFDPSEI-UHFFFAOYSA-N",
+      "partner": "dk_PJVWKTKQMONHTI-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.6711297838397798,
+      "ddinter_covers_both": true,
+      "pair": [
+        "tazarotene",
+        "warfarin"
+      ]
+    },
+    {
+      "predicted_drug": "dk_OGQICQVSFDPSEI-UHFFFAOYSA-N",
+      "partner": "dk_RZEKVGVHFLEQIL-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.6711297838397798,
+      "ddinter_covers_both": true,
+      "pair": [
+        "tazarotene",
+        "celecoxib"
+      ]
+    },
+    {
+      "predicted_drug": "dk_OGQICQVSFDPSEI-UHFFFAOYSA-N",
+      "partner": "dk_WIGIZIANZCJQQY-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.6711297838397798,
+      "ddinter_covers_both": true,
+      "pair": [
+        "tazarotene",
+        "glimepiride"
+      ]
+    },
+    {
+      "predicted_drug": "dk_OMPJBNCRMGITSC-UHFFFAOYSA-N",
+      "partner": "dk_PJVWKTKQMONHTI-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7186544035848785,
+      "ddinter_covers_both": true,
+      "pair": [
+        "benzoyl peroxide",
+        "warfarin"
+      ]
+    },
+    {
+      "predicted_drug": "dk_OMPJBNCRMGITSC-UHFFFAOYSA-N",
+      "partner": "dk_RZEKVGVHFLEQIL-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7186544035848785,
+      "ddinter_covers_both": true,
+      "pair": [
+        "benzoyl peroxide",
+        "celecoxib"
+      ]
+    },
+    {
+      "predicted_drug": "dk_OMPJBNCRMGITSC-UHFFFAOYSA-N",
+      "partner": "dk_WIGIZIANZCJQQY-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7186544035848785,
+      "ddinter_covers_both": true,
+      "pair": [
+        "benzoyl peroxide",
+        "glimepiride"
+      ]
+    },
+    {
+      "predicted_drug": "dk_QXHHHPZILQDDPS-UHFFFAOYSA-N",
+      "partner": "dk_PJVWKTKQMONHTI-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.87279042698517,
+      "ddinter_covers_both": true,
+      "pair": [
+        "warfarin",
+        "tioconazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_QXHHHPZILQDDPS-UHFFFAOYSA-N",
+      "partner": "dk_RZEKVGVHFLEQIL-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.87279042698517,
+      "ddinter_covers_both": true,
+      "pair": [
+        "tioconazole",
+        "celecoxib"
+      ]
+    },
+    {
+      "predicted_drug": "dk_QXHHHPZILQDDPS-UHFFFAOYSA-N",
+      "partner": "dk_WIGIZIANZCJQQY-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.87279042698517,
+      "ddinter_covers_both": true,
+      "pair": [
+        "tioconazole",
+        "glimepiride"
+      ]
+    },
+    {
+      "predicted_drug": "dk_RKWGIWYCVPQPMF-UHFFFAOYSA-N",
+      "partner": "dk_WIGIZIANZCJQQY-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7570553239554898,
+      "ddinter_covers_both": true,
+      "pair": [
+        "chlorpropamide",
+        "glimepiride"
+      ]
+    },
+    {
+      "predicted_drug": "dk_VKQFCGNPDRICFG-UHFFFAOYSA-N",
+      "partner": "dk_WIGIZIANZCJQQY-UHFFFAOYSA-N",
+      "x_was_characterised": true,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7892810600119803,
+      "ddinter_covers_both": true,
+      "pair": [
+        "nisoldipine",
+        "glimepiride"
+      ]
+    }
+  ]
+}
