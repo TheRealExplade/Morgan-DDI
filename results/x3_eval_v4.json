@@ -1,0 +1,206 @@
+{
+ "reports": 50,
+ "by_stratum": {
+  "S1_documented": {
+   "reports": 14,
+   "no_passage_shown": 5,
+   "llm_summary_sentences": 39,
+   "narrations_llm": 3,
+   "recall": 0.365
+  },
+  "S2_mechanism": {
+   "reports": 12,
+   "no_passage_shown": 11,
+   "llm_summary_sentences": 29,
+   "narrations_llm": 1,
+   "recall": 0.5
+  },
+  "S3_class_level": {
+   "reports": 12,
+   "no_passage_shown": 0,
+   "llm_summary_sentences": 43,
+   "narrations_llm": 12,
+   "recall": 0.639
+  },
+  "S4_no_evidence": {
+   "reports": 12,
+   "no_passage_shown": 11,
+   "llm_summary_sentences": 22,
+   "narrations_llm": 0,
+   "recall": 1.0
+  }
+ },
+ "model": "cniongolo/biomistral:latest",
+ "judge_model": "medgemma:4b-it-q4_K_M",
+ "retrieval": {
+  "recall": {
+   "value": 0.556,
+   "lo": 0.411,
+   "hi": 0.703,
+   "reports": 22
+  },
+  "hit_at_3": {
+   "value": 0.818,
+   "lo": 0.636,
+   "hi": 0.955,
+   "reports": 22
+  },
+  "precision_strict": {
+   "value": 0.71,
+   "lo": 0.536,
+   "hi": 0.884,
+   "reports": 23
+  },
+  "precision_lenient": {
+   "value": 1.0,
+   "lo": 1.0,
+   "hi": 1.0,
+   "reports": 23
+  },
+  "reports_with_gold": 22,
+  "reports_with_shown": 23,
+  "reports_with_no_passage": 27,
+  "gold_sizes": {
+   "median": 0.0,
+   "max": 20
+  }
+ },
+ "citation": {
+  "quote_containment": {
+   "value": 1.0,
+   "lo": 1.0,
+   "hi": 1.0,
+   "num": 6,
+   "den": 6
+  },
+  "cite_resolution_x2": {
+   "value": 1.0,
+   "lo": 1.0,
+   "hi": 1.0,
+   "num": 637,
+   "den": 637
+  },
+  "cite_resolution_x3": {
+   "value": 1.0,
+   "lo": 1.0,
+   "hi": 1.0,
+   "num": 637,
+   "den": 637
+  },
+  "narration_support_x3_llm_written": {
+   "value": 0.875,
+   "lo": 0.692,
+   "hi": 1.0,
+   "num": 14,
+   "den": 16
+  },
+  "narration_support_x2_quoted": {
+   "value": 0.974,
+   "lo": 0.914,
+   "hi": 1.0,
+   "num": 38,
+   "den": 39
+  }
+ },
+ "unsupported_claim_rate": {
+  "x3_llm_written": {
+   "value": 0.013,
+   "lo": 0.0,
+   "hi": 0.034,
+   "num": 2,
+   "den": 149
+  },
+  "x3_all_shown_eligible": {
+   "value": 0.017,
+   "lo": 0.0,
+   "hi": 0.038,
+   "num": 3,
+   "den": 172
+  },
+  "x2_all_shown_eligible": {
+   "value": 0.006,
+   "lo": 0.0,
+   "hi": 0.018,
+   "num": 1,
+   "den": 172
+  }
+ },
+ "judge_verdicts_x3_llm_written": {
+  "SUPPORTED": 147,
+  "UNSUPPORTED": 2
+ },
+ "grounded_recheck": {
+  "llm_sentences_rechecked": 149,
+  "failing": 0
+ },
+ "fallback": {
+  "summary": {
+   "attempted": 133,
+   "first_attempt_passes": 124,
+   "second_attempt_passes": 9,
+   "fell_back_to_x2_template": 0,
+   "by_reason": {}
+  },
+  "narration": {
+   "attempted": 39,
+   "first_attempt_passes": 5,
+   "second_attempt_passes": 11,
+   "fell_back_to_quote": 23,
+   "by_reason": {
+    "does not name the other drug or its class": 7,
+    "unsupported words": 7,
+    "management advice": 4,
+    "forbidden phrasing": 1,
+    "rewrite is negated, passage sentence is not": 1,
+    "not carried by one passage sentence (71%)": 1
+   }
+  }
+ },
+ "absence": {
+  "permitted_phrasings_in_x2": 65,
+  "kept_verbatim_in_x3": 65,
+  "forbidden_phrase_hits_x3": 0,
+  "tier_mentions_not_assigned_by_x1": 0
+ },
+ "replaced": {
+  "summary_sentences_total": 262,
+  "summary_eligible": 133,
+  "summary_replaced_by_template": 0,
+  "narrations_total": 39,
+  "narrations_replaced_by_quote": 23
+ },
+ "retrieval_v2": {
+  "R1_relevance_precision_judge": {
+   "value": 0.814,
+   "lo": 0.672,
+   "hi": 0.939,
+   "num": 48,
+   "den": 59
+  },
+  "R2_excluded_relevant_share_judge": {
+   "value": 0.825,
+   "relevant": 33,
+   "sampled": 40,
+   "pool": 41
+  },
+  "shown_verdicts": {
+   "NOT_RELEVANT": 11,
+   "RELEVANT": 48
+  },
+  "coverage": {
+   "reports_with_passage": 23,
+   "reports": 50,
+   "by_stratum": {
+    "S1_documented": 9,
+    "S2_mechanism": 1,
+    "S3_class_level": 12,
+    "S4_no_evidence": 1
+   }
+  },
+  "note": "R1 and R2 judge figures are NOT usable for a verdict (PASS_CRITERIA_v4: the judge tracks name presence); the verdict is the person's. v1 recall/strict precision are under 'retrieval' (continuity)."
+ },
+ "seconds": {
+  "mean_report": 22.3,
+  "mean_x3_summary": 6.9
+ }
+}

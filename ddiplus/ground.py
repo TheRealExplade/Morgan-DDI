@@ -195,6 +195,20 @@ def _negated(sentence: str) -> bool:
     return bool(_NEG_PHRASES.search(_norm(sentence)))
 
 
+# v4 (rater review of v3 row 162): openFDA label tables are flattened with a row's "Examples ..." cell AFTER that row's own text, so
+# "Examples Quinidine, fluoxetine, paroxetine and bupropion Inhibitors of CYP3A4 Clinical Impact: ..." reads as if the examples belong to
+# the next row. A rewrite that uses a drug from such a cell, or an enzyme, cannot be trusted to keep the right row: quote instead.
+_EXAMPLES_CELL = re.compile(r"\bExamples?\s+((?:[A-Z][\w-]+)(?:(?:,\s*|\s+and\s+)[A-Za-z][\w-]+)*)")
+
+
+def flattened_example_terms(passage: str) -> set[str]:
+    """Lower-case words in any flattened 'Examples <drug list>' cell of the passage (empty set if none)."""
+    out: set[str] = set()
+    for m in _EXAMPLES_CELL.finditer(passage):
+        out |= {w.lower() for w in re.findall(r"[A-Za-z][\w-]+", m.group(1))} - {"and", "examples", "example"}
+    return out
+
+
 def check_narration(sentence: str, passage: str, names: set[str], alias_sets: list[set[str]], level: str = "pair",
                     class_sets: list[set[str]] | None = None) -> tuple[bool, list[str]]:
     """check_sentence plus the v2 checks. `alias_sets` holds one set of lower-case names per drug of the pair.
@@ -212,6 +226,9 @@ def check_narration(sentence: str, passage: str, names: set[str], alias_sets: li
     if _LABEL_HEADING.search(sentence):
         reasons.append("label heading text")
     low = sentence.lower()
+    ex = flattened_example_terms(passage)
+    if ex and (re.search(r"\bcyp\w*", low) or any(re.search(rf"\b{re.escape(w)}\b", low) for w in ex)):
+        reasons.append("flattened label table: the row an example cell belongs to is ambiguous; shown verbatim only")
     missing = [i for i, al in enumerate(alias_sets) if not _mentions(low, al)]
     if level == "pair":
         if missing: reasons.append("does not name both drugs")

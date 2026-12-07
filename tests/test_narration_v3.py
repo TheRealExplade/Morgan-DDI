@@ -49,3 +49,28 @@ def test_dose_change_statement_is_advice_even_when_worded_as_a_claim():
     p = "Paxelol increases the zorinavir level. The dose of zorinavir should be reduced by one-third to one-half."
     ok, why = chk("Paxelol increases the zorinavir level and reduces the zorinavir dose by one-third.", p)
     assert not ok and any("management advice" in w for w in why)
+
+
+def test_v4_flattened_example_cell_forces_quote():
+    """v3 row 162: the 2D6 inhibitors' 'Examples' cell is glued to the next (CYP3A4) row; a rewrite must not be trusted."""
+    from ddiplus.ground import check_narration, flattened_example_terms
+    passage = ("Evaluate patients at frequent intervals for adverse events. Examples Quinidine, fluoxetine, paroxetine and bupropion "
+               "Inhibitors of CYP3A4 Clinical Impact: The concomitant use of tramadol and CYP3A4 inhibitors can increase the plasma "
+               "concentration of tramadol.")
+    assert {"quinidine", "fluoxetine", "paroxetine", "bupropion"} <= flattened_example_terms(passage)
+    sent = "Paroxetine, fluoxetine, quinidine and bupropion are CYP3A4 inhibitors that may increase tramadol levels."
+    ok, reasons = check_narration(sent, passage, {"tramadol", "paroxetine"}, [{"tramadol"}, {"paroxetine"}])
+    assert not ok and any("flattened label table" in r for r in reasons)
+    assert flattened_example_terms("No table here. Tramadol is metabolised by CYP2D6.") == set()
+
+
+def test_v4_pipeline_enforce_engine_only():
+    """An LLM rewrite that states a tier the engine did not assign is replaced by its template; template text is untouched."""
+    from ddiplus.pipeline import enforce_engine_only
+    rep = {"pairs": [{"tiers": [1], "narrations": [{"pid": "P1", "text": "This is a Tier 3 mechanism.", "mode": "biomistral"}]}],
+           "summary": {"sentences": [{"group": "g1", "text": "Warfarin and aspirin form a Tier 2 route.", "template": "T-text", "mode": "biomistral"},
+                                      {"group": "g2", "text": "Tier 1 record.", "template": "T2", "mode": "biomistral"}], "pair_sentences": []}}
+    out = enforce_engine_only(rep)
+    s = rep["summary"]["sentences"]
+    assert s[0]["text"] == "T-text" and s[0]["mode"] == "template" and s[1]["mode"] == "biomistral"
+    assert rep["pairs"][0]["narrations"][0]["mode"] == "quote" and len(out) == 2

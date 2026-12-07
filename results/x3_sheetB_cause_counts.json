@@ -1,0 +1,14 @@
+{
+ "rows": 60,
+ "both_correct": 20,
+ "not_both_correct": 40,
+ "rows_by_flag_may_overlap": {
+  "annotation_wrong_other": 30,
+  "family_or_subtype_label": 4,
+  "name_alias_unresolved": 5,
+  "merged_annotations": 3
+ },
+ "finding": "Only 10 of the 40 rows carry any of the three named causes; 30 are plain wrong DrugBank annotations (e.g. a perpetrator not known to act on that enzyme, or a victim not cleared by it) that the sheet columns cannot attribute to merged table rows, class-level labels or unresolved names.",
+ "method": "Rule-based on the returned sheet's columns: merged_annotations = perpetrator raw actions hold both inducer and inhibitor; family_or_subtype_label = route names CYP3A5/3A7/1A1; name_alias_unresolved = pair includes ethanol or acetylsalicylic acid. Causes are INFERRED, not verified; labels await pharmacist confirmation, so not for the report yet.",
+ "edit": "Rows 25 and 26 perpetrator_action_correct unsure -> n in sheet_B_AI_assisted_v4.csv (original in Downloads untouched). The human sheet_B.csv row 25 was already 'n'; its row 26 is unsure/unsure and was not changed."
+}
