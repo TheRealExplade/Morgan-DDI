@@ -36,6 +36,7 @@ def test_featurize_handles_a_molecule_without_bonds():
 
 
 def test_graph_model_is_deterministic_and_survives_pickling():
+    pytest.importorskip("torch")  # optional extra
     y = _y()
     kw = dict(depth=3, hidden=32, max_epochs=3, patience=3)
     a = GraphClassifier(**kw).fit(SMILES[:48], y[:48], (SMILES[48:], y[48:]))
@@ -50,6 +51,7 @@ def test_graph_model_is_deterministic_and_survives_pickling():
 
 
 def test_graph_model_selects_its_epoch_on_validation_only():
+    pytest.importorskip("torch")  # optional extra
     y = _y()
     m = GraphClassifier(depth=3, hidden=16, max_epochs=4, patience=4).fit(
         SMILES[:48], y[:48], (SMILES[48:], y[48:]))
