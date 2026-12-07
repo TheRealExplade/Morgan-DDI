@@ -626,3 +626,11 @@ Models are NOT in git (`models/` is untracked). Only the builder `ddi/evalh/p1_e
 - CYP1A2 6c2c726d1e4fb0049c4d61a013e9d028d80b1e1721d1998509c3fbc38a06ee24
 
 Hashes of `provenance.json` and `evaluation.json` are in the manifest.
+
+## 2026-12-07 — Job B: naive, Wilson and drug-clustered precision bounds in the P1 admission verdicts
+
+Design `docs/protocols/admissibility_intervals.md` (SHA-256 `fe12f7e5d7eeea0e876292f47c4a1b88e245dd4c1dfcfeb3b75edfc742d70d95`, commit `ee90962`), written before any number was computed. Re-analysis of the committed fits only (`ddi/evalh/admissibility_intervals.py`); no model was fitted. For every fit of the four expansion enzymes, the three CYP3A4 control cells (E6) and the committed CYP3A4 ChEMBL-only model, the precision lower bound was recomputed as naive (Wald), Wilson and the stored drug-clustered bootstrap (300 resamples) and the gate and the admission rule were re-applied; only the precision bound was swapped. The clustered verdict reproduces the stored gate for all 124 fits (a hard check in the code).
+
+**Result.** No fit, no cell and no enzyme verdict differs between the three intervals: zero models would have been admitted by the naive interval that the clustered interval does not admit (same for Wilson and in the reverse direction). Admitted under all three: CYP2C9, CYP2C19, CYP1A2; CYP2D6 is split-dependent under all three. Five of the 14 failing fits have a clustered bound under 0.65 where the naive bound is at or above 0.65, but each also fails another gate condition. The naive bound is above the clustered one by 0.001 to 0.042; the tightest passing fit is within 0.011 of the 0.65 bound under the clustered interval, so this is a finding about these fits only. Not done: CYP3A4 split-only and all-vary repeats (none exist); the AP-gain condition was left as stored.
+
+SHA-256: `results/admissibility_intervals_fits.csv` d5cb77736bdfc1f31885f28e413e977cb9bc50395ef8479436f5081f3fe3dcee; `_cells.csv` e0861db51807a55e30eebf8f69e973e4063b211ac5b399f0555d5213ff9e6a6f; `_summary.json` dfd080f6452d998dd83309ed026df4f7005d6bd1359925b56328407b655a86e5; report `docs/reports/admissibility_intervals.md` bf9e41c089da6fe49d7cce07c2c8f0c55c8549bbbf69e018e6a4a2d509e58d4e.
