@@ -1,0 +1,11 @@
+{
+  "check": "generalised pool builder (p1_expansion.pool) against the stage-4 builder, CYP3A4",
+  "same_structure_keys": true,
+  "same_labels": true,
+  "same_origin": true,
+  "same_fingerprints": true,
+  "same_smiles": true,
+  "shared_report_fields_equal": true,
+  "structures": 18827,
+  "verified": "2026-12-05"
+}

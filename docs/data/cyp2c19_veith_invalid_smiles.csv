@@ -1,0 +1,2 @@
+Drug_ID,Y,smiles,error
+6835762.0,1,CCOc1ccccc1-n1c([S-])c(C(=O)Nc2ccc(OC)cc2)[n+]2cc(C)ccc12,StandardizationError: unparseable SMILES: 'CCOc1ccccc1-n1c(=S)c(C(=O)Nc2ccc(OC)cc2)n2cc(C)ccc12'
