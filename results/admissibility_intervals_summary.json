@@ -1,0 +1,234 @@
+{
+ "protocol": "docs/protocols/admissibility_intervals.md",
+ "z": 1.96,
+ "fits_total": 124,
+ "clustered_reproduces_stored_gate": true,
+ "per_enzyme": {
+  "CYP3A4": {
+   "fits": 10,
+   "cells": 4,
+   "fits_pass_naive_not_clustered": 0,
+   "fits_pass_clustered_not_naive": 0,
+   "cells_pass_naive_not_clustered": 0,
+   "cells_pass_clustered_not_naive": 0,
+   "fits_pass_wilson_not_clustered": 0,
+   "fits_pass_clustered_not_wilson": 0,
+   "cells_pass_wilson_not_clustered": 0,
+   "cells_pass_clustered_not_wilson": 0,
+   "fits_pass": {
+    "naive": 10,
+    "wilson": 10,
+    "clustered": 10
+   },
+   "cells_pass": {
+    "naive": 4,
+    "wilson": 4,
+    "clustered": 4
+   },
+   "label": "not applicable: CYP3A4 has no split-only or all-vary repeats (not done)"
+  },
+  "CYP2D6": {
+   "fits": 24,
+   "cells": 9,
+   "fits_pass_naive_not_clustered": 0,
+   "fits_pass_clustered_not_naive": 0,
+   "cells_pass_naive_not_clustered": 0,
+   "cells_pass_clustered_not_naive": 0,
+   "fits_pass_wilson_not_clustered": 0,
+   "fits_pass_clustered_not_wilson": 0,
+   "cells_pass_wilson_not_clustered": 0,
+   "cells_pass_clustered_not_wilson": 0,
+   "fits_pass": {
+    "naive": 19,
+    "wilson": 19,
+    "clustered": 19
+   },
+   "cells_pass": {
+    "naive": 7,
+    "wilson": 7,
+    "clustered": 7
+   },
+   "label": {
+    "naive": {
+     "label": "split-dependent",
+     "committed_split_passes": true,
+     "splits_passed_split_only": 3,
+     "splits_passed_all_vary": 5,
+     "pass_driven_by_screen_rows": false
+    },
+    "wilson": {
+     "label": "split-dependent",
+     "committed_split_passes": true,
+     "splits_passed_split_only": 3,
+     "splits_passed_all_vary": 5,
+     "pass_driven_by_screen_rows": false
+    },
+    "clustered": {
+     "label": "split-dependent",
+     "committed_split_passes": true,
+     "splits_passed_split_only": 3,
+     "splits_passed_all_vary": 5,
+     "pass_driven_by_screen_rows": false
+    }
+   }
+  },
+  "CYP2C9": {
+   "fits": 30,
+   "cells": 9,
+   "fits_pass_naive_not_clustered": 0,
+   "fits_pass_clustered_not_naive": 0,
+   "cells_pass_naive_not_clustered": 0,
+   "cells_pass_clustered_not_naive": 0,
+   "fits_pass_wilson_not_clustered": 0,
+   "fits_pass_clustered_not_wilson": 0,
+   "cells_pass_wilson_not_clustered": 0,
+   "cells_pass_clustered_not_wilson": 0,
+   "fits_pass": {
+    "naive": 26,
+    "wilson": 26,
+    "clustered": 26
+   },
+   "cells_pass": {
+    "naive": 8,
+    "wilson": 8,
+    "clustered": 8
+   },
+   "label": {
+    "naive": {
+     "label": "admitted",
+     "committed_split_passes": true,
+     "splits_passed_split_only": 5,
+     "splits_passed_all_vary": 4,
+     "pass_driven_by_screen_rows": true
+    },
+    "wilson": {
+     "label": "admitted",
+     "committed_split_passes": true,
+     "splits_passed_split_only": 5,
+     "splits_passed_all_vary": 4,
+     "pass_driven_by_screen_rows": true
+    },
+    "clustered": {
+     "label": "admitted",
+     "committed_split_passes": true,
+     "splits_passed_split_only": 5,
+     "splits_passed_all_vary": 4,
+     "pass_driven_by_screen_rows": true
+    }
+   }
+  },
+  "CYP2C19": {
+   "fits": 36,
+   "cells": 9,
+   "fits_pass_naive_not_clustered": 0,
+   "fits_pass_clustered_not_naive": 0,
+   "cells_pass_naive_not_clustered": 0,
+   "cells_pass_clustered_not_naive": 0,
+   "fits_pass_wilson_not_clustered": 0,
+   "fits_pass_clustered_not_wilson": 0,
+   "cells_pass_wilson_not_clustered": 0,
+   "cells_pass_clustered_not_wilson": 0,
+   "fits_pass": {
+    "naive": 31,
+    "wilson": 31,
+    "clustered": 31
+   },
+   "cells_pass": {
+    "naive": 7,
+    "wilson": 7,
+    "clustered": 7
+   },
+   "label": {
+    "naive": {
+     "label": "admitted",
+     "committed_split_passes": true,
+     "splits_passed_split_only": 4,
+     "splits_passed_all_vary": 4,
+     "pass_driven_by_screen_rows": true
+    },
+    "wilson": {
+     "label": "admitted",
+     "committed_split_passes": true,
+     "splits_passed_split_only": 4,
+     "splits_passed_all_vary": 4,
+     "pass_driven_by_screen_rows": true
+    },
+    "clustered": {
+     "label": "admitted",
+     "committed_split_passes": true,
+     "splits_passed_split_only": 4,
+     "splits_passed_all_vary": 4,
+     "pass_driven_by_screen_rows": true
+    }
+   }
+  },
+  "CYP1A2": {
+   "fits": 24,
+   "cells": 9,
+   "fits_pass_naive_not_clustered": 0,
+   "fits_pass_clustered_not_naive": 0,
+   "cells_pass_naive_not_clustered": 0,
+   "cells_pass_clustered_not_naive": 0,
+   "fits_pass_wilson_not_clustered": 0,
+   "fits_pass_clustered_not_wilson": 0,
+   "cells_pass_wilson_not_clustered": 0,
+   "cells_pass_clustered_not_wilson": 0,
+   "fits_pass": {
+    "naive": 24,
+    "wilson": 24,
+    "clustered": 24
+   },
+   "cells_pass": {
+    "naive": 9,
+    "wilson": 9,
+    "clustered": 9
+   },
+   "label": {
+    "naive": {
+     "label": "admitted",
+     "committed_split_passes": true,
+     "splits_passed_split_only": 5,
+     "splits_passed_all_vary": 5,
+     "pass_driven_by_screen_rows": true
+    },
+    "wilson": {
+     "label": "admitted",
+     "committed_split_passes": true,
+     "splits_passed_split_only": 5,
+     "splits_passed_all_vary": 5,
+     "pass_driven_by_screen_rows": true
+    },
+    "clustered": {
+     "label": "admitted",
+     "committed_split_passes": true,
+     "splits_passed_split_only": 5,
+     "splits_passed_all_vary": 5,
+     "pass_driven_by_screen_rows": true
+    }
+   }
+  }
+ },
+ "overall": {
+  "fits_pass_naive_not_clustered": 0,
+  "fits_pass_wilson_not_clustered": 0,
+  "cells_pass_naive_not_clustered": 0,
+  "cells_pass_wilson_not_clustered": 0,
+  "enzymes_admitted_naive_not_clustered": [],
+  "enzymes_admitted_wilson_not_clustered": [],
+  "enzymes_admitted_naive": [
+   "CYP2C9",
+   "CYP2C19",
+   "CYP1A2"
+  ],
+  "enzymes_admitted_wilson": [
+   "CYP2C9",
+   "CYP2C19",
+   "CYP1A2"
+  ],
+  "enzymes_admitted_clustered": [
+   "CYP2C9",
+   "CYP2C19",
+   "CYP1A2"
+  ]
+ }
+}

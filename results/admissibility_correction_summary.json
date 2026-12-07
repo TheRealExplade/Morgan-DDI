@@ -1,0 +1,128 @@
+{
+ "date": "2026-12-07",
+ "protocol": "docs/protocols/admissibility_correction.md",
+ "cyp2d6_chembl_only_model": "p1-chembl-v37-api-r2-cyp2d6",
+ "cyp2d6_conditions": [
+  {
+   "condition": "threshold found",
+   "value": true,
+   "threshold": "yes",
+   "pass": true
+  },
+  {
+   "condition": "emitted",
+   "value": 71,
+   "threshold": ">= 15",
+   "pass": true
+  },
+  {
+   "condition": "accepted precision",
+   "value": 0.7605633802816901,
+   "threshold": ">= 0.75",
+   "pass": true
+  },
+  {
+   "condition": "precision lower bound, naive",
+   "value": 0.6612998106478932,
+   "threshold": ">= 0.65",
+   "pass": true
+  },
+  {
+   "condition": "precision lower bound, Wilson",
+   "value": 0.6495855917759034,
+   "threshold": ">= 0.65",
+   "pass": false
+  },
+  {
+   "condition": "precision lower bound, clustered",
+   "value": 0.5819541375872384,
+   "threshold": ">= 0.65",
+   "pass": false
+  },
+  {
+   "condition": "AP-gain lower bound (clustered)",
+   "value": 0.077048129352781,
+   "threshold": "> 0",
+   "pass": true
+  }
+ ],
+ "cyp2d6_in_job_b_fits_csv": false,
+ "job_b_near_miss_fits": [
+  {
+   "enzyme": "CYP2D6",
+   "cell": "split:20261124",
+   "rep": "1",
+   "emitted": "300",
+   "precision": "0.7233333333333334",
+   "also_fails": [
+    "precision < 0.75"
+   ]
+  },
+  {
+   "enzyme": "CYP2D6",
+   "cell": "split:20261127",
+   "rep": "0",
+   "emitted": "388",
+   "precision": "0.7139175257731959",
+   "also_fails": [
+    "precision < 0.75"
+   ]
+  },
+  {
+   "enzyme": "CYP2D6",
+   "cell": "split:20261127",
+   "rep": "1",
+   "emitted": "388",
+   "precision": "0.7139175257731959",
+   "also_fails": [
+    "precision < 0.75"
+   ]
+  },
+  {
+   "enzyme": "CYP2D6",
+   "cell": "split:20261127",
+   "rep": "2",
+   "emitted": "388",
+   "precision": "0.7139175257731959",
+   "also_fails": [
+    "precision < 0.75"
+   ]
+  },
+  {
+   "enzyme": "CYP2D6",
+   "cell": "split:20261127",
+   "rep": "3",
+   "emitted": "388",
+   "precision": "0.7139175257731959",
+   "also_fails": [
+    "precision < 0.75"
+   ]
+  }
+ ],
+ "job_b_reported": {
+  "fits_pass_naive_not_clustered": 0,
+  "enzymes_admitted_naive_not_clustered": []
+ },
+ "tracked_chembl_only_models": [
+  "p1-chembl-cyp3a4-v1",
+  "p1-chembl-v37-api-r2-cyp2d6",
+  "p1-chembl-v37-api-r2-cyp2d6-svm",
+  "p1-chembl-v37-api-r2-cyp3a4",
+  "p1-chembl-v37-api-r2-cyp3a4-svm"
+ ],
+ "corrected": {
+  "models_pass_naive_not_clustered": [
+   "p1-chembl-v37-api-r2-cyp2d6",
+   "p1-chembl-v37-api-r2-cyp2d6-svm"
+  ],
+  "models_pass_wilson_not_clustered": [],
+  "models_pass_clustered": [
+   "p1-chembl-cyp3a4-v1",
+   "p1-chembl-v37-api-r2-cyp3a4",
+   "p1-chembl-v37-api-r2-cyp3a4-svm"
+  ],
+  "pooled_fits_pass_naive_not_clustered": 0,
+  "pooled_fits_pass_wilson_not_clustered": 0
+ },
+ "clustered_reproduces_stored_eligible_all": true
+}

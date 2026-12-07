@@ -1,0 +1,49 @@
+{
+  "chembl_ambiguous_structures": {
+    "conflicting_definite_votes": 19,
+    "only_undetermined_bounds": 151
+  },
+  "chembl_distinct_compounds": 5938,
+  "chembl_eligible_assay_rows": 4457,
+  "chembl_eligible_structures": 4278,
+  "chembl_excluded_rows": {
+    "assay_species_unverified": 1198,
+    "chembl_duplicate": 200,
+    "endpoint_not_explicit": 499,
+    "invalid_measurement": 2,
+    "missing_structure": 1,
+    "nonhuman_matrix": 5,
+    "time_dependent_endpoint": 22,
+    "validity_flag": 74
+  },
+  "chembl_input_sha256": "73fb0f4ad74db20cc146945c5865678b1d4d3aa5d8b33f7bcab1d15f164b3a88",
+  "chembl_labelled": 4108,
+  "chembl_negative": 2728,
+  "chembl_positive": 1380,
+  "chembl_rows": 6458,
+  "enzyme": "cyp2c9",
+  "overlap_label_agreement": {
+    "chembl0_veith0": 11,
+    "chembl0_veith1": 3,
+    "chembl1_veith0": 3,
+    "chembl1_veith1": 2
+  },
+  "overlap_with_chembl_full_inchikey": 19,
+  "pool_decision": "pooled",
+  "pool_rule_min_labelled_pos_neg": [
+    500,
+    75,
+    75
+  ],
+  "table_positive": 5420,
+  "table_structures": 16177,
+  "veith_active": 4045,
+  "veith_conflicting_structures_dropped": 0,
+  "veith_file_sha256": "7a9e96c1f1040d00c435ca75a3cf808ade045d3b06fd2f7aafc735cc876e8735",
+  "veith_invalid_smiles": 0,
+  "veith_positive_in_table": 4040,
+  "veith_rows": 12092,
+  "veith_rows_in_table": 12069,
+  "veith_rows_merged_same_inchikey": 4,
+  "veith_structures_after_cleaning": 12088
+}

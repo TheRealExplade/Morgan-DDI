@@ -1,0 +1,336 @@
+{
+ "protocol": "docs/protocols/auditability_taxonomy.md",
+ "x3_report_sets": "not done (Kalyan's; being redone)",
+ "person_ratings": "not done",
+ "page_content_check": "not done (needs a person with the book)",
+ "modes": {
+  "off": {
+   "code_branch": "research/p1-expansion",
+   "code_commit": "81880cc533790c60813c7e3ee6ba023260d83623",
+   "pairs_resolved": 813,
+   "unresolved_rows": 69,
+   "outcomes": {
+    "C": 183,
+    "A": 535,
+    "D": 86,
+    "B": 9
+   },
+   "claims_total": 726,
+   "rule_claims": 105,
+   "provenance_rate_all_claims": {
+    "k": 711,
+    "n": 726,
+    "rate": 0.9793388429752066
+   },
+   "provenance_rate_rule_claims": {
+    "k": 90,
+    "n": 105,
+    "rate": 0.8571428571428571
+   },
+   "provenance_rate_documented_claims": {
+    "k": 621,
+    "n": 621,
+    "rate": 1.0
+   },
+   "citation_rate_rule_claims": {
+    "k": 105,
+    "n": 105,
+    "rate": 1.0
+   },
+   "tier_consistency_claims": {
+    "k": 726,
+    "n": 726,
+    "rate": 1.0
+   },
+   "tier_consistency_sections": {
+    "k": 95,
+    "n": 95,
+    "rate": 1.0
+   },
+   "categories": {
+    "tag_cannot_express": 162,
+    "unresolved_name": 69,
+    "premise_not_characterised": 19,
+    "wrong_enzyme": 5,
+    "no_premise": 2
+   },
+   "not_checkable_with_rule_claim": 28,
+   "claims_by_premise_source": {
+    "FDA": 99,
+    "Stockley": 64
+   },
+   "claims_failing": [
+    {
+     "pair": "Cyclosporine + Modafinil",
+     "kind": "rule",
+     "provenance": false,
+     "citation": true,
+     "tier": true
+    },
+    {
+     "pair": "Cyclosporine + Nefazodone",
+     "kind": "rule",
+     "provenance": false,
+     "citation": true,
+     "tier": true
+    },
+    {
+     "pair": "Cyclosporine + St. John's Wort",
+     "kind": "rule",
+     "provenance": false,
+     "citation": true,
+     "tier": true
+    },
+    {
+     "pair": "Fluvoxamine + Lidocaine",
+     "kind": "rule",
+     "provenance": false,
+     "citation": true,
+     "tier": true
+    },
+    {
+     "pair": "Erythromycin + Lidocaine",
+     "kind": "rule",
+     "provenance": false,
+     "citation": true,
+     "tier": true
+    },
+    {
+     "pair": "Caffeine + Thiabendazole",
+     "kind": "rule",
+     "provenance": false,
+     "citation": true,
+     "tier": true
+    },
+    {
+     "pair": "Phenytoin + Lidocaine",
+     "kind": "rule",
+     "provenance": false,
+     "citation": true,
+     "tier": true
+    },
+    {
+     "pair": "Lidocaine + Rifampin",
+     "kind": "rule",
+     "provenance": false,
+     "citation": true,
+     "tier": true
+    },
+    {
+     "pair": "Lidocaine + Amiodarone",
+     "kind": "rule",
+     "provenance": false,
+     "citation": true,
+     "tier": true
+    },
+    {
+     "pair": "Lidocaine + Itraconazole",
+     "kind": "rule",
+     "provenance": false,
+     "citation": true,
+     "tier": true
+    },
+    {
+     "pair": "Clozapine + Rifampin",
+     "kind": "rule",
+     "provenance": false,
+     "citation": true,
+     "tier": true
+    },
+    {
+     "pair": "Mexiletine + Rifampin",
+     "kind": "rule",
+     "provenance": false,
+     "citation": true,
+     "tier": true
+    },
+    {
+     "pair": "Tamoxifen + Rifampin",
+     "kind": "rule",
+     "provenance": false,
+     "citation": true,
+     "tier": true
+    },
+    {
+     "pair": "Risperidone + Rifampin",
+     "kind": "rule",
+     "provenance": false,
+     "citation": true,
+     "tier": true
+    },
+    {
+     "pair": "Rifampin + Propafenone",
+     "kind": "rule",
+     "provenance": false,
+     "citation": true,
+     "tier": true
+    }
+   ]
+  },
+  "on": {
+   "code_branch": "research/p1-expansion-wired",
+   "code_commit": "a34d44b796a9fe537bc07349e90be4d89c011ef1",
+   "pairs_resolved": 813,
+   "unresolved_rows": 69,
+   "outcomes": {
+    "C": 179,
+    "A": 535,
+    "D": 86,
+    "B": 13
+   },
+   "claims_total": 730,
+   "rule_claims": 109,
+   "provenance_rate_all_claims": {
+    "k": 715,
+    "n": 730,
+    "rate": 0.9794520547945206
+   },
+   "provenance_rate_rule_claims": {
+    "k": 94,
+    "n": 109,
+    "rate": 0.8623853211009175
+   },
+   "provenance_rate_documented_claims": {
+    "k": 621,
+    "n": 621,
+    "rate": 1.0
+   },
+   "citation_rate_rule_claims": {
+    "k": 109,
+    "n": 109,
+    "rate": 1.0
+   },
+   "tier_consistency_claims": {
+    "k": 730,
+    "n": 730,
+    "rate": 1.0
+   },
+   "tier_consistency_sections": {
+    "k": 99,
+    "n": 99,
+    "rate": 1.0
+   },
+   "categories": {
+    "tag_cannot_express": 158,
+    "unresolved_name": 69,
+    "premise_not_characterised": 16,
+    "wrong_enzyme": 5,
+    "no_premise": 2,
+    "gate_held_back": 3
+   },
+   "not_checkable_with_rule_claim": 32,
+   "claims_by_premise_source": {
+    "FDA": 103,
+    "Stockley": 64,
+    "predicted": 4
+   },
+   "claims_failing": [
+    {
+     "pair": "Cyclosporine + Modafinil",
+     "kind": "rule",
+     "provenance": false,
+     "citation": true,
+     "tier": true
+    },
+    {
+     "pair": "Cyclosporine + Nefazodone",
+     "kind": "rule",
+     "provenance": false,
+     "citation": true,
+     "tier": true
+    },
+    {
+     "pair": "Cyclosporine + St. John's Wort",
+     "kind": "rule",
+     "provenance": false,
+     "citation": true,
+     "tier": true
+    },
+    {
+     "pair": "Fluvoxamine + Lidocaine",
+     "kind": "rule",
+     "provenance": false,
+     "citation": true,
+     "tier": true
+    },
+    {
+     "pair": "Erythromycin + Lidocaine",
+     "kind": "rule",
+     "provenance": false,
+     "citation": true,
+     "tier": true
+    },
+    {
+     "pair": "Caffeine + Thiabendazole",
+     "kind": "rule",
+     "provenance": false,
+     "citation": true,
+     "tier": true
+    },
+    {
+     "pair": "Phenytoin + Lidocaine",
+     "kind": "rule",
+     "provenance": false,
+     "citation": true,
+     "tier": true
+    },
+    {
+     "pair": "Lidocaine + Rifampin",
+     "kind": "rule",
+     "provenance": false,
+     "citation": true,
+     "tier": true
+    },
+    {
+     "pair": "Lidocaine + Amiodarone",
+     "kind": "rule",
+     "provenance": false,
+     "citation": true,
+     "tier": true
+    },
+    {
+     "pair": "Lidocaine + Itraconazole",
+     "kind": "rule",
+     "provenance": false,
+     "citation": true,
+     "tier": true
+    },
+    {
+     "pair": "Clozapine + Rifampin",
+     "kind": "rule",
+     "provenance": false,
+     "citation": true,
+     "tier": true
+    },
+    {
+     "pair": "Mexiletine + Rifampin",
+     "kind": "rule",
+     "provenance": false,
+     "citation": true,
+     "tier": true
+    },
+    {
+     "pair": "Tamoxifen + Rifampin",
+     "kind": "rule",
+     "provenance": false,
+     "citation": true,
+     "tier": true
+    },
+    {
+     "pair": "Risperidone + Rifampin",
+     "kind": "rule",
+     "provenance": false,
+     "citation": true,
+     "tier": true
+    },
+    {
+     "pair": "Rifampin + Propafenone",
+     "kind": "rule",
+     "provenance": false,
+     "citation": true,
+     "tier": true
+    }
+   ]
+  }
+ }
+}

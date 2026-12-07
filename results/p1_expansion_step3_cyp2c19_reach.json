@@ -1,0 +1,4074 @@
+{
+  "label": "UNVALIDATED HYPOTHESES: the rules act on predicted premises; no interaction is claimed",
+  "enzyme": "cyp2c19",
+  "rule_value": "CYP2C19",
+  "model": "p1-expansion-cyp2c19-S0",
+  "gate_pass": true,
+  "n_characterised_drugs": 304,
+  "n_partners_with_independent_substrate_premise": 6,
+  "assessment_status_counts": {
+    "below_threshold": 659,
+    "accepted": 99,
+    "outside_domain": 345,
+    "seen_in_curated_export": 396,
+    "near_training_duplicate": 22,
+    "no_structure": 764
+  },
+  "n_accepted_predicted_claims": 99,
+  "undocumented_pairs_with_a_rule_on_this_enzyme_before": 55,
+  "candidate_undocumented_pairs": 289,
+  "new_pairs_after": 289,
+  "new_pairs_where_the_predicted_drug_was_not_characterised": 230,
+  "new_pairs_ddinter_covers_both": 289,
+  "new_pairs_by_rule": {
+    "R-007": 289
+  },
+  "new_pairs": [
+    {
+      "predicted_drug": "dk_ACGUYXCXAPNIKK-UHFFFAOYSA-N",
+      "partner": "dk_AAOVKJBEBIDNHE-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.8291878002443762,
+      "ddinter_covers_both": true,
+      "pair": [
+        "diazepam",
+        "hexachlorophene"
+      ]
+    },
+    {
+      "predicted_drug": "dk_BFPSDSIWYFKGBC-UHFFFAOYSA-N",
+      "partner": "dk_AAOVKJBEBIDNHE-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.8412693866161169,
+      "ddinter_covers_both": true,
+      "pair": [
+        "diazepam",
+        "chlorotrianisene"
+      ]
+    },
+    {
+      "predicted_drug": "dk_BGDKAVGWHJFAGW-UHFFFAOYSA-N",
+      "partner": "dk_AAOVKJBEBIDNHE-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7793927153942726,
+      "ddinter_covers_both": true,
+      "pair": [
+        "diazepam",
+        "tropicamide"
+      ]
+    },
+    {
+      "predicted_drug": "dk_CULUWZNBISUWAS-UHFFFAOYSA-N",
+      "partner": "dk_AAOVKJBEBIDNHE-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7372940018725039,
+      "ddinter_covers_both": true,
+      "pair": [
+        "diazepam",
+        "benznidazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_CYOHGALHFOKKQC-UHFFFAOYSA-N",
+      "partner": "dk_AAOVKJBEBIDNHE-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.516622776961275,
+      "ddinter_covers_both": true,
+      "pair": [
+        "diazepam",
+        "selumetinib"
+      ]
+    },
+    {
+      "predicted_drug": "dk_DDUHZTYCFQRHIY-RBHXEPJQSA-N",
+      "partner": "dk_AAOVKJBEBIDNHE-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.5445858033582959,
+      "ddinter_covers_both": true,
+      "pair": [
+        "diazepam",
+        "griseofulvin"
+      ]
+    },
+    {
+      "predicted_drug": "dk_DOBMPNYZJYQDGZ-UHFFFAOYSA-N",
+      "partner": "dk_AAOVKJBEBIDNHE-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.6921936585627546,
+      "ddinter_covers_both": true,
+      "pair": [
+        "diazepam",
+        "dicumarol"
+      ]
+    },
+    {
+      "predicted_drug": "dk_FSVJFNAIGNNGKK-UHFFFAOYSA-N",
+      "partner": "dk_AAOVKJBEBIDNHE-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.5539770533210853,
+      "ddinter_covers_both": true,
+      "pair": [
+        "diazepam",
+        "praziquantel"
+      ]
+    },
+    {
+      "predicted_drug": "dk_GHMLBKRAJCXXBS-UHFFFAOYSA-N",
+      "partner": "dk_AAOVKJBEBIDNHE-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.5951117215321434,
+      "ddinter_covers_both": true,
+      "pair": [
+        "diazepam",
+        "resorcinol"
+      ]
+    },
+    {
+      "predicted_drug": "dk_GKHIVNAUVKXIIY-UHFFFAOYSA-N",
+      "partner": "dk_AAOVKJBEBIDNHE-UHFFFAOYSA-N",
+      "x_was_characterised": true,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.5293287724084244,
+      "ddinter_covers_both": true,
+      "pair": [
+        "diazepam",
+        "belumosudil"
+      ]
+    },
+    {
+      "predicted_drug": "dk_GNBHRKFJIUUOQI-UHFFFAOYSA-N",
+      "partner": "dk_AAOVKJBEBIDNHE-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7374440730595165,
+      "ddinter_covers_both": true,
+      "pair": [
+        "diazepam",
+        "fluorescein"
+      ]
+    },
+    {
+      "predicted_drug": "dk_GQYIWUVLTXOXAJ-UHFFFAOYSA-N",
+      "partner": "dk_AAOVKJBEBIDNHE-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.6811768382581895,
+      "ddinter_covers_both": true,
+      "pair": [
+        "diazepam",
+        "lomustine"
+      ]
+    },
+    {
+      "predicted_drug": "dk_GYHCTFXIZSNGJT-UHFFFAOYSA-N",
+      "partner": "dk_AAOVKJBEBIDNHE-UHFFFAOYSA-N",
+      "x_was_characterised": true,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7939770439266262,
+      "ddinter_covers_both": true,
+      "pair": [
+        "diazepam",
+        "tolvaptan"
+      ]
+    },
+    {
+      "predicted_drug": "dk_IUVCFHHAEHNCFT-INIZCTEOSA-N",
+      "partner": "dk_AAOVKJBEBIDNHE-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.599076282651659,
+      "ddinter_covers_both": true,
+      "pair": [
+        "diazepam",
+        "umbralisib"
+      ]
+    },
+    {
+      "predicted_drug": "dk_JGWRKYUXBBNENE-UHFFFAOYSA-N",
+      "partner": "dk_AAOVKJBEBIDNHE-UHFFFAOYSA-N",
+      "x_was_characterised": true,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.6642245426625242,
+      "ddinter_covers_both": true,
+      "pair": [
+        "diazepam",
+        "pexidartinib"
+      ]
+    },
+    {
+      "predicted_drug": "dk_JWBOIMRXGHLCPP-UHFFFAOYSA-N",
+      "partner": "dk_AAOVKJBEBIDNHE-UHFFFAOYSA-N",
+      "x_was_characterised": true,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.9843574349224956,
+      "ddinter_covers_both": true,
+      "pair": [
+        "diazepam",
+        "mitotane"
+      ]
+    },
+    {
+      "predicted_drug": "dk_JWHAUXFOSRPERK-UHFFFAOYSA-N",
+      "partner": "dk_AAOVKJBEBIDNHE-UHFFFAOYSA-N",
+      "x_was_characterised": true,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.5789335399339576,
+      "ddinter_covers_both": true,
+      "pair": [
+        "diazepam",
+        "propafenone"
+      ]
+    },
+    {
+      "predicted_drug": "dk_KJFMBFZCATUALV-UHFFFAOYSA-N",
+      "partner": "dk_AAOVKJBEBIDNHE-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.6877572641979155,
+      "ddinter_covers_both": true,
+      "pair": [
+        "diazepam",
+        "phenolphthalein"
+      ]
+    },
+    {
+      "predicted_drug": "dk_LPAUOXUZGSBGDU-ULCCENQXSA-N",
+      "partner": "dk_AAOVKJBEBIDNHE-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.5686748263048428,
+      "ddinter_covers_both": true,
+      "pair": [
+        "diazepam",
+        "ponesimod"
+      ]
+    },
+    {
+      "predicted_drug": "dk_LUMKNAVTFCDUIE-VHXPQNKSSA-N",
+      "partner": "dk_AAOVKJBEBIDNHE-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.906042127562729,
+      "ddinter_covers_both": true,
+      "pair": [
+        "diazepam",
+        "ospemifene"
+      ]
+    },
+    {
+      "predicted_drug": "dk_MIWWSGDADVMLTG-UHFFFAOYSA-N",
+      "partner": "dk_AAOVKJBEBIDNHE-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.8273129284102436,
+      "ddinter_covers_both": true,
+      "pair": [
+        "diazepam",
+        "fexinidazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_MKXKFYHWDHIYRV-UHFFFAOYSA-N",
+      "partner": "dk_AAOVKJBEBIDNHE-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.5954217193919397,
+      "ddinter_covers_both": true,
+      "pair": [
+        "diazepam",
+        "flutamide"
+      ]
+    },
+    {
+      "predicted_drug": "dk_NQPDXQQQCQDHHW-UHFFFAOYSA-N",
+      "partner": "dk_AAOVKJBEBIDNHE-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.8893617766221343,
+      "ddinter_covers_both": true,
+      "pair": [
+        "diazepam",
+        "triclabendazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_OMPJBNCRMGITSC-UHFFFAOYSA-N",
+      "partner": "dk_AAOVKJBEBIDNHE-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.9237783262601388,
+      "ddinter_covers_both": true,
+      "pair": [
+        "diazepam",
+        "benzoyl peroxide"
+      ]
+    },
+    {
+      "predicted_drug": "dk_ONIQOQHATWINJY-UHFFFAOYSA-N",
+      "partner": "dk_AAOVKJBEBIDNHE-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.6183485034712486,
+      "ddinter_covers_both": true,
+      "pair": [
+        "diazepam",
+        "cabozantinib"
+      ]
+    },
+    {
+      "predicted_drug": "dk_OSWPMRLSEDHDFF-UHFFFAOYSA-N",
+      "partner": "dk_AAOVKJBEBIDNHE-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7108563685729072,
+      "ddinter_covers_both": true,
+      "pair": [
+        "diazepam",
+        "methyl salicylate"
+      ]
+    },
+    {
+      "predicted_drug": "dk_OUBCNLGXQFSTLU-UHFFFAOYSA-N",
+      "partner": "dk_AAOVKJBEBIDNHE-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.5286734168811084,
+      "ddinter_covers_both": true,
+      "pair": [
+        "diazepam",
+        "nitisinone"
+      ]
+    },
+    {
+      "predicted_drug": "dk_PJHKBYALYHRYSK-UHFFFAOYSA-N",
+      "partner": "dk_AAOVKJBEBIDNHE-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.8379850123064407,
+      "ddinter_covers_both": true,
+      "pair": [
+        "diazepam",
+        "triheptanoin"
+      ]
+    },
+    {
+      "predicted_drug": "dk_PWZUUYSISTUNDW-VAFBSOEGSA-N",
+      "partner": "dk_AAOVKJBEBIDNHE-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.59431991000705,
+      "ddinter_covers_both": true,
+      "pair": [
+        "diazepam",
+        "quinestrol"
+      ]
+    },
+    {
+      "predicted_drug": "dk_QXHHHPZILQDDPS-UHFFFAOYSA-N",
+      "partner": "dk_AAOVKJBEBIDNHE-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.9845491719303774,
+      "ddinter_covers_both": true,
+      "pair": [
+        "diazepam",
+        "tioconazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_QXKHYNVANLEOEG-UHFFFAOYSA-N",
+      "partner": "dk_AAOVKJBEBIDNHE-UHFFFAOYSA-N",
+      "x_was_characterised": true,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7225187574006326,
+      "ddinter_covers_both": true,
+      "pair": [
+        "diazepam",
+        "methoxsalen"
+      ]
+    },
+    {
+      "predicted_drug": "dk_QXWZQTURMXZVHJ-UHFFFAOYSA-N",
+      "partner": "dk_AAOVKJBEBIDNHE-UHFFFAOYSA-N",
+      "x_was_characterised": true,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.5281546635685828,
+      "ddinter_covers_both": true,
+      "pair": [
+        "diazepam",
+        "selexipag"
+      ]
+    },
+    {
+      "predicted_drug": "dk_RGLYKWWBQGJZGM-ISLYRVAYSA-N",
+      "partner": "dk_AAOVKJBEBIDNHE-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7067334211517668,
+      "ddinter_covers_both": true,
+      "pair": [
+        "diazepam",
+        "diethylstilbestrol"
+      ]
+    },
+    {
+      "predicted_drug": "dk_RITAVMQDGBJQJZ-FMIVXFBMSA-N",
+      "partner": "dk_AAOVKJBEBIDNHE-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.58318160663556,
+      "ddinter_covers_both": true,
+      "pair": [
+        "diazepam",
+        "axitinib"
+      ]
+    },
+    {
+      "predicted_drug": "dk_VYMDGNCVAMGZFE-UHFFFAOYSA-N",
+      "partner": "dk_AAOVKJBEBIDNHE-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.8729208688696843,
+      "ddinter_covers_both": true,
+      "pair": [
+        "diazepam",
+        "phenylbutazone"
+      ]
+    },
+    {
+      "predicted_drug": "dk_WJCNZQLZVWNLKY-UHFFFAOYSA-N",
+      "partner": "dk_AAOVKJBEBIDNHE-UHFFFAOYSA-N",
+      "x_was_characterised": true,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7020274649799468,
+      "ddinter_covers_both": true,
+      "pair": [
+        "diazepam",
+        "thiabendazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_XQYZDYMELSJDRZ-UHFFFAOYSA-N",
+      "partner": "dk_AAOVKJBEBIDNHE-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7181958804166514,
+      "ddinter_covers_both": true,
+      "pair": [
+        "diazepam",
+        "papaverine"
+      ]
+    },
+    {
+      "predicted_drug": "dk_XRCFXMGQEVUZFC-UHFFFAOYSA-N",
+      "partner": "dk_AAOVKJBEBIDNHE-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.6051664599104557,
+      "ddinter_covers_both": true,
+      "pair": [
+        "diazepam",
+        "anisindione"
+      ]
+    },
+    {
+      "predicted_drug": "dk_YKPUWZUDDOIDPM-SOFGYWHQSA-N",
+      "partner": "dk_AAOVKJBEBIDNHE-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.5236177254724647,
+      "ddinter_covers_both": true,
+      "pair": [
+        "diazepam",
+        "capsaicin"
+      ]
+    },
+    {
+      "predicted_drug": "dk_YQNWZWMKLDQSAC-UHFFFAOYSA-N",
+      "partner": "dk_AAOVKJBEBIDNHE-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.8222262499189925,
+      "ddinter_covers_both": true,
+      "pair": [
+        "diazepam",
+        "vortioxetine"
+      ]
+    },
+    {
+      "predicted_drug": "dk_YQZNKYXGZSVEHI-VXKWHMMOSA-N",
+      "partner": "dk_AAOVKJBEBIDNHE-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.681080620568069,
+      "ddinter_covers_both": true,
+      "pair": [
+        "diazepam",
+        "melphalan flufenamide"
+      ]
+    },
+    {
+      "predicted_drug": "dk_ZPXSCAKFGYXMGA-UHFFFAOYSA-N",
+      "partner": "dk_AAOVKJBEBIDNHE-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.702880103411374,
+      "ddinter_covers_both": true,
+      "pair": [
+        "diazepam",
+        "mazindol"
+      ]
+    },
+    {
+      "predicted_drug": "dk_ZQBAKBUEJOMQEX-UHFFFAOYSA-N",
+      "partner": "dk_AAOVKJBEBIDNHE-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.8720458891620635,
+      "ddinter_covers_both": true,
+      "pair": [
+        "diazepam",
+        "phenyl salicylate"
+      ]
+    },
+    {
+      "predicted_drug": "dk_ZSDBFLMJVAGKOU-UHFFFAOYSA-N",
+      "partner": "dk_AAOVKJBEBIDNHE-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.9711318138043347,
+      "ddinter_covers_both": true,
+      "pair": [
+        "diazepam",
+        "glycerol phenylbutyrate"
+      ]
+    },
+    {
+      "predicted_drug": "dk_ACGUYXCXAPNIKK-UHFFFAOYSA-N",
+      "partner": "dk_BCEHBSKCWLPMDN-MGPLVRAMSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.8291878002443762,
+      "ddinter_covers_both": true,
+      "pair": [
+        "hexachlorophene",
+        "voriconazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_ACGUYXCXAPNIKK-UHFFFAOYSA-N",
+      "partner": "dk_GMHKMTDVRCWUDX-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.8291878002443762,
+      "ddinter_covers_both": true,
+      "pair": [
+        "hexachlorophene",
+        "mephenytoin"
+      ]
+    },
+    {
+      "predicted_drug": "dk_ACGUYXCXAPNIKK-UHFFFAOYSA-N",
+      "partner": "dk_MJIHNNLFOKEZEW-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.8291878002443762,
+      "ddinter_covers_both": true,
+      "pair": [
+        "hexachlorophene",
+        "lansoprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_ACGUYXCXAPNIKK-UHFFFAOYSA-N",
+      "partner": "dk_SUBDBMMJDZJVOS-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.8291878002443762,
+      "ddinter_covers_both": true,
+      "pair": [
+        "hexachlorophene",
+        "omeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_ACGUYXCXAPNIKK-UHFFFAOYSA-N",
+      "partner": "dk_YREYEVIYCVEVJK-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.8291878002443762,
+      "ddinter_covers_both": true,
+      "pair": [
+        "hexachlorophene",
+        "rabeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_ADIMAYPTOBDMTL-UHFFFAOYSA-N",
+      "partner": "dk_BCEHBSKCWLPMDN-MGPLVRAMSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7306262113745104,
+      "ddinter_covers_both": true,
+      "pair": [
+        "oxazepam",
+        "voriconazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_BGDKAVGWHJFAGW-UHFFFAOYSA-N",
+      "partner": "dk_BCEHBSKCWLPMDN-MGPLVRAMSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7793927153942726,
+      "ddinter_covers_both": true,
+      "pair": [
+        "voriconazole",
+        "tropicamide"
+      ]
+    },
+    {
+      "predicted_drug": "dk_CULUWZNBISUWAS-UHFFFAOYSA-N",
+      "partner": "dk_BCEHBSKCWLPMDN-MGPLVRAMSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7372940018725039,
+      "ddinter_covers_both": true,
+      "pair": [
+        "voriconazole",
+        "benznidazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_CYHWMBVXXDIZNZ-KRWDZBQOSA-N",
+      "partner": "dk_BCEHBSKCWLPMDN-MGPLVRAMSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.5465375221107396,
+      "ddinter_covers_both": true,
+      "pair": [
+        "voriconazole",
+        "remimazolam"
+      ]
+    },
+    {
+      "predicted_drug": "dk_CYQFCXCEBYINGO-IAGOWNOFSA-N",
+      "partner": "dk_BCEHBSKCWLPMDN-MGPLVRAMSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.5826591352014232,
+      "ddinter_covers_both": true,
+      "pair": [
+        "voriconazole",
+        "dronabinol"
+      ]
+    },
+    {
+      "predicted_drug": "dk_DOMXUEMWDBAQBQ-WEVVVXLNSA-N",
+      "partner": "dk_BCEHBSKCWLPMDN-MGPLVRAMSA-N",
+      "x_was_characterised": true,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.6087041149962858,
+      "ddinter_covers_both": true,
+      "pair": [
+        "voriconazole",
+        "terbinafine"
+      ]
+    },
+    {
+      "predicted_drug": "dk_DOUYETYNHWVLEO-UHFFFAOYSA-N",
+      "partner": "dk_BCEHBSKCWLPMDN-MGPLVRAMSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.510357934869266,
+      "ddinter_covers_both": true,
+      "pair": [
+        "voriconazole",
+        "imiquimod"
+      ]
+    },
+    {
+      "predicted_drug": "dk_FSVJFNAIGNNGKK-UHFFFAOYSA-N",
+      "partner": "dk_BCEHBSKCWLPMDN-MGPLVRAMSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.5539770533210853,
+      "ddinter_covers_both": true,
+      "pair": [
+        "voriconazole",
+        "praziquantel"
+      ]
+    },
+    {
+      "predicted_drug": "dk_GHMLBKRAJCXXBS-UHFFFAOYSA-N",
+      "partner": "dk_BCEHBSKCWLPMDN-MGPLVRAMSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.5951117215321434,
+      "ddinter_covers_both": true,
+      "pair": [
+        "voriconazole",
+        "resorcinol"
+      ]
+    },
+    {
+      "predicted_drug": "dk_GKHIVNAUVKXIIY-UHFFFAOYSA-N",
+      "partner": "dk_BCEHBSKCWLPMDN-MGPLVRAMSA-N",
+      "x_was_characterised": true,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.5293287724084244,
+      "ddinter_covers_both": true,
+      "pair": [
+        "voriconazole",
+        "belumosudil"
+      ]
+    },
+    {
+      "predicted_drug": "dk_GNBHRKFJIUUOQI-UHFFFAOYSA-N",
+      "partner": "dk_BCEHBSKCWLPMDN-MGPLVRAMSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7374440730595165,
+      "ddinter_covers_both": true,
+      "pair": [
+        "voriconazole",
+        "fluorescein"
+      ]
+    },
+    {
+      "predicted_drug": "dk_GQYIWUVLTXOXAJ-UHFFFAOYSA-N",
+      "partner": "dk_BCEHBSKCWLPMDN-MGPLVRAMSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.6811768382581895,
+      "ddinter_covers_both": true,
+      "pair": [
+        "voriconazole",
+        "lomustine"
+      ]
+    },
+    {
+      "predicted_drug": "dk_IMWZZHHPURKASS-UHFFFAOYSA-N",
+      "partner": "dk_BCEHBSKCWLPMDN-MGPLVRAMSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.6349885816574654,
+      "ddinter_covers_both": true,
+      "pair": [
+        "voriconazole",
+        "metaxalone"
+      ]
+    },
+    {
+      "predicted_drug": "dk_IUVCFHHAEHNCFT-INIZCTEOSA-N",
+      "partner": "dk_BCEHBSKCWLPMDN-MGPLVRAMSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.599076282651659,
+      "ddinter_covers_both": true,
+      "pair": [
+        "voriconazole",
+        "umbralisib"
+      ]
+    },
+    {
+      "predicted_drug": "dk_JAUOIFJMECXRGI-UHFFFAOYSA-N",
+      "partner": "dk_BCEHBSKCWLPMDN-MGPLVRAMSA-N",
+      "x_was_characterised": true,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.5046984672239874,
+      "ddinter_covers_both": true,
+      "pair": [
+        "voriconazole",
+        "desloratadine"
+      ]
+    },
+    {
+      "predicted_drug": "dk_KJONHKAYOJNZEC-UHFFFAOYSA-N",
+      "partner": "dk_BCEHBSKCWLPMDN-MGPLVRAMSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.671818743340305,
+      "ddinter_covers_both": true,
+      "pair": [
+        "voriconazole",
+        "nitrazepam"
+      ]
+    },
+    {
+      "predicted_drug": "dk_KPBZROQVTHLCDU-UHFFFAOYSA-N",
+      "partner": "dk_BCEHBSKCWLPMDN-MGPLVRAMSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.8732649538512062,
+      "ddinter_covers_both": true,
+      "pair": [
+        "voriconazole",
+        "clevidipine"
+      ]
+    },
+    {
+      "predicted_drug": "dk_MIQPIUSUKVNLNT-UHFFFAOYSA-N",
+      "partner": "dk_BCEHBSKCWLPMDN-MGPLVRAMSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.5551645534457227,
+      "ddinter_covers_both": true,
+      "pair": [
+        "voriconazole",
+        "tolcapone"
+      ]
+    },
+    {
+      "predicted_drug": "dk_OCJYIGYOJCODJL-UHFFFAOYSA-N",
+      "partner": "dk_BCEHBSKCWLPMDN-MGPLVRAMSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.6565908027813483,
+      "ddinter_covers_both": true,
+      "pair": [
+        "voriconazole",
+        "meclizine"
+      ]
+    },
+    {
+      "predicted_drug": "dk_OGHNVEJMJSYVRP-UHFFFAOYSA-N",
+      "partner": "dk_BCEHBSKCWLPMDN-MGPLVRAMSA-N",
+      "x_was_characterised": true,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.5080546689134319,
+      "ddinter_covers_both": true,
+      "pair": [
+        "voriconazole",
+        "carvedilol"
+      ]
+    },
+    {
+      "predicted_drug": "dk_OMPJBNCRMGITSC-UHFFFAOYSA-N",
+      "partner": "dk_BCEHBSKCWLPMDN-MGPLVRAMSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.9237783262601388,
+      "ddinter_covers_both": true,
+      "pair": [
+        "voriconazole",
+        "benzoyl peroxide"
+      ]
+    },
+    {
+      "predicted_drug": "dk_OSWPMRLSEDHDFF-UHFFFAOYSA-N",
+      "partner": "dk_BCEHBSKCWLPMDN-MGPLVRAMSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7108563685729072,
+      "ddinter_covers_both": true,
+      "pair": [
+        "voriconazole",
+        "methyl salicylate"
+      ]
+    },
+    {
+      "predicted_drug": "dk_PJHKBYALYHRYSK-UHFFFAOYSA-N",
+      "partner": "dk_BCEHBSKCWLPMDN-MGPLVRAMSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.8379850123064407,
+      "ddinter_covers_both": true,
+      "pair": [
+        "voriconazole",
+        "triheptanoin"
+      ]
+    },
+    {
+      "predicted_drug": "dk_QXHHHPZILQDDPS-UHFFFAOYSA-N",
+      "partner": "dk_BCEHBSKCWLPMDN-MGPLVRAMSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.9845491719303774,
+      "ddinter_covers_both": true,
+      "pair": [
+        "voriconazole",
+        "tioconazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_QXWZQTURMXZVHJ-UHFFFAOYSA-N",
+      "partner": "dk_BCEHBSKCWLPMDN-MGPLVRAMSA-N",
+      "x_was_characterised": true,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.5281546635685828,
+      "ddinter_covers_both": true,
+      "pair": [
+        "voriconazole",
+        "selexipag"
+      ]
+    },
+    {
+      "predicted_drug": "dk_RZJQGNCSTQAWON-UHFFFAOYSA-N",
+      "partner": "dk_BCEHBSKCWLPMDN-MGPLVRAMSA-N",
+      "x_was_characterised": true,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7388200170053485,
+      "ddinter_covers_both": true,
+      "pair": [
+        "voriconazole",
+        "rofecoxib"
+      ]
+    },
+    {
+      "predicted_drug": "dk_SEQDDYPDSLOBDC-UHFFFAOYSA-N",
+      "partner": "dk_BCEHBSKCWLPMDN-MGPLVRAMSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7674161449279953,
+      "ddinter_covers_both": true,
+      "pair": [
+        "voriconazole",
+        "temazepam"
+      ]
+    },
+    {
+      "predicted_drug": "dk_VYMDGNCVAMGZFE-UHFFFAOYSA-N",
+      "partner": "dk_BCEHBSKCWLPMDN-MGPLVRAMSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.8729208688696843,
+      "ddinter_covers_both": true,
+      "pair": [
+        "voriconazole",
+        "phenylbutazone"
+      ]
+    },
+    {
+      "predicted_drug": "dk_WJCNZQLZVWNLKY-UHFFFAOYSA-N",
+      "partner": "dk_BCEHBSKCWLPMDN-MGPLVRAMSA-N",
+      "x_was_characterised": true,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7020274649799468,
+      "ddinter_covers_both": true,
+      "pair": [
+        "voriconazole",
+        "thiabendazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_XJGVXQDUIWGIRW-UHFFFAOYSA-N",
+      "partner": "dk_BCEHBSKCWLPMDN-MGPLVRAMSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.6472708373181835,
+      "ddinter_covers_both": true,
+      "pair": [
+        "voriconazole",
+        "loxapine"
+      ]
+    },
+    {
+      "predicted_drug": "dk_YKPUWZUDDOIDPM-SOFGYWHQSA-N",
+      "partner": "dk_BCEHBSKCWLPMDN-MGPLVRAMSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.5236177254724647,
+      "ddinter_covers_both": true,
+      "pair": [
+        "voriconazole",
+        "capsaicin"
+      ]
+    },
+    {
+      "predicted_drug": "dk_YQNWZWMKLDQSAC-UHFFFAOYSA-N",
+      "partner": "dk_BCEHBSKCWLPMDN-MGPLVRAMSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.8222262499189925,
+      "ddinter_covers_both": true,
+      "pair": [
+        "voriconazole",
+        "vortioxetine"
+      ]
+    },
+    {
+      "predicted_drug": "dk_YQZNKYXGZSVEHI-VXKWHMMOSA-N",
+      "partner": "dk_BCEHBSKCWLPMDN-MGPLVRAMSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.681080620568069,
+      "ddinter_covers_both": true,
+      "pair": [
+        "voriconazole",
+        "melphalan flufenamide"
+      ]
+    },
+    {
+      "predicted_drug": "dk_ZPXSCAKFGYXMGA-UHFFFAOYSA-N",
+      "partner": "dk_BCEHBSKCWLPMDN-MGPLVRAMSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.702880103411374,
+      "ddinter_covers_both": true,
+      "pair": [
+        "voriconazole",
+        "mazindol"
+      ]
+    },
+    {
+      "predicted_drug": "dk_ZQBAKBUEJOMQEX-UHFFFAOYSA-N",
+      "partner": "dk_BCEHBSKCWLPMDN-MGPLVRAMSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.8720458891620635,
+      "ddinter_covers_both": true,
+      "pair": [
+        "voriconazole",
+        "phenyl salicylate"
+      ]
+    },
+    {
+      "predicted_drug": "dk_ZSDBFLMJVAGKOU-UHFFFAOYSA-N",
+      "partner": "dk_BCEHBSKCWLPMDN-MGPLVRAMSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.9711318138043347,
+      "ddinter_covers_both": true,
+      "pair": [
+        "voriconazole",
+        "glycerol phenylbutyrate"
+      ]
+    },
+    {
+      "predicted_drug": "dk_BCFGMOOMADDAQU-UHFFFAOYSA-N",
+      "partner": "dk_GMHKMTDVRCWUDX-UHFFFAOYSA-N",
+      "x_was_characterised": true,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.6514225441660481,
+      "ddinter_covers_both": true,
+      "pair": [
+        "lapatinib",
+        "mephenytoin"
+      ]
+    },
+    {
+      "predicted_drug": "dk_BFPSDSIWYFKGBC-UHFFFAOYSA-N",
+      "partner": "dk_GMHKMTDVRCWUDX-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.8412693866161169,
+      "ddinter_covers_both": true,
+      "pair": [
+        "chlorotrianisene",
+        "mephenytoin"
+      ]
+    },
+    {
+      "predicted_drug": "dk_BFPSDSIWYFKGBC-UHFFFAOYSA-N",
+      "partner": "dk_MJIHNNLFOKEZEW-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.8412693866161169,
+      "ddinter_covers_both": true,
+      "pair": [
+        "chlorotrianisene",
+        "lansoprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_BFPSDSIWYFKGBC-UHFFFAOYSA-N",
+      "partner": "dk_SUBDBMMJDZJVOS-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.8412693866161169,
+      "ddinter_covers_both": true,
+      "pair": [
+        "chlorotrianisene",
+        "omeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_BFPSDSIWYFKGBC-UHFFFAOYSA-N",
+      "partner": "dk_YREYEVIYCVEVJK-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.8412693866161169,
+      "ddinter_covers_both": true,
+      "pair": [
+        "chlorotrianisene",
+        "rabeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_BGDKAVGWHJFAGW-UHFFFAOYSA-N",
+      "partner": "dk_GMHKMTDVRCWUDX-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7793927153942726,
+      "ddinter_covers_both": true,
+      "pair": [
+        "tropicamide",
+        "mephenytoin"
+      ]
+    },
+    {
+      "predicted_drug": "dk_BGDKAVGWHJFAGW-UHFFFAOYSA-N",
+      "partner": "dk_MJIHNNLFOKEZEW-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7793927153942726,
+      "ddinter_covers_both": true,
+      "pair": [
+        "tropicamide",
+        "lansoprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_BGDKAVGWHJFAGW-UHFFFAOYSA-N",
+      "partner": "dk_SUBDBMMJDZJVOS-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7793927153942726,
+      "ddinter_covers_both": true,
+      "pair": [
+        "tropicamide",
+        "omeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_BGDKAVGWHJFAGW-UHFFFAOYSA-N",
+      "partner": "dk_YREYEVIYCVEVJK-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7793927153942726,
+      "ddinter_covers_both": true,
+      "pair": [
+        "tropicamide",
+        "rabeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_BUCORZSTKDOEKQ-UHFFFAOYSA-N",
+      "partner": "dk_YREYEVIYCVEVJK-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7505234980172044,
+      "ddinter_covers_both": true,
+      "pair": [
+        "chlordiazepoxide",
+        "rabeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_CULUWZNBISUWAS-UHFFFAOYSA-N",
+      "partner": "dk_GMHKMTDVRCWUDX-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7372940018725039,
+      "ddinter_covers_both": true,
+      "pair": [
+        "benznidazole",
+        "mephenytoin"
+      ]
+    },
+    {
+      "predicted_drug": "dk_CULUWZNBISUWAS-UHFFFAOYSA-N",
+      "partner": "dk_MJIHNNLFOKEZEW-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7372940018725039,
+      "ddinter_covers_both": true,
+      "pair": [
+        "benznidazole",
+        "lansoprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_CULUWZNBISUWAS-UHFFFAOYSA-N",
+      "partner": "dk_SUBDBMMJDZJVOS-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7372940018725039,
+      "ddinter_covers_both": true,
+      "pair": [
+        "benznidazole",
+        "omeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_CULUWZNBISUWAS-UHFFFAOYSA-N",
+      "partner": "dk_YREYEVIYCVEVJK-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7372940018725039,
+      "ddinter_covers_both": true,
+      "pair": [
+        "benznidazole",
+        "rabeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_CXOXHMZGEKVPMT-UHFFFAOYSA-N",
+      "partner": "dk_YREYEVIYCVEVJK-UHFFFAOYSA-N",
+      "x_was_characterised": true,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.6969659742691205,
+      "ddinter_covers_both": true,
+      "pair": [
+        "clobazam",
+        "rabeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_CYHWMBVXXDIZNZ-KRWDZBQOSA-N",
+      "partner": "dk_MJIHNNLFOKEZEW-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.5465375221107396,
+      "ddinter_covers_both": true,
+      "pair": [
+        "remimazolam",
+        "lansoprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_CYHWMBVXXDIZNZ-KRWDZBQOSA-N",
+      "partner": "dk_SUBDBMMJDZJVOS-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.5465375221107396,
+      "ddinter_covers_both": true,
+      "pair": [
+        "remimazolam",
+        "omeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_CYHWMBVXXDIZNZ-KRWDZBQOSA-N",
+      "partner": "dk_YREYEVIYCVEVJK-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.5465375221107396,
+      "ddinter_covers_both": true,
+      "pair": [
+        "remimazolam",
+        "rabeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_CYOHGALHFOKKQC-UHFFFAOYSA-N",
+      "partner": "dk_GMHKMTDVRCWUDX-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.516622776961275,
+      "ddinter_covers_both": true,
+      "pair": [
+        "selumetinib",
+        "mephenytoin"
+      ]
+    },
+    {
+      "predicted_drug": "dk_CYOHGALHFOKKQC-UHFFFAOYSA-N",
+      "partner": "dk_YREYEVIYCVEVJK-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.516622776961275,
+      "ddinter_covers_both": true,
+      "pair": [
+        "selumetinib",
+        "rabeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_CYQFCXCEBYINGO-IAGOWNOFSA-N",
+      "partner": "dk_MJIHNNLFOKEZEW-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.5826591352014232,
+      "ddinter_covers_both": true,
+      "pair": [
+        "dronabinol",
+        "lansoprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_CYQFCXCEBYINGO-IAGOWNOFSA-N",
+      "partner": "dk_SUBDBMMJDZJVOS-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.5826591352014232,
+      "ddinter_covers_both": true,
+      "pair": [
+        "dronabinol",
+        "omeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_CYQFCXCEBYINGO-IAGOWNOFSA-N",
+      "partner": "dk_YREYEVIYCVEVJK-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.5826591352014232,
+      "ddinter_covers_both": true,
+      "pair": [
+        "dronabinol",
+        "rabeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_DDLIGBOFAVUZHB-UHFFFAOYSA-N",
+      "partner": "dk_YREYEVIYCVEVJK-UHFFFAOYSA-N",
+      "x_was_characterised": true,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7606396179118047,
+      "ddinter_covers_both": true,
+      "pair": [
+        "midazolam",
+        "rabeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_DDUHZTYCFQRHIY-RBHXEPJQSA-N",
+      "partner": "dk_GMHKMTDVRCWUDX-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.5445858033582959,
+      "ddinter_covers_both": true,
+      "pair": [
+        "griseofulvin",
+        "mephenytoin"
+      ]
+    },
+    {
+      "predicted_drug": "dk_DDUHZTYCFQRHIY-RBHXEPJQSA-N",
+      "partner": "dk_MJIHNNLFOKEZEW-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.5445858033582959,
+      "ddinter_covers_both": true,
+      "pair": [
+        "griseofulvin",
+        "lansoprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_DDUHZTYCFQRHIY-RBHXEPJQSA-N",
+      "partner": "dk_SUBDBMMJDZJVOS-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.5445858033582959,
+      "ddinter_covers_both": true,
+      "pair": [
+        "griseofulvin",
+        "omeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_DDUHZTYCFQRHIY-RBHXEPJQSA-N",
+      "partner": "dk_YREYEVIYCVEVJK-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.5445858033582959,
+      "ddinter_covers_both": true,
+      "pair": [
+        "griseofulvin",
+        "rabeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_DOMXUEMWDBAQBQ-WEVVVXLNSA-N",
+      "partner": "dk_GMHKMTDVRCWUDX-UHFFFAOYSA-N",
+      "x_was_characterised": true,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.6087041149962858,
+      "ddinter_covers_both": true,
+      "pair": [
+        "terbinafine",
+        "mephenytoin"
+      ]
+    },
+    {
+      "predicted_drug": "dk_DOUYETYNHWVLEO-UHFFFAOYSA-N",
+      "partner": "dk_GMHKMTDVRCWUDX-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.510357934869266,
+      "ddinter_covers_both": true,
+      "pair": [
+        "imiquimod",
+        "mephenytoin"
+      ]
+    },
+    {
+      "predicted_drug": "dk_DOUYETYNHWVLEO-UHFFFAOYSA-N",
+      "partner": "dk_YREYEVIYCVEVJK-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.510357934869266,
+      "ddinter_covers_both": true,
+      "pair": [
+        "imiquimod",
+        "rabeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_FSVJFNAIGNNGKK-UHFFFAOYSA-N",
+      "partner": "dk_GMHKMTDVRCWUDX-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.5539770533210853,
+      "ddinter_covers_both": true,
+      "pair": [
+        "praziquantel",
+        "mephenytoin"
+      ]
+    },
+    {
+      "predicted_drug": "dk_FSVJFNAIGNNGKK-UHFFFAOYSA-N",
+      "partner": "dk_MJIHNNLFOKEZEW-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.5539770533210853,
+      "ddinter_covers_both": true,
+      "pair": [
+        "praziquantel",
+        "lansoprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_FSVJFNAIGNNGKK-UHFFFAOYSA-N",
+      "partner": "dk_SUBDBMMJDZJVOS-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.5539770533210853,
+      "ddinter_covers_both": true,
+      "pair": [
+        "praziquantel",
+        "omeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_FSVJFNAIGNNGKK-UHFFFAOYSA-N",
+      "partner": "dk_YREYEVIYCVEVJK-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.5539770533210853,
+      "ddinter_covers_both": true,
+      "pair": [
+        "praziquantel",
+        "rabeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_GHMLBKRAJCXXBS-UHFFFAOYSA-N",
+      "partner": "dk_GMHKMTDVRCWUDX-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.5951117215321434,
+      "ddinter_covers_both": true,
+      "pair": [
+        "resorcinol",
+        "mephenytoin"
+      ]
+    },
+    {
+      "predicted_drug": "dk_GHMLBKRAJCXXBS-UHFFFAOYSA-N",
+      "partner": "dk_MJIHNNLFOKEZEW-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.5951117215321434,
+      "ddinter_covers_both": true,
+      "pair": [
+        "resorcinol",
+        "lansoprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_GHMLBKRAJCXXBS-UHFFFAOYSA-N",
+      "partner": "dk_SUBDBMMJDZJVOS-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.5951117215321434,
+      "ddinter_covers_both": true,
+      "pair": [
+        "resorcinol",
+        "omeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_GHMLBKRAJCXXBS-UHFFFAOYSA-N",
+      "partner": "dk_YREYEVIYCVEVJK-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.5951117215321434,
+      "ddinter_covers_both": true,
+      "pair": [
+        "resorcinol",
+        "rabeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_GJPICJJJRGTNOD-UHFFFAOYSA-N",
+      "partner": "dk_GMHKMTDVRCWUDX-UHFFFAOYSA-N",
+      "x_was_characterised": true,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.5248865179523347,
+      "ddinter_covers_both": true,
+      "pair": [
+        "bosentan",
+        "mephenytoin"
+      ]
+    },
+    {
+      "predicted_drug": "dk_GKHIVNAUVKXIIY-UHFFFAOYSA-N",
+      "partner": "dk_GMHKMTDVRCWUDX-UHFFFAOYSA-N",
+      "x_was_characterised": true,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.5293287724084244,
+      "ddinter_covers_both": true,
+      "pair": [
+        "belumosudil",
+        "mephenytoin"
+      ]
+    },
+    {
+      "predicted_drug": "dk_GKTWGGQPFAXNFI-HNNXBMFYSA-N",
+      "partner": "dk_GMHKMTDVRCWUDX-UHFFFAOYSA-N",
+      "x_was_characterised": true,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.9134059659763731,
+      "ddinter_covers_both": true,
+      "pair": [
+        "clopidogrel",
+        "mephenytoin"
+      ]
+    },
+    {
+      "predicted_drug": "dk_GNBHRKFJIUUOQI-UHFFFAOYSA-N",
+      "partner": "dk_GMHKMTDVRCWUDX-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7374440730595165,
+      "ddinter_covers_both": true,
+      "pair": [
+        "mephenytoin",
+        "fluorescein"
+      ]
+    },
+    {
+      "predicted_drug": "dk_GQYIWUVLTXOXAJ-UHFFFAOYSA-N",
+      "partner": "dk_GMHKMTDVRCWUDX-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.6811768382581895,
+      "ddinter_covers_both": true,
+      "pair": [
+        "mephenytoin",
+        "lomustine"
+      ]
+    },
+    {
+      "predicted_drug": "dk_GYHCTFXIZSNGJT-UHFFFAOYSA-N",
+      "partner": "dk_GMHKMTDVRCWUDX-UHFFFAOYSA-N",
+      "x_was_characterised": true,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7939770439266262,
+      "ddinter_covers_both": true,
+      "pair": [
+        "mephenytoin",
+        "tolvaptan"
+      ]
+    },
+    {
+      "predicted_drug": "dk_HYAFETHFCAUJAY-UHFFFAOYSA-N",
+      "partner": "dk_GMHKMTDVRCWUDX-UHFFFAOYSA-N",
+      "x_was_characterised": true,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7885713343659574,
+      "ddinter_covers_both": true,
+      "pair": [
+        "mephenytoin",
+        "pioglitazone"
+      ]
+    },
+    {
+      "predicted_drug": "dk_IUVCFHHAEHNCFT-INIZCTEOSA-N",
+      "partner": "dk_GMHKMTDVRCWUDX-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.599076282651659,
+      "ddinter_covers_both": true,
+      "pair": [
+        "mephenytoin",
+        "umbralisib"
+      ]
+    },
+    {
+      "predicted_drug": "dk_JAUOIFJMECXRGI-UHFFFAOYSA-N",
+      "partner": "dk_GMHKMTDVRCWUDX-UHFFFAOYSA-N",
+      "x_was_characterised": true,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.5046984672239874,
+      "ddinter_covers_both": true,
+      "pair": [
+        "mephenytoin",
+        "desloratadine"
+      ]
+    },
+    {
+      "predicted_drug": "dk_JWHAUXFOSRPERK-UHFFFAOYSA-N",
+      "partner": "dk_GMHKMTDVRCWUDX-UHFFFAOYSA-N",
+      "x_was_characterised": true,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.5789335399339576,
+      "ddinter_covers_both": true,
+      "pair": [
+        "mephenytoin",
+        "propafenone"
+      ]
+    },
+    {
+      "predicted_drug": "dk_KJFMBFZCATUALV-UHFFFAOYSA-N",
+      "partner": "dk_GMHKMTDVRCWUDX-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.6877572641979155,
+      "ddinter_covers_both": true,
+      "pair": [
+        "mephenytoin",
+        "phenolphthalein"
+      ]
+    },
+    {
+      "predicted_drug": "dk_KJONHKAYOJNZEC-UHFFFAOYSA-N",
+      "partner": "dk_GMHKMTDVRCWUDX-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.671818743340305,
+      "ddinter_covers_both": true,
+      "pair": [
+        "mephenytoin",
+        "nitrazepam"
+      ]
+    },
+    {
+      "predicted_drug": "dk_KPBZROQVTHLCDU-UHFFFAOYSA-N",
+      "partner": "dk_GMHKMTDVRCWUDX-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.8732649538512062,
+      "ddinter_covers_both": true,
+      "pair": [
+        "mephenytoin",
+        "clevidipine"
+      ]
+    },
+    {
+      "predicted_drug": "dk_LPAUOXUZGSBGDU-ULCCENQXSA-N",
+      "partner": "dk_GMHKMTDVRCWUDX-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.5686748263048428,
+      "ddinter_covers_both": true,
+      "pair": [
+        "mephenytoin",
+        "ponesimod"
+      ]
+    },
+    {
+      "predicted_drug": "dk_LUMKNAVTFCDUIE-VHXPQNKSSA-N",
+      "partner": "dk_GMHKMTDVRCWUDX-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.906042127562729,
+      "ddinter_covers_both": true,
+      "pair": [
+        "mephenytoin",
+        "ospemifene"
+      ]
+    },
+    {
+      "predicted_drug": "dk_MKXKFYHWDHIYRV-UHFFFAOYSA-N",
+      "partner": "dk_GMHKMTDVRCWUDX-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.5954217193919397,
+      "ddinter_covers_both": true,
+      "pair": [
+        "mephenytoin",
+        "flutamide"
+      ]
+    },
+    {
+      "predicted_drug": "dk_NQPDXQQQCQDHHW-UHFFFAOYSA-N",
+      "partner": "dk_GMHKMTDVRCWUDX-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.8893617766221343,
+      "ddinter_covers_both": true,
+      "pair": [
+        "mephenytoin",
+        "triclabendazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_OCJYIGYOJCODJL-UHFFFAOYSA-N",
+      "partner": "dk_GMHKMTDVRCWUDX-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.6565908027813483,
+      "ddinter_covers_both": true,
+      "pair": [
+        "mephenytoin",
+        "meclizine"
+      ]
+    },
+    {
+      "predicted_drug": "dk_OGHNVEJMJSYVRP-UHFFFAOYSA-N",
+      "partner": "dk_GMHKMTDVRCWUDX-UHFFFAOYSA-N",
+      "x_was_characterised": true,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.5080546689134319,
+      "ddinter_covers_both": true,
+      "pair": [
+        "mephenytoin",
+        "carvedilol"
+      ]
+    },
+    {
+      "predicted_drug": "dk_OMPJBNCRMGITSC-UHFFFAOYSA-N",
+      "partner": "dk_GMHKMTDVRCWUDX-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.9237783262601388,
+      "ddinter_covers_both": true,
+      "pair": [
+        "mephenytoin",
+        "benzoyl peroxide"
+      ]
+    },
+    {
+      "predicted_drug": "dk_ONIQOQHATWINJY-UHFFFAOYSA-N",
+      "partner": "dk_GMHKMTDVRCWUDX-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.6183485034712486,
+      "ddinter_covers_both": true,
+      "pair": [
+        "mephenytoin",
+        "cabozantinib"
+      ]
+    },
+    {
+      "predicted_drug": "dk_OSWPMRLSEDHDFF-UHFFFAOYSA-N",
+      "partner": "dk_GMHKMTDVRCWUDX-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7108563685729072,
+      "ddinter_covers_both": true,
+      "pair": [
+        "mephenytoin",
+        "methyl salicylate"
+      ]
+    },
+    {
+      "predicted_drug": "dk_OUBCNLGXQFSTLU-UHFFFAOYSA-N",
+      "partner": "dk_GMHKMTDVRCWUDX-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.5286734168811084,
+      "ddinter_covers_both": true,
+      "pair": [
+        "mephenytoin",
+        "nitisinone"
+      ]
+    },
+    {
+      "predicted_drug": "dk_PJHKBYALYHRYSK-UHFFFAOYSA-N",
+      "partner": "dk_GMHKMTDVRCWUDX-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.8379850123064407,
+      "ddinter_covers_both": true,
+      "pair": [
+        "mephenytoin",
+        "triheptanoin"
+      ]
+    },
+    {
+      "predicted_drug": "dk_PSIFNNKUMBGKDQ-UHFFFAOYSA-N",
+      "partner": "dk_GMHKMTDVRCWUDX-UHFFFAOYSA-N",
+      "x_was_characterised": true,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.5865426903424951,
+      "ddinter_covers_both": true,
+      "pair": [
+        "mephenytoin",
+        "losartan"
+      ]
+    },
+    {
+      "predicted_drug": "dk_PWZUUYSISTUNDW-VAFBSOEGSA-N",
+      "partner": "dk_GMHKMTDVRCWUDX-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.59431991000705,
+      "ddinter_covers_both": true,
+      "pair": [
+        "mephenytoin",
+        "quinestrol"
+      ]
+    },
+    {
+      "predicted_drug": "dk_QXHHHPZILQDDPS-UHFFFAOYSA-N",
+      "partner": "dk_GMHKMTDVRCWUDX-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.9845491719303774,
+      "ddinter_covers_both": true,
+      "pair": [
+        "mephenytoin",
+        "tioconazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_QXKHYNVANLEOEG-UHFFFAOYSA-N",
+      "partner": "dk_GMHKMTDVRCWUDX-UHFFFAOYSA-N",
+      "x_was_characterised": true,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7225187574006326,
+      "ddinter_covers_both": true,
+      "pair": [
+        "mephenytoin",
+        "methoxsalen"
+      ]
+    },
+    {
+      "predicted_drug": "dk_QXWZQTURMXZVHJ-UHFFFAOYSA-N",
+      "partner": "dk_GMHKMTDVRCWUDX-UHFFFAOYSA-N",
+      "x_was_characterised": true,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.5281546635685828,
+      "ddinter_covers_both": true,
+      "pair": [
+        "mephenytoin",
+        "selexipag"
+      ]
+    },
+    {
+      "predicted_drug": "dk_RGLYKWWBQGJZGM-ISLYRVAYSA-N",
+      "partner": "dk_GMHKMTDVRCWUDX-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7067334211517668,
+      "ddinter_covers_both": true,
+      "pair": [
+        "mephenytoin",
+        "diethylstilbestrol"
+      ]
+    },
+    {
+      "predicted_drug": "dk_RITAVMQDGBJQJZ-FMIVXFBMSA-N",
+      "partner": "dk_GMHKMTDVRCWUDX-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.58318160663556,
+      "ddinter_covers_both": true,
+      "pair": [
+        "mephenytoin",
+        "axitinib"
+      ]
+    },
+    {
+      "predicted_drug": "dk_RZJQGNCSTQAWON-UHFFFAOYSA-N",
+      "partner": "dk_GMHKMTDVRCWUDX-UHFFFAOYSA-N",
+      "x_was_characterised": true,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7388200170053485,
+      "ddinter_covers_both": true,
+      "pair": [
+        "mephenytoin",
+        "rofecoxib"
+      ]
+    },
+    {
+      "predicted_drug": "dk_VYMDGNCVAMGZFE-UHFFFAOYSA-N",
+      "partner": "dk_GMHKMTDVRCWUDX-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.8729208688696843,
+      "ddinter_covers_both": true,
+      "pair": [
+        "mephenytoin",
+        "phenylbutazone"
+      ]
+    },
+    {
+      "predicted_drug": "dk_WJCNZQLZVWNLKY-UHFFFAOYSA-N",
+      "partner": "dk_GMHKMTDVRCWUDX-UHFFFAOYSA-N",
+      "x_was_characterised": true,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7020274649799468,
+      "ddinter_covers_both": true,
+      "pair": [
+        "mephenytoin",
+        "thiabendazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_XQYZDYMELSJDRZ-UHFFFAOYSA-N",
+      "partner": "dk_GMHKMTDVRCWUDX-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7181958804166514,
+      "ddinter_covers_both": true,
+      "pair": [
+        "mephenytoin",
+        "papaverine"
+      ]
+    },
+    {
+      "predicted_drug": "dk_YASAKCUCGLMORW-UHFFFAOYSA-N",
+      "partner": "dk_GMHKMTDVRCWUDX-UHFFFAOYSA-N",
+      "x_was_characterised": true,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7076578184615759,
+      "ddinter_covers_both": true,
+      "pair": [
+        "mephenytoin",
+        "rosiglitazone"
+      ]
+    },
+    {
+      "predicted_drug": "dk_YEEZWCHGZNKEEK-UHFFFAOYSA-N",
+      "partner": "dk_GMHKMTDVRCWUDX-UHFFFAOYSA-N",
+      "x_was_characterised": true,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.6143328473431473,
+      "ddinter_covers_both": true,
+      "pair": [
+        "mephenytoin",
+        "zafirlukast"
+      ]
+    },
+    {
+      "predicted_drug": "dk_YKPUWZUDDOIDPM-SOFGYWHQSA-N",
+      "partner": "dk_GMHKMTDVRCWUDX-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.5236177254724647,
+      "ddinter_covers_both": true,
+      "pair": [
+        "mephenytoin",
+        "capsaicin"
+      ]
+    },
+    {
+      "predicted_drug": "dk_YOSHYTLCDANDAN-UHFFFAOYSA-N",
+      "partner": "dk_GMHKMTDVRCWUDX-UHFFFAOYSA-N",
+      "x_was_characterised": true,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7289751100612488,
+      "ddinter_covers_both": true,
+      "pair": [
+        "mephenytoin",
+        "irbesartan"
+      ]
+    },
+    {
+      "predicted_drug": "dk_YQZNKYXGZSVEHI-VXKWHMMOSA-N",
+      "partner": "dk_GMHKMTDVRCWUDX-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.681080620568069,
+      "ddinter_covers_both": true,
+      "pair": [
+        "mephenytoin",
+        "melphalan flufenamide"
+      ]
+    },
+    {
+      "predicted_drug": "dk_ZNNLBTZKUZBEKO-UHFFFAOYSA-N",
+      "partner": "dk_GMHKMTDVRCWUDX-UHFFFAOYSA-N",
+      "x_was_characterised": true,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.6629728642308682,
+      "ddinter_covers_both": true,
+      "pair": [
+        "mephenytoin",
+        "glyburide"
+      ]
+    },
+    {
+      "predicted_drug": "dk_ZPXSCAKFGYXMGA-UHFFFAOYSA-N",
+      "partner": "dk_GMHKMTDVRCWUDX-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.702880103411374,
+      "ddinter_covers_both": true,
+      "pair": [
+        "mephenytoin",
+        "mazindol"
+      ]
+    },
+    {
+      "predicted_drug": "dk_ZQBAKBUEJOMQEX-UHFFFAOYSA-N",
+      "partner": "dk_GMHKMTDVRCWUDX-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.8720458891620635,
+      "ddinter_covers_both": true,
+      "pair": [
+        "mephenytoin",
+        "phenyl salicylate"
+      ]
+    },
+    {
+      "predicted_drug": "dk_ZSDBFLMJVAGKOU-UHFFFAOYSA-N",
+      "partner": "dk_GMHKMTDVRCWUDX-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.9711318138043347,
+      "ddinter_covers_both": true,
+      "pair": [
+        "mephenytoin",
+        "glycerol phenylbutyrate"
+      ]
+    },
+    {
+      "predicted_drug": "dk_GNBHRKFJIUUOQI-UHFFFAOYSA-N",
+      "partner": "dk_MJIHNNLFOKEZEW-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7374440730595165,
+      "ddinter_covers_both": true,
+      "pair": [
+        "fluorescein",
+        "lansoprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_GNBHRKFJIUUOQI-UHFFFAOYSA-N",
+      "partner": "dk_SUBDBMMJDZJVOS-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7374440730595165,
+      "ddinter_covers_both": true,
+      "pair": [
+        "fluorescein",
+        "omeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_GNBHRKFJIUUOQI-UHFFFAOYSA-N",
+      "partner": "dk_YREYEVIYCVEVJK-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7374440730595165,
+      "ddinter_covers_both": true,
+      "pair": [
+        "fluorescein",
+        "rabeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_GQYIWUVLTXOXAJ-UHFFFAOYSA-N",
+      "partner": "dk_MJIHNNLFOKEZEW-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.6811768382581895,
+      "ddinter_covers_both": true,
+      "pair": [
+        "lomustine",
+        "lansoprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_GQYIWUVLTXOXAJ-UHFFFAOYSA-N",
+      "partner": "dk_SUBDBMMJDZJVOS-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.6811768382581895,
+      "ddinter_covers_both": true,
+      "pair": [
+        "lomustine",
+        "omeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_GQYIWUVLTXOXAJ-UHFFFAOYSA-N",
+      "partner": "dk_YREYEVIYCVEVJK-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.6811768382581895,
+      "ddinter_covers_both": true,
+      "pair": [
+        "lomustine",
+        "rabeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_GYHCTFXIZSNGJT-UHFFFAOYSA-N",
+      "partner": "dk_MJIHNNLFOKEZEW-UHFFFAOYSA-N",
+      "x_was_characterised": true,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7939770439266262,
+      "ddinter_covers_both": true,
+      "pair": [
+        "tolvaptan",
+        "lansoprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_GYHCTFXIZSNGJT-UHFFFAOYSA-N",
+      "partner": "dk_SUBDBMMJDZJVOS-UHFFFAOYSA-N",
+      "x_was_characterised": true,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7939770439266262,
+      "ddinter_covers_both": true,
+      "pair": [
+        "tolvaptan",
+        "omeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_GYHCTFXIZSNGJT-UHFFFAOYSA-N",
+      "partner": "dk_YREYEVIYCVEVJK-UHFFFAOYSA-N",
+      "x_was_characterised": true,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7939770439266262,
+      "ddinter_covers_both": true,
+      "pair": [
+        "tolvaptan",
+        "rabeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_HCYAFALTSJYZDH-UHFFFAOYSA-N",
+      "partner": "dk_MJIHNNLFOKEZEW-UHFFFAOYSA-N",
+      "x_was_characterised": true,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7779696417712302,
+      "ddinter_covers_both": true,
+      "pair": [
+        "desipramine",
+        "lansoprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_HCYAFALTSJYZDH-UHFFFAOYSA-N",
+      "partner": "dk_YREYEVIYCVEVJK-UHFFFAOYSA-N",
+      "x_was_characterised": true,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7779696417712302,
+      "ddinter_covers_both": true,
+      "pair": [
+        "desipramine",
+        "rabeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_HTIQEAQVCYTUBX-KRWDZBQOSA-N",
+      "partner": "dk_MJIHNNLFOKEZEW-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.522606077299831,
+      "ddinter_covers_both": true,
+      "pair": [
+        "levamlodipine",
+        "lansoprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_HTIQEAQVCYTUBX-KRWDZBQOSA-N",
+      "partner": "dk_SUBDBMMJDZJVOS-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.522606077299831,
+      "ddinter_covers_both": true,
+      "pair": [
+        "levamlodipine",
+        "omeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_HTIQEAQVCYTUBX-KRWDZBQOSA-N",
+      "partner": "dk_YREYEVIYCVEVJK-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.522606077299831,
+      "ddinter_covers_both": true,
+      "pair": [
+        "levamlodipine",
+        "rabeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_IKMPWMZBZSAONZ-UHFFFAOYSA-N",
+      "partner": "dk_YREYEVIYCVEVJK-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.9140683442480069,
+      "ddinter_covers_both": true,
+      "pair": [
+        "quazepam",
+        "rabeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_IMWZZHHPURKASS-UHFFFAOYSA-N",
+      "partner": "dk_MJIHNNLFOKEZEW-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.6349885816574654,
+      "ddinter_covers_both": true,
+      "pair": [
+        "metaxalone",
+        "lansoprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_IMWZZHHPURKASS-UHFFFAOYSA-N",
+      "partner": "dk_SUBDBMMJDZJVOS-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.6349885816574654,
+      "ddinter_covers_both": true,
+      "pair": [
+        "metaxalone",
+        "omeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_IMWZZHHPURKASS-UHFFFAOYSA-N",
+      "partner": "dk_YREYEVIYCVEVJK-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.6349885816574654,
+      "ddinter_covers_both": true,
+      "pair": [
+        "metaxalone",
+        "rabeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_IUVCFHHAEHNCFT-INIZCTEOSA-N",
+      "partner": "dk_MJIHNNLFOKEZEW-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.599076282651659,
+      "ddinter_covers_both": true,
+      "pair": [
+        "umbralisib",
+        "lansoprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_IUVCFHHAEHNCFT-INIZCTEOSA-N",
+      "partner": "dk_SUBDBMMJDZJVOS-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.599076282651659,
+      "ddinter_covers_both": true,
+      "pair": [
+        "umbralisib",
+        "omeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_IUVCFHHAEHNCFT-INIZCTEOSA-N",
+      "partner": "dk_YREYEVIYCVEVJK-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.599076282651659,
+      "ddinter_covers_both": true,
+      "pair": [
+        "umbralisib",
+        "rabeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_JWBOIMRXGHLCPP-UHFFFAOYSA-N",
+      "partner": "dk_MJIHNNLFOKEZEW-UHFFFAOYSA-N",
+      "x_was_characterised": true,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.9843574349224956,
+      "ddinter_covers_both": true,
+      "pair": [
+        "mitotane",
+        "lansoprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_JWBOIMRXGHLCPP-UHFFFAOYSA-N",
+      "partner": "dk_YREYEVIYCVEVJK-UHFFFAOYSA-N",
+      "x_was_characterised": true,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.9843574349224956,
+      "ddinter_covers_both": true,
+      "pair": [
+        "mitotane",
+        "rabeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_JWHAUXFOSRPERK-UHFFFAOYSA-N",
+      "partner": "dk_YREYEVIYCVEVJK-UHFFFAOYSA-N",
+      "x_was_characterised": true,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.5789335399339576,
+      "ddinter_covers_both": true,
+      "pair": [
+        "propafenone",
+        "rabeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_JYTNQNCOQXFQPK-MRXNPFEDSA-N",
+      "partner": "dk_MJIHNNLFOKEZEW-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.6201892178007224,
+      "ddinter_covers_both": true,
+      "pair": [
+        "suvorexant",
+        "lansoprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_JYTNQNCOQXFQPK-MRXNPFEDSA-N",
+      "partner": "dk_SUBDBMMJDZJVOS-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.6201892178007224,
+      "ddinter_covers_both": true,
+      "pair": [
+        "suvorexant",
+        "omeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_JYTNQNCOQXFQPK-MRXNPFEDSA-N",
+      "partner": "dk_YREYEVIYCVEVJK-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.6201892178007224,
+      "ddinter_covers_both": true,
+      "pair": [
+        "suvorexant",
+        "rabeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_KJFMBFZCATUALV-UHFFFAOYSA-N",
+      "partner": "dk_MJIHNNLFOKEZEW-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.6877572641979155,
+      "ddinter_covers_both": true,
+      "pair": [
+        "phenolphthalein",
+        "lansoprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_KJFMBFZCATUALV-UHFFFAOYSA-N",
+      "partner": "dk_SUBDBMMJDZJVOS-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.6877572641979155,
+      "ddinter_covers_both": true,
+      "pair": [
+        "phenolphthalein",
+        "omeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_KJFMBFZCATUALV-UHFFFAOYSA-N",
+      "partner": "dk_YREYEVIYCVEVJK-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.6877572641979155,
+      "ddinter_covers_both": true,
+      "pair": [
+        "phenolphthalein",
+        "rabeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_KPBZROQVTHLCDU-UHFFFAOYSA-N",
+      "partner": "dk_MJIHNNLFOKEZEW-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.8732649538512062,
+      "ddinter_covers_both": true,
+      "pair": [
+        "clevidipine",
+        "lansoprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_KPBZROQVTHLCDU-UHFFFAOYSA-N",
+      "partner": "dk_SUBDBMMJDZJVOS-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.8732649538512062,
+      "ddinter_covers_both": true,
+      "pair": [
+        "clevidipine",
+        "omeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_KPBZROQVTHLCDU-UHFFFAOYSA-N",
+      "partner": "dk_YREYEVIYCVEVJK-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.8732649538512062,
+      "ddinter_covers_both": true,
+      "pair": [
+        "clevidipine",
+        "rabeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_LPAUOXUZGSBGDU-ULCCENQXSA-N",
+      "partner": "dk_MJIHNNLFOKEZEW-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.5686748263048428,
+      "ddinter_covers_both": true,
+      "pair": [
+        "ponesimod",
+        "lansoprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_LPAUOXUZGSBGDU-ULCCENQXSA-N",
+      "partner": "dk_SUBDBMMJDZJVOS-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.5686748263048428,
+      "ddinter_covers_both": true,
+      "pair": [
+        "ponesimod",
+        "omeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_LPAUOXUZGSBGDU-ULCCENQXSA-N",
+      "partner": "dk_YREYEVIYCVEVJK-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.5686748263048428,
+      "ddinter_covers_both": true,
+      "pair": [
+        "ponesimod",
+        "rabeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_LUMKNAVTFCDUIE-VHXPQNKSSA-N",
+      "partner": "dk_MJIHNNLFOKEZEW-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.906042127562729,
+      "ddinter_covers_both": true,
+      "pair": [
+        "ospemifene",
+        "lansoprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_LUMKNAVTFCDUIE-VHXPQNKSSA-N",
+      "partner": "dk_SUBDBMMJDZJVOS-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.906042127562729,
+      "ddinter_covers_both": true,
+      "pair": [
+        "ospemifene",
+        "omeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_LUMKNAVTFCDUIE-VHXPQNKSSA-N",
+      "partner": "dk_YREYEVIYCVEVJK-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.906042127562729,
+      "ddinter_covers_both": true,
+      "pair": [
+        "ospemifene",
+        "rabeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_MIQPIUSUKVNLNT-UHFFFAOYSA-N",
+      "partner": "dk_MJIHNNLFOKEZEW-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.5551645534457227,
+      "ddinter_covers_both": true,
+      "pair": [
+        "tolcapone",
+        "lansoprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_MIQPIUSUKVNLNT-UHFFFAOYSA-N",
+      "partner": "dk_YREYEVIYCVEVJK-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.5551645534457227,
+      "ddinter_covers_both": true,
+      "pair": [
+        "tolcapone",
+        "rabeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_MIWWSGDADVMLTG-UHFFFAOYSA-N",
+      "partner": "dk_YREYEVIYCVEVJK-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.8273129284102436,
+      "ddinter_covers_both": true,
+      "pair": [
+        "fexinidazole",
+        "rabeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_MKXKFYHWDHIYRV-UHFFFAOYSA-N",
+      "partner": "dk_MJIHNNLFOKEZEW-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.5954217193919397,
+      "ddinter_covers_both": true,
+      "pair": [
+        "lansoprazole",
+        "flutamide"
+      ]
+    },
+    {
+      "predicted_drug": "dk_NQPDXQQQCQDHHW-UHFFFAOYSA-N",
+      "partner": "dk_MJIHNNLFOKEZEW-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.8893617766221343,
+      "ddinter_covers_both": true,
+      "pair": [
+        "lansoprazole",
+        "triclabendazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_OCJYIGYOJCODJL-UHFFFAOYSA-N",
+      "partner": "dk_MJIHNNLFOKEZEW-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.6565908027813483,
+      "ddinter_covers_both": true,
+      "pair": [
+        "lansoprazole",
+        "meclizine"
+      ]
+    },
+    {
+      "predicted_drug": "dk_OMPJBNCRMGITSC-UHFFFAOYSA-N",
+      "partner": "dk_MJIHNNLFOKEZEW-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.9237783262601388,
+      "ddinter_covers_both": true,
+      "pair": [
+        "lansoprazole",
+        "benzoyl peroxide"
+      ]
+    },
+    {
+      "predicted_drug": "dk_ONIQOQHATWINJY-UHFFFAOYSA-N",
+      "partner": "dk_MJIHNNLFOKEZEW-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.6183485034712486,
+      "ddinter_covers_both": true,
+      "pair": [
+        "lansoprazole",
+        "cabozantinib"
+      ]
+    },
+    {
+      "predicted_drug": "dk_OSWPMRLSEDHDFF-UHFFFAOYSA-N",
+      "partner": "dk_MJIHNNLFOKEZEW-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7108563685729072,
+      "ddinter_covers_both": true,
+      "pair": [
+        "lansoprazole",
+        "methyl salicylate"
+      ]
+    },
+    {
+      "predicted_drug": "dk_OUBCNLGXQFSTLU-UHFFFAOYSA-N",
+      "partner": "dk_MJIHNNLFOKEZEW-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.5286734168811084,
+      "ddinter_covers_both": true,
+      "pair": [
+        "lansoprazole",
+        "nitisinone"
+      ]
+    },
+    {
+      "predicted_drug": "dk_PCOBBVZJEWWZFR-UHFFFAOYSA-N",
+      "partner": "dk_MJIHNNLFOKEZEW-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7011633041097699,
+      "ddinter_covers_both": true,
+      "pair": [
+        "lansoprazole",
+        "ezogabine"
+      ]
+    },
+    {
+      "predicted_drug": "dk_PJHKBYALYHRYSK-UHFFFAOYSA-N",
+      "partner": "dk_MJIHNNLFOKEZEW-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.8379850123064407,
+      "ddinter_covers_both": true,
+      "pair": [
+        "lansoprazole",
+        "triheptanoin"
+      ]
+    },
+    {
+      "predicted_drug": "dk_PRMWGUBFXWROHD-UHFFFAOYSA-N",
+      "partner": "dk_MJIHNNLFOKEZEW-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.5916035881768358,
+      "ddinter_covers_both": true,
+      "pair": [
+        "lansoprazole",
+        "perampanel"
+      ]
+    },
+    {
+      "predicted_drug": "dk_PTOIAAWZLUQTIO-GXFFZTMASA-N",
+      "partner": "dk_MJIHNNLFOKEZEW-UHFFFAOYSA-N",
+      "x_was_characterised": true,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.6187380749944384,
+      "ddinter_covers_both": true,
+      "pair": [
+        "lansoprazole",
+        "tasimelteon"
+      ]
+    },
+    {
+      "predicted_drug": "dk_PWZUUYSISTUNDW-VAFBSOEGSA-N",
+      "partner": "dk_MJIHNNLFOKEZEW-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.59431991000705,
+      "ddinter_covers_both": true,
+      "pair": [
+        "lansoprazole",
+        "quinestrol"
+      ]
+    },
+    {
+      "predicted_drug": "dk_QXHHHPZILQDDPS-UHFFFAOYSA-N",
+      "partner": "dk_MJIHNNLFOKEZEW-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.9845491719303774,
+      "ddinter_covers_both": true,
+      "pair": [
+        "lansoprazole",
+        "tioconazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_QXKHYNVANLEOEG-UHFFFAOYSA-N",
+      "partner": "dk_MJIHNNLFOKEZEW-UHFFFAOYSA-N",
+      "x_was_characterised": true,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7225187574006326,
+      "ddinter_covers_both": true,
+      "pair": [
+        "lansoprazole",
+        "methoxsalen"
+      ]
+    },
+    {
+      "predicted_drug": "dk_QXWZQTURMXZVHJ-UHFFFAOYSA-N",
+      "partner": "dk_MJIHNNLFOKEZEW-UHFFFAOYSA-N",
+      "x_was_characterised": true,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.5281546635685828,
+      "ddinter_covers_both": true,
+      "pair": [
+        "lansoprazole",
+        "selexipag"
+      ]
+    },
+    {
+      "predicted_drug": "dk_RGLYKWWBQGJZGM-ISLYRVAYSA-N",
+      "partner": "dk_MJIHNNLFOKEZEW-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7067334211517668,
+      "ddinter_covers_both": true,
+      "pair": [
+        "lansoprazole",
+        "diethylstilbestrol"
+      ]
+    },
+    {
+      "predicted_drug": "dk_VYMDGNCVAMGZFE-UHFFFAOYSA-N",
+      "partner": "dk_MJIHNNLFOKEZEW-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.8729208688696843,
+      "ddinter_covers_both": true,
+      "pair": [
+        "lansoprazole",
+        "phenylbutazone"
+      ]
+    },
+    {
+      "predicted_drug": "dk_WJCNZQLZVWNLKY-UHFFFAOYSA-N",
+      "partner": "dk_MJIHNNLFOKEZEW-UHFFFAOYSA-N",
+      "x_was_characterised": true,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7020274649799468,
+      "ddinter_covers_both": true,
+      "pair": [
+        "lansoprazole",
+        "thiabendazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_WYCLKVQLVUQKNZ-UHFFFAOYSA-N",
+      "partner": "dk_MJIHNNLFOKEZEW-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.8450495250915961,
+      "ddinter_covers_both": true,
+      "pair": [
+        "lansoprazole",
+        "halazepam"
+      ]
+    },
+    {
+      "predicted_drug": "dk_XJGVXQDUIWGIRW-UHFFFAOYSA-N",
+      "partner": "dk_MJIHNNLFOKEZEW-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.6472708373181835,
+      "ddinter_covers_both": true,
+      "pair": [
+        "lansoprazole",
+        "loxapine"
+      ]
+    },
+    {
+      "predicted_drug": "dk_XQYZDYMELSJDRZ-UHFFFAOYSA-N",
+      "partner": "dk_MJIHNNLFOKEZEW-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7181958804166514,
+      "ddinter_covers_both": true,
+      "pair": [
+        "lansoprazole",
+        "papaverine"
+      ]
+    },
+    {
+      "predicted_drug": "dk_YKPUWZUDDOIDPM-SOFGYWHQSA-N",
+      "partner": "dk_MJIHNNLFOKEZEW-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.5236177254724647,
+      "ddinter_covers_both": true,
+      "pair": [
+        "lansoprazole",
+        "capsaicin"
+      ]
+    },
+    {
+      "predicted_drug": "dk_YLXDSYKOBKBWJQ-LBPRGKRZSA-N",
+      "partner": "dk_MJIHNNLFOKEZEW-UHFFFAOYSA-N",
+      "x_was_characterised": true,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.5613576028486532,
+      "ddinter_covers_both": true,
+      "pair": [
+        "lansoprazole",
+        "ramelteon"
+      ]
+    },
+    {
+      "predicted_drug": "dk_YQNWZWMKLDQSAC-UHFFFAOYSA-N",
+      "partner": "dk_MJIHNNLFOKEZEW-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.8222262499189925,
+      "ddinter_covers_both": true,
+      "pair": [
+        "lansoprazole",
+        "vortioxetine"
+      ]
+    },
+    {
+      "predicted_drug": "dk_YQZNKYXGZSVEHI-VXKWHMMOSA-N",
+      "partner": "dk_MJIHNNLFOKEZEW-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.681080620568069,
+      "ddinter_covers_both": true,
+      "pair": [
+        "lansoprazole",
+        "melphalan flufenamide"
+      ]
+    },
+    {
+      "predicted_drug": "dk_ZPXSCAKFGYXMGA-UHFFFAOYSA-N",
+      "partner": "dk_MJIHNNLFOKEZEW-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.702880103411374,
+      "ddinter_covers_both": true,
+      "pair": [
+        "lansoprazole",
+        "mazindol"
+      ]
+    },
+    {
+      "predicted_drug": "dk_ZSDBFLMJVAGKOU-UHFFFAOYSA-N",
+      "partner": "dk_MJIHNNLFOKEZEW-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.9711318138043347,
+      "ddinter_covers_both": true,
+      "pair": [
+        "lansoprazole",
+        "glycerol phenylbutyrate"
+      ]
+    },
+    {
+      "predicted_drug": "dk_MKXKFYHWDHIYRV-UHFFFAOYSA-N",
+      "partner": "dk_SUBDBMMJDZJVOS-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.5954217193919397,
+      "ddinter_covers_both": true,
+      "pair": [
+        "flutamide",
+        "omeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_MKXKFYHWDHIYRV-UHFFFAOYSA-N",
+      "partner": "dk_YREYEVIYCVEVJK-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.5954217193919397,
+      "ddinter_covers_both": true,
+      "pair": [
+        "flutamide",
+        "rabeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_NQPDXQQQCQDHHW-UHFFFAOYSA-N",
+      "partner": "dk_SUBDBMMJDZJVOS-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.8893617766221343,
+      "ddinter_covers_both": true,
+      "pair": [
+        "triclabendazole",
+        "omeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_NQPDXQQQCQDHHW-UHFFFAOYSA-N",
+      "partner": "dk_YREYEVIYCVEVJK-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.8893617766221343,
+      "ddinter_covers_both": true,
+      "pair": [
+        "triclabendazole",
+        "rabeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_OCJYIGYOJCODJL-UHFFFAOYSA-N",
+      "partner": "dk_SUBDBMMJDZJVOS-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.6565908027813483,
+      "ddinter_covers_both": true,
+      "pair": [
+        "meclizine",
+        "omeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_OCJYIGYOJCODJL-UHFFFAOYSA-N",
+      "partner": "dk_YREYEVIYCVEVJK-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.6565908027813483,
+      "ddinter_covers_both": true,
+      "pair": [
+        "meclizine",
+        "rabeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_OMPJBNCRMGITSC-UHFFFAOYSA-N",
+      "partner": "dk_SUBDBMMJDZJVOS-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.9237783262601388,
+      "ddinter_covers_both": true,
+      "pair": [
+        "benzoyl peroxide",
+        "omeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_OMPJBNCRMGITSC-UHFFFAOYSA-N",
+      "partner": "dk_YREYEVIYCVEVJK-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.9237783262601388,
+      "ddinter_covers_both": true,
+      "pair": [
+        "benzoyl peroxide",
+        "rabeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_ONIQOQHATWINJY-UHFFFAOYSA-N",
+      "partner": "dk_SUBDBMMJDZJVOS-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.6183485034712486,
+      "ddinter_covers_both": true,
+      "pair": [
+        "cabozantinib",
+        "omeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_ONIQOQHATWINJY-UHFFFAOYSA-N",
+      "partner": "dk_YREYEVIYCVEVJK-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.6183485034712486,
+      "ddinter_covers_both": true,
+      "pair": [
+        "cabozantinib",
+        "rabeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_OSWPMRLSEDHDFF-UHFFFAOYSA-N",
+      "partner": "dk_SUBDBMMJDZJVOS-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7108563685729072,
+      "ddinter_covers_both": true,
+      "pair": [
+        "methyl salicylate",
+        "omeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_OSWPMRLSEDHDFF-UHFFFAOYSA-N",
+      "partner": "dk_YREYEVIYCVEVJK-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7108563685729072,
+      "ddinter_covers_both": true,
+      "pair": [
+        "methyl salicylate",
+        "rabeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_OUBCNLGXQFSTLU-UHFFFAOYSA-N",
+      "partner": "dk_SUBDBMMJDZJVOS-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.5286734168811084,
+      "ddinter_covers_both": true,
+      "pair": [
+        "nitisinone",
+        "omeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_OUBCNLGXQFSTLU-UHFFFAOYSA-N",
+      "partner": "dk_YREYEVIYCVEVJK-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.5286734168811084,
+      "ddinter_covers_both": true,
+      "pair": [
+        "nitisinone",
+        "rabeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_PCOBBVZJEWWZFR-UHFFFAOYSA-N",
+      "partner": "dk_SUBDBMMJDZJVOS-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7011633041097699,
+      "ddinter_covers_both": true,
+      "pair": [
+        "ezogabine",
+        "omeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_PCOBBVZJEWWZFR-UHFFFAOYSA-N",
+      "partner": "dk_YREYEVIYCVEVJK-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7011633041097699,
+      "ddinter_covers_both": true,
+      "pair": [
+        "ezogabine",
+        "rabeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_PJHKBYALYHRYSK-UHFFFAOYSA-N",
+      "partner": "dk_SUBDBMMJDZJVOS-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.8379850123064407,
+      "ddinter_covers_both": true,
+      "pair": [
+        "triheptanoin",
+        "omeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_PJHKBYALYHRYSK-UHFFFAOYSA-N",
+      "partner": "dk_YREYEVIYCVEVJK-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.8379850123064407,
+      "ddinter_covers_both": true,
+      "pair": [
+        "triheptanoin",
+        "rabeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_PRMWGUBFXWROHD-UHFFFAOYSA-N",
+      "partner": "dk_SUBDBMMJDZJVOS-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.5916035881768358,
+      "ddinter_covers_both": true,
+      "pair": [
+        "perampanel",
+        "omeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_PRMWGUBFXWROHD-UHFFFAOYSA-N",
+      "partner": "dk_YREYEVIYCVEVJK-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.5916035881768358,
+      "ddinter_covers_both": true,
+      "pair": [
+        "perampanel",
+        "rabeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_PTOIAAWZLUQTIO-GXFFZTMASA-N",
+      "partner": "dk_YREYEVIYCVEVJK-UHFFFAOYSA-N",
+      "x_was_characterised": true,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.6187380749944384,
+      "ddinter_covers_both": true,
+      "pair": [
+        "tasimelteon",
+        "rabeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_PWZUUYSISTUNDW-VAFBSOEGSA-N",
+      "partner": "dk_SUBDBMMJDZJVOS-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.59431991000705,
+      "ddinter_covers_both": true,
+      "pair": [
+        "quinestrol",
+        "omeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_PWZUUYSISTUNDW-VAFBSOEGSA-N",
+      "partner": "dk_YREYEVIYCVEVJK-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.59431991000705,
+      "ddinter_covers_both": true,
+      "pair": [
+        "quinestrol",
+        "rabeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_QHMBSVQNZZTUGM-ZWKOTPCHSA-N",
+      "partner": "dk_YREYEVIYCVEVJK-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7182199612369861,
+      "ddinter_covers_both": true,
+      "pair": [
+        "cannabidiol",
+        "rabeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_QXHHHPZILQDDPS-UHFFFAOYSA-N",
+      "partner": "dk_YREYEVIYCVEVJK-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.9845491719303774,
+      "ddinter_covers_both": true,
+      "pair": [
+        "tioconazole",
+        "rabeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_QXKHYNVANLEOEG-UHFFFAOYSA-N",
+      "partner": "dk_SUBDBMMJDZJVOS-UHFFFAOYSA-N",
+      "x_was_characterised": true,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7225187574006326,
+      "ddinter_covers_both": true,
+      "pair": [
+        "methoxsalen",
+        "omeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_QXKHYNVANLEOEG-UHFFFAOYSA-N",
+      "partner": "dk_YREYEVIYCVEVJK-UHFFFAOYSA-N",
+      "x_was_characterised": true,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7225187574006326,
+      "ddinter_covers_both": true,
+      "pair": [
+        "methoxsalen",
+        "rabeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_QXWZQTURMXZVHJ-UHFFFAOYSA-N",
+      "partner": "dk_SUBDBMMJDZJVOS-UHFFFAOYSA-N",
+      "x_was_characterised": true,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.5281546635685828,
+      "ddinter_covers_both": true,
+      "pair": [
+        "selexipag",
+        "omeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_QXWZQTURMXZVHJ-UHFFFAOYSA-N",
+      "partner": "dk_YREYEVIYCVEVJK-UHFFFAOYSA-N",
+      "x_was_characterised": true,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.5281546635685828,
+      "ddinter_covers_both": true,
+      "pair": [
+        "selexipag",
+        "rabeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_RGLYKWWBQGJZGM-ISLYRVAYSA-N",
+      "partner": "dk_SUBDBMMJDZJVOS-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7067334211517668,
+      "ddinter_covers_both": true,
+      "pair": [
+        "diethylstilbestrol",
+        "omeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_RGLYKWWBQGJZGM-ISLYRVAYSA-N",
+      "partner": "dk_YREYEVIYCVEVJK-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7067334211517668,
+      "ddinter_covers_both": true,
+      "pair": [
+        "diethylstilbestrol",
+        "rabeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_VYMDGNCVAMGZFE-UHFFFAOYSA-N",
+      "partner": "dk_SUBDBMMJDZJVOS-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.8729208688696843,
+      "ddinter_covers_both": true,
+      "pair": [
+        "omeprazole",
+        "phenylbutazone"
+      ]
+    },
+    {
+      "predicted_drug": "dk_WJCNZQLZVWNLKY-UHFFFAOYSA-N",
+      "partner": "dk_SUBDBMMJDZJVOS-UHFFFAOYSA-N",
+      "x_was_characterised": true,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7020274649799468,
+      "ddinter_covers_both": true,
+      "pair": [
+        "omeprazole",
+        "thiabendazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_XQYZDYMELSJDRZ-UHFFFAOYSA-N",
+      "partner": "dk_SUBDBMMJDZJVOS-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7181958804166514,
+      "ddinter_covers_both": true,
+      "pair": [
+        "omeprazole",
+        "papaverine"
+      ]
+    },
+    {
+      "predicted_drug": "dk_YKPUWZUDDOIDPM-SOFGYWHQSA-N",
+      "partner": "dk_SUBDBMMJDZJVOS-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.5236177254724647,
+      "ddinter_covers_both": true,
+      "pair": [
+        "omeprazole",
+        "capsaicin"
+      ]
+    },
+    {
+      "predicted_drug": "dk_YLXDSYKOBKBWJQ-LBPRGKRZSA-N",
+      "partner": "dk_SUBDBMMJDZJVOS-UHFFFAOYSA-N",
+      "x_was_characterised": true,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.5613576028486532,
+      "ddinter_covers_both": true,
+      "pair": [
+        "omeprazole",
+        "ramelteon"
+      ]
+    },
+    {
+      "predicted_drug": "dk_YQNWZWMKLDQSAC-UHFFFAOYSA-N",
+      "partner": "dk_SUBDBMMJDZJVOS-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.8222262499189925,
+      "ddinter_covers_both": true,
+      "pair": [
+        "omeprazole",
+        "vortioxetine"
+      ]
+    },
+    {
+      "predicted_drug": "dk_YQZNKYXGZSVEHI-VXKWHMMOSA-N",
+      "partner": "dk_SUBDBMMJDZJVOS-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.681080620568069,
+      "ddinter_covers_both": true,
+      "pair": [
+        "omeprazole",
+        "melphalan flufenamide"
+      ]
+    },
+    {
+      "predicted_drug": "dk_ZPXSCAKFGYXMGA-UHFFFAOYSA-N",
+      "partner": "dk_SUBDBMMJDZJVOS-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.702880103411374,
+      "ddinter_covers_both": true,
+      "pair": [
+        "omeprazole",
+        "mazindol"
+      ]
+    },
+    {
+      "predicted_drug": "dk_ZSDBFLMJVAGKOU-UHFFFAOYSA-N",
+      "partner": "dk_SUBDBMMJDZJVOS-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.9711318138043347,
+      "ddinter_covers_both": true,
+      "pair": [
+        "omeprazole",
+        "glycerol phenylbutyrate"
+      ]
+    },
+    {
+      "predicted_drug": "dk_VYMDGNCVAMGZFE-UHFFFAOYSA-N",
+      "partner": "dk_YREYEVIYCVEVJK-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.8729208688696843,
+      "ddinter_covers_both": true,
+      "pair": [
+        "phenylbutazone",
+        "rabeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_WJCNZQLZVWNLKY-UHFFFAOYSA-N",
+      "partner": "dk_YREYEVIYCVEVJK-UHFFFAOYSA-N",
+      "x_was_characterised": true,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7020274649799468,
+      "ddinter_covers_both": true,
+      "pair": [
+        "thiabendazole",
+        "rabeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_WYCLKVQLVUQKNZ-UHFFFAOYSA-N",
+      "partner": "dk_YREYEVIYCVEVJK-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.8450495250915961,
+      "ddinter_covers_both": true,
+      "pair": [
+        "halazepam",
+        "rabeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_XJGVXQDUIWGIRW-UHFFFAOYSA-N",
+      "partner": "dk_YREYEVIYCVEVJK-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.6472708373181835,
+      "ddinter_covers_both": true,
+      "pair": [
+        "loxapine",
+        "rabeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_XQYZDYMELSJDRZ-UHFFFAOYSA-N",
+      "partner": "dk_YREYEVIYCVEVJK-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.7181958804166514,
+      "ddinter_covers_both": true,
+      "pair": [
+        "papaverine",
+        "rabeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_YEEZWCHGZNKEEK-UHFFFAOYSA-N",
+      "partner": "dk_YREYEVIYCVEVJK-UHFFFAOYSA-N",
+      "x_was_characterised": true,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.6143328473431473,
+      "ddinter_covers_both": true,
+      "pair": [
+        "zafirlukast",
+        "rabeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_YKPUWZUDDOIDPM-SOFGYWHQSA-N",
+      "partner": "dk_YREYEVIYCVEVJK-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.5236177254724647,
+      "ddinter_covers_both": true,
+      "pair": [
+        "capsaicin",
+        "rabeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_YLXDSYKOBKBWJQ-LBPRGKRZSA-N",
+      "partner": "dk_YREYEVIYCVEVJK-UHFFFAOYSA-N",
+      "x_was_characterised": true,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.5613576028486532,
+      "ddinter_covers_both": true,
+      "pair": [
+        "ramelteon",
+        "rabeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_YQNWZWMKLDQSAC-UHFFFAOYSA-N",
+      "partner": "dk_YREYEVIYCVEVJK-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.8222262499189925,
+      "ddinter_covers_both": true,
+      "pair": [
+        "vortioxetine",
+        "rabeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_YQZNKYXGZSVEHI-VXKWHMMOSA-N",
+      "partner": "dk_YREYEVIYCVEVJK-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.681080620568069,
+      "ddinter_covers_both": true,
+      "pair": [
+        "melphalan flufenamide",
+        "rabeprazole"
+      ]
+    },
+    {
+      "predicted_drug": "dk_ZPXSCAKFGYXMGA-UHFFFAOYSA-N",
+      "partner": "dk_YREYEVIYCVEVJK-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.702880103411374,
+      "ddinter_covers_both": true,
+      "pair": [
+        "rabeprazole",
+        "mazindol"
+      ]
+    },
+    {
+      "predicted_drug": "dk_ZSDBFLMJVAGKOU-UHFFFAOYSA-N",
+      "partner": "dk_YREYEVIYCVEVJK-UHFFFAOYSA-N",
+      "x_was_characterised": false,
+      "rules": [
+        "R-007"
+      ],
+      "min_premise_confidence": 0.9711318138043347,
+      "ddinter_covers_both": true,
+      "pair": [
+        "rabeprazole",
+        "glycerol phenylbutyrate"
+      ]
+    }
+  ]
+}

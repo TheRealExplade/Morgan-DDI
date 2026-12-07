@@ -1,0 +1,58 @@
+{
+  "universe": {
+    "table_structures": 17335,
+    "e1_train": 10151,
+    "e1_cal": 2353,
+    "e1_val": 1618,
+    "pooled_test_fold_T_P": 3213,
+    "chembl_test_fold_T_C": 790,
+    "T_C_inside_T_P": 139,
+    "dropped_from_train_cal_val": 653,
+    "dropped_by_skeleton_or_membership": 794,
+    "dropped_by_similarity_only": 1,
+    "train": 9619,
+    "train_chembl": 2140,
+    "train_screen": 7479,
+    "cal": 2271,
+    "val": 1579,
+    "max_tanimoto_T_C_to_train": 0.8471,
+    "max_tanimoto_T_P_to_train": 0.8491,
+    "T_P_screen_share": 0.7569,
+    "T_P_positives": 625,
+    "T_C_positives": 189
+  },
+  "q1_primary_fold_chembl_test": {
+    "label": "not explained by volume",
+    "conditions": {
+      "rise_at_least_0.05": true,
+      "no_step_drop_over_0.02": false,
+      "largest_size_lb_at_least_0.60": true,
+      "matched_screen_only_margin_below_0.05": true
+    },
+    "chembl_rise": 0.2194324238964061,
+    "chembl_largest_lb": 0.6282020872865275,
+    "screen_minus_chembl_at_matched_size": -0.4851985222241389,
+    "matched_screen_size": 2405.3333333333335
+  },
+  "q1_secondary_fold_pooled_test": {
+    "label": "not explained by volume",
+    "conditions": {
+      "rise_at_least_0.05": true,
+      "no_step_drop_over_0.02": false,
+      "largest_size_lb_at_least_0.60": true,
+      "matched_screen_only_margin_below_0.05": true
+    },
+    "chembl_rise": 0.2504044037493745,
+    "chembl_largest_lb": 0.6591885302995124,
+    "screen_minus_chembl_at_matched_size": -0.030020906935568248,
+    "matched_screen_size": 2405.3333333333335
+  },
+  "q2_split_only_passes": {
+    "25pct": 5,
+    "50pct": 2,
+    "100pct_from_E1": 3
+  },
+  "q2_label": "pending",
+  "q2_pending_fits": 2,
+  "committed_chembl_only_lower_bound": 0.5819541375872384
+}

@@ -487,5 +487,184 @@ Source of every figure: results/ablation_stage4_*.csv and reports/ablation_stage
 
 **What I would not claim.** That the Veith data improved P1: gate numbers moved, but the fold changed, the ChEMBL-only precision is under the floor, and the families are indistinguishable. What it did clearly do is enlarge the applicability domain and the number of accepted claims. Whether those extra claims are useful is the A9 question above, and the answer is mixed.
 
-## 2026-12-04 — Note: licence of the TDC CYP3A4_Veith file unconfirmed
-Licence of the TDC CYP3A4_Veith file unconfirmed: the "CC BY 4.0" above came from a single web fetch and has not been checked on the dataset page. Paper states only the source (Veith et al., PubChem AID 1851).
+## 2026-12-04 — Note: licence of the TDC Veith inhibition sets (CC BY 4.0, confirmed on the dataset page)
+The TDC dataset page (https://tdcommons.ai/single_pred_tasks/adme/, accessed 4 December 2026) lists "Dataset License: CC BY 4.0" for all five Veith inhibition sets (CYP2C19, CYP2D6, CYP3A4, CYP1A2, CYP2C9). This replaces the earlier note that the licence was unconfirmed. The files stay outside the repository. The paper (Veith et al. 2009, Nat Biotechnol 27(11):1050-1055) states only the source, PubChem AID 1851.
+
+## 2026-12-05 — P1 expansion E2 RESULT (design `docs/protocols/P1_expansion_E2.md`, SHA-256 076f3b22e1e1a5426d7ba19964c7fa23964bffbffe47d7596ff23f509c50ead0, committed before any E2 fit)
+**What was run.** CYP2D6 data-volume curves on two fixed test folds (T_C, the 790-structure committed ChEMBL-only scaffold test fold, primary; T_P, the 3,213-structure pooled committed-split test fold, secondary). Three arms (pooled, ChEMBL-only, screen-only), nested group-respecting subsamples at 6.25, 12.5, 18.75, 25, 50 and 100 percent of the 9,619-structure training fold, three subsample seeds, 42 main fits, all with the three-repeat rule for graph-dependent verdicts (8 of 42 first fits were graph-dependent, 24 repeats). Plus a split-dependence sub-study (pooled arm at 25 and 50 percent on the five split-only splits, 10 fits). 653 rows were removed from training, calibration and validation under the committed leakage rule against T_C; maximum test-to-training Tanimoto 0.8471 (T_C) and 0.8491 (T_P).
+
+**Q1 label: "not explained by volume"** (T_C; also on T_P). Conditions: rise of at least 0.05 met (ChEMBL-only seed-mean lower bound 0.409 at 601 structures to 0.628 at 2,140); largest-size lower bound at least 0.60 met; matched screen-only margin below 0.05 met (the screen-only arm is far lower on T_C, 0.14 at 2,405); **no step falls by more than 0.02 NOT met** (0.588 at 1,202 then 0.528 at 1,803). The label is the pre-stated one and is not revised. No ChEMBL-only point passes the gate on T_C (0 of 10 fits). The full pooled model (9,619) has lower bound 0.573 on T_C and does not pass there, although it passes on T_P (0.697): the pooled gain in E1 is on a fold that is three quarters screen rows.
+
+**Q2 label: pending** (by the rule: any unfinished fit makes it pending). Split-only passes: 5 of 5 at 25 percent, 2 counted of 5 at 50 percent with two verdicts unfinished, 3 of 5 at 100 percent (E1). The rule needs `p100 >= p50 >= p25`; with `p25 = 5` and `p100 = 3` that cannot hold whatever the two unfinished verdicts are. This is an observation about the rule, not a replacement label.
+
+**Deviations and failures.** (1) The machine stalled for about two hours (about 12:55 to 14:50 UTC) and, as the design says, the stall counts as elapsed time; the no-new-fits cutoff (5 h 35 min) was reached with the sub-study unfinished. Not run: the first fit for split seed 20261127 at 50 percent, and the three repeats of the graph-dependent fit for split seed 20261124 at 50 percent. They were not run after the stop. (2) The runner's batch function returned success after skipping fits at the cutoff, so it waited instead of finishing; I stopped it by hand and ran the summary function on the finished fits. Fixed afterwards with a test (`79ccceb`); the results are unaffected. (3) The first-fit times were longer than the dry-run timings for the larger sub-study fits (1,500 to 1,800 s against 518 s for 4,809 structures), most likely from the machine's state.
+
+**Reading.** More ChEMBL-only data raised the lower bound on its own fold but not monotonically and never to a passing gate; volume of the same source alone does not explain the failure within the range the data allow (the ChEMBL pool cannot grow beyond 2,140). Adding screen data does not rescue the ChEMBL-only fold. The curves are noisy (three subsamples, seed ranges up to 0.75 wide at the smallest sizes); nothing here supports a trend beyond the pre-stated label.
+
+## 2026-12-05 — Crosswalk v3: seven decisions of a medical student, AI-assisted applied; class-level extension re-run (nothing pushed)
+
+**Reviewer.** One medical student, AI-assisted, single rater, no agreement measure. Choices and one-line paraphrased reasons are in `crosswalk/v3/medical_student_ai_assisted_decisions.csv`; the reviewer's workbook is not in the repository and no book text is. The reviewer could not check the pooled immune globulins that stay in `immunoglobulins` against the book; that is a store-side judgement, not a verified one.
+
+**Frozen first.** `crosswalk/v3` and `docs/crosswalk-v3.md` were committed (`3a2f9e0`) before any outcome was re-run. Class edits (store drug counts): anthracyclines 6 (unchanged; aclarubicin and amrubicin are not in the store, mitoxantrone kept), azoles 8 (unchanged; levoketoconazole is only a store alias of ketoconazole, already a member, so no distinct drug exists to add; topical azoles stay out, miconazole stays), barbiturates 8 to 10 (butalbital and butabarbital added; hexobarbital and aprobarbital not in the store), immunoglobulins 11 to 7 (bezlotoxumab, palivizumab, sotrovimab and diphtheria antitoxin removed). Names: `diclofenac topical` and its derived token are unmapped (the heading expands to no class-level pair either way); `sodium edetate` is mapped to edetic acid as the stated fallback because no tetrasodium or disodium edetate is in the store, and edetate calcium (`dk_rx_1368950`, in the store) is never used; `topical minoxidil` keeps its mapping with `route_caveat=topical`, which flags 0 pairs because its only heading has a non-drug partner.
+
+**What the earlier number was.** The 79,279-pair v2 run excluded the 69 headings that touch the four then-open classes or the three then-unsure names. The decisions close those items, so v3 includes those headings. The port of the run to `scripts/class_level_extension.py` was checked first: with `--crosswalk crosswalk/v2 --legacy-exclusions` it reproduces exactly the same 79,279 pairs (0 added, 0 removed against the earlier pairs file). Everything else is as before: same two filters (the 813 resolved validation pairs and the 93-pair earlier engine sample are excluded, now 12 and 100 overlap), same unresolved-key drop (680), 1,000 resamples, seed 0. The strict sensitivity of the v2 run (drop pairs touching members of the open classes) is not repeated, because no class is open now.
+
+**Result.** Pairs 79,279 to **82,929** (+3,650, 0 removed). All 79,279 shared pairs keep their outcome (0 changed), because the store and the engine are unchanged; the change is purely additive. The 3,650 are the previously excluded headings coming back: azoles 1,764, barbiturates 938, immunoglobulins 819, anthracyclines 126, sodium edetate 3 (outcomes A 1,264, B 64, C 2,067, D 255). Separately, the definition changes alone, on the v2 population without the exclusion, add 214 pairs (butalbital and butabarbital, 107 each) and remove 468 (117 each for the four removed biologics); those 468 were never in the earlier run, so none shows as removed.
+
+| outcome | before (79,279), drug-clustered | after (82,929), drug-clustered | before, heading-clustered | after, heading-clustered |
+|---|---|---|---|---|
+| A documented only | 38.58% [35.48, 41.55] | 38.41% [35.43, 41.53] | [34.75, 43.98] | [34.76, 43.58] |
+| B rules only | 0.32% [0.16, 0.51] | 0.38% [0.19, 0.61] | [0.20, 0.42] | [0.27, 0.50] |
+| C neither | 59.03% [55.91, 62.23] | 58.93% [55.69, 62.14] | [53.26, 62.91] | [53.46, 62.81] |
+| D both | 2.07% [1.42, 2.85] | 2.29% [1.62, 3.03] | [1.64, 2.59] | [1.85, 2.81] |
+
+(Heading-clustered point estimates equal the drug-clustered ones; 1,167 headings expanded, 69 more than the v2 run used.) Every interval overlaps its earlier one; no outcome moved outside its earlier interval.
+
+**Book-only version** (`results/class-level-v3-book-only`; C2 and C3 additions left out, so barbiturates stay at 8; the C1 candidates were absent from the store anyway): pairs **82,715** (214 fewer than v3). A 38.30% [35.35, 41.26], B 0.38% [0.19, 0.63], C 59.03% [55.93, 62.08], D 2.29% [1.59, 3.09] drug-clustered; heading-clustered A [34.62, 43.48], B [0.27, 0.50], C [53.60, 62.93], D [1.85, 2.82]. Two caveats on the label: the reviewer says the book itself files butalbital with the barbiturates, so leaving all of C3 out is the conservative reading of the instruction, not a statement that those drugs are outside the book; and levoketoconazole contributes nothing in either run.
+
+**Pair-level results unchanged.** The 882-row validation (813 resolved, 69 unresolved) was re-run unchanged on the same store (SHA-256 `200e6327d327b5a9760332630b0a9a12dc06cc955388d81dc2ea3f6f014f6e24`, unmodified) into a scratch folder: `pairs.csv`, `summary.json`, `unresolved_pairs.csv` and `tag_sample_seed0.csv` are byte-identical to `results/stockley-validation`. Reason: that script resolves drug names directly and never reads the crosswalk; no row of the 882 has a heading with a topical token (the oral minoxidil rows are unaffected). The untracked cue-fix folders differ from this re-run in 6 `tag_match_result` cells only, which comes from their different cue input, not from the crosswalk; their outcomes (A 535, B 9, C 183, D 86) are identical.
+
+**Limits.** N2's three pairs (coumarins with the edetic-acid fallback, all outcome C) stand in for an unspecified salt and should be read with that in mind. The extension still depends on two local files outside the repository (`~/stockleys-meta/lookup_index.json` and the earlier engine sample), as the v2 run did.
+
+## 2026-12-05 — P1 expansion E6 and E1 (protocol `docs/protocols/P1_expansion.md`, SHA-256 0350cb4582ba9aee8de16f0cd8800c49532cfbfdaeb78714213abdf0b9779a39)
+**E6 (CYP3A4 control)**: the generalised code reproduces the committed stage-1 gate and the committed pooling with 0 differences (`results/p1_expansion_e6_summary.json`; cell-level comparison in `results/p1_expansion_e6_cells.csv` and `_reproduction.csv`).
+
+**E1 (CYP2D6 pooled)**: committed split passes (ensemble; 258 emitted, precision 0.7674, lower bound 0.7092); split-only passes 3 of 5 (seed 20261124 graph-unstable, 20261127 fails); all-vary 5 of 5. Label under protocol section 9: **split-dependent**. The depth-3 graph model was unstable across repeats on this data. `results/p1_expansion_e1_cyp2d6_*`. The CYP2D6 regression check passed on the specified numbers; the committed evaluation differs only by float noise up to 1.1e-16 in non-selected random-forest summaries (`results/p1_expansion_regress_cyp2d6.json`).
+
+**Correction.** My first report of the Phase 3 data gave the overlap agreement counts for CYP2C9, CYP2C19 and CYP1A2 with the label order wrong; the data cards were always right. Correct agree/disagree: CYP2D6 19/3, CYP2C9 13/6, CYP2C19 9/5, CYP1A2 15/5. For CYP1A2 the 12 structures are active in both sources; the disagreement is 5 structures ChEMBL calls inactive and the screen calls active, and none the other way.
+
+## 2026-12-05 — P1 expansion CYP1A2 RESULT (E1 pipeline, nothing tuned afterwards)
+**What was run.** Pooled CYP1A2 table (16,015 structures, 6,771 positive; ChEMBL 3,459 labelled plus 12,576 cleaned screen structures, 20 shared), committed split, five split-only and five all-vary splits (nine distinct fits), three repeats for every graph-dependent verdict.
+
+**Result.** Every verdict passes and every graph-dependent verdict is stable across its four fits. Committed split: ensemble, 1,311 emitted, precision 0.8162, lower bound 0.7805, AP-gain lower bound 0.0632. Split-only passes 5 of 5; all-vary 5 of 5. Highest test-to-training Tanimoto 0.8491 (bound 0.85). Label under protocol section 9: **admitted**, and it carries the label **"pass driven by screen rows"**: on the same committed fold the ChEMBL rows alone give precision 0.6816 on 223 emitted (under 0.75), while the screen rows give 0.8438; 78 percent of the test fold is screen rows. ChEMBL-row precision is under 0.75 in 8 of the 9 distinct fits (range 0.59 to 0.77).
+
+**Exploratory (not part of the admission rule).** The pool builder resolves ChEMBL/screen conflicts by keeping the ChEMBL label. For CYP1A2 that touches 5 structures (ChEMBL inactive, screen active; none the other way). Dropping those 5 and refitting the committed split gives the same verdict, pass in all four fits (1,361 emitted, lower bound 0.7957). `results/p1_expansion_e1_cyp1a2_exploratory_drop_conflicts.json`.
+
+**Deviations.** None from the plan. The generalised pool builder was changed (it now also records which overlap structures disagree) after the CYP1A2 data card was written; the rebuilt table equals the card.
+
+## 2026-12-06 — P1 expansion CYP2C19 RESULT (E1 pipeline, nothing tuned afterwards)
+**What was run.** Pooled CYP2C19 table (15,331 structures; ChEMBL 2,684 labelled with 712 positives; Veith 12,661 cleaned structures; 14 shared, 9 agree and 5 disagree: 2 ChEMBL active/screen inactive, 3 ChEMBL inactive/screen active). Pool rule 500/75/75: pooled. Committed split, five split-only and five all-vary splits (nine distinct fits), three repeats for every graph-dependent verdict. Every verdict was graph-dependent (the selected family was the graph model in all nine first fits).
+
+**Result.** Committed split: graph model, 1,165 emitted, precision 0.7614, lower bound 0.7289, AP-gain lower bound 0.1173; pass, and the four fits agree. Split-only: committed plus seeds 20261124, 20261125 and 20261126 pass (4 of 5); seed 20261127 is **graph-unstable** (first fit fails precision at 0.7487; repeats disagree) and counts as not passing. All-vary: 4 of 5; seed 20261127 fails (precision 0.7086, lower bound 0.6634). Highest test-to-training Tanimoto 0.8491. Label under protocol section 9: **admitted** (committed split passes and at least 4 of 5 split-only pass), with the graph-unstable and failing splits recorded; the margin is exactly the minimum.
+
+**Source composition: "pass driven by screen rows".** On the committed fold the ChEMBL rows alone give precision 0.5378 on 119 emitted; the screen rows give 0.7868; 81 percent of the fold is screen rows. ChEMBL-row precision is under 0.75 in all nine distinct fits (range 0.29 to 0.66). This is the weakest result of the four so far on this check.
+
+**Exploratory (not part of the admission rule).** Dropping the 5 structures on which ChEMBL and the screen disagree and refitting the committed split gives a pass in all four fits (1,284 emitted, precision 0.771, lower bound 0.7318). `results/p1_expansion_e1_cyp2c19_exploratory_drop_conflicts.json`.
+
+**Deviations.** None from the plan. E1 took about 3 h 28 min (03:54 to 07:22 UTC), no stall.
+
+## 2026-12-06 — P1 expansion CYP2C9 RESULT (E1 pipeline, nothing tuned afterwards)
+**What was run.** Pooled CYP2C9 table (16,177 structures; ChEMBL 4,108 labelled with 1,380 positives; Veith 12,088 cleaned structures; 19 shared, 13 agree and 6 disagree: 3 ChEMBL active/screen inactive, 3 ChEMBL inactive/screen active). Pool rule 500/75/75: pooled. Committed split, five split-only and five all-vary splits (nine distinct fits), three repeats for every graph-dependent verdict.
+
+**Result.** Committed split: graph model, 537 emitted, precision 0.8436, lower bound 0.7958, AP-gain lower bound 0.1568; pass, and the four fits agree. Split-only: 5 of 5 pass (committed plus seeds 20261124 to 20261127), all graph-dependent verdicts stable. All-vary: 4 of 5; seed 20261127 fails (precision 0.7419, lower bound 0.6940). Highest test-to-training Tanimoto 0.8491. Label under protocol section 9: **admitted**.
+
+**Source composition: "pass driven by screen rows".** On the committed fold the ChEMBL rows alone give precision 0.7113 on 97 emitted (under 0.75); the screen rows give 0.8727; 74 percent of the fold is screen rows. ChEMBL-row precision is under 0.75 in all nine distinct fits (range 0.63 to 0.74).
+
+**Exploratory (not part of the admission rule).** Dropping the 6 structures on which ChEMBL and the screen disagree and refitting the committed split gives a pass in all four fits (617 emitted, precision 0.7601, lower bound 0.7199). `results/p1_expansion_e1_cyp2c9_exploratory_drop_conflicts.json`.
+
+**Deviations.** None from the plan. E1 took about 3 h 40 min (08:00 to 11:40 UTC); the exploratory check took a further 38 min. No stall.
+
+## 2026-12-06 — P1 expansion step 3 (downstream) for CYP2C9 and CYP1A2; CYP2C19 held; nothing wired into the engine
+**What was run.** For each of CYP2C9 and CYP1A2: three leakage-safe pooled P1 fits (S0 on the whole table; butina and fpident with every validation- and test-fold drug of the grouping removed, by InChIKey skeleton or Tanimoto of 0.85 or above), written in the stage-4 artifact format; then the committed stage-2 and stage-3 drivers (A9, 12 A7 fits, A7 and A10 metrics) pointed at those artifacts, with the single hard-coded CYP3A in `ablation_x1.with_predicted` replaced by the enzyme's rule value; then a reach count. New module `ddi/evalh/p1_expansion_down.py`; the committed stage-2, stage-3 and stage-4 modules are not edited. Outputs `results/p1_expansion_step3_<enzyme>_*`. CYP2C19 was held at the user's instruction and has no step 3.
+
+**Leakage re-check (bound 0.85).** Highest held-out-to-training Tanimoto: CYP2C9 0.8485 (butina), CYP1A2 0.8305 (butina); every cell below the bound, the in-code assertions held, and all 12 A7 audits per enzyme passed. All six cell gates pass. The S0 cells reproduce the E1 committed-split fit (CYP2C9 537 emitted, CYP1A2 1,311 emitted). The CYP2C9 butina cell and the CYP1A2 butina cell select the graph model (graph-dependent); step 3 did not repeat these fits, so a graph-dependent cell here is one draw.
+
+**A9 (extra firings over A8, in-domain pairs).** CYP2C9: 0 to 26 extra firings per cell; the largest cells (S1, full stratum) have 22 and 26 extra firings at precision 0.318 and 0.269 against P1-eligible prevalence of 0.302 and 0.329; lift intervals include 1 in every cell with at least 4 firings. CYP1A2: 19 to 319 extra firings per cell; S1 full stratum 253 and 319 extra firings at precision 0.253 and 0.320 against prevalence 0.171 and 0.227 (lift 1.48 with interval 0.88 to 2.11; 1.41 with interval 1.01 to 1.84). Ten of the twelve CYP1A2 lift intervals include 1. One (fpident S1, full stratum) lies above 1; the other (fpident S0, controlled stratum) is 0.00 because none of its 19 extra firings was positive. The controlled-stratum extras have precision 0.000 to 0.192. A8's own precision is 0.82 to 0.90 in the full stratum. The A9 extras are fewer and less precise than the rule route already in A8.
+
+**A7 minus A6 and A10.** A7 minus A6 paired differences in AUROC and AUPRC are within 0.02 in every cell, and the intervals exclude zero in few seeds (in both directions; see the generated table in the report). A10 partitions are reported in `results/p1_expansion_step3_<enzyme>_a10.csv`.
+
+**Reach (unvalidated hypotheses).** CYP2C9: 25 accepted predicted inhibitor claims from the whole-table model; 5 partners with an independent retrieved substrate premise (as the protocol expected); undocumented pairs a rule on CYP2C9 acts on: 93 before, 76 new pairs after, all rule R-007, 70 of them with a predicted drug that was not previously characterised. CYP1A2: 97 claims; 11 partners; 134 before; 714 new pairs after (R-007), 588 with a previously uncharacterised drug. No interaction is claimed for any of these pairs. Nothing was written to the store, the rules or any release file.
+
+**Deviations.** None from the plan. The step 3 design was this entry's counterpart in the protocol (section 8); the reach count is new code and has no committed counterpart to reproduce, so it has no regression check beyond its unit-level behaviour. The summary JSON's `a7_audit_all_passed` is true by construction: `audit_fit` raises on any violation. Wall time: CYP2C9 about 70 minutes, CYP1A2 about 60 minutes.
+
+## 2026-12-06 — P1 expansion E2: the four unrun split-dependence fits, run late (RECORDED DEVIATION)
+
+The split-dependence sub-study of E2 did not run on 2026-12-05: the six-hour hard stop arrived after a two-hour machine stall. They were run on 2026-12-06 with the existing runner (`python -m ddi.evalh.p1_expansion_e2 late`), under Amendment 1 of `docs/protocols/P1_expansion_E2.md` (committed `9fd7a9a`). Nothing else changed: design hash `076f3b22e1e1a5426d7ba19964c7fa23964bffbffe47d7596ff23f509c50ead0`, protocol hash `0350cb4582ba9aee8de16f0cd8800c49532cfbfdaeb78714213abdf0b9779a39`. Earlier E2 files are untouched; the late run wrote new `_late` files only.
+
+Result, from `results/p1_expansion_e2_cyp2d6_summary_late.json`:
+- Q1 (both folds) is identical to the earlier summary: "not explained by volume".
+- Q2 split-only passes by subsample size: 25% = 5, 50% = 2, 100% (from E1) = 3. The rule needs p100 >= p50 >= p25. With p25 = 5 and p100 = 3 it cannot be satisfied whatever the remaining verdicts are (none remain: `q2_pending_fits` = 0). The rule's own residual label applies: **"not shown to shrink with volume"**. No replacement label was invented.
+- CYP2D6 stays not admitted (split-dependent).
+
+SHA-256 of the new artefacts:
+- `results/p1_expansion_e2_cyp2d6_runs_late.csv` d26cd6bb2d4dda6e29680deacf911dabaefc529ef18399200c136b4678a410d2
+- `results/p1_expansion_e2_cyp2d6_summary_late.json` be8389aae7572f20c6b877efc0fe60ec0274fc0cc5ca37f3c893ca35da8c0d90
+- `results/p1_expansion_e2_cyp2d6_figure_data_late.csv` cfb186fbd8499fad9b6413db8732839736275264df4ebbcb229ac778cc118ecc
+
+## 2026-12-06 — P1 expansion step 3 (downstream) for CYP2C19; nothing wired in this commit
+
+Same pipeline, protocol and gate as CYP2C9 and CYP1A2 (module `ddi/evalh/p1_expansion_down.py`, outputs `results/p1_expansion_step3_cyp2c19_*`). Label carried from E1: CYP2C19 is **admitted, "pass driven by screen rows"**; its ChEMBL-only precision is the weakest of the admitted enzymes, **0.538 on 119 emitted**, below the 0.75 floor.
+
+**Leakage re-check (bound 0.85).** Highest held-out-to-training Tanimoto over the cells: 0.8163 (fpident); butina 0.8125. All three cell gates pass (S0: 1,165 emitted, precision 0.761; butina: 1,376 emitted, 0.770; fpident: 1,159 emitted, 0.813), the in-code assertions held and `a7_audit_all_passed` is true. The S0 cell reproduces the E1 committed-split fit (1,165 emitted, graph family). All three cells select the graph model, so each is **graph-dependent** and is a single draw: step 3 did not repeat these fits.
+
+**A9 (extra firings over A8 on DDInter-labelled pairs).** In the first (full, all-pairs) rows: S0 butina 33 extra firings, 10 positive, lift 1.23 (interval 0.00 to 3.20); S0 fpident 38 extra, 13 positive, lift 1.81 (0.52 to 3.36); S1 butina 84 extra, 21 positive, lift 1.18 (0.51 to 1.84); S1 fpident 68 extra, 25 positive, lift 1.64 (0.63 to 3.17). Every one of these intervals includes 1. S2 has no extra firings. The A9 rows are in `results/p1_expansion_step3_cyp2c19_a9.csv`; A7 and A10 are in the files below and are not summarised further here.
+
+**Reach (rule R-007, rule value CYP2C19).** 99 accepted predicted claims; 55 undocumented pairs carry a CYP2C19 rule before, 289 candidate undocumented pairs after, of which 230 involve a predicted drug that is not metabolically characterised. These are unvalidated hypotheses; no interaction is claimed.
+
+SHA-256 (`results/p1_expansion_step3_cyp2c19_` prefix):
+- `a9.csv` 5ddcbc41b4dcd287c134f1732638446a6cd67231d3d4b40ae016b18611492a47
+- `a10.csv` 61de7cd38df09ceafe081f8ec915867b556288fc98385feb59bb57f43094a22c
+- `a10_tiers.csv` 18c089b9af25266519569fe9bc4e337bb335f1d8909d18be5a7fb6e4d6c329b6
+- `a7.csv` 43d63d9282dca84e1b74693a3611b11d354e3e8e0d08b9e684c81b7bfbd671ea
+- `a7_paired.csv` fcaf2bc0f4f166c60f077adb98e674f7bda44cdd9e62239dcc2c75519ea1a1a8
+- `a7_vs_a9.csv` dece5e26d7fd8cc67c0ca2007b376ed1dc37d092582dd03d7b5221adc58e2680
+- `audit.csv` ce73a0a330b84f855548c8af0531bfb509bd5bff24e4eff743171ed8f0587b7a
+- `p1_gate.csv` 2dcc026d809dd53b81ba7cea33d6de54c1261c3f0f3bb929961e208a6ef783a1
+- `reach.json` 0c9a199077dc654914e79df5ddc13b94ddeee13f1dd31209c9b967040e8c0b87
+- `summary.json` 600db244835ca7d4157dc3f4f9b37ffafcb59b99fbf4053f55fce41d6392bafb
+
+## 2026-12-06 — P1 expansion model artefacts (Job 4): final pooled models for CYP2D6, CYP2C9, CYP2C19, CYP1A2
+
+No fitted expansion model had been saved outside the step-3 cache, so each was taken from the S0 cell of step 3 (the pooled fit on the whole table at the committed settings and seed 20261123), copied to `models/p1-expansion-<enzyme>-v1/` with `provenance.json`, `evaluation.json` and `SHA256SUMS`. No selection, threshold or setting was changed. CYP2D6 needed one fresh S0 fit (ensemble family, 258 emitted); the other three reused the step-3 S0 artefacts. For every enzyme the S0 fit matches the committed E1 committed-split fit in emitted count and selected family (`matches_e1_committed_fit` true in the manifest). The depth-3 graph model is not bit-for-bit repeatable, so a refit can differ slightly.
+
+Models are NOT in git (`models/` is untracked). Only the builder `ddi/evalh/p1_expansion_artifacts.py` and the manifest `results/p1_expansion_model_artefacts.json` (hashes, provenance: protocol hash, ChEMBL export hash, Veith file hash, settings, seed, git sha) are committed. CYP2D6 is stored with `eligible_for_rule_hypotheses` false and labelled split-dependent, not admitted, for reference only. Verify with `python -m ddi.evalh.p1_expansion_artifacts verify`.
+
+`model.joblib` SHA-256:
+- CYP2D6 91e4954b5220d84d5568266edfb5789a2df5cf96e95efaead570a52810d277e0
+- CYP2C9 8327f471fffd007a87094b99846c89a7017ada466dbb5c57233e6e16d553efd6
+- CYP2C19 d806e8a2c7d7d509d12eb426ebbaa63ef30e195f20ffbaa3ea25676a95af37b2
+- CYP1A2 6c2c726d1e4fb0049c4d61a013e9d028d80b1e1721d1998509c3fbc38a06ee24
+
+Hashes of `provenance.json` and `evaluation.json` are in the manifest.
+
+## 2026-12-07 — Job B: naive, Wilson and drug-clustered precision bounds in the P1 admission verdicts
+
+Design `docs/protocols/admissibility_intervals.md` (SHA-256 `fe12f7e5d7eeea0e876292f47c4a1b88e245dd4c1dfcfeb3b75edfc742d70d95`, commit `ee90962`), written before any number was computed. Re-analysis of the committed fits only (`ddi/evalh/admissibility_intervals.py`); no model was fitted. For every fit of the four expansion enzymes, the three CYP3A4 control cells (E6) and the committed CYP3A4 ChEMBL-only model, the precision lower bound was recomputed as naive (Wald), Wilson and the stored drug-clustered bootstrap (300 resamples) and the gate and the admission rule were re-applied; only the precision bound was swapped. The clustered verdict reproduces the stored gate for all 124 fits (a hard check in the code).
+
+**Result.** No fit, no cell and no enzyme verdict differs between the three intervals: zero models would have been admitted by the naive interval that the clustered interval does not admit (same for Wilson and in the reverse direction). Admitted under all three: CYP2C9, CYP2C19, CYP1A2; CYP2D6 is split-dependent under all three. Five of the 14 failing fits have a clustered bound under 0.65 where the naive bound is at or above 0.65, but each also fails another gate condition. The naive bound is above the clustered one by 0.001 to 0.042; the tightest passing fit is within 0.011 of the 0.65 bound under the clustered interval, so this is a finding about these fits only. Not done: CYP3A4 split-only and all-vary repeats (none exist); the AP-gain condition was left as stored.
+
+SHA-256: `results/admissibility_intervals_fits.csv` d5cb77736bdfc1f31885f28e413e977cb9bc50395ef8479436f5081f3fe3dcee; `_cells.csv` e0861db51807a55e30eebf8f69e973e4063b211ac5b399f0555d5213ff9e6a6f; `_summary.json` dfd080f6452d998dd83309ed026df4f7005d6bd1359925b56328407b655a86e5; report `docs/reports/admissibility_intervals.md` bf9e41c089da6fe49d7cce07c2c8f0c55c8549bbbf69e018e6a4a2d509e58d4e.
+
+## 2026-12-07 — Job C: auditability rates and failure taxonomy on the 813 Stockley's pairs, flag off and on
+
+Design `docs/protocols/auditability_taxonomy.md` (SHA-256 `5bbfb65b4ee42bb42ac5cb32cbbd4290e0b18dd08eda7fe9087f6fa8731ba1e7`, commit `81880cc`), written before any rate was measured. Script `scripts/auditability_taxonomy.py`. **Produced by:** flag off by branch `research/p1-expansion`; flag on by the code of branch `research/p1-expansion-wired` at commit `a34d44b` (a git worktree, nothing changed there); the result files are committed here and record branch and commit. **Not done:** the three X3 report sets (Kalyan's, being redone), every person rating, and any check that a cited page says what the rule says.
+
+**Result** (all counts in `results/auditability_summary.json`): citation 105/105 (off) and 109/109 (on); tier consistency 726/726 and 730/730 claims, 95/95 and 99/99 sections; provenance 721/726 and 725/730. The five provenance failures are the same in both modes (three cyclosporine pairs, caffeine with thiabendazole, omeprazole with moclobemide): the curated entry names (Ciclosporin, Tiabendazole, Moclobemide) are not in the store's name map and the registry lookup that resolved them at ingest needs the network. They are counted as failures and are not shown to be wrong.
+
+**Definition changed after results were seen; both versions kept.** The first provenance check compared name spellings and gave 711/726 (off) and 715/730 (on) (`results/auditability_summary_v1_name_match.json`). It was changed to resolve curated entries through `store.drug_for_name`, as the ingest did; ten of its 15 failures then passed.
+
+**Taxonomy** (outcome C = 183 off, 179 on; plus 69 unresolved names outside the 813): tag cannot express 162 / 158; no premise 2 / 2; gate held back 0 / 3 (zero by construction with the flag off); premise not characterised 19 / 16; wrong enzyme 5 / 5 (mismatches); wrong mechanism 0. Four pairs leave "tag cannot express" with the flag on because a rule fires on them, none of them checkable against its tags.
+
+SHA-256: `results/auditability_pairs.csv` 4cca70d3b8ed01e3419c782a93975292bcbb87e2b8270af92f647f126dc0c5e5; `_summary.json` f01a020963a92f027cc8762ff1b95d1ff7cb2734ed2da6642d1f2ff691762b34; `_summary_v1_name_match.json` 55e8b48cf3cb602d3789ebace1991071e7ebcc1487379ee9f172d8816054d642; report `docs/reports/auditability_taxonomy.md` 741a5fb49ae20b294a329b4fde4370c48222c6869fe937aa1c191718ddc6a27e.
+
+## 2026-12-07 — Job A: drug-group release gate over five group splits and three model seeds
+
+Design `docs/protocols/drug_groups_multisplit.md` (SHA-256 `8b661719a93faba14870c01bc716912f72664b68703dbcb051387e06bf332840`, commit `49b84ab`), committed before the first run. Driver `ddi/evalh/drug_groups_multisplit.py`. The committed `ddi.drug_groups.fit` and gate are unchanged. **Seed injection:** `ddi.property_ml.evaluate.SEED` is set to the model seed for the whole run, and `fit.partition` is wrapped so that it sees the split seed for that one call; both are restored on exit. Split seeds 20261123 (the committed split, kept as one of the five) to 20261127; model seeds 20261123 to 20261125; 15 runs, three at a time, 302 to 352 seconds each (about 28 minutes in total, inside the 2.5 to 4 hours estimated, because the runs were short). A test shows that the committed-seed cell equals `models/drug-groups-v1/evaluation.json` (family, gate, emitted, precision, per class) and that the injection restores state and changes only what it should.
+
+**Result** (primary analysis: five splits, committed model seed): HERG passes on all five; SERT passes on all five but only 0.008 to 0.043 above its prevalence in precision (0.074 to 0.114 in AP) and its precision lower bound is above the in-domain prevalence in 0 of 5 splits, so no SERT gain is claimed and SERT stays on its own row; **MAOA, MAOB and COX2 are split-dependent** (2, 3 and 3 of 5 splits pass; MAOA fails on the committed split, MAOB and COX2 pass on it); COX1 fails on all five and emits nothing. Across all 15 runs: HERG 15, SERT 15, MAOB 11, COX2 9, MAOA 7, COX1 0 passing. Model seed alone changes the verdict for MAOA on the committed split and MAOB on split 20261124 (seed-unstable, counted as not passing).
+
+**Protocol gap, stated.** The protocol mentioned a "stated margin" for calling a SERT pass a gain without defining one; none was defined after seeing results, and the report gives the numbers instead of a verdict. Not done: new classes, XGBoost, person review; fitted models were not saved.
+
+SHA-256: `results/drug_groups_multisplit_runs.csv` 826f9c4fb14502d2c49ba97fbad5a5e2e3014a25ca01e4e4d273278e852081bc; `_summary.csv` bf8f00686e200b838d55a1b3bb84a49f728558ae8f73597049d085e98e1f1b59; `_summary.json` 9604dfcf4eb02a49ecc43ded892e096cddddc83a653c7b2cd40a460a5d5f7f06; report `docs/reports/drug_groups_multisplit.md` 2ba6560ced64539d4891279670d17e22ce52c0ce64269d9ecae2681c1cd49bbb.
+
+## 2026-12-07 — Job 1: the CYP2D6 conflict is a scope error in Job B, not a numerical one
+
+Design `docs/protocols/admissibility_correction.md` (SHA-256 `853ef87ac79ea74f9202ba5f049eebbbd4525b550f318e6e9dee713afcf907c2`, commit `0358561`). Read-only; no fit. (I had read the committed CYP2D6 ChEMBL-only model's numbers while locating the discrepancy before the protocol was written; the protocol says so.)
+
+**a.** The "committed CYP2D6 fit" of the paper and the PES report is the ChEMBL-only model `p1-chembl-v37-api-r2-cyp2d6` (xgboost): 71 emitted, accepted precision 0.7606, AP-gain lower bound 0.077; precision lower bound naive 0.6613, Wilson 0.6496, clustered 0.5820. It meets every gate condition except the clustered precision bound. **b.** It is not in `results/admissibility_intervals_fits.csv`: that file's "committed CYP2D6" fit is the pooled committed-split fit (258 emitted, precision 0.767, clustered 0.709), which passes under all three intervals. The five near misses are pooled CYP2D6 split-only fits, each of which also fails the 0.75 precision floor. **c.** The Job B statement was wrong **in scope**: its protocol excluded the ChEMBL-only CYP2D6 model and its report did not repeat that in its limits, yet its headline read as covering every committed model. The Job B files are not rewritten; a dated correction report sits beside them. The paper and PES numbers match the stored evaluation file; none is wrong. **d.** Corrected: the naive interval would wrongly admit one distinct model result (the CYP2D6 ChEMBL-only model, carried by two tracked directories, `-r2-cyp2d6` and `-r2-cyp2d6-svm`); Wilson wrongly admits none (0.6496 is 0.0004 under 0.65); the pooled-fit counts are unchanged (0). Where the verdict differs: only there, between the naive interval and the other two. Its stored `eligible_for_rule_hypotheses` is false, in line with the clustered interval.
+
+SHA-256: `results/admissibility_correction_models.csv` 0868f8175e9bf1a025e5c376a5481c7f27f267af313afcea79e42d981a75b191; `_summary.json` 256344db0d1770d48c68c685c484c3f4a38b420664d42c7b9114831fc7d1cc76; `docs/reports/admissibility_intervals_correction_2026-12-07.md` ae2e44af6069b7051b15f5720a363e5235f27ea7a048afa935cf129a340838d2.
+
+## 2026-12-07 — Job 3: torch as an optional extra
+
+`pyproject.toml` gains `ml = ["torch>=2.5"]` beside the existing `graph` extra; base dependencies are unchanged. With torch hidden (an import stub raising `ModuleNotFoundError`) the full suite gives 1156 passed, 122 skipped, 0 failed. Two graph-model tests in `tests/test_ablation_v2.py` failed without torch because they had no skip guard; they now `pytest.importorskip("torch")`. Finding: the declared base dependencies do not include numpy, scikit-learn, xgboost or joblib, which 30 modules import, so a bare `pip install .[test]` cannot run the suite (it fails at `import sklearn`); that is not changed here and is listed in the report.

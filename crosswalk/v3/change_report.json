@@ -1,0 +1,125 @@
+{
+ "_names": {
+  "N1": {
+   "unmapped": [
+    "diclofenac topical",
+    "diclofenac topical nsaids"
+   ]
+  },
+  "N2": {
+   "basis": "fallback: edetic acid (no sodium edetate salt in store)",
+   "calcium_edetate_in_store_and_excluded": [
+    "edetate calcium"
+   ],
+   "mapped_to": [
+    {
+     "key": "dk_KCXVZYZYPLLWCC-UHFFFAOYSA-N",
+     "name": "edetic acid"
+    }
+   ],
+   "salt_candidates_in_store": []
+  },
+  "N3": {
+   "mapped_to": [
+    {
+     "key": "dk_ZIMGGGWCDYVHOY-UHFFFAOYSA-N",
+     "name": "minoxidil"
+    }
+   ],
+   "route_caveat": "topical",
+   "token": "topical minoxidil"
+  }
+ },
+ "anthracyclines": {
+  "added": [],
+  "after": 6,
+  "alias_of_existing_member": [],
+  "before": 6,
+  "decision": "C1",
+  "held_in_v2": [],
+  "not_in_store": [
+   "aclarubicin",
+   "amrubicin"
+  ],
+  "remove_not_a_member": [],
+  "removed": []
+ },
+ "azoles": {
+  "added": [],
+  "after": 8,
+  "alias_of_existing_member": [
+   {
+    "key": "dk_XMAYWYJOQHXEEK-ZEQKJWHPSA-N",
+    "member": "ketoconazole",
+    "name": "levoketoconazole"
+   }
+  ],
+  "before": 8,
+  "decision": "C2",
+  "held_in_v2": [
+   "ADD levoketoconazole"
+  ],
+  "not_in_store": [],
+  "remove_not_a_member": [],
+  "removed": []
+ },
+ "barbiturates": {
+  "added": [
+   {
+    "key": "dk_UZVHFVZFNXBMQJ-UHFFFAOYSA-N",
+    "name": "butalbital",
+    "store_name": "butalbital"
+   },
+   {
+    "key": "dk_ZRIHAIZYIMGOAB-UHFFFAOYSA-N",
+    "name": "butabarbital",
+    "store_name": "butabarbital"
+   }
+  ],
+  "after": 10,
+  "alias_of_existing_member": [],
+  "before": 8,
+  "decision": "C3",
+  "held_in_v2": [
+   "ADD butalbital"
+  ],
+  "not_in_store": [
+   "hexobarbital",
+   "aprobarbital"
+  ],
+  "remove_not_a_member": [],
+  "removed": []
+ },
+ "immunoglobulins": {
+  "added": [],
+  "after": 7,
+  "alias_of_existing_member": [],
+  "before": 11,
+  "decision": "C4",
+  "held_in_v2": [
+   "REMOVE bezlotoxumab",
+   "REMOVE palivizumab",
+   "REMOVE sotrovimab"
+  ],
+  "not_in_store": [],
+  "remove_not_a_member": [],
+  "removed": [
+   {
+    "key": "dk_rx_1855048",
+    "name": "bezlotoxumab"
+   },
+   {
+    "key": "dk_rx_194279",
+    "name": "palivizumab"
+   },
+   {
+    "key": "dk_rx_2550731",
+    "name": "sotrovimab"
+   },
+   {
+    "key": "dk_rx_3510",
+    "name": "diphtheria antitoxin"
+   }
+  ]
+ }
+}

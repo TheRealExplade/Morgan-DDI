@@ -1,0 +1,13 @@
+{
+  "labelled": 4233,
+  "positives": 1093,
+  "selection": "xgboost",
+  "emitted": 71,
+  "precision": 0.7605633802816901,
+  "precision_lower": 0.5819541375872384,
+  "gate_pass": false,
+  "input_sha256": "fb3c4b43bf9f547eeeca77f89477be038702dbf14102260baec2c042a3f68d90",
+  "differences_vs_committed_evaluation": [],
+  "largest_float_difference_tolerated": 1.1102230246251565e-16,
+  "exactly_equal": false
+}
