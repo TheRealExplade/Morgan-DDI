@@ -2,6 +2,8 @@
 
 The literature and report tests need the local artefacts (data/literature, data/ddi.sqlite); they skip when absent.
 """
+import os
+os.environ["DDIPLUS_LLM_CACHE"] = "0"          # tests patch the model; a stored result must never answer for them
 import re
 from pathlib import Path
 
@@ -174,7 +176,11 @@ def test_rendered_report_contract(tmp_path):
     html = standalone_html(data)
     assert "Research prototype" in html
     assert not phrases.forbidden_hits(re.sub(r"<[^>]+>", " ", html))
-    assert not re.search(r"\b(Major|Moderate|Minor)\b", re.sub(r"<[^>]+>", " ", html))
+    # Severity words may appear only inside the DDInter severity row, which quotes the source's own label (2026-12-09 decision).
+    no_sev_row = re.sub(r'<div class="sevrow.*?</div>', " ", html, flags=re.S)
+    # the summary may repeat DDInter's own label, but only in the quoted form "DDInter labels the record X" / "labelled X"
+    no_sev_row = re.sub(r"DDInter labels the record (Major|Moderate|Minor)|labelled (Major|Moderate|Minor)", " ", no_sev_row)
+    assert not re.search(r"\b(Major|Moderate|Minor)\b", re.sub(r"<[^>]+>", " ", no_sev_row))
     unknown = [i for i in data["inputs"] if i["typed"] == "warfarn"][0]
     assert unknown["status"] == "unknown" and unknown["canonical"] is None and unknown["suggestions"][0]["name"] == "warfarin"
     assert len(data["pairs"]) == 3
@@ -416,3 +422,130 @@ def test_exact_name_search_works_off_the_main_thread():
     t = threading.Thread(target=run); t.start(); t.join()
     assert main["fts"] and main["fts"] > 0
     assert box["fts"] == main["fts"] and box["n"] == main["n"]
+
+
+# ---------------------------------------------------------------- per-pair explanation + severity row (feat/ui-explain-severity)
+def _pair_for_explain():
+    f = dict(rule_id="R-007", mechanism="cyp_inhibition", perpetrator="paxelol", victim="zorinavir", tier=3, gene="CYP3A4",
+             direction="exposure to zorinavir may increase",
+             premises=[dict(statement="paxelol: cyp_inhibitor = CYP3A4", kind="predicted", source="model:p1", probability=0.912),
+                       dict(statement="zorinavir: cyp_substrate = CYP3A4", kind="retrieved", source="FDA:examples", probability=None)])
+    return dict(names=["paxelol", "zorinavir"], tiers=[3], findings=[f], supplement=dict(documented=None, routes=[]),
+                documented=dict(status="not_documented"), effects=[], direction_notes=[],
+                absence=["No interaction record found in the sources searched (DDInter2)."])
+
+
+def test_explain_check_passes_faithful_and_drops_invented():
+    from ddiplus import explain as EX
+    pair = _pair_for_explain(); fs = EX.facts(pair)
+    good = "Paxelol is predicted to inhibit CYP3A4 and zorinavir is a substrate of CYP3A4, so a Tier 3 route exists."
+    assert EX.check(good, pair, fs) == []
+    assert EX.check("This is a severe interaction.", pair, fs)                       # severity word the facts do not use
+    assert EX.check("Paxelol also raises zorinavir by 40 percent.", pair, fs)        # number not in the facts
+    assert EX.check("The combination is safe.", pair, fs)                            # forbidden phrasing
+    assert EX.check("Doctors should avoid this pair.", pair, fs)                     # advice
+    assert EX.check("The mechanism is Tier 2 evidence.", pair, fs)                   # tier the pair does not have
+    assert EX.check("Paxelol inhibits CYP2D6 and zorinavir depends on it.", pair, fs)  # enzyme not in the facts
+
+
+def test_explain_falls_back_to_template_when_model_is_down(monkeypatch):
+    from ddiplus import explain as EX
+    def boom(*a, **k): raise ConnectionError("down")
+    monkeypatch.setattr(EX, "_chat", boom)
+    r = EX.explain(_pair_for_explain(), "medgemma2")
+    assert r["mode"] == "template" and r["sentences"] == [] and "Mechanism (Tier 3)" in r["template"] and r["error"]
+
+
+def test_explain_keeps_only_checked_sentences(monkeypatch):
+    from ddiplus import explain as EX
+    out = ("Paxelol is predicted to inhibit CYP3A4 and zorinavir is a substrate of CYP3A4, a Tier 3 route. "
+           "This is a severe and dangerous interaction. Exposure to zorinavir may increase under the cited rule.")
+    monkeypatch.setattr(EX, "_chat", lambda *a, **k: out)
+    r = EX.explain(_pair_for_explain(), "biomistral")
+    assert r["mode"] == "model" and len(r["sentences"]) == 2 and len(r["dropped"]) == 1
+
+
+def test_severity_block_is_verbatim_and_never_picks():
+    from ddiplus.analyse import _severity
+    one = _severity(dict(status="documented", severity_text="Major", records=[dict(source="DDInter2:1-2:x")]))
+    assert one["graded"] and one["label"] == "Major" and one["level"] == 3 and one["scale"] == 3
+    many = _severity(dict(status="documented", severity_text="Major (a-b); Minor (c-d)", records=[]))
+    assert many["graded"] and many["level"] is None and many["label"] is None and "Minor" in many["text"]
+    none = _severity(dict(status="not_documented", severity_text=None))
+    assert none["graded"] is False and none["level"] is None
+
+
+def test_align_keys_does_not_pair_by_position():
+    from ddiplus.analyse import align_keys
+    key_of = {"warfarin": "dk_P", "econazole": "dk_L"}.get
+    # pair_key is sorted (dk_L < dk_P) but the names are in input order: position pairing would call warfarin "dk_L"
+    assert align_keys(("warfarin", "econazole"), ("dk_L", "dk_P"), key_of) == {"dk_P": "warfarin", "dk_L": "econazole"}
+    # a lookup that does not return the pair's two keys falls back to the old pairing rather than inventing one
+    assert align_keys(("warfarin", "econazole"), ("dk_L", "dk_P"), lambda n: None) == {"dk_L": "warfarin", "dk_P": "econazole"}
+
+
+def test_profile_lines_are_sourced_and_never_invent():
+    from ddiplus import profile as PR
+    PR._load.cache_clear()
+    PR._load = lambda: {"dk_P": dict(dbid="DB00682", name="Warfarin", atc=[("B01AA03", "B01AA - Vitamin K antagonists", "B01AA03 - Warfarin")],
+                                     moa=["Vitamin K Epoxide Reductase Inhibitors"], epc=["Vitamin K Antagonist"], may_treat=[], pe=[], may_prevent=[],
+                                     targets=[("VKORC1 protein", ["inhibitor"])], substrate_of=["CYP2C9", "CYP2C9"], brands_us=["Coumadin"], brands_intl=[], groups=[], as_of="2026-01-04")}
+    d = PR.profile("dk_P", "warfarin")
+    assert d["linked"] and [l["label"] for l in d["lines"]] == ["Class", "How it acts", "Effect on the body", "May be used for", "Brand names"]
+    assert all(l["source"] and l["url"].startswith("https://") for l in d["lines"] + d["more"])
+    assert d["lines"][3]["text"] == PR.NOT_STATED and d["lines"][2]["text"] == PR.NOT_STATED
+    assert d["more"][1]["text"] == "CYP2C9"                                # duplicates collapse; molecular detail is in "more", not the first read
+    assert "Indian brands are not loaded" in d["lines"][4]["source"]                        # empty source field -> "not stated", never a guess
+    u = PR.profile("dk_missing", "mystery")
+    assert not u["linked"] and "No class or mechanism record found" in u["lines"][0]["text"]
+
+
+def test_explain_check_rejects_strength_the_facts_do_not_give():
+    from ddiplus import explain as E
+    pair = {"names": ("warfarin", "fluconazole"), "tiers": [1], "findings": []}
+    fs = ["Premises: fluconazole is a moderate inhibitor of CYP2C9 (retrieved from FDA); warfarin is a substrate of CYP2C9 (retrieved from FDA)."]
+    assert E.check("Fluconazole is a moderate inhibitor of CYP2C9 according to FDA.", pair, fs) == []
+    assert any("substrate" in r for r in E.check("Warfarin is a moderate substrate of CYP2C9 according to FDA.", pair, fs))
+
+
+def _sec_pairs():
+    return [dict(idx=0, names=("warfarin", "fluconazole"), tiers=[1, 2], cites=[1], documented={"mechanism_text": "DDInter actions: metabolism"}, severity={"graded": True, "label": "Major"},
+                 findings=[dict(perpetrator="fluconazole", victim="warfarin", mechanism="cyp_inhibition", gene="CYP2C9", tier=2, direction="exposure to warfarin may increase", premises=[dict(kind="retrieved")])], absence=[]),
+            dict(idx=1, names=("warfarin", "apixaban"), tiers=[1], cites=[2], documented={"mechanism_text": "DDInter actions: synergy"}, severity={"graded": True, "label": "Moderate"}, findings=[], absence=[]),
+            dict(idx=2, names=("fluconazole", "apixaban"), tiers=[], cites=[], findings=[], absence=["No interaction record found in the sources searched (DDInter2)."], supplement={"routes": []}, literature={"passages": []})]
+
+
+def test_sections_are_partitioned_and_every_line_comes_from_a_pair():
+    from ddiplus import sections as SE
+    names = ["warfarin", "fluconazole", "apixaban"]
+    secs = SE.build(_sec_pairs(), names)
+    assert [s["id"] for s in secs] == ["overview", "documented", "mechanisms", "notier"]
+    by = {s["id"]: s for s in secs}
+    assert "3 drugs" in by["overview"]["template"] and "3 pairs" in by["overview"]["template"]
+    assert "Major" in by["documented"]["template"] and "Moderate" in by["documented"]["template"]
+    assert "via CYP2C9" in by["mechanisms"]["template"] and "Tier 2" in by["mechanisms"]["template"]
+    assert by["notier"]["template"].startswith("No interaction record found in the sources searched (DDInter2) for fluconazole + apixaban")
+    assert by["documented"]["cites"] == [1, 2] and by["documented"]["idxs"] == [0, 1]
+    for s in secs:
+        assert not any(w in s["template"].lower() for w in ("safe", "no interaction expected", "severe"))
+
+
+def test_section_writer_attaches_labels_to_one_pair_and_falls_back(monkeypatch):
+    from ddiplus import explain as E
+    from ddiplus import sections as SE
+    names = ["warfarin", "fluconazole", "apixaban"]
+    doc = {s["id"]: s for s in SE.build(_sec_pairs(), names)}["documented"]
+    good = "Warfarin and fluconazole are documented in DDInter (Tier 1) as metabolism, labelled Major. Warfarin and apixaban are documented in DDInter (Tier 1) as synergy, labelled Moderate."
+    monkeypatch.setattr(E, "_chat", lambda *a, **k: good)
+    assert E.write_section(doc, names, "medgemma2")["mode"] == "model"
+    swapped = "Warfarin and fluconazole are documented in DDInter (Tier 1) as metabolism, labelled Moderate. Warfarin and apixaban are documented in DDInter (Tier 1) as synergy, labelled Major."
+    monkeypatch.setattr(E, "_chat", lambda *a, **k: swapped)
+    assert E.write_section(doc, names, "medgemma2")["mode"] == "template"                 # a label on the wrong pair is refused
+    one_pair_only = "Warfarin and fluconazole are documented in DDInter (Tier 1) as metabolism, labelled Major."
+    monkeypatch.setattr(E, "_chat", lambda *a, **k: one_pair_only)
+    r = E.write_section(doc, names, "medgemma2")
+    assert r["mode"] == "template" and any("does not mention" in x for d in r["dropped"] for x in d["reasons"])   # a pair left out is refused
+    def boom(*a, **k): raise ConnectionError("down")
+    monkeypatch.setattr(E, "_chat", boom)
+    r = E.write_section(doc, names, "medgemma2")
+    assert r["mode"] == "template" and r["text"] is None and "ConnectionError" in r["error"]

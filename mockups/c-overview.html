@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Layout C · Overview</title>
+<link rel="stylesheet" href="common.css">
+<style>
+  .wrap { max-width: 1380px; margin: 0 auto; padding: 0 28px; }
+  .hero { padding: 30px 0 24px; display: flex; justify-content: space-between; align-items: flex-end; gap: 20px; flex-wrap: wrap; }
+  h1 { margin: 6px 0 10px; font-size: 30px; letter-spacing: -.02em; display: flex; flex-wrap: wrap; gap: 8px; }
+  h1 span.d { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 3px 12px; }
+  .chips { display: flex; gap: 6px; flex-wrap: wrap; font-size: 12.5px; color: var(--ink-2); }
+  .chips span { background: var(--surface-2); border-radius: 999px; padding: 3px 10px; }
+  .chips b { color: var(--ink); }
+  .btns { display: flex; gap: 6px; }
+  .btns button, .btns a { border: 1px solid var(--line-2); background: var(--surface); color: var(--ink); border-radius: 8px; padding: 6px 11px; font-size: 13px; cursor: pointer; }
+  .panel { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 20px 22px; }
+  .panel > h2 { margin: 0 0 12px; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3); }
+  .row1 { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 18px; }
+  .summary .prose { font: 17px/1.72 var(--serif); }
+  .graphs { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; align-items: start; }
+  .graphs .g { border: 1px solid var(--line); border-radius: 10px; padding: 8px; }
+  .graphs .gl { font-size: 11.5px; color: var(--ink-3); text-transform: uppercase; letter-spacing: .1em; margin: 2px 4px 4px; }
+  .legend2 { display: grid; grid-template-columns: 1fr 1fr; gap: 3px 12px; margin-top: 12px; font-size: 12px; }
+  .strip { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 8px; margin: 18px 0; }
+  .strip .s { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; position: relative; }
+  .strip .s b { font-size: 24px; display: block; font-variant-numeric: tabular-nums; line-height: 1.1; }
+  .strip .s span { font-size: 12px; color: var(--ink-2); }
+  .strip .s i { position: absolute; left: 0; top: 10px; bottom: 10px; width: 3px; border-radius: 0 3px 3px 0; }
+  .strip .s .tip { display: none; position: absolute; z-index: 5; left: 0; top: calc(100% + 6px); width: 240px; background: var(--ink); color: var(--bg); padding: 8px 10px; border-radius: 8px; font-size: 12px; }
+  .strip .s:hover .tip { display: block; }
+  .md { display: grid; grid-template-columns: 380px minmax(0, 1fr); gap: 18px; align-items: start; }
+  .list { display: grid; gap: 6px; position: sticky; top: 48px; }
+  .list button { all: unset; cursor: pointer; display: grid; gap: 3px; padding: 11px 13px; border: 1px solid var(--line); background: var(--surface); border-radius: 10px; border-left: 4px solid var(--none); }
+  .list button:hover { border-color: var(--line-2); }
+  .list button.on { outline: 2px solid var(--accent); outline-offset: -1px; }
+  .list button .n { font-weight: 650; display: flex; justify-content: space-between; gap: 8px; }
+  .list button .o { font-size: 12.5px; color: var(--ink-2); }
+  .bl-documented { border-left-color: var(--t1) !important; } .bl-tier2 { border-left-color: var(--t2) !important; } .bl-tier3 { border-left-color: var(--t3) !important; }
+  .bl-supplementary { border-left: 4px dashed var(--sup) !important; } .bl-literature { border-left: 4px dotted var(--lit) !important; }
+  .detail { min-height: 600px; }
+  .refgrid ol.refs { columns: 2; column-gap: 34px; }
+  .refgrid ol.refs li { break-inside: avoid; }
+  .sec { margin-top: 26px; }
+  .sec > .kicker { margin: 0 0 10px 2px; }
+  @media (max-width: 1100px) { .row1, .md { grid-template-columns: 1fr; } .strip { grid-template-columns: repeat(4, 1fr); } .list { position: static; } }
+  @media (max-width: 640px) { .wrap { padding: 0 16px; } .graphs, .legend2 { grid-template-columns: 1fr; } .strip { grid-template-columns: repeat(2, 1fr); } .refgrid ol.refs { columns: 1; } }
+</style>
+</head>
+<body>
+<div class="banner" id="banner"></div>
+<div class="wrap" id="page"></div>
+<script src="data.js"></script>
+<script src="common.js"></script>
+<script>
+  const { esc, drugs, ranked, meta, CAT } = UI;
+  const m = meta();
+  const catOf = (p) => (p.tiers.includes(3) ? "tier3" : p.category);
+  document.getElementById("banner").innerHTML = UI.switcher("c-overview.html");
+  const counts = { documented: m.documented, tier2: UI.pairs.filter((p) => p.tiers.includes(2)).length, tier3: UI.pairs.filter((p) => p.tiers.includes(3)).length, tier4: UI.pairs.filter((p) => p.tiers.includes(4)).length, supplementary: UI.pairs.filter(UI.hasSup).length, literature: UI.pairs.filter(UI.hasLit).length, none: UI.pairs.filter((p) => !p.tiers.length && !UI.hasSup(p) && !UI.hasLit(p)).length };
+  const COL = { documented: "--t1", tier2: "--t2", tier3: "--t3", tier4: "--t4", supplementary: "--sup", literature: "--lit", none: "--none" };
+  document.getElementById("page").innerHTML = `
+    <div class="hero">
+      <div><div class="kicker">DDI evidence report · ${esc(m.when)}</div><h1>${drugs.map((d) => `<span class="d">${esc(d)}</span>`).join("")}</h1>
+        <div class="chips"><span><b>${m.pairs}</b> pairs</span><span>all ${m.verified} names verified</span><span>searched ${esc(m.sources)}</span><span>report ${esc(m.id)}</span></div></div>
+      <div class="btns noprint"><a href="index.html">← New</a><button>Export ▾</button><button onclick="print()">Print</button></div>
+    </div>
+    <div class="row1">
+      <section class="panel summary"><h2>Summary</h2>${UI.summaryHTML()}${UI.provLine()}</section>
+      <section class="panel"><h2>Evidence map</h2>
+        <div class="graphs"><div class="g"><div class="gl">Network</div>${UI.networkSVG(360, 330)}</div><div class="g"><div class="gl">Matrix</div>${UI.matrixSVG()}</div></div>
+        <div class="legend2">${["documented", "tier2", "tier3", "tier4", "supplementary", "literature", "none"].map((k) => `<span><svg class="swatch" viewBox="0 0 34 10"><line class="e-${k}" x1="2" y1="5" x2="32" y2="5"/></svg> ${esc(CAT[k].label)}</span>`).join("")}</div>
+        <p class="small" style="margin:10px 0 0">Select a line or a cell to open that pair. Colour shows the evidence tier, never severity.</p></section>
+    </div>
+    <div class="strip">${Object.keys(counts).map((k) => `<div class="s"><i style="background:var(${COL[k]})"></i><b>${counts[k]}</b><span>${esc(CAT[k].label)}</span><div class="tip">${esc(CAT[k].meaning)}</div></div>`).join("")}</div>
+    <div class="sec"><div class="kicker">Detailed report — ${ranked.length} pairs, strongest evidence first</div>
+      <div class="md"><div class="list" id="list">${ranked.map((p) => `<button data-goto="${p.idx}" class="bl-${catOf(p)}"><span class="n">${esc(p.names[0])} + ${esc(p.names[1])} ${UI.badges(p)}</span><span class="o">${UI.oneLine(p)}</span></button>`).join("")}</div>
+      <section class="panel detail" id="detail"></section></div></div>
+    <section class="panel sec refgrid" id="refs"><h2>Sources and citations</h2>${UI.refsHTML()}</section>
+    <div class="foot"><div class="kicker" style="margin-bottom:8px">How this report was built</div>${UI.trace()}<p>Research prototype, not for clinical use. DDInter is CC BY-NC-SA 4.0 (non-commercial). Stockley's excerpts and the DrugBank supplement stay local.</p></div>`;
+  function show(i, scroll) {
+    const p = UI.pairs[i];
+    document.getElementById("detail").innerHTML = UI.pairDetail(p, { passages: 4 });
+    document.querySelectorAll("#list button").forEach((b) => b.classList.toggle("on", +b.dataset.goto === i));
+    if (scroll) document.getElementById("detail").scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+  UI.onGoto((i) => show(i, true));
+  show(ranked[0].idx, false);
+</script>
+</body>
+</html>

@@ -67,3 +67,6 @@ results/llm_eval_v2_after_filter_fixes.json
 # Machine-specific
 .claude/
 *.zip
+
+# DrugBank-derived data layer (not redistributable)
+/build/

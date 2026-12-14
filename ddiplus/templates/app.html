@@ -19,15 +19,48 @@
       <button class="btn" id="analyse" type="button" disabled>Analyse</button>
       <div class="suggest" id="suggest" hidden></div>
     </div>
-    <p class="hint" id="pairhint">Add at least two drugs, up to eight. Press Enter to add a name.</p>
   </div>
 
-  <div class="home-bot">
+  <div class="home-low">
+    <p class="hint" id="pairhint">Add at least two drugs, up to eight. Press Enter to add a name.</p>
+    <div class="aiopt" role="group" aria-label="AI-written text">
+      <span class="small">AI-written summary and plain-words rewrites</span>
+      <button class="fchip" type="button" data-ai="1" aria-pressed="true">On</button>
+      <button class="fchip" type="button" data-ai="0" aria-pressed="false">Off</button>
+    </div>
+    <div class="aiopt" id="modelopt" role="group" aria-label="Which model writes the explanation">
+      <span class="small">Written by</span>
+      <button class="fchip" type="button" data-model="biomistral" aria-pressed="true">BioMistral 7B</button>
+      <button class="fchip" type="button" data-model="medgemma2" aria-pressed="false">MedGemma 2 (4B)</button>
+    </div>
+  <section class="glance" aria-label="How to read a report">
+    <h2>How to read a report</h2>
+    <dl class="legend-list">
+      <div><dt><span class="badge b-t1">Tier 1</span></dt><dd><b>Documented.</b> A record exists in DDInter and is shown as written. No model is involved.</dd></div>
+      <div><dt><span class="badge b-t2">Tier 2</span></dt><dd><b>Mechanism.</b> A cited rule fired and every fact it used came from a source.</dd></div>
+      <div><dt><span class="badge b-t3">Tier 3</span></dt><dd><b>Predicted premise.</b> A rule fired, but one fact is model-predicted and unconfirmed.</dd></div>
+      <div><dt><span class="badge b-none">Nothing found</span></dt><dd>The sources searched have no record. This is never a statement that the pair is free of risk.</dd></div>
+    </dl>
+  </section>
+
+    <div class="home-bot">
     <span class="small">Try</span>
     <button class="fchip" type="button" data-example="warfarin, fluconazole, triazolam, econazole, apixaban">Five drugs</button>
     <button class="fchip" type="button" data-example="econazole, triazolam">Model-predicted premise</button>
     <button class="fchip" type="button" data-example="apixaban, fluconazole">Data gap</button>
     <button class="fchip" type="button" data-example="darunavir, posaconazole">Derived, no record</button>
+  </div>
+  </div>
+</main>
+
+<main id="loading" class="loading" hidden aria-live="polite">
+  <div class="ld-card">
+    <div class="kicker">DDI evidence report</div>
+    <h2>Preparing your report</h2>
+    <p class="ld-drugs" id="ld-drugs"></p>
+    <ol class="ld-steps" id="ld-steps"></ol>
+    <p class="small">The report opens when the writing is finished, so nothing changes under you while you read.</p>
+    <button class="btn small ghost" id="ld-skip" type="button" hidden>Show the report without waiting for the rest</button>
   </div>
 </main>
 

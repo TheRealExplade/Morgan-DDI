@@ -16,7 +16,8 @@ from pathlib import Path
 # webapp/config.py -> the integration worktree root.
 WORKTREE = Path(__file__).resolve().parent.parent
 # The worktree lives at <repo>/.cache/<name>, so the main repo is two levels up.
-REPO = WORKTREE.parent.parent
+# A plain checkout (this repo's own folder) is its own main repo.
+REPO = WORKTREE.parent.parent if WORKTREE.parent.name == ".cache" else WORKTREE
 
 
 def _path(env: str, default: Path) -> Path:

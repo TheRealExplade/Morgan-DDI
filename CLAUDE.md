@@ -80,8 +80,23 @@ undocumented.
 | **X1** Reconciler | all signals → `ReconciledPair` | L0 | C |
 | **X2** Report | `ReconciledPair[]` → report | X1 | C |
 
-X3 (RAG + LLM explanation) is **out of the core plan**. The system must be
-complete and demonstrable with no LLM in the path.
+X3 (RAG + LLM explanation, the `ddiplus/` layer) is **outside the core plan and
+optional**. The system must be complete and demonstrable with no LLM in the path;
+X1 assigns every tier and X3 only rephrases what X1 and the retrieval layer give it.
+A local 7B model (BioMistral, behind a lexical `grounded()` filter) rewrites two
+things: the opening summary sentences, and plain-words narrations of retrieved
+literature passages. Evaluated in three frozen runs (v1, v2, v3):
+
+- Tiers, forbidden wording and absence phrasings held in every run.
+- Summary rewrites were judged supported in all runs (408/408 sentences).
+- Passage narrations did **not** replicate: run 2 passed on only 14 sentences, runs 1
+  and 3 failed (80.8% and 82.6% support). Failures were a swapped drug name and a
+  flattened label table, which are faithfulness errors a lexical filter cannot catch.
+  A narration that fails the filter falls back to the verbatim quote, which is the
+  reliable option.
+- Support figures are judge-model estimates until the human-rated v3 sheet is merged.
+
+Details: `eval/x3/LLM_DETAILS.md`, `PAPER_CHANGES_X3_v3.md`, `results/x3_eval_v3.md`.
 
 ### Critical path
 

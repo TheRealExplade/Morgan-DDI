@@ -366,7 +366,7 @@ def _fixture_set(registry) -> dict[str, Drug]:
     out: dict[str, Drug] = {}
     seen: set[str] = set()
     for shape, name in FIXTURES_BY_SHAPE.items():
-        d = _resolve(registry, name)
+        d = registry.resolve(name)
         out[f"drug.{shape}.json"] = d
         seen.add(d.drug_key)
     todo = [k for d in list(out.values()) for k in d.ingredients + d.candidates]
@@ -382,8 +382,11 @@ def _fixture_set(registry) -> dict[str, Drug]:
     return out
 
 
-def test_drug_fixtures_are_current(registry):
-    want = {name: d.model_dump_json(indent=2) + "\n" for name, d in _fixture_set(registry).items()}
+def test_drug_fixtures_are_current():
+    # A fresh Registry: the session one keeps whichever Drug an earlier test built first (_index.setdefault),
+    # which made these fixtures depend on test order.
+    fresh = Registry(Fetcher(DiskCache(FIXTURES), httpx_transport() if RECORD else None))
+    want = {name: d.model_dump_json(indent=2) + "\n" for name, d in _fixture_set(fresh).items()}
     if REGEN:
         DRUG_FIXTURES.mkdir(exist_ok=True)
         for old in DRUG_FIXTURES.glob("drug.*.json"):

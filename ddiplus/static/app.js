@@ -116,9 +116,27 @@
   const chipsEl = $("#chips"), sugEl = $("#suggest"), go = $("#analyse"), hint = $("#pairhint");
   let names = [], timer = null, sel = -1, items = [], suggestSeq = 0;
 
-  function showHome() { result.hidden = true; home.hidden = false; go.disabled = names.length < 2; scrollTo(0, 0); box.focus(); }
+  // AI-written text (summary rewrite + plain-words narration) is chosen on the input page and fixed for each report.
+  // Off: the model is never called; the summary stays the template and passages stay quoted. Tiers are unaffected either way.
+  let aiOn = true; try { aiOn = localStorage.getItem("ddiplus.ai") !== "0"; } catch (e) {}
+  let modelKey = "biomistral"; try { modelKey = localStorage.getItem("ddiplus.model") || "biomistral"; } catch (e) {}
+  function drawModel() { $$("[data-model]").forEach((b) => { const on = b.dataset.model === modelKey; b.classList.toggle("on", on); b.setAttribute("aria-pressed", String(on)); }); const m = $("#modelopt"); if (m) m.hidden = !aiOn; }
+  $$("[data-model]").forEach((b) => b.addEventListener("click", () => { modelKey = b.dataset.model; try { localStorage.setItem("ddiplus.model", modelKey); } catch (e) {} drawModel(); }));
+  function drawAi() { $$("[data-ai]").forEach((b) => { const on = (b.dataset.ai === "1") === aiOn; b.classList.toggle("on", on); b.setAttribute("aria-pressed", String(on)); }); drawModel(); }
+  $$("[data-ai]").forEach((b) => b.addEventListener("click", () => { aiOn = b.dataset.ai === "1"; try { localStorage.setItem("ddiplus.ai", aiOn ? "1" : "0"); } catch (e) {} drawAi(); }));
+  drawAi();
+  // Load the chosen model in the background while drugs are being chosen. Harmless if it fails or the model is already loaded.
+  let warmed = "";
+  function warmModel() { if (!aiOn || warmed === modelKey || !SERVER) return; warmed = modelKey; fetch("/api/warm", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ model: modelKey }) }).catch(() => {}); }
+  $$("[data-model],[data-ai]").forEach((b) => b.addEventListener("click", warmModel));
+  setTimeout(warmModel, 1500);
+  function aiOffNotes() {
+    $$(".narr").forEach((n) => { if ($("[data-narrate]", n)) n.innerHTML = '<div class="small"><b>In plain words</b> — AI rewriting was off for this report. The passages above are shown as quoted.</div>'; });
+  }
+
+  function showHome() { runId++; if (loadEl) loadEl.hidden = true; result.hidden = true; home.hidden = false; go.disabled = names.length < 2; scrollTo(0, 0); box.focus(); }
   function showResult() { home.hidden = true; result.hidden = false; scrollTo(0, 0); }
-  addEventListener("popstate", (e) => { if (e.state && e.state.v === "r") showResult(); else showHome(); });
+  addEventListener("popstate", (e) => { if (e.state && e.state.v === "r") { if (loadEl && !loadEl.hidden) return; showResult(); } else showHome(); });
   document.addEventListener("click", (e) => {
     if (!e.target.closest("[data-new]")) return;
     if (history.state && history.state.v === "r") history.back(); else showHome();
@@ -177,20 +195,87 @@
       const cur = $("#narrative"); if (cur) cur.outerHTML = j.html;
     } catch (err) { if (wait) wait.textContent = " (the language model could not be reached; the template summary stays)"; }
   }
+  // One checked paragraph per pair that has any evidence, written by the chosen model. Pairs are asked one at a time (the server runs one model call at a time).
+  // A pair with nothing on record keeps the template paragraph: there is nothing for a model to say.
+  const hasEvidence = (p) => (p.tiers && p.tiers.length) || (p.supplement && (p.supplement.documented || (p.supplement.routes || []).length)) || (p.literature && (p.literature.passages || []).length);
+  async function explainAll(model, step) {
+    if (!LAST || !LAST.pairs) return;
+    const todo = LAST.pairs.filter((p) => hasEvidence(p) && !p.explanation);
+    for (let k = 0; k < todo.length && !skipAi; k++) {
+      const p = todo[k], box = document.querySelector(`.explain[data-explain="${p.idx}"]`);
+      if (!box) continue;
+      step(`${p.names.join(" + ")} (${k + 1} of ${todo.length})`);
+      try {
+        const r = await fetch("/api/explain", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ pair: p, model }) });
+        const j = await r.json(); const x = j.explanation; if (!x) throw new Error(j.error || r.statusText);
+        p.explanation = x;
+        if (x.mode !== "model") continue;                                  // the template paragraph already in the box stays
+        box.className = "explain done";
+        box.innerHTML = `<div class="eh"><b>Explanation</b><span class="badge b-t1">Written by ${MODEL_LABEL[x.model] || "the model"} · every sentence checked</span></div><p>${esc(x.sentences.join(" "))}</p>`;
+      } catch (err) { /* the template paragraph stays */ }
+    }
+  }
+  // ---------- AI writing stage (runs while the loading page is up; the report is shown only when it is done or skipped) ----------
+  const MODEL_LABEL = { medgemma2: "MedGemma 2", biomistral: "BioMistral" };
+  let skipAi = false;
+  async function writeSummary(model, step) {
+    const secs = (LAST && LAST.summary_sections) || [], names = (LAST.network && LAST.network.nodes || []).map((n) => n.name);
+    let wrote = 0;
+    for (let i = 0; i < secs.length && !skipAi; i++) {
+      const s = secs[i]; step(`Summary: “${s.heading}” (${i + 1} of ${secs.length})`);
+      try {
+        const r = await fetch("/api/summarise", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ section: s, names, model }) });
+        const x = (await r.json()).result;
+        if (x && x.mode === "model" && x.text) {
+          const el = document.querySelector(`.sumsec[data-sec="${s.id}"]`), t = el && $(".sumtext", el);
+          if (t) { const sup = $("sup.cite", t); t.textContent = x.text; if (sup) t.append(" ", sup); const d = $("h3 .dot", el); if (d) { d.className = "dot ai"; d.title = "Written by " + MODEL_LABEL[model] + " and checked against the findings"; } wrote++; }
+        }
+      } catch (e) { /* this paragraph keeps its template text */ }
+    }
+    const pl = $("#skimlabel");
+    if (pl) pl.innerHTML = `<span><span class="dot ai"></span> ${wrote} of ${secs.length} paragraphs written by ${MODEL_LABEL[model]} and checked against the findings</span>` + (wrote < secs.length ? `<span><span class="dot tpl"></span> the rest are built directly from the findings</span>` : "") + `<span>A tier states how good the evidence is, not how severe an interaction is.</span>`;
+  }
+
+  // ---------- loading page ----------
+  const loadEl = $("#loading"), ldSteps = $("#ld-steps"), ldSkip = $("#ld-skip");
+  let steps = [];
+  function drawSteps() { ldSteps.innerHTML = steps.map((s) => `<li class="${s.state}"><span class="mk" aria-hidden="true"></span><span>${esc(s.label)}${s.detail ? ` <small>${esc(s.detail)}</small>` : ""}</span></li>`).join(""); }
+  function setStep(i, state, detail) { steps[i].state = state; if (detail !== undefined) steps[i].detail = detail; drawSteps(); }
+  function showLoading(asked, withAi, model) {
+    home.hidden = true; result.hidden = true; loadEl.hidden = false; scrollTo(0, 0); skipAi = false;
+    $("#ld-drugs").textContent = asked.join(" × ");
+    steps = [{ label: "Analysing the evidence", state: "doing", detail: "the first request loads the models and can take about a minute" }];
+    if (withAi) steps.push({ label: `Writing the summary (${MODEL_LABEL[model]})`, state: "pending" }, { label: "Writing the explanation for each pair", state: "pending" });
+    ldSkip.hidden = true; drawSteps();
+  }
+  ldSkip.addEventListener("click", () => { skipAi = true; ldSkip.disabled = true; ldSkip.textContent = "Finishing the current step…"; });
+
+  let runId = 0;
   async function run(replace) {
     if (names.length < 2) return;
-    const asked = names.slice();
-    // The report page opens at once, headed by the drugs being analysed, and fills in when the analysis returns.
-    out.innerHTML = `<header class="rh"><div class="rh-bar">${back}</div><div class="kicker">DDI evidence report</div><h1 class="heroNames">${asked.map(esc).join(' <span class="x">×</span> ')}</h1><p class="spin">Analysing… the first request loads the models and can take about a minute.</p></header>`;
+    const asked = names.slice(), withAi = aiOn, withModel = modelKey, me = ++runId;
     history[replace && history.state && history.state.v === "r" ? "replaceState" : "pushState"]({ v: "r" }, "", "#report");
-    showResult(); go.disabled = true;
+    showLoading(asked, withAi, withModel); go.disabled = true;
+    const alive = () => me === runId;
     try {
       const r = await fetch("/api/report", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ names: asked }) });
       const j = await r.json();
       if (!r.ok || !j.html) throw new Error(j.error || r.statusText);
-      LAST = j.data; out.innerHTML = j.html; applyFilters(); scrollTo(0, 0);
-      upgradeSummary();
-    } catch (err) { out.innerHTML = `<div class="err"><b>The report could not be built.</b><p class="small">${esc(err.message || err)}</p></div><div class="rh-bar" style="margin-top:24px">${back}</div>`; }
+      if (!alive()) return;
+      LAST = j.data; out.innerHTML = j.html; applyFilters();
+      setStep(0, "done", "");
+      if (withAi) {
+        ldSkip.hidden = false; ldSkip.disabled = false; ldSkip.textContent = "Show the report without waiting for the rest";
+        setStep(1, "doing"); await writeSummary(withModel, (d) => alive() && setStep(1, "doing", d)); if (!alive()) return; setStep(1, "done", skipAi ? "skipped" : "");
+        setStep(2, "doing"); await explainAll(withModel, (d) => alive() && setStep(2, "doing", d)); if (!alive()) return; setStep(2, "done", skipAi ? "skipped" : "");
+        if (skipAi) aiOffNotes();
+      } else aiOffNotes();
+      loadEl.hidden = true; showResult();
+    } catch (err) {
+      if (!alive()) return;
+      out.innerHTML = `<div class="err"><b>The report could not be built.</b><p class="small">${esc(err.message || err)}</p></div><div class="rh-bar" style="margin-top:24px">${back}</div>`;
+      loadEl.hidden = true; showResult();
+    }
     go.disabled = names.length < 2;
   }
   drawChips();

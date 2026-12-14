@@ -16,16 +16,30 @@
   "provenance": [
     {
       "kind": "retrieved",
-      "source": "RxNorm:rxcui:exact:name=levothyroxine;rxcui=10582",
+      "source": "RxNorm:properties:rxcui=217996;tty=BN;name=Levo-T",
       "confidence": null,
       "as_of": "2026-11-19",
       "model_version": null
     },
     {
       "kind": "retrieved",
-      "source": "RxNorm:properties:rxcui=10582;tty=IN;name=levothyroxine",
+      "source": "RxNorm:related:rxcui=217996;IN=10582",
       "confidence": null,
       "as_of": "2026-11-19",
+      "model_version": null
+    },
+    {
+      "kind": "retrieved",
+      "source": "RxNorm:related:rxcui=217996;PIN=40144",
+      "confidence": null,
+      "as_of": "2026-11-20",
+      "model_version": null
+    },
+    {
+      "kind": "inferred",
+      "source": "D1:pin-vs-in:levothyroxine sodium=XUIIKFGFIJCVMT-LBPRGKRZSA-N;levothyroxine=XUIIKFGFIJCVMT-LBPRGKRZSA-N;same=True",
+      "confidence": null,
+      "as_of": null,
       "model_version": null
     },
     {

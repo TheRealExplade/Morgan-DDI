@@ -17,7 +17,7 @@ from ddi.drug_groups.gate import EXCLUDED, Gate
 
 V1 = Path("reports/drug_group_v1")
 V11 = Path("reports/drug_group_v1_1")
-REAL_STORE = Path("../../data/ddi.sqlite")
+REAL_STORE = Path(__file__).resolve().parents[1] / "data" / "ddi.sqlite"
 
 
 def _populated(path):
@@ -33,7 +33,7 @@ def _populated(path):
 
 needs_real_store = pytest.mark.skipif(
     not _populated(REAL_STORE),
-    reason="needs the populated read-only store at ../../data/ddi.sqlite")
+    reason="needs the populated read-only store at data/ddi.sqlite")
 
 
 @pytest.fixture(scope="module")
@@ -128,7 +128,7 @@ def test_no_rule_gained_candidates_under_filtering(artifacts):
 @pytest.fixture(scope="module")
 def studies():
     if not _populated(REAL_STORE):
-        pytest.skip("needs the populated read-only store at ../../data/ddi.sqlite")
+        pytest.skip("needs the populated read-only store at data/ddi.sqlite")
     from ddi.drug_groups.runtime import Study
     model = Path("models/drug-groups-v1/model.joblib")
     os.environ["DDI_OFFLINE"] = "1"

@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Morgan-DDI+ input</title>
+<link rel="stylesheet" href="common.css">
+<style>
+  .stage { min-height: calc(100vh - 40px); display: grid; place-items: center; padding: 40px 16px; }
+  .box { width: min(680px, 100%); display: grid; gap: 22px; }
+  h1 { font: 600 40px/1.1 var(--serif); margin: 0; letter-spacing: -.02em; }
+  .lede { color: var(--ink-2); margin: 0; max-width: 560px; }
+  .field { background: var(--surface); border: 1.5px solid var(--line-2); border-radius: 14px; padding: 10px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; box-shadow: 0 8px 30px -18px rgba(0,0,0,.35); }
+  .field:focus-within { border-color: var(--accent); }
+  .chip { display: inline-flex; gap: 6px; align-items: center; background: var(--surface-2); border-radius: 8px; padding: 6px 8px 6px 11px; font-weight: 600; }
+  .chip button { border: 0; background: none; color: var(--ink-3); cursor: pointer; padding: 0 2px; font-size: 16px; line-height: 1; }
+  .field input { flex: 1; min-width: 180px; border: 0; outline: 0; background: none; color: var(--ink); font-size: 16px; padding: 6px; }
+  .go { border: 0; background: var(--ink); color: var(--bg); border-radius: 10px; padding: 10px 20px; font-weight: 600; cursor: pointer; }
+  .go:disabled { opacity: .4; cursor: default; }
+  .sug { position: relative; }
+  .sug ul { position: absolute; top: 4px; left: 0; right: 0; margin: 0; padding: 6px; list-style: none; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; box-shadow: 0 12px 30px -16px rgba(0,0,0,.35); z-index: 5; }
+  .sug li { padding: 7px 10px; border-radius: 6px; display: flex; justify-content: space-between; cursor: pointer; }
+  .sug li:hover, .sug li.on { background: var(--surface-2); }
+  .sug li span { color: var(--ink-3); font-size: 13px; }
+  .row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+  .ex { border: 1px solid var(--line); background: var(--surface); color: var(--ink-2); border-radius: 999px; padding: 5px 12px; font-size: 13px; cursor: pointer; }
+  .ex:hover { border-color: var(--ink-3); color: var(--ink); }
+  .hint { font-size: 13px; color: var(--ink-3); }
+  .layouts { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 10px; margin-top: 10px; }
+  .layouts a { border: 1px solid var(--line); border-radius: 12px; padding: 12px; background: var(--surface); color: var(--ink); display: grid; gap: 6px; }
+  .layouts a:hover { border-color: var(--accent); text-decoration: none; }
+  .layouts small { color: var(--ink-3); font-size: 12.5px; }
+  .note { border-top: 1px solid var(--line); padding-top: 14px; }
+  @media (max-width: 640px) { .layouts { grid-template-columns: 1fr; } h1 { font-size: 30px; } }
+</style>
+</head>
+<body>
+<div class="banner" id="banner"></div>
+<main class="stage">
+  <div class="box">
+    <div class="kicker">Morgan-DDI+</div>
+    <h1>Check a list of drugs, pair by pair.</h1>
+    <p class="lede">Enter two to eight drugs. Every pair gets an evidence tier — documented, derived from retrieved properties, or derived with a model-predicted premise — and every line carries its source.</p>
+    <div>
+      <div class="field">
+        <span id="chips" class="row"></span>
+        <input id="box" placeholder="Add a drug — generic, brand or regional name" autocomplete="off" spellcheck="false">
+        <button class="go" id="go">Analyse →</button>
+      </div>
+      <div class="sug"><ul id="sug" hidden></ul></div>
+    </div>
+    <div class="row"><span class="hint">Try</span>
+      <button class="ex" data-ex="warfarin,fluconazole,triazolam,econazole,apixaban">Five drugs</button>
+      <button class="ex" data-ex="econazole,triazolam">Model-predicted premise</button>
+      <button class="ex" data-ex="darunavir,posaconazole">Derived, no record</button>
+      <button class="ex" data-ex="apixaban,fluconazole">Data gap</button>
+    </div>
+    <p class="hint" id="count"></p>
+    <div class="note">
+      <div class="kicker">Mockup — pick a results layout</div>
+      <div class="layouts">
+        <a href="a-paper.html"><b>A · Paper</b><small>One reading column, like a journal article. Prints as-is.</small></a>
+        <a href="b-workspace.html"><b>B · Workspace</b><small>Sticky contents rail; pairs listed under the report.</small></a>
+        <a href="c-overview.html"><b>C · Overview</b><small>Summary and graphs side by side; pair list with a detail pane.</small></a>
+      </div>
+    </div>
+  </div>
+</main>
+<script src="data.js"></script>
+<script src="common.js"></script>
+<script>
+  document.getElementById("banner").innerHTML = UI.switcher("index.html");
+  const KNOWN = ["warfarin", "fluconazole", "triazolam", "econazole", "apixaban", "aspirin", "atorvastatin", "amiodarone", "clarithromycin", "darunavir", "posaconazole", "paracetamol (acetaminophen)"];
+  let names = ["warfarin", "fluconazole", "triazolam", "econazole", "apixaban"];
+  const chips = document.getElementById("chips"), box = document.getElementById("box"), sug = document.getElementById("sug"), go = document.getElementById("go"), count = document.getElementById("count");
+  function draw() {
+    chips.innerHTML = names.map((n, i) => `<span class="chip">${UI.esc(n)}<button data-rm="${i}" aria-label="Remove">×</button></span>`).join("");
+    const k = names.length; go.disabled = k < 2;
+    count.textContent = k < 2 ? "Add at least two drugs." : `${k} drugs → ${k * (k - 1) / 2} pairs will be analysed.${k >= 8 ? " Eight is the maximum." : ""}`;
+  }
+  function add(n) { n = n.trim(); if (n && names.length < 8 && !names.includes(n.toLowerCase())) names.push(n.toLowerCase()); box.value = ""; sug.hidden = true; draw(); }
+  chips.addEventListener("click", (e) => { const b = e.target.closest("[data-rm]"); if (b) { names.splice(+b.dataset.rm, 1); draw(); } });
+  box.addEventListener("input", () => { const q = box.value.trim().toLowerCase(); const m = KNOWN.filter((k) => k.startsWith(q) && !names.includes(k)).slice(0, 6); sug.innerHTML = m.map((k) => `<li data-add="${k}">${k}<span>verified · RxNorm</span></li>`).join(""); sug.hidden = !q || !m.length; });
+  sug.addEventListener("mousedown", (e) => { const l = e.target.closest("[data-add]"); if (l) { e.preventDefault(); add(l.dataset.add); } });
+  box.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === ",") { e.preventDefault(); if (box.value.trim()) add(box.value); else if (names.length >= 2) go.click(); } if (e.key === "Backspace" && !box.value) { names.pop(); draw(); } });
+  document.querySelectorAll("[data-ex]").forEach((b) => b.onclick = () => { names = b.dataset.ex.split(","); draw(); });
+  go.onclick = () => { location.href = "a-paper.html"; };
+  draw();
+</script>
+</body>
+</html>

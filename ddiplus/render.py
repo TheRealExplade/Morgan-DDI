@@ -32,6 +32,19 @@ def pair_links(text: str, digest: dict) -> Markup:
 
 ENV.filters["linkpairs"] = pair_links
 
+_ENZ_HUE = {"CYP3A4": 212, "CYP3A5": 232, "CYP2C9": 28, "CYP2C19": 340, "CYP2C8": 52, "CYP2D6": 150, "CYP1A2": 275, "CYP2B6": 185, "CYP2E1": 95}
+
+
+def enzyme_hue(gene: str) -> int:
+    """A fixed hue per enzyme or transporter, so CYP2C9 and CYP2C19 never look alike. Hue names the protein only; it never encodes risk."""
+    g = (gene or "").upper().replace(" ", "")
+    if g in _ENZ_HUE: return _ENZ_HUE[g]
+    import zlib
+    return zlib.crc32(g.encode()) % 360
+
+
+ENV.filters["enzhue"] = enzyme_hue
+
 
 def _load(name: str) -> dict | None:
     p = ROOT / "results" / name

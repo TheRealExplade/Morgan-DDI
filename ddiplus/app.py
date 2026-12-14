@@ -12,6 +12,7 @@ from flask import Flask, Response, jsonify, render_template, request
 from . import analyse as A
 from .render import body_html, standalone_html, summary_html
 from .summarise import summarise_cached
+from . import explain as EX
 
 app = Flask(__name__, static_folder="static", template_folder="templates")
 app.config["MAX_CONTENT_LENGTH"] = 4 * 1024 * 1024
@@ -41,6 +42,7 @@ def report():
     if len(names) < 2:
         return jsonify(error="Enter at least two drug names."), 400
     data = A.analyse(names)
+    data["ui"] = 2                                           # yes/no line and reaction-outcome row are always shown
     if not ONSCREEN_LICENSED_TEXT:
         from .redact import HIDDEN_ON_SCREEN, export_safe
         data = export_safe(data, HIDDEN_ON_SCREEN, "Quoted text from Stockley's and DrugBank is not shown, for licence reasons. Grades, headlines and citations are kept.")
@@ -55,6 +57,43 @@ def narrate():
         return jsonify(error="two names required"), 400
     with _NARR_LOCK:
         return jsonify(narrations=A.narrate_pair(a, b))
+
+
+@app.get("/api/models")
+def models():
+    return jsonify(models=[dict(key=k, tag=v) for k, v in EX.MODELS.items()], default=EX.DEFAULT_MODEL)
+
+
+@app.post("/api/warm")
+def warm_model():
+    """Load the chosen model into memory while the user is still choosing drugs, so the first paragraph is not slowed by the load."""
+    body = request.get_json(silent=True) or {}
+    key = str(body.get("model") or EX.DEFAULT_MODEL)
+    if key not in EX.MODELS: key = EX.DEFAULT_MODEL
+    with _NARR_LOCK:
+        return jsonify(warm=EX.warm(key))
+
+
+@app.post("/api/explain")
+def explain_pair():
+    """One checked paragraph for one pair, from the pair record the page already holds. model: 'biomistral' | 'medgemma2'."""
+    body = request.get_json(silent=True) or {}
+    pair = body.get("pair")
+    if not isinstance(pair, dict) or len(pair.get("names") or []) != 2:
+        return jsonify(error="pair required"), 400
+    with _NARR_LOCK:
+        return jsonify(explanation=EX.explain(pair, str(body.get("model") or EX.DEFAULT_MODEL)))
+
+
+@app.post("/api/summarise")
+def summarise_section():
+    """One summary section's paragraph, from the section record the report already holds (facts + the drug names)."""
+    body = request.get_json(silent=True) or {}
+    sec, names = body.get("section"), [str(n)[:80] for n in (body.get("names") or [])][:8]
+    if not isinstance(sec, dict) or not sec.get("facts") or len(names) < 2:
+        return jsonify(error="section and names required"), 400
+    with _NARR_LOCK:
+        return jsonify(result=EX.write_section(sec, names, str(body.get("model") or EX.DEFAULT_MODEL)))
 
 
 @app.post("/api/summary")

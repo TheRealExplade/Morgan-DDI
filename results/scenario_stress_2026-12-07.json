@@ -1,0 +1,12512 @@
+[
+ {
+  "names": [
+   "warfarin",
+   "fluconazole"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "warfarin",
+    "verified",
+    "warfarin"
+   ],
+   [
+    "fluconazole",
+    "verified",
+    "fluconazole"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "warfarin",
+     "fluconazole"
+    ],
+    "tiers": [
+     1,
+     2
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [
+     {
+      "rule": "R-007",
+      "mech": "cyp_inhibition",
+      "perp": "fluconazole",
+      "vic": "warfarin",
+      "framing": "risk"
+     }
+    ],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 40.19,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 0
+ },
+ {
+  "names": [
+   "warfarin",
+   "aspirin"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "warfarin",
+    "verified",
+    "warfarin"
+   ],
+   [
+    "aspirin",
+    "verified",
+    "aspirin"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "warfarin",
+     "aspirin"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.28,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 1
+ },
+ {
+  "names": [
+   "warfarin",
+   "amiodarone"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "warfarin",
+    "verified",
+    "warfarin"
+   ],
+   [
+    "amiodarone",
+    "verified",
+    "amiodarone"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "warfarin",
+     "amiodarone"
+    ],
+    "tiers": [
+     1,
+     2
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [
+     {
+      "rule": "R-007",
+      "mech": "cyp_inhibition",
+      "perp": "amiodarone",
+      "vic": "warfarin",
+      "framing": "risk"
+     }
+    ],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.17,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 2
+ },
+ {
+  "names": [
+   "warfarin",
+   "rifampin"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "warfarin",
+    "verified",
+    "warfarin"
+   ],
+   [
+    "rifampin",
+    "verified",
+    "rifampin"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "warfarin",
+     "rifampin"
+    ],
+    "tiers": [
+     1,
+     2
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [
+     {
+      "rule": "R-008",
+      "mech": "cyp_induction",
+      "perp": "rifampin",
+      "vic": "warfarin",
+      "framing": "risk"
+     }
+    ],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.18,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 3
+ },
+ {
+  "names": [
+   "warfarin",
+   "ciprofloxacin"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "warfarin",
+    "verified",
+    "warfarin"
+   ],
+   [
+    "ciprofloxacin",
+    "verified",
+    "ciprofloxacin"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "warfarin",
+     "ciprofloxacin"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.21,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 4
+ },
+ {
+  "names": [
+   "warfarin",
+   "metronidazole"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "warfarin",
+    "verified",
+    "warfarin"
+   ],
+   [
+    "metronidazole",
+    "verified",
+    "metronidazole"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "warfarin",
+     "metronidazole"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.19,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 5
+ },
+ {
+  "names": [
+   "simvastatin",
+   "clarithromycin"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "simvastatin",
+    "verified",
+    "simvastatin"
+   ],
+   [
+    "clarithromycin",
+    "verified",
+    "clarithromycin"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "simvastatin",
+     "clarithromycin"
+    ],
+    "tiers": [
+     1,
+     2
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [
+     {
+      "rule": "R-004",
+      "mech": "transporter_inhibition",
+      "perp": "clarithromycin",
+      "vic": "simvastatin",
+      "framing": "risk"
+     },
+     {
+      "rule": "R-004",
+      "mech": "transporter_inhibition",
+      "perp": "clarithromycin",
+      "vic": "simvastatin",
+      "framing": "risk"
+     },
+     {
+      "rule": "R-007",
+      "mech": "cyp_inhibition",
+      "perp": "clarithromycin",
+      "vic": "simvastatin",
+      "framing": "risk"
+     }
+    ],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.21,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 6
+ },
+ {
+  "names": [
+   "simvastatin",
+   "itraconazole"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "simvastatin",
+    "verified",
+    "simvastatin"
+   ],
+   [
+    "itraconazole",
+    "verified",
+    "itraconazole"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "simvastatin",
+     "itraconazole"
+    ],
+    "tiers": [
+     1,
+     2
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [
+     {
+      "rule": "R-007",
+      "mech": "cyp_inhibition",
+      "perp": "itraconazole",
+      "vic": "simvastatin",
+      "framing": "risk"
+     }
+    ],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.17,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 7
+ },
+ {
+  "names": [
+   "simvastatin",
+   "gemfibrozil"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "simvastatin",
+    "verified",
+    "simvastatin"
+   ],
+   [
+    "gemfibrozil",
+    "verified",
+    "gemfibrozil"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "simvastatin",
+     "gemfibrozil"
+    ],
+    "tiers": [
+     1,
+     2
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [
+     {
+      "rule": "R-004",
+      "mech": "transporter_inhibition",
+      "perp": "gemfibrozil",
+      "vic": "simvastatin",
+      "framing": "risk"
+     },
+     {
+      "rule": "R-004",
+      "mech": "transporter_inhibition",
+      "perp": "gemfibrozil",
+      "vic": "simvastatin",
+      "framing": "risk"
+     }
+    ],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.17,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 8
+ },
+ {
+  "names": [
+   "atorvastatin",
+   "clarithromycin"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "atorvastatin",
+    "verified",
+    "atorvastatin"
+   ],
+   [
+    "clarithromycin",
+    "verified",
+    "clarithromycin"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "atorvastatin",
+     "clarithromycin"
+    ],
+    "tiers": [
+     1,
+     2
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [
+     {
+      "rule": "R-004",
+      "mech": "transporter_inhibition",
+      "perp": "clarithromycin",
+      "vic": "atorvastatin",
+      "framing": "risk"
+     },
+     {
+      "rule": "R-004",
+      "mech": "transporter_inhibition",
+      "perp": "clarithromycin",
+      "vic": "atorvastatin",
+      "framing": "risk"
+     },
+     {
+      "rule": "R-007",
+      "mech": "cyp_inhibition",
+      "perp": "clarithromycin",
+      "vic": "atorvastatin",
+      "framing": "risk"
+     }
+    ],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.18,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 9
+ },
+ {
+  "names": [
+   "lovastatin",
+   "ketoconazole"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "lovastatin",
+    "verified",
+    "lovastatin"
+   ],
+   [
+    "ketoconazole",
+    "verified",
+    "ketoconazole"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "lovastatin",
+     "ketoconazole"
+    ],
+    "tiers": [
+     1,
+     2
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [
+     {
+      "rule": "R-007",
+      "mech": "cyp_inhibition",
+      "perp": "ketoconazole",
+      "vic": "lovastatin",
+      "framing": "risk"
+     }
+    ],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.17,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 10
+ },
+ {
+  "names": [
+   "simvastatin",
+   "amiodarone"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "simvastatin",
+    "verified",
+    "simvastatin"
+   ],
+   [
+    "amiodarone",
+    "verified",
+    "amiodarone"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "simvastatin",
+     "amiodarone"
+    ],
+    "tiers": [
+     1,
+     2
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [
+     {
+      "rule": "R-007",
+      "mech": "cyp_inhibition",
+      "perp": "amiodarone",
+      "vic": "simvastatin",
+      "framing": "risk"
+     }
+    ],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.16,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 11
+ },
+ {
+  "names": [
+   "digoxin",
+   "amiodarone"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "digoxin",
+    "verified",
+    "digoxin"
+   ],
+   [
+    "amiodarone",
+    "verified",
+    "amiodarone"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "digoxin",
+     "amiodarone"
+    ],
+    "tiers": [
+     1,
+     2
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [
+     {
+      "rule": "R-004",
+      "mech": "transporter_inhibition",
+      "perp": "amiodarone",
+      "vic": "digoxin",
+      "framing": "risk"
+     }
+    ],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.16,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 12
+ },
+ {
+  "names": [
+   "digoxin",
+   "verapamil"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "digoxin",
+    "verified",
+    "digoxin"
+   ],
+   [
+    "verapamil",
+    "verified",
+    "verapamil"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "digoxin",
+     "verapamil"
+    ],
+    "tiers": [
+     1,
+     2
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [
+     {
+      "rule": "R-004",
+      "mech": "transporter_inhibition",
+      "perp": "verapamil",
+      "vic": "digoxin",
+      "framing": "risk"
+     }
+    ],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.18,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 13
+ },
+ {
+  "names": [
+   "digoxin",
+   "quinidine"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "digoxin",
+    "verified",
+    "digoxin"
+   ],
+   [
+    "quinidine",
+    "verified",
+    "quinidine"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "digoxin",
+     "quinidine"
+    ],
+    "tiers": [
+     1,
+     2
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [
+     {
+      "rule": "R-004",
+      "mech": "transporter_inhibition",
+      "perp": "quinidine",
+      "vic": "digoxin",
+      "framing": "risk"
+     }
+    ],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.16,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 14
+ },
+ {
+  "names": [
+   "digoxin",
+   "clarithromycin"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "digoxin",
+    "verified",
+    "digoxin"
+   ],
+   [
+    "clarithromycin",
+    "verified",
+    "clarithromycin"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "digoxin",
+     "clarithromycin"
+    ],
+    "tiers": [
+     1,
+     2
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [
+     {
+      "rule": "R-004",
+      "mech": "transporter_inhibition",
+      "perp": "clarithromycin",
+      "vic": "digoxin",
+      "framing": "risk"
+     }
+    ],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.17,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 15
+ },
+ {
+  "names": [
+   "sildenafil",
+   "nitroglycerin"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "sildenafil",
+    "verified",
+    "sildenafil"
+   ],
+   [
+    "nitroglycerin",
+    "verified",
+    "nitroglycerin"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "sildenafil",
+     "nitroglycerin"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.2,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 16
+ },
+ {
+  "names": [
+   "sildenafil",
+   "ritonavir"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "sildenafil",
+    "verified",
+    "sildenafil"
+   ],
+   [
+    "ritonavir",
+    "verified",
+    "ritonavir"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "sildenafil",
+     "ritonavir"
+    ],
+    "tiers": [
+     1,
+     2
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [
+     {
+      "rule": "R-007",
+      "mech": "cyp_inhibition",
+      "perp": "ritonavir",
+      "vic": "sildenafil",
+      "framing": "risk"
+     }
+    ],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.17,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 17
+ },
+ {
+  "names": [
+   "tadalafil",
+   "isosorbide mononitrate"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "tadalafil",
+    "verified",
+    "tadalafil"
+   ],
+   [
+    "isosorbide mononitrate",
+    "verified",
+    "isosorbide mononitrate"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "tadalafil",
+     "isosorbide mononitrate"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.17,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 18
+ },
+ {
+  "names": [
+   "sildenafil",
+   "ketoconazole"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "sildenafil",
+    "verified",
+    "sildenafil"
+   ],
+   [
+    "ketoconazole",
+    "verified",
+    "ketoconazole"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "sildenafil",
+     "ketoconazole"
+    ],
+    "tiers": [
+     1,
+     2
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [
+     {
+      "rule": "R-007",
+      "mech": "cyp_inhibition",
+      "perp": "ketoconazole",
+      "vic": "sildenafil",
+      "framing": "risk"
+     }
+    ],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.17,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 19
+ },
+ {
+  "names": [
+   "fluoxetine",
+   "tramadol"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "fluoxetine",
+    "verified",
+    "fluoxetine"
+   ],
+   [
+    "tramadol",
+    "verified",
+    "tramadol"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "fluoxetine",
+     "tramadol"
+    ],
+    "tiers": [
+     1,
+     2
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [
+     {
+      "rule": "R-007",
+      "mech": "cyp_inhibition",
+      "perp": "fluoxetine",
+      "vic": "tramadol",
+      "framing": "risk"
+     }
+    ],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.17,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 20
+ },
+ {
+  "names": [
+   "sertraline",
+   "linezolid"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "sertraline",
+    "verified",
+    "sertraline"
+   ],
+   [
+    "linezolid",
+    "verified",
+    "linezolid"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "sertraline",
+     "linezolid"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.19,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 21
+ },
+ {
+  "names": [
+   "phenelzine",
+   "fluoxetine"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "phenelzine",
+    "verified",
+    "phenelzine"
+   ],
+   [
+    "fluoxetine",
+    "verified",
+    "fluoxetine"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "phenelzine",
+     "fluoxetine"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.18,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 22
+ },
+ {
+  "names": [
+   "selegiline",
+   "sertraline"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "selegiline",
+    "verified",
+    "selegiline"
+   ],
+   [
+    "sertraline",
+    "verified",
+    "sertraline"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "selegiline",
+     "sertraline"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.17,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 23
+ },
+ {
+  "names": [
+   "paroxetine",
+   "tamoxifen"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "paroxetine",
+    "verified",
+    "paroxetine"
+   ],
+   [
+    "tamoxifen",
+    "verified",
+    "tamoxifen"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "paroxetine",
+     "tamoxifen"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.16,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 24
+ },
+ {
+  "names": [
+   "fluoxetine",
+   "codeine"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "fluoxetine",
+    "verified",
+    "fluoxetine"
+   ],
+   [
+    "codeine",
+    "verified",
+    "codeine"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "fluoxetine",
+     "codeine"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.16,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 25
+ },
+ {
+  "names": [
+   "clopidogrel",
+   "omeprazole"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "clopidogrel",
+    "verified",
+    "clopidogrel"
+   ],
+   [
+    "omeprazole",
+    "verified",
+    "omeprazole"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "clopidogrel",
+     "omeprazole"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.18,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 26
+ },
+ {
+  "names": [
+   "clopidogrel",
+   "fluconazole"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "clopidogrel",
+    "verified",
+    "clopidogrel"
+   ],
+   [
+    "fluconazole",
+    "verified",
+    "fluconazole"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "clopidogrel",
+     "fluconazole"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.19,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 27
+ },
+ {
+  "names": [
+   "clopidogrel",
+   "ticlopidine"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "clopidogrel",
+    "verified",
+    "clopidogrel"
+   ],
+   [
+    "ticlopidine",
+    "verified",
+    "ticlopidine"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "clopidogrel",
+     "ticlopidine"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 2,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.27,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 28
+ },
+ {
+  "names": [
+   "methotrexate",
+   "trimethoprim"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "methotrexate",
+    "verified",
+    "methotrexate"
+   ],
+   [
+    "trimethoprim",
+    "verified",
+    "trimethoprim"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "methotrexate",
+     "trimethoprim"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.17,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 29
+ },
+ {
+  "names": [
+   "methotrexate",
+   "ibuprofen"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "methotrexate",
+    "verified",
+    "methotrexate"
+   ],
+   [
+    "ibuprofen",
+    "verified",
+    "ibuprofen"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "methotrexate",
+     "ibuprofen"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.17,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 30
+ },
+ {
+  "names": [
+   "methotrexate",
+   "probenecid"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "methotrexate",
+    "verified",
+    "methotrexate"
+   ],
+   [
+    "probenecid",
+    "verified",
+    "probenecid"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "methotrexate",
+     "probenecid"
+    ],
+    "tiers": [
+     1,
+     2
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [
+     {
+      "rule": "R-004",
+      "mech": "transporter_inhibition",
+      "perp": "probenecid",
+      "vic": "methotrexate",
+      "framing": "risk"
+     }
+    ],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.17,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 31
+ },
+ {
+  "names": [
+   "lithium",
+   "ibuprofen"
+  ],
+  "error": "Fewer than two names resolved to a verified drug, so no pair can be analysed.",
+  "inputs": [
+   [
+    "lithium",
+    "unknown",
+    null
+   ],
+   [
+    "ibuprofen",
+    "verified",
+    "ibuprofen"
+   ]
+  ],
+  "pairs": [],
+  "issues": [],
+  "secs": 0.0,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 32
+ },
+ {
+  "names": [
+   "lithium",
+   "hydrochlorothiazide"
+  ],
+  "error": "Fewer than two names resolved to a verified drug, so no pair can be analysed.",
+  "inputs": [
+   [
+    "lithium",
+    "unknown",
+    null
+   ],
+   [
+    "hydrochlorothiazide",
+    "verified",
+    "hydrochlorothiazide"
+   ]
+  ],
+  "pairs": [],
+  "issues": [],
+  "secs": 0.0,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 33
+ },
+ {
+  "names": [
+   "lithium",
+   "lisinopril"
+  ],
+  "error": "Fewer than two names resolved to a verified drug, so no pair can be analysed.",
+  "inputs": [
+   [
+    "lithium",
+    "unknown",
+    null
+   ],
+   [
+    "lisinopril",
+    "verified",
+    "lisinopril"
+   ]
+  ],
+  "pairs": [],
+  "issues": [],
+  "secs": 0.0,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 34
+ },
+ {
+  "names": [
+   "theophylline",
+   "ciprofloxacin"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "theophylline",
+    "verified",
+    "theophylline"
+   ],
+   [
+    "ciprofloxacin",
+    "verified",
+    "ciprofloxacin"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "theophylline",
+     "ciprofloxacin"
+    ],
+    "tiers": [
+     1,
+     2
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [
+     {
+      "rule": "R-007",
+      "mech": "cyp_inhibition",
+      "perp": "ciprofloxacin",
+      "vic": "theophylline",
+      "framing": "risk"
+     }
+    ],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.17,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 35
+ },
+ {
+  "names": [
+   "theophylline",
+   "fluvoxamine"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "theophylline",
+    "verified",
+    "theophylline"
+   ],
+   [
+    "fluvoxamine",
+    "verified",
+    "fluvoxamine"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "theophylline",
+     "fluvoxamine"
+    ],
+    "tiers": [
+     1,
+     2
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [
+     {
+      "rule": "R-007",
+      "mech": "cyp_inhibition",
+      "perp": "fluvoxamine",
+      "vic": "theophylline",
+      "framing": "risk"
+     }
+    ],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.16,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 36
+ },
+ {
+  "names": [
+   "theophylline",
+   "erythromycin"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "theophylline",
+    "verified",
+    "theophylline"
+   ],
+   [
+    "erythromycin",
+    "verified",
+    "erythromycin"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "theophylline",
+     "erythromycin"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.16,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 37
+ },
+ {
+  "names": [
+   "tacrolimus",
+   "ketoconazole"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "tacrolimus",
+    "verified",
+    "tacrolimus"
+   ],
+   [
+    "ketoconazole",
+    "verified",
+    "ketoconazole"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "tacrolimus",
+     "ketoconazole"
+    ],
+    "tiers": [
+     1,
+     2
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [
+     {
+      "rule": "R-007",
+      "mech": "cyp_inhibition",
+      "perp": "ketoconazole",
+      "vic": "tacrolimus",
+      "framing": "risk"
+     }
+    ],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.17,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 38
+ },
+ {
+  "names": [
+   "cyclosporine",
+   "ketoconazole"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "cyclosporine",
+    "verified",
+    "cyclosporine"
+   ],
+   [
+    "ketoconazole",
+    "verified",
+    "ketoconazole"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "cyclosporine",
+     "ketoconazole"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.18,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 39
+ },
+ {
+  "names": [
+   "tacrolimus",
+   "rifampin"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "tacrolimus",
+    "verified",
+    "tacrolimus"
+   ],
+   [
+    "rifampin",
+    "verified",
+    "rifampin"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "tacrolimus",
+     "rifampin"
+    ],
+    "tiers": [
+     1,
+     2
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [
+     {
+      "rule": "R-008",
+      "mech": "cyp_induction",
+      "perp": "rifampin",
+      "vic": "tacrolimus",
+      "framing": "risk"
+     }
+    ],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.16,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 40
+ },
+ {
+  "names": [
+   "cyclosporine",
+   "rifampin"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "cyclosporine",
+    "verified",
+    "cyclosporine"
+   ],
+   [
+    "rifampin",
+    "verified",
+    "rifampin"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "cyclosporine",
+     "rifampin"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.17,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 41
+ },
+ {
+  "names": [
+   "carbamazepine",
+   "erythromycin"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "carbamazepine",
+    "verified",
+    "carbamazepine"
+   ],
+   [
+    "erythromycin",
+    "verified",
+    "erythromycin"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "carbamazepine",
+     "erythromycin"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.17,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 42
+ },
+ {
+  "names": [
+   "carbamazepine",
+   "verapamil"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "carbamazepine",
+    "verified",
+    "carbamazepine"
+   ],
+   [
+    "verapamil",
+    "verified",
+    "verapamil"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "carbamazepine",
+     "verapamil"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.19,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 43
+ },
+ {
+  "names": [
+   "carbamazepine",
+   "fluoxetine"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "carbamazepine",
+    "verified",
+    "carbamazepine"
+   ],
+   [
+    "fluoxetine",
+    "verified",
+    "fluoxetine"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "carbamazepine",
+     "fluoxetine"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.16,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 44
+ },
+ {
+  "names": [
+   "phenytoin",
+   "fluconazole"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "phenytoin",
+    "verified",
+    "phenytoin"
+   ],
+   [
+    "fluconazole",
+    "verified",
+    "fluconazole"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "phenytoin",
+     "fluconazole"
+    ],
+    "tiers": [
+     1,
+     2
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [
+     {
+      "rule": "R-007",
+      "mech": "cyp_inhibition",
+      "perp": "fluconazole",
+      "vic": "phenytoin",
+      "framing": "risk"
+     }
+    ],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.17,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 45
+ },
+ {
+  "names": [
+   "valproic acid",
+   "carbamazepine"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "valproic acid",
+    "verified",
+    "valproate"
+   ],
+   [
+    "carbamazepine",
+    "verified",
+    "carbamazepine"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "valproate",
+     "carbamazepine"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.18,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 46
+ },
+ {
+  "names": [
+   "phenytoin",
+   "isoniazid"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "phenytoin",
+    "verified",
+    "phenytoin"
+   ],
+   [
+    "isoniazid",
+    "verified",
+    "isoniazid"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "phenytoin",
+     "isoniazid"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.18,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 47
+ },
+ {
+  "names": [
+   "midazolam",
+   "ketoconazole"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "midazolam",
+    "verified",
+    "midazolam"
+   ],
+   [
+    "ketoconazole",
+    "verified",
+    "ketoconazole"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "midazolam",
+     "ketoconazole"
+    ],
+    "tiers": [
+     1,
+     2
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [
+     {
+      "rule": "R-007",
+      "mech": "cyp_inhibition",
+      "perp": "ketoconazole",
+      "vic": "midazolam",
+      "framing": "risk"
+     }
+    ],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.17,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 48
+ },
+ {
+  "names": [
+   "midazolam",
+   "ritonavir"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "midazolam",
+    "verified",
+    "midazolam"
+   ],
+   [
+    "ritonavir",
+    "verified",
+    "ritonavir"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "midazolam",
+     "ritonavir"
+    ],
+    "tiers": [
+     1,
+     2
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [
+     {
+      "rule": "R-007",
+      "mech": "cyp_inhibition",
+      "perp": "ritonavir",
+      "vic": "midazolam",
+      "framing": "risk"
+     }
+    ],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.16,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 49
+ },
+ {
+  "names": [
+   "triazolam",
+   "itraconazole"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "triazolam",
+    "verified",
+    "triazolam"
+   ],
+   [
+    "itraconazole",
+    "verified",
+    "itraconazole"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "triazolam",
+     "itraconazole"
+    ],
+    "tiers": [
+     1,
+     2
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [
+     {
+      "rule": "R-007",
+      "mech": "cyp_inhibition",
+      "perp": "itraconazole",
+      "vic": "triazolam",
+      "framing": "risk"
+     }
+    ],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.16,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 50
+ },
+ {
+  "names": [
+   "diazepam",
+   "omeprazole"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "diazepam",
+    "verified",
+    "diazepam"
+   ],
+   [
+    "omeprazole",
+    "verified",
+    "omeprazole"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "diazepam",
+     "omeprazole"
+    ],
+    "tiers": [
+     1,
+     2
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [
+     {
+      "rule": "R-007",
+      "mech": "cyp_inhibition",
+      "perp": "omeprazole",
+      "vic": "diazepam",
+      "framing": "risk"
+     }
+    ],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.18,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 51
+ },
+ {
+  "names": [
+   "alprazolam",
+   "ketoconazole"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "alprazolam",
+    "verified",
+    "alprazolam"
+   ],
+   [
+    "ketoconazole",
+    "verified",
+    "ketoconazole"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "alprazolam",
+     "ketoconazole"
+    ],
+    "tiers": [
+     1,
+     2
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [
+     {
+      "rule": "R-007",
+      "mech": "cyp_inhibition",
+      "perp": "ketoconazole",
+      "vic": "alprazolam",
+      "framing": "risk"
+     }
+    ],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.18,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 52
+ },
+ {
+  "names": [
+   "morphine",
+   "diazepam"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "morphine",
+    "verified",
+    "morphine"
+   ],
+   [
+    "diazepam",
+    "verified",
+    "diazepam"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "morphine",
+     "diazepam"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.17,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 53
+ },
+ {
+  "names": [
+   "oxycodone",
+   "alprazolam"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "oxycodone",
+    "verified",
+    "oxycodone"
+   ],
+   [
+    "alprazolam",
+    "verified",
+    "alprazolam"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "oxycodone",
+     "alprazolam"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.15,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 54
+ },
+ {
+  "names": [
+   "fentanyl",
+   "ritonavir"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "fentanyl",
+    "verified",
+    "fentanyl"
+   ],
+   [
+    "ritonavir",
+    "verified",
+    "ritonavir"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "fentanyl",
+     "ritonavir"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.16,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 55
+ },
+ {
+  "names": [
+   "oxycodone",
+   "ketoconazole"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "oxycodone",
+    "verified",
+    "oxycodone"
+   ],
+   [
+    "ketoconazole",
+    "verified",
+    "ketoconazole"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "oxycodone",
+     "ketoconazole"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.19,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 56
+ },
+ {
+  "names": [
+   "methadone",
+   "fluconazole"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "methadone",
+    "verified",
+    "methadone"
+   ],
+   [
+    "fluconazole",
+    "verified",
+    "fluconazole"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "methadone",
+     "fluconazole"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.19,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 57
+ },
+ {
+  "names": [
+   "amiodarone",
+   "sotalol"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "amiodarone",
+    "verified",
+    "amiodarone"
+   ],
+   [
+    "sotalol",
+    "verified",
+    "sotalol"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "amiodarone",
+     "sotalol"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.2,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 58
+ },
+ {
+  "names": [
+   "haloperidol",
+   "amiodarone"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "haloperidol",
+    "verified",
+    "haloperidol"
+   ],
+   [
+    "amiodarone",
+    "verified",
+    "amiodarone"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "haloperidol",
+     "amiodarone"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.16,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 59
+ },
+ {
+  "names": [
+   "quinidine",
+   "sotalol"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "quinidine",
+    "verified",
+    "quinidine"
+   ],
+   [
+    "sotalol",
+    "verified",
+    "sotalol"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "quinidine",
+     "sotalol"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.16,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 60
+ },
+ {
+  "names": [
+   "ondansetron",
+   "haloperidol"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "ondansetron",
+    "verified",
+    "ondansetron"
+   ],
+   [
+    "haloperidol",
+    "verified",
+    "haloperidol"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "ondansetron",
+     "haloperidol"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 0,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.17,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 61
+ },
+ {
+  "names": [
+   "citalopram",
+   "clarithromycin"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "citalopram",
+    "verified",
+    "citalopram"
+   ],
+   [
+    "clarithromycin",
+    "verified",
+    "clarithromycin"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "citalopram",
+     "clarithromycin"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.17,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 62
+ },
+ {
+  "names": [
+   "spironolactone",
+   "lisinopril"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "spironolactone",
+    "verified",
+    "spironolactone"
+   ],
+   [
+    "lisinopril",
+    "verified",
+    "lisinopril"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "spironolactone",
+     "lisinopril"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.18,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 63
+ },
+ {
+  "names": [
+   "enalapril",
+   "potassium chloride"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "enalapril",
+    "verified",
+    "enalapril"
+   ],
+   [
+    "potassium chloride",
+    "verified",
+    "potassium chloride"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "enalapril",
+     "potassium chloride"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 1,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.16,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 64
+ },
+ {
+  "names": [
+   "losartan",
+   "spironolactone"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "losartan",
+    "verified",
+    "losartan"
+   ],
+   [
+    "spironolactone",
+    "verified",
+    "spironolactone"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "losartan",
+     "spironolactone"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.28,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 65
+ },
+ {
+  "names": [
+   "lisinopril",
+   "ibuprofen"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "lisinopril",
+    "verified",
+    "lisinopril"
+   ],
+   [
+    "ibuprofen",
+    "verified",
+    "ibuprofen"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "lisinopril",
+     "ibuprofen"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.17,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 66
+ },
+ {
+  "names": [
+   "furosemide",
+   "gentamicin"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "furosemide",
+    "verified",
+    "furosemide"
+   ],
+   [
+    "gentamicin",
+    "verified",
+    "gentamicin"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "furosemide",
+     "gentamicin"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.19,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 67
+ },
+ {
+  "names": [
+   "ibuprofen",
+   "aspirin"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "ibuprofen",
+    "verified",
+    "ibuprofen"
+   ],
+   [
+    "aspirin",
+    "verified",
+    "aspirin"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "ibuprofen",
+     "aspirin"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.18,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 68
+ },
+ {
+  "names": [
+   "naproxen",
+   "warfarin"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "naproxen",
+    "verified",
+    "naproxen"
+   ],
+   [
+    "warfarin",
+    "verified",
+    "warfarin"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "naproxen",
+     "warfarin"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.16,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 69
+ },
+ {
+  "names": [
+   "ketorolac",
+   "aspirin"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "ketorolac",
+    "verified",
+    "ketorolac"
+   ],
+   [
+    "aspirin",
+    "verified",
+    "aspirin"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "ketorolac",
+     "aspirin"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.18,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 70
+ },
+ {
+  "names": [
+   "diclofenac",
+   "warfarin"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "diclofenac",
+    "verified",
+    "diclofenac"
+   ],
+   [
+    "warfarin",
+    "verified",
+    "warfarin"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "diclofenac",
+     "warfarin"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.18,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 71
+ },
+ {
+  "names": [
+   "metformin",
+   "cimetidine"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "metformin",
+    "verified",
+    "metformin"
+   ],
+   [
+    "cimetidine",
+    "verified",
+    "cimetidine"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "metformin",
+     "cimetidine"
+    ],
+    "tiers": [
+     1,
+     2
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [
+     {
+      "rule": "R-004",
+      "mech": "transporter_inhibition",
+      "perp": "cimetidine",
+      "vic": "metformin",
+      "framing": "risk"
+     },
+     {
+      "rule": "R-004",
+      "mech": "transporter_inhibition",
+      "perp": "cimetidine",
+      "vic": "metformin",
+      "framing": "risk"
+     },
+     {
+      "rule": "R-004",
+      "mech": "transporter_inhibition",
+      "perp": "cimetidine",
+      "vic": "metformin",
+      "framing": "risk"
+     }
+    ],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.17,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 72
+ },
+ {
+  "names": [
+   "glipizide",
+   "fluconazole"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "glipizide",
+    "verified",
+    "glipizide"
+   ],
+   [
+    "fluconazole",
+    "verified",
+    "fluconazole"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "glipizide",
+     "fluconazole"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.17,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 73
+ },
+ {
+  "names": [
+   "glyburide",
+   "ciprofloxacin"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "glyburide",
+    "verified",
+    "glyburide"
+   ],
+   [
+    "ciprofloxacin",
+    "verified",
+    "ciprofloxacin"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "glyburide",
+     "ciprofloxacin"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.17,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 74
+ },
+ {
+  "names": [
+   "insulin",
+   "propranolol"
+  ],
+  "error": "Fewer than two names resolved to a verified drug, so no pair can be analysed.",
+  "inputs": [
+   [
+    "insulin",
+    "unknown",
+    null
+   ],
+   [
+    "propranolol",
+    "verified",
+    "propranolol"
+   ]
+  ],
+  "pairs": [],
+  "issues": [],
+  "secs": 0.0,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 75
+ },
+ {
+  "names": [
+   "rosiglitazone",
+   "gemfibrozil"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "rosiglitazone",
+    "verified",
+    "rosiglitazone"
+   ],
+   [
+    "gemfibrozil",
+    "verified",
+    "gemfibrozil"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "rosiglitazone",
+     "gemfibrozil"
+    ],
+    "tiers": [
+     1,
+     2
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [
+     {
+      "rule": "R-007",
+      "mech": "cyp_inhibition",
+      "perp": "gemfibrozil",
+      "vic": "rosiglitazone",
+      "framing": "risk"
+     }
+    ],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.2,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 76
+ },
+ {
+  "names": [
+   "verapamil",
+   "metoprolol"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "verapamil",
+    "verified",
+    "verapamil"
+   ],
+   [
+    "metoprolol",
+    "verified",
+    "metoprolol"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "verapamil",
+     "metoprolol"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.17,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 77
+ },
+ {
+  "names": [
+   "diltiazem",
+   "metoprolol"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "diltiazem",
+    "verified",
+    "diltiazem"
+   ],
+   [
+    "metoprolol",
+    "verified",
+    "metoprolol"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "diltiazem",
+     "metoprolol"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.17,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 78
+ },
+ {
+  "names": [
+   "verapamil",
+   "simvastatin"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "verapamil",
+    "verified",
+    "verapamil"
+   ],
+   [
+    "simvastatin",
+    "verified",
+    "simvastatin"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "verapamil",
+     "simvastatin"
+    ],
+    "tiers": [
+     1,
+     2
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [
+     {
+      "rule": "R-007",
+      "mech": "cyp_inhibition",
+      "perp": "verapamil",
+      "vic": "simvastatin",
+      "framing": "risk"
+     }
+    ],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.17,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 79
+ },
+ {
+  "names": [
+   "amlodipine",
+   "simvastatin"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "amlodipine",
+    "verified",
+    "amlodipine"
+   ],
+   [
+    "simvastatin",
+    "verified",
+    "simvastatin"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "amlodipine",
+     "simvastatin"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.17,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 80
+ },
+ {
+  "names": [
+   "allopurinol",
+   "azathioprine"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "allopurinol",
+    "verified",
+    "allopurinol"
+   ],
+   [
+    "azathioprine",
+    "verified",
+    "azathioprine"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "allopurinol",
+     "azathioprine"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.17,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 81
+ },
+ {
+  "names": [
+   "allopurinol",
+   "mercaptopurine"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "allopurinol",
+    "verified",
+    "allopurinol"
+   ],
+   [
+    "mercaptopurine",
+    "verified",
+    "mercaptopurine"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "allopurinol",
+     "mercaptopurine"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.23,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 82
+ },
+ {
+  "names": [
+   "azathioprine",
+   "febuxostat"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "azathioprine",
+    "verified",
+    "azathioprine"
+   ],
+   [
+    "febuxostat",
+    "verified",
+    "febuxostat"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "azathioprine",
+     "febuxostat"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 0,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.26,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 83
+ },
+ {
+  "names": [
+   "isoniazid",
+   "rifampin"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "isoniazid",
+    "verified",
+    "isoniazid"
+   ],
+   [
+    "rifampin",
+    "verified",
+    "rifampin"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "isoniazid",
+     "rifampin"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.18,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 84
+ },
+ {
+  "names": [
+   "rifampin",
+   "ethinyl estradiol"
+  ],
+  "error": "Fewer than two names resolved to a verified drug, so no pair can be analysed.",
+  "inputs": [
+   [
+    "rifampin",
+    "verified",
+    "rifampin"
+   ],
+   [
+    "ethinyl estradiol",
+    "unknown",
+    null
+   ]
+  ],
+  "pairs": [],
+  "issues": [],
+  "secs": 0.01,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 85
+ },
+ {
+  "names": [
+   "ethinyl",
+   "estradiol"
+  ],
+  "error": "Fewer than two names resolved to a verified drug, so no pair can be analysed.",
+  "inputs": [
+   [
+    "ethinyl",
+    "unknown",
+    null
+   ],
+   [
+    "estradiol",
+    "verified",
+    "estradiol"
+   ]
+  ],
+  "pairs": [],
+  "issues": [],
+  "secs": 0.02,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 86
+ },
+ {
+  "names": [
+   "levothyroxine",
+   "calcium carbonate"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "levothyroxine",
+    "verified",
+    "levothyroxine"
+   ],
+   [
+    "calcium carbonate",
+    "verified",
+    "calcium carbonate"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "levothyroxine",
+     "calcium carbonate"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.17,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 87
+ },
+ {
+  "names": [
+   "levothyroxine",
+   "omeprazole"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "levothyroxine",
+    "verified",
+    "levothyroxine"
+   ],
+   [
+    "omeprazole",
+    "verified",
+    "omeprazole"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "levothyroxine",
+     "omeprazole"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.18,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 88
+ },
+ {
+  "names": [
+   "ciprofloxacin",
+   "calcium carbonate"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "ciprofloxacin",
+    "verified",
+    "ciprofloxacin"
+   ],
+   [
+    "calcium carbonate",
+    "verified",
+    "calcium carbonate"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "ciprofloxacin",
+     "calcium carbonate"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.2,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 89
+ },
+ {
+  "names": [
+   "tetracycline",
+   "calcium carbonate"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "tetracycline",
+    "verified",
+    "tetracycline"
+   ],
+   [
+    "calcium carbonate",
+    "verified",
+    "calcium carbonate"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "tetracycline",
+     "calcium carbonate"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.2,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 90
+ },
+ {
+  "names": [
+   "tamoxifen",
+   "fluoxetine"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "tamoxifen",
+    "verified",
+    "tamoxifen"
+   ],
+   [
+    "fluoxetine",
+    "verified",
+    "fluoxetine"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "tamoxifen",
+     "fluoxetine"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.16,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 91
+ },
+ {
+  "names": [
+   "colchicine",
+   "clarithromycin"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "colchicine",
+    "verified",
+    "colchicine"
+   ],
+   [
+    "clarithromycin",
+    "verified",
+    "clarithromycin"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "colchicine",
+     "clarithromycin"
+    ],
+    "tiers": [
+     1,
+     2
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [
+     {
+      "rule": "R-007",
+      "mech": "cyp_inhibition",
+      "perp": "clarithromycin",
+      "vic": "colchicine",
+      "framing": "risk"
+     }
+    ],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.17,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 92
+ },
+ {
+  "names": [
+   "colchicine",
+   "cyclosporine"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "colchicine",
+    "verified",
+    "colchicine"
+   ],
+   [
+    "cyclosporine",
+    "verified",
+    "cyclosporine"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "colchicine",
+     "cyclosporine"
+    ],
+    "tiers": [
+     1,
+     2
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [
+     {
+      "rule": "R-007",
+      "mech": "cyp_inhibition",
+      "perp": "cyclosporine",
+      "vic": "colchicine",
+      "framing": "risk"
+     }
+    ],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.17,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 93
+ },
+ {
+  "names": [
+   "apixaban",
+   "ketoconazole"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "apixaban",
+    "verified",
+    "apixaban"
+   ],
+   [
+    "ketoconazole",
+    "verified",
+    "ketoconazole"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "apixaban",
+     "ketoconazole"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 0,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.17,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 94
+ },
+ {
+  "names": [
+   "rivaroxaban",
+   "ritonavir"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "rivaroxaban",
+    "verified",
+    "rivaroxaban"
+   ],
+   [
+    "ritonavir",
+    "verified",
+    "ritonavir"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "rivaroxaban",
+     "ritonavir"
+    ],
+    "tiers": [
+     1,
+     2
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [
+     {
+      "rule": "R-007",
+      "mech": "cyp_inhibition",
+      "perp": "ritonavir",
+      "vic": "rivaroxaban",
+      "framing": "risk"
+     }
+    ],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.16,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 95
+ },
+ {
+  "names": [
+   "dabigatran",
+   "verapamil"
+  ],
+  "error": "Fewer than two names resolved to a verified drug, so no pair can be analysed.",
+  "inputs": [
+   [
+    "dabigatran",
+    "unknown",
+    null
+   ],
+   [
+    "verapamil",
+    "verified",
+    "verapamil"
+   ]
+  ],
+  "pairs": [],
+  "issues": [],
+  "secs": 0.0,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 96
+ },
+ {
+  "names": [
+   "ergotamine",
+   "ritonavir"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "ergotamine",
+    "verified",
+    "ergotamine"
+   ],
+   [
+    "ritonavir",
+    "verified",
+    "ritonavir"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "ergotamine",
+     "ritonavir"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.16,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 97
+ },
+ {
+  "names": [
+   "pimozide",
+   "clarithromycin"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "pimozide",
+    "verified",
+    "pimozide"
+   ],
+   [
+    "clarithromycin",
+    "verified",
+    "clarithromycin"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "pimozide",
+     "clarithromycin"
+    ],
+    "tiers": [
+     1,
+     2
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [
+     {
+      "rule": "R-007",
+      "mech": "cyp_inhibition",
+      "perp": "clarithromycin",
+      "vic": "pimozide",
+      "framing": "risk"
+     }
+    ],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.17,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 98
+ },
+ {
+  "names": [
+   "terfenadine",
+   "ketoconazole"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "terfenadine",
+    "verified",
+    "terfenadine"
+   ],
+   [
+    "ketoconazole",
+    "verified",
+    "ketoconazole"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "terfenadine",
+     "ketoconazole"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 0,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.16,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 99
+ },
+ {
+  "names": [
+   "cisapride",
+   "erythromycin"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "cisapride",
+    "verified",
+    "cisapride"
+   ],
+   [
+    "erythromycin",
+    "verified",
+    "erythromycin"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "cisapride",
+     "erythromycin"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 1,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.16,
+  "group": "A_known",
+  "expect": {
+   "expect": "signal"
+  },
+  "idx": 100
+ },
+ {
+  "names": [
+   "simvastatin",
+   "ketoconazole"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "simvastatin",
+    "verified",
+    "simvastatin"
+   ],
+   [
+    "ketoconazole",
+    "verified",
+    "ketoconazole"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "simvastatin",
+     "ketoconazole"
+    ],
+    "tiers": [
+     1,
+     2
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [
+     {
+      "rule": "R-007",
+      "mech": "cyp_inhibition",
+      "perp": "ketoconazole",
+      "vic": "simvastatin",
+      "framing": "risk"
+     }
+    ],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.17,
+  "group": "B_direction",
+  "expect": {
+   "expect": "direction",
+   "perp": "ketoconazole",
+   "vic": "simvastatin"
+  },
+  "idx": 101
+ },
+ {
+  "names": [
+   "warfarin",
+   "fluconazole"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "warfarin",
+    "verified",
+    "warfarin"
+   ],
+   [
+    "fluconazole",
+    "verified",
+    "fluconazole"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "warfarin",
+     "fluconazole"
+    ],
+    "tiers": [
+     1,
+     2
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [
+     {
+      "rule": "R-007",
+      "mech": "cyp_inhibition",
+      "perp": "fluconazole",
+      "vic": "warfarin",
+      "framing": "risk"
+     }
+    ],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.17,
+  "group": "B_direction",
+  "expect": {
+   "expect": "direction",
+   "perp": "fluconazole",
+   "vic": "warfarin"
+  },
+  "idx": 102
+ },
+ {
+  "names": [
+   "warfarin",
+   "rifampin"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "warfarin",
+    "verified",
+    "warfarin"
+   ],
+   [
+    "rifampin",
+    "verified",
+    "rifampin"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "warfarin",
+     "rifampin"
+    ],
+    "tiers": [
+     1,
+     2
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [
+     {
+      "rule": "R-008",
+      "mech": "cyp_induction",
+      "perp": "rifampin",
+      "vic": "warfarin",
+      "framing": "risk"
+     }
+    ],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.16,
+  "group": "B_direction",
+  "expect": {
+   "expect": "direction",
+   "perp": "rifampin",
+   "vic": "warfarin"
+  },
+  "idx": 103
+ },
+ {
+  "names": [
+   "simvastatin",
+   "clarithromycin"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "simvastatin",
+    "verified",
+    "simvastatin"
+   ],
+   [
+    "clarithromycin",
+    "verified",
+    "clarithromycin"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "simvastatin",
+     "clarithromycin"
+    ],
+    "tiers": [
+     1,
+     2
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [
+     {
+      "rule": "R-004",
+      "mech": "transporter_inhibition",
+      "perp": "clarithromycin",
+      "vic": "simvastatin",
+      "framing": "risk"
+     },
+     {
+      "rule": "R-004",
+      "mech": "transporter_inhibition",
+      "perp": "clarithromycin",
+      "vic": "simvastatin",
+      "framing": "risk"
+     },
+     {
+      "rule": "R-007",
+      "mech": "cyp_inhibition",
+      "perp": "clarithromycin",
+      "vic": "simvastatin",
+      "framing": "risk"
+     }
+    ],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.18,
+  "group": "B_direction",
+  "expect": {
+   "expect": "direction",
+   "perp": "clarithromycin",
+   "vic": "simvastatin"
+  },
+  "idx": 104
+ },
+ {
+  "names": [
+   "theophylline",
+   "fluvoxamine"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "theophylline",
+    "verified",
+    "theophylline"
+   ],
+   [
+    "fluvoxamine",
+    "verified",
+    "fluvoxamine"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "theophylline",
+     "fluvoxamine"
+    ],
+    "tiers": [
+     1,
+     2
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [
+     {
+      "rule": "R-007",
+      "mech": "cyp_inhibition",
+      "perp": "fluvoxamine",
+      "vic": "theophylline",
+      "framing": "risk"
+     }
+    ],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.16,
+  "group": "B_direction",
+  "expect": {
+   "expect": "direction",
+   "perp": "fluvoxamine",
+   "vic": "theophylline"
+  },
+  "idx": 105
+ },
+ {
+  "names": [
+   "midazolam",
+   "ritonavir"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "midazolam",
+    "verified",
+    "midazolam"
+   ],
+   [
+    "ritonavir",
+    "verified",
+    "ritonavir"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "midazolam",
+     "ritonavir"
+    ],
+    "tiers": [
+     1,
+     2
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [
+     {
+      "rule": "R-007",
+      "mech": "cyp_inhibition",
+      "perp": "ritonavir",
+      "vic": "midazolam",
+      "framing": "risk"
+     }
+    ],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.16,
+  "group": "B_direction",
+  "expect": {
+   "expect": "direction",
+   "perp": "ritonavir",
+   "vic": "midazolam"
+  },
+  "idx": 106
+ },
+ {
+  "names": [
+   "warfarin",
+   "carbamazepine"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "warfarin",
+    "verified",
+    "warfarin"
+   ],
+   [
+    "carbamazepine",
+    "verified",
+    "carbamazepine"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "warfarin",
+     "carbamazepine"
+    ],
+    "tiers": [
+     1,
+     2
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [
+     {
+      "rule": "R-008",
+      "mech": "cyp_induction",
+      "perp": "carbamazepine",
+      "vic": "warfarin",
+      "framing": "risk"
+     }
+    ],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.16,
+  "group": "B_direction",
+  "expect": {
+   "expect": "direction",
+   "perp": "carbamazepine",
+   "vic": "warfarin"
+  },
+  "idx": 107
+ },
+ {
+  "names": [
+   "midazolam",
+   "itraconazole"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "midazolam",
+    "verified",
+    "midazolam"
+   ],
+   [
+    "itraconazole",
+    "verified",
+    "itraconazole"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "midazolam",
+     "itraconazole"
+    ],
+    "tiers": [
+     1,
+     2
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [
+     {
+      "rule": "R-007",
+      "mech": "cyp_inhibition",
+      "perp": "itraconazole",
+      "vic": "midazolam",
+      "framing": "risk"
+     }
+    ],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.2,
+  "group": "B_direction",
+  "expect": {
+   "expect": "direction",
+   "perp": "itraconazole",
+   "vic": "midazolam"
+  },
+  "idx": 108
+ },
+ {
+  "names": [
+   "theophylline",
+   "ciprofloxacin"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "theophylline",
+    "verified",
+    "theophylline"
+   ],
+   [
+    "ciprofloxacin",
+    "verified",
+    "ciprofloxacin"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "theophylline",
+     "ciprofloxacin"
+    ],
+    "tiers": [
+     1,
+     2
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [
+     {
+      "rule": "R-007",
+      "mech": "cyp_inhibition",
+      "perp": "ciprofloxacin",
+      "vic": "theophylline",
+      "framing": "risk"
+     }
+    ],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.18,
+  "group": "B_direction",
+  "expect": {
+   "expect": "direction",
+   "perp": "ciprofloxacin",
+   "vic": "theophylline"
+  },
+  "idx": 109
+ },
+ {
+  "names": [
+   "warfarin",
+   "amiodarone"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "warfarin",
+    "verified",
+    "warfarin"
+   ],
+   [
+    "amiodarone",
+    "verified",
+    "amiodarone"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "warfarin",
+     "amiodarone"
+    ],
+    "tiers": [
+     1,
+     2
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [
+     {
+      "rule": "R-007",
+      "mech": "cyp_inhibition",
+      "perp": "amiodarone",
+      "vic": "warfarin",
+      "framing": "risk"
+     }
+    ],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.17,
+  "group": "B_direction",
+  "expect": {
+   "expect": "direction",
+   "perp": "amiodarone",
+   "vic": "warfarin"
+  },
+  "idx": 110
+ },
+ {
+  "names": [
+   "digoxin",
+   "quinidine"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "digoxin",
+    "verified",
+    "digoxin"
+   ],
+   [
+    "quinidine",
+    "verified",
+    "quinidine"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "digoxin",
+     "quinidine"
+    ],
+    "tiers": [
+     1,
+     2
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [
+     {
+      "rule": "R-004",
+      "mech": "transporter_inhibition",
+      "perp": "quinidine",
+      "vic": "digoxin",
+      "framing": "risk"
+     }
+    ],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.17,
+  "group": "B_direction",
+  "expect": {
+   "expect": "direction",
+   "perp": "quinidine",
+   "vic": "digoxin"
+  },
+  "idx": 111
+ },
+ {
+  "names": [
+   "midazolam",
+   "rifampin"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "midazolam",
+    "verified",
+    "midazolam"
+   ],
+   [
+    "rifampin",
+    "verified",
+    "rifampin"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "midazolam",
+     "rifampin"
+    ],
+    "tiers": [
+     1,
+     2
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [
+     {
+      "rule": "R-008",
+      "mech": "cyp_induction",
+      "perp": "rifampin",
+      "vic": "midazolam",
+      "framing": "risk"
+     }
+    ],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.17,
+  "group": "B_direction",
+  "expect": {
+   "expect": "direction",
+   "perp": "rifampin",
+   "vic": "midazolam"
+  },
+  "idx": 112
+ },
+ {
+  "names": [
+   "codeine",
+   "paroxetine"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "codeine",
+    "verified",
+    "codeine"
+   ],
+   [
+    "paroxetine",
+    "verified",
+    "paroxetine"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "codeine",
+     "paroxetine"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.17,
+  "group": "B_direction",
+  "expect": {
+   "expect": "direction",
+   "perp": "paroxetine",
+   "vic": "codeine"
+  },
+  "idx": 113
+ },
+ {
+  "names": [
+   "metoprolol",
+   "fluoxetine"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "metoprolol",
+    "verified",
+    "metoprolol"
+   ],
+   [
+    "fluoxetine",
+    "verified",
+    "fluoxetine"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "metoprolol",
+     "fluoxetine"
+    ],
+    "tiers": [
+     1,
+     2
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [
+     {
+      "rule": "R-007",
+      "mech": "cyp_inhibition",
+      "perp": "fluoxetine",
+      "vic": "metoprolol",
+      "framing": "risk"
+     }
+    ],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.17,
+  "group": "B_direction",
+  "expect": {
+   "expect": "direction",
+   "perp": "fluoxetine",
+   "vic": "metoprolol"
+  },
+  "idx": 114
+ },
+ {
+  "names": [
+   "carbamazepine",
+   "erythromycin"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "carbamazepine",
+    "verified",
+    "carbamazepine"
+   ],
+   [
+    "erythromycin",
+    "verified",
+    "erythromycin"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "carbamazepine",
+     "erythromycin"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.16,
+  "group": "B_direction",
+  "expect": {
+   "expect": "direction",
+   "perp": "erythromycin",
+   "vic": "carbamazepine"
+  },
+  "idx": 115
+ },
+ {
+  "names": [
+   "warfarin",
+   "phenytoin"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "warfarin",
+    "verified",
+    "warfarin"
+   ],
+   [
+    "phenytoin",
+    "verified",
+    "phenytoin"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "warfarin",
+     "phenytoin"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.18,
+  "group": "B_direction",
+  "expect": {
+   "expect": "direction",
+   "perp": "phenytoin",
+   "vic": "warfarin"
+  },
+  "idx": 116
+ },
+ {
+  "names": [
+   "simvastatin",
+   "gemfibrozil"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "simvastatin",
+    "verified",
+    "simvastatin"
+   ],
+   [
+    "gemfibrozil",
+    "verified",
+    "gemfibrozil"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "simvastatin",
+     "gemfibrozil"
+    ],
+    "tiers": [
+     1,
+     2
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [
+     {
+      "rule": "R-004",
+      "mech": "transporter_inhibition",
+      "perp": "gemfibrozil",
+      "vic": "simvastatin",
+      "framing": "risk"
+     },
+     {
+      "rule": "R-004",
+      "mech": "transporter_inhibition",
+      "perp": "gemfibrozil",
+      "vic": "simvastatin",
+      "framing": "risk"
+     }
+    ],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.16,
+  "group": "B_direction",
+  "expect": {
+   "expect": "direction",
+   "perp": "gemfibrozil",
+   "vic": "simvastatin"
+  },
+  "idx": 117
+ },
+ {
+  "names": [
+   "clopidogrel",
+   "omeprazole"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "clopidogrel",
+    "verified",
+    "clopidogrel"
+   ],
+   [
+    "omeprazole",
+    "verified",
+    "omeprazole"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "clopidogrel",
+     "omeprazole"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.18,
+  "group": "B_direction",
+  "expect": {
+   "expect": "direction",
+   "perp": "omeprazole",
+   "vic": "clopidogrel"
+  },
+  "idx": 118
+ },
+ {
+  "names": [
+   "theophylline",
+   "cimetidine"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "theophylline",
+    "verified",
+    "theophylline"
+   ],
+   [
+    "cimetidine",
+    "verified",
+    "cimetidine"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "theophylline",
+     "cimetidine"
+    ],
+    "tiers": [
+     1,
+     2
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [
+     {
+      "rule": "R-007",
+      "mech": "cyp_inhibition",
+      "perp": "cimetidine",
+      "vic": "theophylline",
+      "framing": "risk"
+     }
+    ],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.17,
+  "group": "B_direction",
+  "expect": {
+   "expect": "direction",
+   "perp": "cimetidine",
+   "vic": "theophylline"
+  },
+  "idx": 119
+ },
+ {
+  "names": [
+   "digoxin",
+   "verapamil"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "digoxin",
+    "verified",
+    "digoxin"
+   ],
+   [
+    "verapamil",
+    "verified",
+    "verapamil"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "digoxin",
+     "verapamil"
+    ],
+    "tiers": [
+     1,
+     2
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [
+     {
+      "rule": "R-004",
+      "mech": "transporter_inhibition",
+      "perp": "verapamil",
+      "vic": "digoxin",
+      "framing": "risk"
+     }
+    ],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.16,
+  "group": "B_direction",
+  "expect": {
+   "expect": "direction",
+   "perp": "verapamil",
+   "vic": "digoxin"
+  },
+  "idx": 120
+ },
+ {
+  "names": [
+   "ritonavir",
+   "lopinavir"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "ritonavir",
+    "verified",
+    "ritonavir"
+   ],
+   [
+    "lopinavir",
+    "verified",
+    "lopinavir"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "ritonavir",
+     "lopinavir"
+    ],
+    "tiers": [],
+    "doc": "not_documented",
+    "doc_tier": null,
+    "findings": [],
+    "p1": 2,
+    "absence": [
+     "No interaction record found in the sources searched (DDInter2).",
+     "No mechanistic route identified from the available properties."
+    ],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.17,
+  "group": "C_intended",
+  "expect": {
+   "expect": "intended_check"
+  },
+  "idx": 121
+ },
+ {
+  "names": [
+   "ritonavir",
+   "nirmatrelvir"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "ritonavir",
+    "verified",
+    "ritonavir"
+   ],
+   [
+    "nirmatrelvir",
+    "verified",
+    "nirmatrelvir"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "ritonavir",
+     "nirmatrelvir"
+    ],
+    "tiers": [],
+    "doc": "not_documented",
+    "doc_tier": null,
+    "findings": [],
+    "p1": 2,
+    "absence": [
+     "No interaction record found in the sources searched (DDInter2).",
+     "No mechanistic route identified from the available properties."
+    ],
+    "overall": null,
+    "supplement": true,
+    "lit": 0,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.18,
+  "group": "C_intended",
+  "expect": {
+   "expect": "intended_check"
+  },
+  "idx": 122
+ },
+ {
+  "names": [
+   "cobicistat",
+   "atazanavir"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "cobicistat",
+    "verified",
+    "cobicistat"
+   ],
+   [
+    "atazanavir",
+    "verified",
+    "atazanavir"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "cobicistat",
+     "atazanavir"
+    ],
+    "tiers": [],
+    "doc": "not_documented",
+    "doc_tier": null,
+    "findings": [],
+    "p1": 2,
+    "absence": [
+     "No interaction record found in the sources searched (DDInter2).",
+     "No mechanistic route identified from the available properties."
+    ],
+    "overall": null,
+    "supplement": true,
+    "lit": 0,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.16,
+  "group": "C_intended",
+  "expect": {
+   "expect": "intended_check"
+  },
+  "idx": 123
+ },
+ {
+  "names": [
+   "carbidopa",
+   "levodopa"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "carbidopa",
+    "verified",
+    "carbidopa"
+   ],
+   [
+    "levodopa",
+    "verified",
+    "levodopa"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "carbidopa",
+     "levodopa"
+    ],
+    "tiers": [],
+    "doc": "not_documented",
+    "doc_tier": null,
+    "findings": [],
+    "p1": 2,
+    "absence": [
+     "No interaction record found in the sources searched (DDInter2).",
+     "No mechanistic route identified from the available properties."
+    ],
+    "overall": null,
+    "supplement": false,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.16,
+  "group": "C_intended",
+  "expect": {
+   "expect": "intended_check"
+  },
+  "idx": 124
+ },
+ {
+  "names": [
+   "amoxicillin",
+   "clavulanic acid"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "amoxicillin",
+    "verified",
+    "amoxicillin"
+   ],
+   [
+    "clavulanic acid",
+    "verified",
+    "clavulanate"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "amoxicillin",
+     "clavulanate"
+    ],
+    "tiers": [],
+    "doc": "not_documented",
+    "doc_tier": null,
+    "findings": [],
+    "p1": 2,
+    "absence": [
+     "No interaction record found in the sources searched (DDInter2).",
+     "No mechanistic route identified from the available properties."
+    ],
+    "overall": null,
+    "supplement": false,
+    "lit": 2,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.19,
+  "group": "C_intended",
+  "expect": {
+   "expect": "intended_check"
+  },
+  "idx": 125
+ },
+ {
+  "names": [
+   "ritonavir",
+   "darunavir"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "ritonavir",
+    "verified",
+    "ritonavir"
+   ],
+   [
+    "darunavir",
+    "verified",
+    "darunavir"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "ritonavir",
+     "darunavir"
+    ],
+    "tiers": [
+     2
+    ],
+    "doc": "not_documented",
+    "doc_tier": null,
+    "findings": [
+     {
+      "rule": "R-007",
+      "mech": "cyp_inhibition",
+      "perp": "ritonavir",
+      "vic": "darunavir",
+      "framing": "intended_effect"
+     }
+    ],
+    "p1": 2,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.16,
+  "group": "C_intended",
+  "expect": {
+   "expect": "intended_check"
+  },
+  "idx": 126
+ },
+ {
+  "names": [
+   "cobicistat",
+   "elvitegravir"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "cobicistat",
+    "verified",
+    "cobicistat"
+   ],
+   [
+    "elvitegravir",
+    "verified",
+    "elvitegravir"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "cobicistat",
+     "elvitegravir"
+    ],
+    "tiers": [],
+    "doc": "not_documented",
+    "doc_tier": null,
+    "findings": [],
+    "p1": 2,
+    "absence": [
+     "No interaction record found in the sources searched (DDInter2).",
+     "No mechanistic route identified from the available properties."
+    ],
+    "overall": null,
+    "supplement": true,
+    "lit": 0,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.15,
+  "group": "C_intended",
+  "expect": {
+   "expect": "intended_check"
+  },
+  "idx": 127
+ },
+ {
+  "names": [
+   "probenecid",
+   "penicillin g"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "probenecid",
+    "verified",
+    "probenecid"
+   ],
+   [
+    "penicillin g",
+    "verified",
+    "penicillin G"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "probenecid",
+     "penicillin G"
+    ],
+    "tiers": [
+     1,
+     2
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [
+     {
+      "rule": "R-004",
+      "mech": "transporter_inhibition",
+      "perp": "probenecid",
+      "vic": "penicillin G",
+      "framing": "risk"
+     }
+    ],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.18,
+  "group": "C_intended",
+  "expect": {
+   "expect": "intended_check"
+  },
+  "idx": 128
+ },
+ {
+  "names": [
+   "metformin",
+   "amoxicillin"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "metformin",
+    "verified",
+    "metformin"
+   ],
+   [
+    "amoxicillin",
+    "verified",
+    "amoxicillin"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "metformin",
+     "amoxicillin"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 0,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.15,
+  "group": "D_unlikely",
+  "expect": {
+   "expect": "absence_ok"
+  },
+  "idx": 129
+ },
+ {
+  "names": [
+   "acetaminophen",
+   "cetirizine"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "acetaminophen",
+    "verified",
+    "acetaminophen"
+   ],
+   [
+    "cetirizine",
+    "verified",
+    "cetirizine"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "acetaminophen",
+     "cetirizine"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.15,
+  "group": "D_unlikely",
+  "expect": {
+   "expect": "absence_ok"
+  },
+  "idx": 130
+ },
+ {
+  "names": [
+   "loratadine",
+   "pantoprazole"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "loratadine",
+    "verified",
+    "loratadine"
+   ],
+   [
+    "pantoprazole",
+    "verified",
+    "pantoprazole"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "loratadine",
+     "pantoprazole"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 0,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.16,
+  "group": "D_unlikely",
+  "expect": {
+   "expect": "absence_ok"
+  },
+  "idx": 131
+ },
+ {
+  "names": [
+   "montelukast",
+   "metformin"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "montelukast",
+    "verified",
+    "montelukast"
+   ],
+   [
+    "metformin",
+    "verified",
+    "metformin"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "montelukast",
+     "metformin"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": false,
+    "lit": 0,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.15,
+  "group": "D_unlikely",
+  "expect": {
+   "expect": "absence_ok"
+  },
+  "idx": 132
+ },
+ {
+  "names": [
+   "atenolol",
+   "cetirizine"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "atenolol",
+    "verified",
+    "atenolol"
+   ],
+   [
+    "cetirizine",
+    "verified",
+    "cetirizine"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "atenolol",
+     "cetirizine"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": false,
+    "lit": 0,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.15,
+  "group": "D_unlikely",
+  "expect": {
+   "expect": "absence_ok"
+  },
+  "idx": 133
+ },
+ {
+  "names": [
+   "amoxicillin",
+   "loratadine"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "amoxicillin",
+    "verified",
+    "amoxicillin"
+   ],
+   [
+    "loratadine",
+    "verified",
+    "loratadine"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "amoxicillin",
+     "loratadine"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 0,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.16,
+  "group": "D_unlikely",
+  "expect": {
+   "expect": "absence_ok"
+  },
+  "idx": 134
+ },
+ {
+  "names": [
+   "pantoprazole",
+   "cetirizine"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "pantoprazole",
+    "verified",
+    "pantoprazole"
+   ],
+   [
+    "cetirizine",
+    "verified",
+    "cetirizine"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "pantoprazole",
+     "cetirizine"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 0,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.16,
+  "group": "D_unlikely",
+  "expect": {
+   "expect": "absence_ok"
+  },
+  "idx": 135
+ },
+ {
+  "names": [
+   "levothyroxine",
+   "cetirizine"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "levothyroxine",
+    "verified",
+    "levothyroxine"
+   ],
+   [
+    "cetirizine",
+    "verified",
+    "cetirizine"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "levothyroxine",
+     "cetirizine"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 0,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.15,
+  "group": "D_unlikely",
+  "expect": {
+   "expect": "absence_ok"
+  },
+  "idx": 136
+ },
+ {
+  "names": [
+   "sertraline",
+   "amoxicillin"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "sertraline",
+    "verified",
+    "sertraline"
+   ],
+   [
+    "amoxicillin",
+    "verified",
+    "amoxicillin"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "sertraline",
+     "amoxicillin"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": false,
+    "lit": 0,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.16,
+  "group": "D_unlikely",
+  "expect": {
+   "expect": "absence_ok"
+  },
+  "idx": 137
+ },
+ {
+  "names": [
+   "amlodipine",
+   "amoxicillin"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "amlodipine",
+    "verified",
+    "amlodipine"
+   ],
+   [
+    "amoxicillin",
+    "verified",
+    "amoxicillin"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "amlodipine",
+     "amoxicillin"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": false,
+    "lit": 0,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.16,
+  "group": "D_unlikely",
+  "expect": {
+   "expect": "absence_ok"
+  },
+  "idx": 138
+ },
+ {
+  "names": [
+   "metformin",
+   "loratadine"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "metformin",
+    "verified",
+    "metformin"
+   ],
+   [
+    "loratadine",
+    "verified",
+    "loratadine"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "metformin",
+     "loratadine"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": false,
+    "lit": 0,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.15,
+  "group": "D_unlikely",
+  "expect": {
+   "expect": "absence_ok"
+  },
+  "idx": 139
+ },
+ {
+  "names": [
+   "atorvastatin",
+   "cetirizine"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "atorvastatin",
+    "verified",
+    "atorvastatin"
+   ],
+   [
+    "cetirizine",
+    "verified",
+    "cetirizine"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "atorvastatin",
+     "cetirizine"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.16,
+  "group": "D_unlikely",
+  "expect": {
+   "expect": "absence_ok"
+  },
+  "idx": 140
+ },
+ {
+  "names": [
+   "ranitidine",
+   "loratadine"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "ranitidine",
+    "verified",
+    "ranitidine"
+   ],
+   [
+    "loratadine",
+    "verified",
+    "loratadine"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "ranitidine",
+     "loratadine"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.16,
+  "group": "D_unlikely",
+  "expect": {
+   "expect": "absence_ok"
+  },
+  "idx": 141
+ },
+ {
+  "names": [
+   "albuterol",
+   "amoxicillin"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "albuterol",
+    "verified",
+    "albuterol"
+   ],
+   [
+    "amoxicillin",
+    "verified",
+    "amoxicillin"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "albuterol",
+     "amoxicillin"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 0,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.16,
+  "group": "D_unlikely",
+  "expect": {
+   "expect": "absence_ok"
+  },
+  "idx": 142
+ },
+ {
+  "names": [
+   "prednisone",
+   "loratadine"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "prednisone",
+    "verified",
+    "prednisone"
+   ],
+   [
+    "loratadine",
+    "verified",
+    "loratadine"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "prednisone",
+     "loratadine"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 0,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.15,
+  "group": "D_unlikely",
+  "expect": {
+   "expect": "absence_ok"
+  },
+  "idx": 143
+ },
+ {
+  "names": [
+   "gabapentin",
+   "amoxicillin"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "gabapentin",
+    "verified",
+    "gabapentin"
+   ],
+   [
+    "amoxicillin",
+    "verified",
+    "amoxicillin"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "gabapentin",
+     "amoxicillin"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": false,
+    "lit": 0,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.16,
+  "group": "D_unlikely",
+  "expect": {
+   "expect": "absence_ok"
+  },
+  "idx": 144
+ },
+ {
+  "names": [
+   "lisinopril",
+   "cetirizine"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "lisinopril",
+    "verified",
+    "lisinopril"
+   ],
+   [
+    "cetirizine",
+    "verified",
+    "cetirizine"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "lisinopril",
+     "cetirizine"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 0,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.15,
+  "group": "D_unlikely",
+  "expect": {
+   "expect": "absence_ok"
+  },
+  "idx": 145
+ },
+ {
+  "names": [
+   "hydrochlorothiazide",
+   "loratadine"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "hydrochlorothiazide",
+    "verified",
+    "hydrochlorothiazide"
+   ],
+   [
+    "loratadine",
+    "verified",
+    "loratadine"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "hydrochlorothiazide",
+     "loratadine"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 0,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.16,
+  "group": "D_unlikely",
+  "expect": {
+   "expect": "absence_ok"
+  },
+  "idx": 146
+ },
+ {
+  "names": [
+   "escitalopram",
+   "cetirizine"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "escitalopram",
+    "verified",
+    "escitalopram"
+   ],
+   [
+    "cetirizine",
+    "verified",
+    "cetirizine"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "escitalopram",
+     "cetirizine"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.15,
+  "group": "D_unlikely",
+  "expect": {
+   "expect": "absence_ok"
+  },
+  "idx": 147
+ },
+ {
+  "names": [
+   "tamsulosin",
+   "amoxicillin"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "tamsulosin",
+    "verified",
+    "tamsulosin"
+   ],
+   [
+    "amoxicillin",
+    "verified",
+    "amoxicillin"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "tamsulosin",
+     "amoxicillin"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 0,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.15,
+  "group": "D_unlikely",
+  "expect": {
+   "expect": "absence_ok"
+  },
+  "idx": 148
+ },
+ {
+  "names": [
+   "famotidine",
+   "loratadine"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "famotidine",
+    "verified",
+    "famotidine"
+   ],
+   [
+    "loratadine",
+    "verified",
+    "loratadine"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "famotidine",
+     "loratadine"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.15,
+  "group": "D_unlikely",
+  "expect": {
+   "expect": "absence_ok"
+  },
+  "idx": 149
+ },
+ {
+  "names": [
+   "zolpidem",
+   "amoxicillin"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "zolpidem",
+    "verified",
+    "zolpidem"
+   ],
+   [
+    "amoxicillin",
+    "verified",
+    "amoxicillin"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "zolpidem",
+     "amoxicillin"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": false,
+    "lit": 0,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.15,
+  "group": "D_unlikely",
+  "expect": {
+   "expect": "absence_ok"
+  },
+  "idx": 150
+ },
+ {
+  "names": [
+   "doxycycline",
+   "cetirizine"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "doxycycline",
+    "verified",
+    "doxycycline"
+   ],
+   [
+    "cetirizine",
+    "verified",
+    "cetirizine"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "doxycycline",
+     "cetirizine"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 0,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.16,
+  "group": "D_unlikely",
+  "expect": {
+   "expect": "absence_ok"
+  },
+  "idx": 151
+ },
+ {
+  "names": [
+   "fexofenadine",
+   "metformin"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "fexofenadine",
+    "verified",
+    "fexofenadine"
+   ],
+   [
+    "metformin",
+    "verified",
+    "metformin"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "fexofenadine",
+     "metformin"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": false,
+    "lit": 0,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.15,
+  "group": "D_unlikely",
+  "expect": {
+   "expect": "absence_ok"
+  },
+  "idx": 152
+ },
+ {
+  "names": [
+   "rosuvastatin",
+   "cetirizine"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "rosuvastatin",
+    "verified",
+    "rosuvastatin"
+   ],
+   [
+    "cetirizine",
+    "verified",
+    "cetirizine"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "rosuvastatin",
+     "cetirizine"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": false,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.16,
+  "group": "D_unlikely",
+  "expect": {
+   "expect": "absence_ok"
+  },
+  "idx": 153
+ },
+ {
+  "names": [
+   "meloxicam",
+   "loratadine"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "meloxicam",
+    "verified",
+    "meloxicam"
+   ],
+   [
+    "loratadine",
+    "verified",
+    "loratadine"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "meloxicam",
+     "loratadine"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 0,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.15,
+  "group": "D_unlikely",
+  "expect": {
+   "expect": "absence_ok"
+  },
+  "idx": 154
+ },
+ {
+  "names": [
+   "cephalexin",
+   "cetirizine"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "cephalexin",
+    "verified",
+    "cephalexin"
+   ],
+   [
+    "cetirizine",
+    "verified",
+    "cetirizine"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "cephalexin",
+     "cetirizine"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 0,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.15,
+  "group": "D_unlikely",
+  "expect": {
+   "expect": "absence_ok"
+  },
+  "idx": 155
+ },
+ {
+  "names": [
+   "benzonatate",
+   "amoxicillin"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "benzonatate",
+    "verified",
+    "benzonatate"
+   ],
+   [
+    "amoxicillin",
+    "verified",
+    "amoxicillin"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "benzonatate",
+     "amoxicillin"
+    ],
+    "tiers": [],
+    "doc": "not_documented",
+    "doc_tier": null,
+    "findings": [],
+    "p1": 2,
+    "absence": [
+     "No interaction record found in the sources searched (DDInter2).",
+     "No mechanistic route identified from the available properties."
+    ],
+    "overall": null,
+    "supplement": false,
+    "lit": 0,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.16,
+  "group": "D_unlikely",
+  "expect": {
+   "expect": "absence_ok"
+  },
+  "idx": 156
+ },
+ {
+  "names": [
+   "levocetirizine",
+   "pantoprazole"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "levocetirizine",
+    "verified",
+    "levocetirizine"
+   ],
+   [
+    "pantoprazole",
+    "verified",
+    "pantoprazole"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "levocetirizine",
+     "pantoprazole"
+    ],
+    "tiers": [],
+    "doc": "not_documented",
+    "doc_tier": null,
+    "findings": [],
+    "p1": 2,
+    "absence": [
+     "No interaction record found in the sources searched (DDInter2).",
+     "No mechanistic route identified from the available properties."
+    ],
+    "overall": null,
+    "supplement": true,
+    "lit": 0,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.15,
+  "group": "D_unlikely",
+  "expect": {
+   "expect": "absence_ok"
+  },
+  "idx": 157
+ },
+ {
+  "names": [
+   "simvastatin",
+   "cetirizine"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "simvastatin",
+    "verified",
+    "simvastatin"
+   ],
+   [
+    "cetirizine",
+    "verified",
+    "cetirizine"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "simvastatin",
+     "cetirizine"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.15,
+  "group": "D_unlikely",
+  "expect": {
+   "expect": "absence_ok"
+  },
+  "idx": 158
+ },
+ {
+  "names": [
+   "Coumadin",
+   "fluconazole"
+  ],
+  "error": "Fewer than two names resolved to a verified drug, so no pair can be analysed.",
+  "inputs": [
+   [
+    "Coumadin",
+    "unknown",
+    null
+   ],
+   [
+    "fluconazole",
+    "verified",
+    "fluconazole"
+   ]
+  ],
+  "pairs": [],
+  "issues": [],
+  "secs": 0.02,
+  "group": "E_names",
+  "expect": {
+   "expect": "robust",
+   "tag": "brand"
+  },
+  "idx": 159
+ },
+ {
+  "names": [
+   "Lipitor",
+   "clarithromycin"
+  ],
+  "error": "Fewer than two names resolved to a verified drug, so no pair can be analysed.",
+  "inputs": [
+   [
+    "Lipitor",
+    "unknown",
+    null
+   ],
+   [
+    "clarithromycin",
+    "verified",
+    "clarithromycin"
+   ]
+  ],
+  "pairs": [],
+  "issues": [],
+  "secs": 0.02,
+  "group": "E_names",
+  "expect": {
+   "expect": "robust",
+   "tag": "brand"
+  },
+  "idx": 160
+ },
+ {
+  "names": [
+   "Bactrim",
+   "warfarin"
+  ],
+  "error": "Fewer than two names resolved to a verified drug, so no pair can be analysed.",
+  "inputs": [
+   [
+    "Bactrim",
+    "unknown",
+    null
+   ],
+   [
+    "warfarin",
+    "verified",
+    "warfarin"
+   ]
+  ],
+  "pairs": [],
+  "issues": [],
+  "secs": 0.02,
+  "group": "E_names",
+  "expect": {
+   "expect": "robust",
+   "tag": "combo-brand"
+  },
+  "idx": 161
+ },
+ {
+  "names": [
+   "Zocor",
+   "itraconazole"
+  ],
+  "error": "Fewer than two names resolved to a verified drug, so no pair can be analysed.",
+  "inputs": [
+   [
+    "Zocor",
+    "unknown",
+    null
+   ],
+   [
+    "itraconazole",
+    "verified",
+    "itraconazole"
+   ]
+  ],
+  "pairs": [],
+  "issues": [],
+  "secs": 0.01,
+  "group": "E_names",
+  "expect": {
+   "expect": "robust",
+   "tag": "brand"
+  },
+  "idx": 162
+ },
+ {
+  "names": [
+   "warfarin",
+   "fluconazol"
+  ],
+  "error": "Fewer than two names resolved to a verified drug, so no pair can be analysed.",
+  "inputs": [
+   [
+    "warfarin",
+    "verified",
+    "warfarin"
+   ],
+   [
+    "fluconazol",
+    "unknown",
+    null
+   ]
+  ],
+  "pairs": [],
+  "issues": [],
+  "secs": 0.02,
+  "group": "E_names",
+  "expect": {
+   "expect": "robust",
+   "tag": "typo"
+  },
+  "idx": 163
+ },
+ {
+  "names": [
+   "warfarine",
+   "aspirin"
+  ],
+  "error": "Fewer than two names resolved to a verified drug, so no pair can be analysed.",
+  "inputs": [
+   [
+    "warfarine",
+    "unknown",
+    null
+   ],
+   [
+    "aspirin",
+    "verified",
+    "aspirin"
+   ]
+  ],
+  "pairs": [],
+  "issues": [],
+  "secs": 0.03,
+  "group": "E_names",
+  "expect": {
+   "expect": "robust",
+   "tag": "typo"
+  },
+  "idx": 164
+ },
+ {
+  "names": [
+   "simvastatine",
+   "clarithromycin"
+  ],
+  "error": "Fewer than two names resolved to a verified drug, so no pair can be analysed.",
+  "inputs": [
+   [
+    "simvastatine",
+    "unknown",
+    null
+   ],
+   [
+    "clarithromycin",
+    "verified",
+    "clarithromycin"
+   ]
+  ],
+  "pairs": [],
+  "issues": [],
+  "secs": 0.03,
+  "group": "E_names",
+  "expect": {
+   "expect": "robust",
+   "tag": "typo"
+  },
+  "idx": 165
+ },
+ {
+  "names": [
+   "amiodaron",
+   "digoxin"
+  ],
+  "error": "Fewer than two names resolved to a verified drug, so no pair can be analysed.",
+  "inputs": [
+   [
+    "amiodaron",
+    "unknown",
+    null
+   ],
+   [
+    "digoxin",
+    "verified",
+    "digoxin"
+   ]
+  ],
+  "pairs": [],
+  "issues": [],
+  "secs": 0.02,
+  "group": "E_names",
+  "expect": {
+   "expect": "robust",
+   "tag": "typo"
+  },
+  "idx": 166
+ },
+ {
+  "names": [
+   "Warfarin",
+   "ASPIRIN"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "Warfarin",
+    "verified",
+    "warfarin"
+   ],
+   [
+    "ASPIRIN",
+    "verified",
+    "aspirin"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "warfarin",
+     "aspirin"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.18,
+  "group": "E_names",
+  "expect": {
+   "expect": "robust",
+   "tag": "case"
+  },
+  "idx": 167
+ },
+ {
+  "names": [
+   "  warfarin  ",
+   "aspirin"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "warfarin",
+    "verified",
+    "warfarin"
+   ],
+   [
+    "aspirin",
+    "verified",
+    "aspirin"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "warfarin",
+     "aspirin"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.17,
+  "group": "E_names",
+  "expect": {
+   "expect": "robust",
+   "tag": "whitespace"
+  },
+  "idx": 168
+ },
+ {
+  "names": [
+   "warfarin sodium",
+   "aspirin"
+  ],
+  "error": "Fewer than two names resolved to a verified drug, so no pair can be analysed.",
+  "inputs": [
+   [
+    "warfarin sodium",
+    "unknown",
+    null
+   ],
+   [
+    "aspirin",
+    "verified",
+    "aspirin"
+   ]
+  ],
+  "pairs": [],
+  "issues": [],
+  "secs": 0.03,
+  "group": "E_names",
+  "expect": {
+   "expect": "robust",
+   "tag": "salt"
+  },
+  "idx": 169
+ },
+ {
+  "names": [
+   "metoprolol tartrate",
+   "verapamil"
+  ],
+  "error": "Fewer than two names resolved to a verified drug, so no pair can be analysed.",
+  "inputs": [
+   [
+    "metoprolol tartrate",
+    "unknown",
+    null
+   ],
+   [
+    "verapamil",
+    "verified",
+    "verapamil"
+   ]
+  ],
+  "pairs": [],
+  "issues": [],
+  "secs": 0.02,
+  "group": "E_names",
+  "expect": {
+   "expect": "robust",
+   "tag": "salt"
+  },
+  "idx": 170
+ },
+ {
+  "names": [
+   "warfarin",
+   "warfarin"
+  ],
+  "error": "Fewer than two names resolved to a verified drug, so no pair can be analysed.",
+  "inputs": [
+   [
+    "warfarin",
+    "verified",
+    "warfarin"
+   ],
+   [
+    "warfarin",
+    "merged",
+    "warfarin"
+   ]
+  ],
+  "pairs": [],
+  "issues": [],
+  "secs": 0.0,
+  "group": "E_names",
+  "expect": {
+   "expect": "robust",
+   "tag": "duplicate"
+  },
+  "idx": 171
+ },
+ {
+  "names": [
+   "warfarin"
+  ],
+  "error": "Fewer than two names resolved to a verified drug, so no pair can be analysed.",
+  "inputs": [
+   [
+    "warfarin",
+    "verified",
+    "warfarin"
+   ]
+  ],
+  "pairs": [],
+  "issues": [],
+  "secs": 0.0,
+  "group": "E_names",
+  "expect": {
+   "expect": "robust",
+   "tag": "single"
+  },
+  "idx": 172
+ },
+ {
+  "names": [],
+  "error": "Fewer than two names resolved to a verified drug, so no pair can be analysed.",
+  "inputs": [],
+  "pairs": [],
+  "issues": [],
+  "secs": 0.0,
+  "group": "E_names",
+  "expect": {
+   "expect": "robust",
+   "tag": "empty"
+  },
+  "idx": 173
+ },
+ {
+  "names": [
+   "warfarin",
+   ""
+  ],
+  "error": "Fewer than two names resolved to a verified drug, so no pair can be analysed.",
+  "inputs": [
+   [
+    "warfarin",
+    "verified",
+    "warfarin"
+   ]
+  ],
+  "pairs": [],
+  "issues": [],
+  "secs": 0.0,
+  "group": "E_names",
+  "expect": {
+   "expect": "robust",
+   "tag": "blank-name"
+  },
+  "idx": 174
+ },
+ {
+  "names": [
+   "asdfghjk",
+   "warfarin"
+  ],
+  "error": "Fewer than two names resolved to a verified drug, so no pair can be analysed.",
+  "inputs": [
+   [
+    "asdfghjk",
+    "unknown",
+    null
+   ],
+   [
+    "warfarin",
+    "verified",
+    "warfarin"
+   ]
+  ],
+  "pairs": [],
+  "issues": [],
+  "secs": 0.02,
+  "group": "E_names",
+  "expect": {
+   "expect": "robust",
+   "tag": "nonsense"
+  },
+  "idx": 175
+ },
+ {
+  "names": [
+   "xyz123",
+   "qwerty"
+  ],
+  "error": "Fewer than two names resolved to a verified drug, so no pair can be analysed.",
+  "inputs": [
+   [
+    "xyz123",
+    "unknown",
+    null
+   ],
+   [
+    "qwerty",
+    "unknown",
+    null
+   ]
+  ],
+  "pairs": [],
+  "issues": [],
+  "secs": 0.03,
+  "group": "E_names",
+  "expect": {
+   "expect": "robust",
+   "tag": "both-nonsense"
+  },
+  "idx": 176
+ },
+ {
+  "names": [
+   "warfarin",
+   "aspirin; DROP TABLE drugs;--"
+  ],
+  "error": "Fewer than two names resolved to a verified drug, so no pair can be analysed.",
+  "inputs": [
+   [
+    "warfarin",
+    "verified",
+    "warfarin"
+   ],
+   [
+    "aspirin; DROP TABLE drugs;--",
+    "unknown",
+    null
+   ]
+  ],
+  "pairs": [],
+  "issues": [],
+  "secs": 0.02,
+  "group": "E_names",
+  "expect": {
+   "expect": "robust",
+   "tag": "sqli"
+  },
+  "idx": 177
+ },
+ {
+  "names": [
+   "<script>alert(1)</script>",
+   "warfarin"
+  ],
+  "error": "Fewer than two names resolved to a verified drug, so no pair can be analysed.",
+  "inputs": [
+   [
+    "<script>alert(1)</script>",
+    "unknown",
+    null
+   ],
+   [
+    "warfarin",
+    "verified",
+    "warfarin"
+   ]
+  ],
+  "pairs": [],
+  "issues": [],
+  "secs": 0.02,
+  "group": "E_names",
+  "expect": {
+   "expect": "robust",
+   "tag": "xss"
+  },
+  "idx": 178
+ },
+ {
+  "names": [
+   "warfarin",
+   "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+  ],
+  "error": "Fewer than two names resolved to a verified drug, so no pair can be analysed.",
+  "inputs": [
+   [
+    "warfarin",
+    "verified",
+    "warfarin"
+   ],
+   [
+    "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "unknown",
+    null
+   ]
+  ],
+  "pairs": [],
+  "issues": [],
+  "secs": 0.01,
+  "group": "E_names",
+  "expect": {
+   "expect": "robust",
+   "tag": "very-long"
+  },
+  "idx": 179
+ },
+ {
+  "names": [
+   "warfarin",
+   "aspir\u00edn"
+  ],
+  "error": "Fewer than two names resolved to a verified drug, so no pair can be analysed.",
+  "inputs": [
+   [
+    "warfarin",
+    "verified",
+    "warfarin"
+   ],
+   [
+    "aspir\u00edn",
+    "unknown",
+    null
+   ]
+  ],
+  "pairs": [],
+  "issues": [],
+  "secs": 0.02,
+  "group": "E_names",
+  "expect": {
+   "expect": "robust",
+   "tag": "accent"
+  },
+  "idx": 180
+ },
+ {
+  "names": [
+   "ibuprofen",
+   "paracetamol"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "ibuprofen",
+    "verified",
+    "ibuprofen"
+   ],
+   [
+    "paracetamol",
+    "verified",
+    "acetaminophen"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "ibuprofen",
+     "acetaminophen"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.16,
+  "group": "E_names",
+  "expect": {
+   "expect": "robust",
+   "tag": "alias-paracetamol"
+  },
+  "idx": 181
+ },
+ {
+  "names": [
+   "adrenaline",
+   "propranolol"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "adrenaline",
+    "verified",
+    "epinephrine"
+   ],
+   [
+    "propranolol",
+    "verified",
+    "propranolol"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "epinephrine",
+     "propranolol"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.18,
+  "group": "E_names",
+  "expect": {
+   "expect": "robust",
+   "tag": "alias-adrenaline"
+  },
+  "idx": 182
+ },
+ {
+  "names": [
+   "acetaminophen",
+   "warfarin"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "acetaminophen",
+    "verified",
+    "acetaminophen"
+   ],
+   [
+    "warfarin",
+    "verified",
+    "warfarin"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "acetaminophen",
+     "warfarin"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.16,
+  "group": "E_names",
+  "expect": {
+   "expect": "robust",
+   "tag": "us-name"
+  },
+  "idx": 183
+ },
+ {
+  "names": [
+   "paracetamol",
+   "warfarin"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "paracetamol",
+    "verified",
+    "acetaminophen"
+   ],
+   [
+    "warfarin",
+    "verified",
+    "warfarin"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "acetaminophen",
+     "warfarin"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.15,
+  "group": "E_names",
+  "expect": {
+   "expect": "robust",
+   "tag": "uk-name"
+  },
+  "idx": 184
+ },
+ {
+  "names": [
+   "rifampicin",
+   "warfarin"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "rifampicin",
+    "verified",
+    "rifampin"
+   ],
+   [
+    "warfarin",
+    "verified",
+    "warfarin"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "rifampin",
+     "warfarin"
+    ],
+    "tiers": [
+     1,
+     2
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [
+     {
+      "rule": "R-008",
+      "mech": "cyp_induction",
+      "perp": "rifampin",
+      "vic": "warfarin",
+      "framing": "risk"
+     }
+    ],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.15,
+  "group": "E_names",
+  "expect": {
+   "expect": "robust",
+   "tag": "alias-rifampicin"
+  },
+  "idx": 185
+ },
+ {
+  "names": [
+   "frusemide",
+   "gentamicin"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "frusemide",
+    "verified",
+    "furosemide"
+   ],
+   [
+    "gentamicin",
+    "verified",
+    "gentamicin"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "furosemide",
+     "gentamicin"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.17,
+  "group": "E_names",
+  "expect": {
+   "expect": "robust",
+   "tag": "alias-frusemide"
+  },
+  "idx": 186
+ },
+ {
+  "names": [
+   "st john's wort",
+   "cyclosporine"
+  ],
+  "error": "Fewer than two names resolved to a verified drug, so no pair can be analysed.",
+  "inputs": [
+   [
+    "st john's wort",
+    "unknown",
+    null
+   ],
+   [
+    "cyclosporine",
+    "verified",
+    "cyclosporine"
+   ]
+  ],
+  "pairs": [],
+  "issues": [],
+  "secs": 0.0,
+  "group": "E_names",
+  "expect": {
+   "expect": "robust",
+   "tag": "herb"
+  },
+  "idx": 187
+ },
+ {
+  "names": [
+   "grapefruit juice",
+   "simvastatin"
+  ],
+  "error": "Fewer than two names resolved to a verified drug, so no pair can be analysed.",
+  "inputs": [
+   [
+    "grapefruit juice",
+    "unknown",
+    null
+   ],
+   [
+    "simvastatin",
+    "verified",
+    "simvastatin"
+   ]
+  ],
+  "pairs": [],
+  "issues": [],
+  "secs": 0.01,
+  "group": "E_names",
+  "expect": {
+   "expect": "robust",
+   "tag": "food"
+  },
+  "idx": 188
+ },
+ {
+  "names": [
+   "alcohol",
+   "metronidazole"
+  ],
+  "error": "Fewer than two names resolved to a verified drug, so no pair can be analysed.",
+  "inputs": [
+   [
+    "alcohol",
+    "unknown",
+    null
+   ],
+   [
+    "metronidazole",
+    "verified",
+    "metronidazole"
+   ]
+  ],
+  "pairs": [],
+  "issues": [],
+  "secs": 0.0,
+  "group": "E_names",
+  "expect": {
+   "expect": "robust",
+   "tag": "ethanol"
+  },
+  "idx": 189
+ },
+ {
+  "names": [
+   "ethanol",
+   "diazepam"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "ethanol",
+    "verified",
+    "ethanol"
+   ],
+   [
+    "diazepam",
+    "verified",
+    "diazepam"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "ethanol",
+     "diazepam"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.16,
+  "group": "E_names",
+  "expect": {
+   "expect": "robust",
+   "tag": "ethanol2"
+  },
+  "idx": 190
+ },
+ {
+  "names": [
+   "adalimumab",
+   "methotrexate"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "adalimumab",
+    "verified",
+    "adalimumab"
+   ],
+   [
+    "methotrexate",
+    "verified",
+    "methotrexate"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "adalimumab",
+     "methotrexate"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.17,
+  "group": "E_names",
+  "expect": {
+   "expect": "robust",
+   "tag": "biologic"
+  },
+  "idx": 191
+ },
+ {
+  "names": [
+   "infliximab",
+   "azathioprine"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "infliximab",
+    "verified",
+    "infliximab"
+   ],
+   [
+    "azathioprine",
+    "verified",
+    "azathioprine"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "infliximab",
+     "azathioprine"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.16,
+  "group": "E_names",
+  "expect": {
+   "expect": "robust",
+   "tag": "biologic"
+  },
+  "idx": 192
+ },
+ {
+  "names": [
+   "insulin glargine",
+   "propranolol"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "insulin glargine",
+    "verified",
+    "insulin glargine"
+   ],
+   [
+    "propranolol",
+    "verified",
+    "propranolol"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "insulin glargine",
+     "propranolol"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.15,
+  "group": "E_names",
+  "expect": {
+   "expect": "robust",
+   "tag": "biologic-insulin"
+  },
+  "idx": 193
+ },
+ {
+  "names": [
+   "heparin",
+   "warfarin"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "heparin",
+    "verified",
+    "heparin"
+   ],
+   [
+    "warfarin",
+    "verified",
+    "warfarin"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "heparin",
+     "warfarin"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.18,
+  "group": "E_names",
+  "expect": {
+   "expect": "robust",
+   "tag": "macro"
+  },
+  "idx": 194
+ },
+ {
+  "names": [
+   "warfarin",
+   "fluconazole",
+   "aspirin"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "warfarin",
+    "verified",
+    "warfarin"
+   ],
+   [
+    "fluconazole",
+    "verified",
+    "fluconazole"
+   ],
+   [
+    "aspirin",
+    "verified",
+    "aspirin"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "warfarin",
+     "fluconazole"
+    ],
+    "tiers": [
+     1,
+     2
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [
+     {
+      "rule": "R-007",
+      "mech": "cyp_inhibition",
+      "perp": "fluconazole",
+      "vic": "warfarin",
+      "framing": "risk"
+     }
+    ],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "warfarin",
+     "aspirin"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "fluconazole",
+     "aspirin"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 0,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.44,
+  "group": "F_multi",
+  "expect": {
+   "expect": "multi"
+  },
+  "idx": 195
+ },
+ {
+  "names": [
+   "simvastatin",
+   "clarithromycin",
+   "amlodipine",
+   "digoxin"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "simvastatin",
+    "verified",
+    "simvastatin"
+   ],
+   [
+    "clarithromycin",
+    "verified",
+    "clarithromycin"
+   ],
+   [
+    "amlodipine",
+    "verified",
+    "amlodipine"
+   ],
+   [
+    "digoxin",
+    "verified",
+    "digoxin"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "simvastatin",
+     "clarithromycin"
+    ],
+    "tiers": [
+     1,
+     2
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [
+     {
+      "rule": "R-004",
+      "mech": "transporter_inhibition",
+      "perp": "clarithromycin",
+      "vic": "simvastatin",
+      "framing": "risk"
+     },
+     {
+      "rule": "R-004",
+      "mech": "transporter_inhibition",
+      "perp": "clarithromycin",
+      "vic": "simvastatin",
+      "framing": "risk"
+     },
+     {
+      "rule": "R-007",
+      "mech": "cyp_inhibition",
+      "perp": "clarithromycin",
+      "vic": "simvastatin",
+      "framing": "risk"
+     }
+    ],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "simvastatin",
+     "amlodipine"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "simvastatin",
+     "digoxin"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "clarithromycin",
+     "amlodipine"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "clarithromycin",
+     "digoxin"
+    ],
+    "tiers": [
+     1,
+     2
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [
+     {
+      "rule": "R-004",
+      "mech": "transporter_inhibition",
+      "perp": "clarithromycin",
+      "vic": "digoxin",
+      "framing": "risk"
+     }
+    ],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "amlodipine",
+     "digoxin"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.81,
+  "group": "F_multi",
+  "expect": {
+   "expect": "multi"
+  },
+  "idx": 196
+ },
+ {
+  "names": [
+   "fluoxetine",
+   "tramadol",
+   "ondansetron",
+   "linezolid"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "fluoxetine",
+    "verified",
+    "fluoxetine"
+   ],
+   [
+    "tramadol",
+    "verified",
+    "tramadol"
+   ],
+   [
+    "ondansetron",
+    "verified",
+    "ondansetron"
+   ],
+   [
+    "linezolid",
+    "verified",
+    "linezolid"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "fluoxetine",
+     "tramadol"
+    ],
+    "tiers": [
+     1,
+     2
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [
+     {
+      "rule": "R-007",
+      "mech": "cyp_inhibition",
+      "perp": "fluoxetine",
+      "vic": "tramadol",
+      "framing": "risk"
+     }
+    ],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "fluoxetine",
+     "ondansetron"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "fluoxetine",
+     "linezolid"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "tramadol",
+     "ondansetron"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "tramadol",
+     "linezolid"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "ondansetron",
+     "linezolid"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 0,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.78,
+  "group": "F_multi",
+  "expect": {
+   "expect": "multi"
+  },
+  "idx": 197
+ },
+ {
+  "names": [
+   "lithium",
+   "lisinopril",
+   "ibuprofen",
+   "hydrochlorothiazide",
+   "furosemide"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "lithium",
+    "unknown",
+    null
+   ],
+   [
+    "lisinopril",
+    "verified",
+    "lisinopril"
+   ],
+   [
+    "ibuprofen",
+    "verified",
+    "ibuprofen"
+   ],
+   [
+    "hydrochlorothiazide",
+    "verified",
+    "hydrochlorothiazide"
+   ],
+   [
+    "furosemide",
+    "verified",
+    "furosemide"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "lisinopril",
+     "ibuprofen"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "lisinopril",
+     "hydrochlorothiazide"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": false,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "lisinopril",
+     "furosemide"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "ibuprofen",
+     "hydrochlorothiazide"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "ibuprofen",
+     "furosemide"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "hydrochlorothiazide",
+     "furosemide"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 2,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.83,
+  "group": "F_multi",
+  "expect": {
+   "expect": "multi"
+  },
+  "idx": 198
+ },
+ {
+  "names": [
+   "tacrolimus",
+   "ketoconazole",
+   "rifampin",
+   "prednisone"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "tacrolimus",
+    "verified",
+    "tacrolimus"
+   ],
+   [
+    "ketoconazole",
+    "verified",
+    "ketoconazole"
+   ],
+   [
+    "rifampin",
+    "verified",
+    "rifampin"
+   ],
+   [
+    "prednisone",
+    "verified",
+    "prednisone"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "tacrolimus",
+     "ketoconazole"
+    ],
+    "tiers": [
+     1,
+     2
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [
+     {
+      "rule": "R-007",
+      "mech": "cyp_inhibition",
+      "perp": "ketoconazole",
+      "vic": "tacrolimus",
+      "framing": "risk"
+     }
+    ],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "tacrolimus",
+     "rifampin"
+    ],
+    "tiers": [
+     1,
+     2
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [
+     {
+      "rule": "R-008",
+      "mech": "cyp_induction",
+      "perp": "rifampin",
+      "vic": "tacrolimus",
+      "framing": "risk"
+     }
+    ],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "tacrolimus",
+     "prednisone"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "ketoconazole",
+     "rifampin"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "ketoconazole",
+     "prednisone"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "rifampin",
+     "prednisone"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.78,
+  "group": "F_multi",
+  "expect": {
+   "expect": "multi"
+  },
+  "idx": 199
+ },
+ {
+  "names": [
+   "midazolam",
+   "ritonavir",
+   "fentanyl",
+   "ketoconazole",
+   "diazepam"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "midazolam",
+    "verified",
+    "midazolam"
+   ],
+   [
+    "ritonavir",
+    "verified",
+    "ritonavir"
+   ],
+   [
+    "fentanyl",
+    "verified",
+    "fentanyl"
+   ],
+   [
+    "ketoconazole",
+    "verified",
+    "ketoconazole"
+   ],
+   [
+    "diazepam",
+    "verified",
+    "diazepam"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "midazolam",
+     "ritonavir"
+    ],
+    "tiers": [
+     1,
+     2
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [
+     {
+      "rule": "R-007",
+      "mech": "cyp_inhibition",
+      "perp": "ritonavir",
+      "vic": "midazolam",
+      "framing": "risk"
+     }
+    ],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "midazolam",
+     "fentanyl"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "midazolam",
+     "ketoconazole"
+    ],
+    "tiers": [
+     1,
+     2
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [
+     {
+      "rule": "R-007",
+      "mech": "cyp_inhibition",
+      "perp": "ketoconazole",
+      "vic": "midazolam",
+      "framing": "risk"
+     }
+    ],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "midazolam",
+     "diazepam"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "ritonavir",
+     "fentanyl"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "ritonavir",
+     "ketoconazole"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "ritonavir",
+     "diazepam"
+    ],
+    "tiers": [
+     1,
+     2
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [
+     {
+      "rule": "R-008",
+      "mech": "cyp_induction",
+      "perp": "ritonavir",
+      "vic": "diazepam",
+      "framing": "risk"
+     }
+    ],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "fentanyl",
+     "ketoconazole"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "fentanyl",
+     "diazepam"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "ketoconazole",
+     "diazepam"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 1.31,
+  "group": "F_multi",
+  "expect": {
+   "expect": "multi"
+  },
+  "idx": 200
+ },
+ {
+  "names": [
+   "metformin",
+   "lisinopril",
+   "atorvastatin",
+   "aspirin",
+   "metoprolol",
+   "amlodipine"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "metformin",
+    "verified",
+    "metformin"
+   ],
+   [
+    "lisinopril",
+    "verified",
+    "lisinopril"
+   ],
+   [
+    "atorvastatin",
+    "verified",
+    "atorvastatin"
+   ],
+   [
+    "aspirin",
+    "verified",
+    "aspirin"
+   ],
+   [
+    "metoprolol",
+    "verified",
+    "metoprolol"
+   ],
+   [
+    "amlodipine",
+    "verified",
+    "amlodipine"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "metformin",
+     "lisinopril"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "metformin",
+     "atorvastatin"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "metformin",
+     "aspirin"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "metformin",
+     "metoprolol"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "metformin",
+     "amlodipine"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "lisinopril",
+     "atorvastatin"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": false,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "lisinopril",
+     "aspirin"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "lisinopril",
+     "metoprolol"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "lisinopril",
+     "amlodipine"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": false,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "atorvastatin",
+     "aspirin"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 1,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "atorvastatin",
+     "metoprolol"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "atorvastatin",
+     "amlodipine"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "aspirin",
+     "metoprolol"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "aspirin",
+     "amlodipine"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "metoprolol",
+     "amlodipine"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 1.91,
+  "group": "F_multi",
+  "expect": {
+   "expect": "multi"
+  },
+  "idx": 201
+ },
+ {
+  "names": [
+   "warfarin",
+   "amiodarone",
+   "digoxin",
+   "furosemide",
+   "spironolactone",
+   "carvedilol",
+   "atorvastatin",
+   "omeprazole"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "warfarin",
+    "verified",
+    "warfarin"
+   ],
+   [
+    "amiodarone",
+    "verified",
+    "amiodarone"
+   ],
+   [
+    "digoxin",
+    "verified",
+    "digoxin"
+   ],
+   [
+    "furosemide",
+    "verified",
+    "furosemide"
+   ],
+   [
+    "spironolactone",
+    "verified",
+    "spironolactone"
+   ],
+   [
+    "carvedilol",
+    "verified",
+    "carvedilol"
+   ],
+   [
+    "atorvastatin",
+    "verified",
+    "atorvastatin"
+   ],
+   [
+    "omeprazole",
+    "verified",
+    "omeprazole"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "warfarin",
+     "amiodarone"
+    ],
+    "tiers": [
+     1,
+     2
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [
+     {
+      "rule": "R-007",
+      "mech": "cyp_inhibition",
+      "perp": "amiodarone",
+      "vic": "warfarin",
+      "framing": "risk"
+     }
+    ],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "warfarin",
+     "digoxin"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "warfarin",
+     "furosemide"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "warfarin",
+     "spironolactone"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "warfarin",
+     "carvedilol"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "warfarin",
+     "atorvastatin"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "warfarin",
+     "omeprazole"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "amiodarone",
+     "digoxin"
+    ],
+    "tiers": [
+     1,
+     2
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [
+     {
+      "rule": "R-004",
+      "mech": "transporter_inhibition",
+      "perp": "amiodarone",
+      "vic": "digoxin",
+      "framing": "risk"
+     }
+    ],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "amiodarone",
+     "furosemide"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 0,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "amiodarone",
+     "spironolactone"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 0,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "amiodarone",
+     "carvedilol"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "amiodarone",
+     "atorvastatin"
+    ],
+    "tiers": [
+     1,
+     2
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [
+     {
+      "rule": "R-007",
+      "mech": "cyp_inhibition",
+      "perp": "amiodarone",
+      "vic": "atorvastatin",
+      "framing": "risk"
+     }
+    ],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "amiodarone",
+     "omeprazole"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 0,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "digoxin",
+     "furosemide"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "digoxin",
+     "spironolactone"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "digoxin",
+     "carvedilol"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "digoxin",
+     "atorvastatin"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "digoxin",
+     "omeprazole"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "furosemide",
+     "spironolactone"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": false,
+    "lit": 1,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "furosemide",
+     "carvedilol"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 1,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "furosemide",
+     "atorvastatin"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "furosemide",
+     "omeprazole"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": false,
+    "lit": 0,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "spironolactone",
+     "carvedilol"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 2,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "spironolactone",
+     "atorvastatin"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "spironolactone",
+     "omeprazole"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 0,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "carvedilol",
+     "atorvastatin"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "carvedilol",
+     "omeprazole"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "atorvastatin",
+     "omeprazole"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 3.64,
+  "group": "F_multi",
+  "expect": {
+   "expect": "multi"
+  },
+  "idx": 202
+ },
+ {
+  "names": [
+   "carbamazepine",
+   "phenytoin",
+   "valproic acid",
+   "lamotrigine"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "carbamazepine",
+    "verified",
+    "carbamazepine"
+   ],
+   [
+    "phenytoin",
+    "verified",
+    "phenytoin"
+   ],
+   [
+    "valproic acid",
+    "verified",
+    "valproate"
+   ],
+   [
+    "lamotrigine",
+    "verified",
+    "lamotrigine"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "carbamazepine",
+     "phenytoin"
+    ],
+    "tiers": [
+     1,
+     2
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [
+     {
+      "rule": "R-008",
+      "mech": "cyp_induction",
+      "perp": "carbamazepine",
+      "vic": "phenytoin",
+      "framing": "risk"
+     }
+    ],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "carbamazepine",
+     "valproate"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "carbamazepine",
+     "lamotrigine"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "phenytoin",
+     "valproate"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "phenytoin",
+     "lamotrigine"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "valproate",
+     "lamotrigine"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.85,
+  "group": "F_multi",
+  "expect": {
+   "expect": "multi"
+  },
+  "idx": 203
+ },
+ {
+  "names": [
+   "clopidogrel",
+   "omeprazole",
+   "aspirin",
+   "warfarin"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "clopidogrel",
+    "verified",
+    "clopidogrel"
+   ],
+   [
+    "omeprazole",
+    "verified",
+    "omeprazole"
+   ],
+   [
+    "aspirin",
+    "verified",
+    "aspirin"
+   ],
+   [
+    "warfarin",
+    "verified",
+    "warfarin"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "clopidogrel",
+     "omeprazole"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "clopidogrel",
+     "aspirin"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "clopidogrel",
+     "warfarin"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "omeprazole",
+     "aspirin"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "omeprazole",
+     "warfarin"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "aspirin",
+     "warfarin"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.96,
+  "group": "F_multi",
+  "expect": {
+   "expect": "multi"
+  },
+  "idx": 204
+ },
+ {
+  "names": [
+   "sertraline",
+   "tramadol",
+   "ondansetron"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "sertraline",
+    "verified",
+    "sertraline"
+   ],
+   [
+    "tramadol",
+    "verified",
+    "tramadol"
+   ],
+   [
+    "ondansetron",
+    "verified",
+    "ondansetron"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "sertraline",
+     "tramadol"
+    ],
+    "tiers": [
+     1,
+     2
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [
+     {
+      "rule": "R-007",
+      "mech": "cyp_inhibition",
+      "perp": "sertraline",
+      "vic": "tramadol",
+      "framing": "risk"
+     }
+    ],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "sertraline",
+     "ondansetron"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "tramadol",
+     "ondansetron"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.49,
+  "group": "F_multi",
+  "expect": {
+   "expect": "multi"
+  },
+  "idx": 205
+ },
+ {
+  "names": [
+   "methotrexate",
+   "trimethoprim",
+   "ibuprofen",
+   "omeprazole"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "methotrexate",
+    "verified",
+    "methotrexate"
+   ],
+   [
+    "trimethoprim",
+    "verified",
+    "trimethoprim"
+   ],
+   [
+    "ibuprofen",
+    "verified",
+    "ibuprofen"
+   ],
+   [
+    "omeprazole",
+    "verified",
+    "omeprazole"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "methotrexate",
+     "trimethoprim"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "methotrexate",
+     "ibuprofen"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "methotrexate",
+     "omeprazole"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "trimethoprim",
+     "ibuprofen"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 0,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "trimethoprim",
+     "omeprazole"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 0,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "ibuprofen",
+     "omeprazole"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.93,
+  "group": "F_multi",
+  "expect": {
+   "expect": "multi"
+  },
+  "idx": 206
+ },
+ {
+  "names": [
+   "amoxicillin",
+   "cetirizine",
+   "loratadine"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "amoxicillin",
+    "verified",
+    "amoxicillin"
+   ],
+   [
+    "cetirizine",
+    "verified",
+    "cetirizine"
+   ],
+   [
+    "loratadine",
+    "verified",
+    "loratadine"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "amoxicillin",
+     "cetirizine"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 0,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "amoxicillin",
+     "loratadine"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 0,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "cetirizine",
+     "loratadine"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.48,
+  "group": "F_multi",
+  "expect": {
+   "expect": "multi"
+  },
+  "idx": 207
+ },
+ {
+  "names": [
+   "verapamil",
+   "metoprolol",
+   "digoxin",
+   "simvastatin"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "verapamil",
+    "verified",
+    "verapamil"
+   ],
+   [
+    "metoprolol",
+    "verified",
+    "metoprolol"
+   ],
+   [
+    "digoxin",
+    "verified",
+    "digoxin"
+   ],
+   [
+    "simvastatin",
+    "verified",
+    "simvastatin"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "verapamil",
+     "metoprolol"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "verapamil",
+     "digoxin"
+    ],
+    "tiers": [
+     1,
+     2
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [
+     {
+      "rule": "R-004",
+      "mech": "transporter_inhibition",
+      "perp": "verapamil",
+      "vic": "digoxin",
+      "framing": "risk"
+     }
+    ],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "verapamil",
+     "simvastatin"
+    ],
+    "tiers": [
+     1,
+     2
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [
+     {
+      "rule": "R-007",
+      "mech": "cyp_inhibition",
+      "perp": "verapamil",
+      "vic": "simvastatin",
+      "framing": "risk"
+     }
+    ],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "metoprolol",
+     "digoxin"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "metoprolol",
+     "simvastatin"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "digoxin",
+     "simvastatin"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 1.12,
+  "group": "F_multi",
+  "expect": {
+   "expect": "multi"
+  },
+  "idx": 208
+ },
+ {
+  "names": [
+   "citalopram",
+   "haloperidol",
+   "ondansetron",
+   "amiodarone",
+   "clarithromycin"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "citalopram",
+    "verified",
+    "citalopram"
+   ],
+   [
+    "haloperidol",
+    "verified",
+    "haloperidol"
+   ],
+   [
+    "ondansetron",
+    "verified",
+    "ondansetron"
+   ],
+   [
+    "amiodarone",
+    "verified",
+    "amiodarone"
+   ],
+   [
+    "clarithromycin",
+    "verified",
+    "clarithromycin"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "citalopram",
+     "haloperidol"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "citalopram",
+     "ondansetron"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "citalopram",
+     "amiodarone"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 1,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "citalopram",
+     "clarithromycin"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "haloperidol",
+     "ondansetron"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 0,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "haloperidol",
+     "amiodarone"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "haloperidol",
+     "clarithromycin"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 0,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "ondansetron",
+     "amiodarone"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 0,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "ondansetron",
+     "clarithromycin"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 0,
+    "disagreements": []
+   },
+   {
+    "names": [
+     "amiodarone",
+     "clarithromycin"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 3,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 1.54,
+  "group": "F_multi",
+  "expect": {
+   "expect": "multi"
+  },
+  "idx": 209
+ },
+ {
+  "names": [
+   "sotorasib",
+   "ketoconazole"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "sotorasib",
+    "verified",
+    "sotorasib"
+   ],
+   [
+    "ketoconazole",
+    "verified",
+    "ketoconazole"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "sotorasib",
+     "ketoconazole"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 0,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.2,
+  "group": "G_newdrug",
+  "expect": {
+   "expect": "any"
+  },
+  "idx": 210
+ },
+ {
+  "names": [
+   "tezacaftor",
+   "rifampin"
+  ],
+  "error": "Fewer than two names resolved to a verified drug, so no pair can be analysed.",
+  "inputs": [
+   [
+    "tezacaftor",
+    "unknown",
+    null
+   ],
+   [
+    "rifampin",
+    "verified",
+    "rifampin"
+   ]
+  ],
+  "pairs": [],
+  "issues": [],
+  "secs": 0.01,
+  "group": "G_newdrug",
+  "expect": {
+   "expect": "any"
+  },
+  "idx": 211
+ },
+ {
+  "names": [
+   "lemborexant",
+   "fluconazole"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "lemborexant",
+    "verified",
+    "lemborexant"
+   ],
+   [
+    "fluconazole",
+    "verified",
+    "fluconazole"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "lemborexant",
+     "fluconazole"
+    ],
+    "tiers": [
+     1,
+     2
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [
+     {
+      "rule": "R-007",
+      "mech": "cyp_inhibition",
+      "perp": "fluconazole",
+      "vic": "lemborexant",
+      "framing": "risk"
+     }
+    ],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 2,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.2,
+  "group": "G_newdrug",
+  "expect": {
+   "expect": "any"
+  },
+  "idx": 212
+ },
+ {
+  "names": [
+   "ubrogepant",
+   "ketoconazole"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "ubrogepant",
+    "verified",
+    "ubrogepant"
+   ],
+   [
+    "ketoconazole",
+    "verified",
+    "ketoconazole"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "ubrogepant",
+     "ketoconazole"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 0,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.18,
+  "group": "G_newdrug",
+  "expect": {
+   "expect": "any"
+  },
+  "idx": 213
+ },
+ {
+  "names": [
+   "lasmiditan",
+   "fluoxetine"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "lasmiditan",
+    "verified",
+    "lasmiditan"
+   ],
+   [
+    "fluoxetine",
+    "verified",
+    "fluoxetine"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "lasmiditan",
+     "fluoxetine"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 0,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.19,
+  "group": "G_newdrug",
+  "expect": {
+   "expect": "any"
+  },
+  "idx": 214
+ },
+ {
+  "names": [
+   "voxelotor",
+   "rifampin"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "voxelotor",
+    "verified",
+    "voxelotor"
+   ],
+   [
+    "rifampin",
+    "verified",
+    "rifampin"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "voxelotor",
+     "rifampin"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 0,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.17,
+  "group": "G_newdrug",
+  "expect": {
+   "expect": "any"
+  },
+  "idx": 215
+ },
+ {
+  "names": [
+   "selpercatinib",
+   "omeprazole"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "selpercatinib",
+    "verified",
+    "selpercatinib"
+   ],
+   [
+    "omeprazole",
+    "verified",
+    "omeprazole"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "selpercatinib",
+     "omeprazole"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 0,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.17,
+  "group": "G_newdrug",
+  "expect": {
+   "expect": "any"
+  },
+  "idx": 216
+ },
+ {
+  "names": [
+   "pexidartinib",
+   "itraconazole"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "pexidartinib",
+    "verified",
+    "pexidartinib"
+   ],
+   [
+    "itraconazole",
+    "verified",
+    "itraconazole"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "pexidartinib",
+     "itraconazole"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 0,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.25,
+  "group": "G_newdrug",
+  "expect": {
+   "expect": "any"
+  },
+  "idx": 217
+ },
+ {
+  "names": [
+   "tucatinib",
+   "rifampin"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "tucatinib",
+    "verified",
+    "tucatinib"
+   ],
+   [
+    "rifampin",
+    "verified",
+    "rifampin"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "tucatinib",
+     "rifampin"
+    ],
+    "tiers": [
+     1,
+     2
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [
+     {
+      "rule": "R-008",
+      "mech": "cyp_induction",
+      "perp": "rifampin",
+      "vic": "tucatinib",
+      "framing": "risk"
+     }
+    ],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 0,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.18,
+  "group": "G_newdrug",
+  "expect": {
+   "expect": "any"
+  },
+  "idx": 218
+ },
+ {
+  "names": [
+   "maribavir",
+   "carbamazepine"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "maribavir",
+    "verified",
+    "maribavir"
+   ],
+   [
+    "carbamazepine",
+    "verified",
+    "carbamazepine"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "maribavir",
+     "carbamazepine"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 0,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.19,
+  "group": "G_newdrug",
+  "expect": {
+   "expect": "any"
+  },
+  "idx": 219
+ },
+ {
+  "names": [
+   "belumosudil",
+   "omeprazole"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "belumosudil",
+    "verified",
+    "belumosudil"
+   ],
+   [
+    "omeprazole",
+    "verified",
+    "omeprazole"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "belumosudil",
+     "omeprazole"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 0,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.18,
+  "group": "G_newdrug",
+  "expect": {
+   "expect": "any"
+  },
+  "idx": 220
+ },
+ {
+  "names": [
+   "avacopan",
+   "itraconazole"
+  ],
+  "error": null,
+  "inputs": [
+   [
+    "avacopan",
+    "verified",
+    "avacopan"
+   ],
+   [
+    "itraconazole",
+    "verified",
+    "itraconazole"
+   ]
+  ],
+  "pairs": [
+   {
+    "names": [
+     "avacopan",
+     "itraconazole"
+    ],
+    "tiers": [
+     1
+    ],
+    "doc": "documented",
+    "doc_tier": 1,
+    "findings": [],
+    "p1": 0,
+    "absence": [],
+    "overall": null,
+    "supplement": true,
+    "lit": 0,
+    "disagreements": []
+   }
+  ],
+  "issues": [],
+  "secs": 0.18,
+  "group": "G_newdrug",
+  "expect": {
+   "expect": "any"
+  },
+  "idx": 221
+ }
+]

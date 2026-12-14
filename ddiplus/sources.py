@@ -15,6 +15,14 @@ _IDENTITY = {
 }
 
 
+# Book entries have no free PDF, so they link to a catalogue / publisher page, never to the text.
+STOCKLEY_URL = "https://openlibrary.org/isbn/9780853699149"                  # Stockley's Drug Interactions, 9th ed., ISBN 9780853699149
+KDT_URL = "https://www.jaypeedigital.com/book/9789352704996"                 # KD Tripathi, Essentials of Medical Pharmacology, 8th ed.
+OPENFDA_URL = "https://open.fda.gov/apis/drug/label/"
+DRUGBANK_URL = "https://go.drugbank.com"
+FDA_CYP_URL = "https://www.fda.gov/drugs/drug-interactions-labeling/drug-development-and-drug-interactions-table-substrates-inhibitors-and-inducers"
+
+
 class _Reg:
     def __init__(self):
         self.items: dict[str, dict] = {}
@@ -56,11 +64,11 @@ def build(report: dict) -> dict:
         if src.startswith("FDA:"):
             k = ":".join(src.split(":")[:2])
             if k in props: return reg.cite("prop:" + k, **table(props[k], "retrieved enzyme / transporter properties"))
-            return reg.cite("prop:" + k, label=k, detail="retrieved properties", url=None, license=None, as_of=None)
+            return reg.cite("prop:" + k, label=k, detail="retrieved properties", url=FDA_CYP_URL if k.startswith("FDA:") else None, license=None, as_of=None)
         if src.startswith("model:"):
             return reg.cite("model:" + src, label="Structure-based CYP3A4 property model (gated)", detail=src.replace("model:", "model "), url=None, license=None, as_of=None)
         if src.startswith("Stockley"):
-            return reg.cite("stockley", label="Stockley's Drug Interactions, 9th ed. (2010)", detail="derived triples with page citations only", url=None, license="All rights reserved; not redistributed", as_of=None)
+            return reg.cite("stockley", label="Stockley's Drug Interactions, 9th ed. (2010)", detail="derived triples with page citations only", url=STOCKLEY_URL, license="All rights reserved; not redistributed", as_of=None)
         return reg.cite("src:" + src, label=src, detail="retrieved", url=None, license=None, as_of=None)
 
     for p in report.get("pairs", []):
@@ -71,19 +79,22 @@ def build(report: dict) -> dict:
                 c = premise_cite(pr.get("source", ""))
                 if c: by["mech"].append(c)
             if f.get("citation"):
-                by["mech"].append(reg.cite("rule:" + f["citation"], label=f["citation"], detail=f"mechanism rule {f['rule_id']}", url=None, license="All rights reserved; derived rule only", as_of=None))
+                by["mech"].append(reg.cite("rule:" + f["citation"], label=f["citation"], detail=f"mechanism rule {f['rule_id']}", url=STOCKLEY_URL, license="All rights reserved; derived rule only", as_of=None))
         sup = p.get("supplement") or {}
         if sup.get("documented") or sup.get("routes"):
-            by["sup"].append(reg.cite("drugbank", label="DrugBank 5.1 annotation (academic export)", detail="enzyme / transporter annotations; potency not graded", url=None, license="Local only; not redistributed", as_of=None))
+            by["sup"].append(reg.cite("drugbank", label="DrugBank 5.1 annotation (academic export)", detail="enzyme / transporter annotations; potency not graded", url=DRUGBANK_URL, license="Local only; not redistributed", as_of=None))
         for ps in (p.get("literature") or {}).get("passages", []):
-            n_ = reg.cite("lit:" + ps["citation"], label=ps["citation"], detail=("openFDA label text" if "openFDA" in ps["citation"] else "Stockley's monograph") + f" ({ps['level']}-level)", url=None, license=None, as_of=None)
+            n_ = reg.cite("lit:" + ps["citation"], label=ps["citation"], detail=("openFDA label text" if "openFDA" in ps["citation"] else "Stockley's monograph") + f" ({ps['level']}-level)", url=OPENFDA_URL if "openFDA" in ps["citation"] else STOCKLEY_URL, license=None, as_of=None)
             by["lit"].append(n_)
             if ps["level"] == "pair": by["litp"].append(n_)
         by["eff"] = []
         for e in p.get("effects", []):
-            e["cite"] = reg.cite("lit:" + e["citation"], label=e["citation"], detail=("openFDA label text" if "openFDA" in e["citation"] else "Stockley's monograph") + f" ({e.get('level', 'pair')}-level)", url=None, license=None, as_of=None)
+            e["cite"] = reg.cite("lit:" + e["citation"], label=e["citation"], detail=("openFDA label text" if "openFDA" in e["citation"] else "Stockley's monograph") + f" ({e.get('level', 'pair')}-level)", url=OPENFDA_URL if "openFDA" in e["citation"] else STOCKLEY_URL, license=None, as_of=None)
             by["eff"].append(e["cite"]); by["lit"].append(e["cite"])
         by = {k: _uniq(v) for k, v in by.items()}
         p["cites_by"] = by
         p["cites"] = sorted(set(sum([v for k, v in by.items() if k not in ("eff", "litp")], [])))
+    if any(ln.get("kdt") for d in report.get("drug_profiles", []) for ln in d.get("lines", [])):
+        reg.cite("kdt", label="KD Tripathi, Essentials of Medical Pharmacology, 8th ed.", detail="drug class and mechanism, page-cited facts only",
+                 url=KDT_URL, license="All rights reserved; facts and page numbers only", as_of=None)
     return dict(sources=sorted(reg.items.values(), key=lambda x: x["n"]), identity_cites=_uniq(ident), interaction_cites=inter_ids, property_cites=prop_ids)

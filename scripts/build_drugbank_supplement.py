@@ -1,6 +1,6 @@
 """Extract the DrugBank-derived supplement from the ddi/ data build.
 
-    python scripts/build_drugbank_supplement.py [path/to/ddi/build/v1.0]
+    python scripts/build_drugbank_supplement.py [path/to/build/v1.0]  (default: build/v1.0)
 
 Writes data/drugbank_supplement.sqlite (local only, gitignored) with
   pk(drug_key, kind, gene, actions)       enzyme / transporter annotations of the linked drugs
@@ -20,7 +20,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 from ddiplus.names import get_index, norm
 
-SRC = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT.parent / "ddi" / "build" / "v1.0"
+SRC = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "build" / "v1.0"
 OUT = ROOT / "data" / "drugbank_supplement.sqlite"
 names = get_index()
 store = sqlite3.connect(f"file:{ROOT / 'data' / 'ddi.sqlite'}?mode=ro", uri=True)
@@ -69,7 +69,7 @@ for line in open(SRC / "interactions.jsonl"):
         a, b = sorted((ka, kb))
         con.execute("insert into pairs values (?,?,?)", (a, b, " | ".join(r.get("descriptions") or [])[:600])); n_pairs += 1
 meta = json.load(open(SRC / "MANIFEST.json")) if (SRC / "MANIFEST.json").exists() else {}
-con.executemany("insert into meta values (?,?)", [("source", "DrugBank (academic export) via ddi/build/v1.0"), ("linked_drugs", str(len(set(link.values())))),
+con.executemany("insert into meta values (?,?)", [("source", "DrugBank (academic export) via build/v1.0"), ("linked_drugs", str(len(set(link.values())))),
                                                   ("pk_rows", str(n_pk)), ("pair_rows", str(n_pairs)), ("manifest", json.dumps(meta)[:500])])
 con.commit(); con.close()
 print(f"pk rows {n_pk}, pair rows {n_pairs}, wrote {OUT} ({OUT.stat().st_size / 1e6:.1f} MB) in {time.time() - t0:.0f}s")

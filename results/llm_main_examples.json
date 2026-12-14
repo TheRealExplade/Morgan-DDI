@@ -1,0 +1,635 @@
+{
+ "biomistral": [
+  {
+   "example": "Five drugs",
+   "kind": "section",
+   "id": "overview",
+   "mode": "model",
+   "cached": false,
+   "seconds": 5.3,
+   "reasons": [],
+   "text": "The report covers five drugs (apixaban, econazole, fluconazole, triazolam, warfarin), giving ten pairs. Six pairs have a documented DDInter record (Tier 1) and three have a mechanism derived from properties (Tier 2 or 3); a pair can have both. Three pairs have no tiered evidence."
+  },
+  {
+   "example": "Five drugs",
+   "kind": "section",
+   "id": "documented",
+   "mode": "model",
+   "cached": false,
+   "seconds": 10.5,
+   "reasons": [],
+   "text": "Warfarin and fluconazole are documented in DDInter (Tier 1) as metabolism, labelled Major. Warfarin and triazolam are documented in DDInter (Tier 1) as unknown. Warfarin and apixaban are documented in DDInter (Tier 1) as synergy, also labelled Major. Fluconazole and triazolam are documented in DDInter (Tier 1) as metabolism, labelled Major. Fluconazole and econazole are documented in DDInter (Tier 1) as unknown. Fluconazole and apixaban are documented in DDInter (Tier 1) as metabolism, also labelled Moderate."
+  },
+  {
+   "example": "Five drugs",
+   "kind": "section",
+   "id": "mechanisms",
+   "mode": "model",
+   "cached": false,
+   "seconds": 6.7,
+   "reasons": [],
+   "text": "Fluconazole inhibits CYP2C9, so under the cited rule exposure to warfarin may increase, with risk of toxicity (Tier 2). Fluconazole inhibits CYP3A, so under the cited rule exposure to triazolam may increase, with risk of toxicity (Tier 2). Econazole is predicted to act on triazolam through CYP3A (Tier 3), where one premise is model-predicted and unconfirmed."
+  },
+  {
+   "example": "Five drugs",
+   "kind": "section",
+   "id": "notier",
+   "mode": "template",
+   "cached": false,
+   "seconds": 5.5,
+   "reasons": [
+    "does not mention warfarin + econazole, triazolam + apixaban, econazole + apixaban"
+   ],
+   "text": "No interaction record found in the sources searched (DDInter2) for warfarin + econazole, triazolam + apixaban and econazole + apixaban, although DrugBank annotations or literature passages exist for them; neither carries a tier."
+  },
+  {
+   "example": "Five drugs",
+   "kind": "pair",
+   "id": "warfarin + fluconazole",
+   "mode": "model",
+   "cached": true,
+   "seconds": 0.0,
+   "reasons": [
+    "strength 'moderate' given to a inhibitor but the facts do not say so",
+    "stronger wording 'confirms' not in facts"
+   ],
+   "text": "DDInter documents an interaction between warfarin and fluconazole (Tier 1), recorded as metabolism. Expected direction under the cited rule: exposure to warfarin may increase, with risk of toxicity. A supplementary source that carries no tier states that the therapeutic efficacy of Warfarin can be increased when used in combination with Fluconazole."
+  },
+  {
+   "example": "Five drugs",
+   "kind": "pair",
+   "id": "warfarin + triazolam",
+   "mode": "model",
+   "cached": false,
+   "seconds": 3.7,
+   "reasons": [],
+   "text": "DDInter documents an interaction between warfarin and triazolam (Tier 1), recorded as unknown. A supplementary source, DrugBank, states that triazolam may decrease the excretion rate of warfarin which could result in a higher serum level."
+  },
+  {
+   "example": "Five drugs",
+   "kind": "pair",
+   "id": "warfarin + econazole",
+   "mode": "model",
+   "cached": true,
+   "seconds": 0.0,
+   "reasons": [],
+   "text": "No interaction record found in the sources searched (DDInter2) for warfarin and econazole. No mechanistic route identified from the available properties, so the reason for this change is not explained by the evidence here."
+  },
+  {
+   "example": "Five drugs",
+   "kind": "pair",
+   "id": "warfarin + apixaban",
+   "mode": "model",
+   "cached": true,
+   "seconds": 0.0,
+   "reasons": [],
+   "text": "DDInter documents an interaction between warfarin and apixaban (Tier 1), recorded as synergy. A cited supplementary source states that apixaban may increase the anticoagulant activities of warfarin."
+  },
+  {
+   "example": "Five drugs",
+   "kind": "pair",
+   "id": "fluconazole + triazolam",
+   "mode": "model",
+   "cached": false,
+   "seconds": 10.0,
+   "reasons": [
+    "strength 'moderate' given to a inhibitor but the facts do not say so",
+    "strength 'strong' given to a substrate but the facts do not say so"
+   ],
+   "text": "DDInter documents an interaction between fluconazole and triazolam (Tier 1), recorded as metabolism. Under the cited rule, exposure to triazolam may increase, with risk of toxicity. A supplementary source that carries no tier states that the metabolism of Triazolam can be decreased when combined with Fluconazole. DrugBank also reports this effect, but it is not explained by the evidence here."
+  },
+  {
+   "example": "Five drugs",
+   "kind": "pair",
+   "id": "fluconazole + econazole",
+   "mode": "model",
+   "cached": true,
+   "seconds": 0.0,
+   "reasons": [
+    "'model' claim not in facts",
+    "'predicted' claim not in facts",
+    "'unconfirmed' claim not in facts",
+    "enzyme cyp2c9 not in facts"
+   ],
+   "text": "DDInter documents an interaction between fluconazole and econazole (Tier 1), recorded as unknown. Under the cited rule, exposure to econazole may increase when fluconazole is added."
+  },
+  {
+   "example": "Five drugs",
+   "kind": "pair",
+   "id": "fluconazole + apixaban",
+   "mode": "model",
+   "cached": true,
+   "seconds": 0.0,
+   "reasons": [],
+   "text": "DDInter documents an interaction between fluconazole and apixaban (Tier 1), recorded as a change in metabolism. A supplementary source, DrugBank, states that the metabolism of apixaban can be decreased when combined with fluconazole."
+  },
+  {
+   "example": "Five drugs",
+   "kind": "pair",
+   "id": "triazolam + econazole",
+   "mode": "model",
+   "cached": false,
+   "seconds": 5.9,
+   "reasons": [],
+   "text": "Econazole acts on triazolam by cyp inhibition via CYP3A (Tier 3). The mechanism was derived from a model prediction (p = 0.961) and the fact that triazolam is a substrate of CYP3A, as recorded in FDA examples. Under the cited rule, exposure to triazolam may increase with risk of toxicity."
+  },
+  {
+   "example": "Five drugs",
+   "kind": "pair",
+   "id": "triazolam + apixaban",
+   "mode": "model",
+   "cached": false,
+   "seconds": 5.1,
+   "reasons": [],
+   "text": "No interaction record found in the sources searched (DDInter2) for triazolam and apixaban. DrugBank, a supplementary source that carries no tier, states that the metabolism of Apixaban can be decreased when combined with Triazolam. No mechanistic route identified from the available properties, so the reason for this change is not explained by the evidence here."
+  },
+  {
+   "example": "Five drugs",
+   "kind": "pair",
+   "id": "econazole + apixaban",
+   "mode": "model",
+   "cached": false,
+   "seconds": 3.3,
+   "reasons": [],
+   "text": "No interaction record found in the sources searched (DDInter2) for econazole and apixaban. No mechanistic route identified from the available properties, so the reason for this change is not explained by the evidence here."
+  },
+  {
+   "example": "Model-predicted premise",
+   "kind": "section",
+   "id": "overview",
+   "mode": "model",
+   "cached": true,
+   "seconds": 0.0,
+   "reasons": [],
+   "text": "The report covers two drugs (econazole, triazolam), giving one pair. No pair has a documented DDInter record (Tier 1) or a mechanism derived from properties (Tier 2 or 3); a pair can have both. No pair has no tiered evidence."
+  },
+  {
+   "example": "Model-predicted premise",
+   "kind": "section",
+   "id": "documented",
+   "mode": "template",
+   "cached": true,
+   "seconds": 0.0,
+   "reasons": [],
+   "text": "No interaction record found in the sources searched (DDInter2) for any pair in this report."
+  },
+  {
+   "example": "Model-predicted premise",
+   "kind": "section",
+   "id": "mechanisms",
+   "mode": "model",
+   "cached": true,
+   "seconds": 0.0,
+   "reasons": [],
+   "text": "Econazole inhibits CYP3A, so under the cited rule exposure to triazolam may increase and there is a risk of toxicity; this is Tier 3 because one premise is model-predicted and unconfirmed."
+  },
+  {
+   "example": "Model-predicted premise",
+   "kind": "section",
+   "id": "notier",
+   "mode": "model",
+   "cached": true,
+   "seconds": 0.0,
+   "reasons": [],
+   "text": "Every pair has at least one tiered record."
+  },
+  {
+   "example": "Model-predicted premise",
+   "kind": "pair",
+   "id": "econazole + triazolam",
+   "mode": "model",
+   "cached": true,
+   "seconds": 0.0,
+   "reasons": [
+    "says both premises were retrieved, but one is model-predicted",
+    "strength 'strong' given to a substrate but the facts do not say so"
+   ],
+   "text": "Econazole acts on triazolam by cyp inhibition via CYP3A (Tier 3). Under the cited rule, exposure to triazolam may increase with risk of toxicity when econazole is added."
+  },
+  {
+   "example": "Data gap",
+   "kind": "section",
+   "id": "overview",
+   "mode": "model",
+   "cached": false,
+   "seconds": 4.4,
+   "reasons": [],
+   "text": "The report covers two drugs (apixaban, fluconazole), giving one pair. One pair has a documented DDInter record (Tier 1) and none have a mechanism derived from properties (Tier 2 or 3); a pair can have both. No pairs have no tiered evidence."
+  },
+  {
+   "example": "Data gap",
+   "kind": "section",
+   "id": "documented",
+   "mode": "model",
+   "cached": false,
+   "seconds": 2.8,
+   "reasons": [],
+   "text": "Apixaban and fluconazole are documented in DDInter (Tier 1) as metabolism, and DDInter labels the record Moderate."
+  },
+  {
+   "example": "Data gap",
+   "kind": "section",
+   "id": "mechanisms",
+   "mode": "model",
+   "cached": false,
+   "seconds": 1.1,
+   "reasons": [],
+   "text": "No pairs have a derived mechanism."
+  },
+  {
+   "example": "Data gap",
+   "kind": "section",
+   "id": "notier",
+   "mode": "model",
+   "cached": false,
+   "seconds": 0.9,
+   "reasons": [],
+   "text": "All pairs have at least one tiered record."
+  },
+  {
+   "example": "Data gap",
+   "kind": "pair",
+   "id": "apixaban + fluconazole",
+   "mode": "model",
+   "cached": false,
+   "seconds": 3.7,
+   "reasons": [],
+   "text": "DDInter documents an interaction between apixaban and fluconazole (Tier 1), recorded as a change in metabolism. A supplementary source, DrugBank, states that the metabolism of Apixaban can be decreased when combined with Fluconazole."
+  },
+  {
+   "example": "Derived, no record",
+   "kind": "section",
+   "id": "overview",
+   "mode": "model",
+   "cached": false,
+   "seconds": 4.0,
+   "reasons": [],
+   "text": "The report covers two drugs (darunavir, posaconazole), giving one pair. No pair has a documented DDInter record (Tier 1) or a mechanism derived from properties (Tier 2 or 3); a pair can have both. No pair has no tiered evidence."
+  },
+  {
+   "example": "Derived, no record",
+   "kind": "section",
+   "id": "documented",
+   "mode": "template",
+   "cached": false,
+   "seconds": 5.0,
+   "reasons": [],
+   "text": "No interaction record found in the sources searched (DDInter2) for any pair in this report."
+  },
+  {
+   "example": "Derived, no record",
+   "kind": "section",
+   "id": "mechanisms",
+   "mode": "template",
+   "cached": false,
+   "seconds": 12.7,
+   "reasons": [
+    "does not mention darunavir + posaconazole"
+   ],
+   "text": "Posaconazole acts on darunavir by cyp inhibition via CYP3A (Tier 2; every premise came from a source). Under the cited rule, exposure to darunavir may increase, with risk of toxicity."
+  },
+  {
+   "example": "Derived, no record",
+   "kind": "section",
+   "id": "notier",
+   "mode": "model",
+   "cached": false,
+   "seconds": 0.6,
+   "reasons": [],
+   "text": "Every pair has at least one tiered record."
+  },
+  {
+   "example": "Derived, no record",
+   "kind": "pair",
+   "id": "darunavir + posaconazole",
+   "mode": "model",
+   "cached": true,
+   "seconds": 0.0,
+   "reasons": [
+    "merges the two drugs' roles (the facts give each drug its own role)"
+   ],
+   "text": "Posaconazole acts on darunavir by cyp inhibition via CYP3A. DrugBank, a supplementary source that carries no tier, states that the metabolism of Darunavir can be decreased when combined with Posaconazole."
+  }
+ ],
+ "medgemma2": [
+  {
+   "example": "Five drugs",
+   "kind": "section",
+   "id": "overview",
+   "mode": "model",
+   "cached": false,
+   "seconds": 3.0,
+   "reasons": [],
+   "text": "The analysis included five drugs: apixaban, econazole, fluconazole, triazolam, and warfarin, resulting in ten pairs. Six pairs have a documented DDInter record (Tier 1), three pairs have a derived mechanism (Tier 2 or 3), and three pairs have no tiered evidence."
+  },
+  {
+   "example": "Five drugs",
+   "kind": "section",
+   "id": "documented",
+   "mode": "model",
+   "cached": false,
+   "seconds": 6.5,
+   "reasons": [],
+   "text": "Warfarin and fluconazole are documented in DDInter (Tier 1) as metabolism, with DDInter labeling the record Major. Warfarin and triazolam are documented in DDInter (Tier 1) as unknown. Warfarin and apixaban are documented in DDInter (Tier 1) as synergy, with DDInter labeling the record Major. Fluconazole and triazolam are documented in DDInter (Tier 1) as metabolism, with DDInter labeling the record Major. Fluconazole and econazole are documented in DDInter (Tier 1) as unknown. Fluconazole and apixaban are documented in DDInter (Tier 1) as metabolism, with DDInter labeling the record Moderate."
+  },
+  {
+   "example": "Five drugs",
+   "kind": "section",
+   "id": "mechanisms",
+   "mode": "model",
+   "cached": false,
+   "seconds": 5.3,
+   "reasons": [],
+   "text": "Fluconazole inhibits CYP2C9, so under the cited rule exposure to warfarin may increase, with risk of toxicity; this is Tier 2 because every premise came from a source. Fluconazole inhibits CYP3A, so under the cited rule exposure to triazolam may increase, with risk of toxicity; this is Tier 2 because every premise came from a source. Econazole acts on triazolam by CYP3A inhibition (Tier 3), where one premise is model-predicted and unconfirmed, and exposure to triazolam may increase, with risk of toxicity."
+  },
+  {
+   "example": "Five drugs",
+   "kind": "section",
+   "id": "notier",
+   "mode": "model",
+   "cached": false,
+   "seconds": 3.6,
+   "reasons": [],
+   "text": "No interaction record found in the sources searched (DDInter2) for warfarin + econazole, triazolam + apixaban, or econazole + apixaban. For warfarin + econazole DrugBank annotation is present and literature passages matched are untiered. For triazolam + apixaban and econazole + apixaban DrugBank annotations are present and untiered."
+  },
+  {
+   "example": "Five drugs",
+   "kind": "pair",
+   "id": "warfarin + fluconazole",
+   "mode": "model",
+   "cached": false,
+   "seconds": 7.7,
+   "reasons": [
+    "strength 'moderate' given to a inhibitor but the facts do not say so",
+    "strength 'moderate' given to a substrate but the facts do not say so"
+   ],
+   "text": "DDInter documents an interaction between warfarin and fluconazole (Tier 1), which involves metabolism. Under the cited rule, exposure to warfarin may increase, with risk of toxicity. DrugBank states that the therapeutic efficacy of Warfarin can be increased when used in combination with Fluconazole. In post-marketing experience, bleeding events such as bruising, epistaxis, gastrointestinal bleeding, hematuria, and melena have been reported in association with increases in prothrombin time in patients receiving fluconazole concurrently with warfarin."
+  },
+  {
+   "example": "Five drugs",
+   "kind": "pair",
+   "id": "warfarin + triazolam",
+   "mode": "model",
+   "cached": false,
+   "seconds": 3.9,
+   "reasons": [],
+   "text": "DDInter documents an interaction between warfarin and triazolam (Tier 1), but its specific actions are unknown. DrugBank, a supplementary source with no tier, states that triazolam may decrease the excretion rate of warfarin, which could result in a higher serum level. No mechanistic route was identified from the available properties to explain this effect."
+  },
+  {
+   "example": "Five drugs",
+   "kind": "pair",
+   "id": "warfarin + econazole",
+   "mode": "model",
+   "cached": false,
+   "seconds": 1.3,
+   "reasons": [],
+   "text": "No interaction record found in the sources searched (DDInter2) for warfarin and econazole. No mechanistic route identified from the available properties."
+  },
+  {
+   "example": "Five drugs",
+   "kind": "pair",
+   "id": "warfarin + apixaban",
+   "mode": "model",
+   "cached": false,
+   "seconds": 2.6,
+   "reasons": [],
+   "text": "DDInter documents an interaction between warfarin and apixaban (Tier 1), which is described as synergy. DrugBank, a supplementary source with no tier, states that apixaban may increase the anticoagulant activities of warfarin. No mechanistic route was identified from the available properties."
+  },
+  {
+   "example": "Five drugs",
+   "kind": "pair",
+   "id": "fluconazole + triazolam",
+   "mode": "model",
+   "cached": false,
+   "seconds": 7.6,
+   "reasons": [
+    "strength 'moderate' given to a inhibitor but the facts do not say so",
+    "strength 'strong' given to a substrate but the facts do not say so"
+   ],
+   "text": "DDInter documents an interaction between fluconazole and triazolam (Tier 1), which involves metabolism. Under the cited rule, exposure to triazolam may increase, with risk of toxicity. Fluconazole increases the AUC of triazolam by approximately 50%, C max by 20% to 32%, and increases t \u00bd by 25% to 50% due to the inhibition of metabolism of triazolam."
+  },
+  {
+   "example": "Five drugs",
+   "kind": "pair",
+   "id": "fluconazole + econazole",
+   "mode": "model",
+   "cached": false,
+   "seconds": 3.8,
+   "reasons": [
+    "negation not in facts"
+   ],
+   "text": "DDInter documents an interaction between fluconazole and econazole (Tier 1). The actions of this interaction are unknown."
+  },
+  {
+   "example": "Five drugs",
+   "kind": "pair",
+   "id": "fluconazole + apixaban",
+   "mode": "model",
+   "cached": false,
+   "seconds": 3.0,
+   "reasons": [],
+   "text": "DDInter documents an interaction between fluconazole and apixaban (Tier 1), which involves metabolism. DrugBank, a supplementary source that carries no tier, states that the metabolism of apixaban can be decreased when combined with fluconazole. No mechanistic route was identified from the available properties to explain this effect."
+  },
+  {
+   "example": "Five drugs",
+   "kind": "pair",
+   "id": "triazolam + econazole",
+   "mode": "model",
+   "cached": false,
+   "seconds": 5.1,
+   "reasons": [
+    "strength 'strong' given to a substrate but the facts do not say so"
+   ],
+   "text": "Econazole acts on triazolam through CYP inhibition via CYP3A. Under the cited rule, exposure to triazolam may increase, with risk of toxicity."
+  },
+  {
+   "example": "Five drugs",
+   "kind": "pair",
+   "id": "triazolam + apixaban",
+   "mode": "model",
+   "cached": false,
+   "seconds": 3.5,
+   "reasons": [],
+   "text": "No interaction record found in the sources searched (DDInter2) for triazolam and apixaban. DrugBank, a supplementary source that carries no tier, states that the metabolism of Apixaban can be decreased when combined with Triazolam. No mechanistic route identified from the available properties, so the reason for this change is not explained by the evidence here."
+  },
+  {
+   "example": "Five drugs",
+   "kind": "pair",
+   "id": "econazole + apixaban",
+   "mode": "model",
+   "cached": false,
+   "seconds": 2.1,
+   "reasons": [],
+   "text": "No interaction record found in the sources searched (DDInter2) for econazole and apixaban. No mechanistic route identified from the available properties."
+  },
+  {
+   "example": "Model-predicted premise",
+   "kind": "section",
+   "id": "overview",
+   "mode": "model",
+   "cached": false,
+   "seconds": 2.7,
+   "reasons": [],
+   "text": "The analysis included two drugs, econazole and triazolam, forming one pair. There are zero pairs with a documented DDInter record (Tier 1). One pair has a derived mechanism (Tier 2 or 3), and there are zero pairs with no tiered evidence."
+  },
+  {
+   "example": "Model-predicted premise",
+   "kind": "section",
+   "id": "documented",
+   "mode": "model",
+   "cached": false,
+   "seconds": 0.8,
+   "reasons": [],
+   "text": "No pair has a documented DDInter record (Tier 1)."
+  },
+  {
+   "example": "Model-predicted premise",
+   "kind": "section",
+   "id": "mechanisms",
+   "mode": "model",
+   "cached": false,
+   "seconds": 2.1,
+   "reasons": [],
+   "text": "Econazole inhibits CYP3A, so under the cited rule exposure to triazolam may increase, with risk of toxicity; this is Tier 3 because one premise is model-predicted and unconfirmed."
+  },
+  {
+   "example": "Model-predicted premise",
+   "kind": "section",
+   "id": "notier",
+   "mode": "template",
+   "cached": false,
+   "seconds": 7.4,
+   "reasons": [
+    "copied 'lumexine' from the worked example",
+    "copied 'paxelol' from the worked example",
+    "copied 'zorinavir' from the worked example",
+    "drug 'zorinavir' not in facts"
+   ],
+   "text": "Every pair in this report has at least one tiered record, so none is listed here."
+  },
+  {
+   "example": "Model-predicted premise",
+   "kind": "pair",
+   "id": "econazole + triazolam",
+   "mode": "model",
+   "cached": false,
+   "seconds": 8.7,
+   "reasons": [
+    "calls a derived mechanism 'documented' (only Tier 1 is a documented record)"
+   ],
+   "text": "Econazole acts on triazolam through CYP inhibition via CYP3A; econazole is predicted by a model to inhibit CYP3A (p = 0.961), while triazolam is a substrate of CYP3A, which was also recorded by the FDA. Under the cited rule, exposure to triazolam may increase, with risk of toxicity."
+  },
+  {
+   "example": "Data gap",
+   "kind": "section",
+   "id": "overview",
+   "mode": "model",
+   "cached": false,
+   "seconds": 2.7,
+   "reasons": [],
+   "text": "The analysis included two drugs, apixaban and fluconazole, forming one pair. One pair has a documented DDInter record at Tier 1. There are zero pairs with a derived mechanism (Tier 2 or 3) and zero pairs with no tiered evidence."
+  },
+  {
+   "example": "Data gap",
+   "kind": "section",
+   "id": "documented",
+   "mode": "model",
+   "cached": false,
+   "seconds": 1.5,
+   "reasons": [],
+   "text": "Apixaban and fluconazole are documented in DDInter (Tier 1) as metabolism, and DDInter labels the record Moderate."
+  },
+  {
+   "example": "Data gap",
+   "kind": "section",
+   "id": "mechanisms",
+   "mode": "model",
+   "cached": false,
+   "seconds": 0.8,
+   "reasons": [],
+   "text": "No pair has a derived mechanism."
+  },
+  {
+   "example": "Data gap",
+   "kind": "section",
+   "id": "notier",
+   "mode": "template",
+   "cached": false,
+   "seconds": 7.7,
+   "reasons": [
+    "copied 'lumexine' from the worked example",
+    "copied 'paxelol' from the worked example",
+    "copied 'zorinavir' from the worked example",
+    "drug 'zorinavir' not in facts"
+   ],
+   "text": "Every pair in this report has at least one tiered record, so none is listed here."
+  },
+  {
+   "example": "Data gap",
+   "kind": "pair",
+   "id": "apixaban + fluconazole",
+   "mode": "model",
+   "cached": false,
+   "seconds": 4.0,
+   "reasons": [],
+   "text": "DDInter documents an interaction between apixaban and fluconazole (Tier 1), which involves metabolism. DrugBank, a supplementary source that carries no tier, states that the metabolism of apixaban can be decreased when combined with fluconazole. No mechanistic route was identified from the available properties to explain this effect."
+  },
+  {
+   "example": "Derived, no record",
+   "kind": "section",
+   "id": "overview",
+   "mode": "model",
+   "cached": false,
+   "seconds": 3.0,
+   "reasons": [],
+   "text": "The analysis included two drugs, darunavir and posaconazole, forming one pair. There are zero pairs with a documented DDInter record (Tier 1). One pair has a derived mechanism (Tier 2 or 3), and there are zero pairs with no tiered evidence."
+  },
+  {
+   "example": "Derived, no record",
+   "kind": "section",
+   "id": "documented",
+   "mode": "model",
+   "cached": false,
+   "seconds": 0.9,
+   "reasons": [],
+   "text": "No pair has a documented DDInter record (Tier 1)."
+  },
+  {
+   "example": "Derived, no record",
+   "kind": "section",
+   "id": "mechanisms",
+   "mode": "model",
+   "cached": false,
+   "seconds": 2.2,
+   "reasons": [],
+   "text": "Posaconazole inhibits CYP3A, so under the cited rule exposure to darunavir may increase, with risk of toxicity; this is Tier 2 because every premise came from a source."
+  },
+  {
+   "example": "Derived, no record",
+   "kind": "section",
+   "id": "notier",
+   "mode": "template",
+   "cached": false,
+   "seconds": 8.1,
+   "reasons": [
+    "copied 'lumexine' from the worked example",
+    "copied 'paxelol' from the worked example",
+    "copied 'zorinavir' from the worked example",
+    "drug 'zorinavir' not in facts"
+   ],
+   "text": "Every pair in this report has at least one tiered record, so none is listed here."
+  },
+  {
+   "example": "Derived, no record",
+   "kind": "pair",
+   "id": "darunavir + posaconazole",
+   "mode": "model",
+   "cached": false,
+   "seconds": 4.4,
+   "reasons": [
+    "merges the two drugs' roles (the facts give each drug its own role)"
+   ],
+   "text": "A mechanism was identified (Tier 2) where posaconazole acts on darunavir by CYP inhibition via CYP3A. Under the cited rule, exposure to darunavir may increase, with a risk of toxicity. DrugBank also states that the metabolism of Darunavir can be decreased when combined with Posaconazole."
+  }
+ ]
+}

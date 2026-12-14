@@ -16,16 +16,9 @@
   "provenance": [
     {
       "kind": "retrieved",
-      "source": "RxNorm:rxcui:exact:name=acetaminophen;rxcui=161",
+      "source": "RxNorm:ingredient-of:rxcui=214183;IN=161;name=acetaminophen",
       "confidence": null,
-      "as_of": "2026-11-19",
-      "model_version": null
-    },
-    {
-      "kind": "retrieved",
-      "source": "RxNorm:properties:rxcui=161;tty=IN;name=acetaminophen",
-      "confidence": null,
-      "as_of": "2026-11-19",
+      "as_of": null,
       "model_version": null
     },
     {

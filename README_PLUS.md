@@ -21,7 +21,7 @@ python -m venv .venv && . .venv/bin/activate
 pip install -r webapp/requirements-local.txt chromadb langchain-chroma langchain-huggingface sentence-transformers \
             "numpy==1.26.4" "pandas<2.3" pytest requests
 # local-only artefacts (not in git): data/ddi.sqlite (make data), data/literature/chroma_db, data/drugbank_supplement.sqlite
-python scripts/build_drugbank_supplement.py ../ddi/build/v1.0      # optional supplement
+python scripts/build_drugbank_supplement.py                        # optional supplement (reads build/v1.0)
 ollama pull cniongolo/biomistral                                    # optional plain-words rewrites
 
 python -m ddiplus                                                    # web app on http://127.0.0.1:8100

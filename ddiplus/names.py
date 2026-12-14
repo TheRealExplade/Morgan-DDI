@@ -102,10 +102,16 @@ class NameIndex:
             al |= extra
         for key, al in self.aliases_of.items():
             for a in al: self.name_key.setdefault(a, key)
+        generic_names = sorted(self.name_key)           # spell-correction stays on generic names: fuzzy-matching 45k brand names makes every lookup crawl
+        brands = ROOT / "data" / "curated" / "india_brands.csv"       # Indian brand -> single-ingredient drug; built by scripts/build_india_brands.py
+        if brands.is_file():
+            with open(brands, newline="", encoding="utf-8") as f:
+                for r in csv.DictReader(f):
+                    if r["drug_key"] in self.key_name: self.name_key.setdefault(r["brand"], r["drug_key"])
         self.vocab = sorted(self.name_key)             # what autocomplete may offer (resolvable names)
         self._vocab_set = set(self.vocab)
         self._known: set[str] = set(self.vocab)         # names that must never be "corrected"
-        self.corr_vocab: list[str] = list(self.vocab)
+        self.corr_vocab: list[str] = generic_names
 
     # -- lookups ---------------------------------------------------------------------
     def key(self, name: str) -> str | None:

@@ -1,0 +1,31 @@
+drug,field,fact,kdt_page,needs_review
+warfarin,class,Coumarin oral anticoagulant; a vitamin K antagonist,669,true
+warfarin,adverse_effect,Early-pregnancy use causes foetal warfarin syndrome; bleeding can be fatal when interacting drugs raise its effect,670,true
+apixaban,class,Oral factor Xa inhibitor,671,true
+apixaban,metabolism,Partly metabolised by CYP3A4; interactions with CYP3A4 inducers and inhibitors are possible,671,true
+clopidogrel,class,Antiplatelet; P2Y12 receptor blocker (ticlopidine congener),678,true
+clopidogrel,mechanism,"Irreversibly blocks the platelet P2Y12 receptor, preventing ADP-induced aggregation",678,true
+digoxin,mechanism,"Partially inhibits Na+/K+-ATPase, which raises cytosolic Ca2+ in the myocyte",559,true
+digoxin,metabolism,Excreted mainly unchanged by the kidney; dose is reduced in renal impairment,560,true
+omeprazole,mechanism,Irreversibly inactivates the gastric H+/K+-ATPase (proton pump),700,true
+omeprazole,interaction_note,"Inhibits CYP2C19, interfering with clopidogrel activation; can raise diazepam, phenytoin and warfarin levels",701,true
+simvastatin,class,HMG-CoA reductase inhibitor (statin),683,true
+simvastatin,adverse_effect,Higher risk of myopathy at 80 mg/day,684,true
+theophylline,mechanism,Inhibits phosphodiesterase and releases Ca2+ from the sarcoplasmic reticulum,245,true
+theophylline,metabolism,"Metabolised in the liver, mainly by CYP1A2",246,true
+ondansetron,class,5-HT3 antagonist antiemetic,716,true
+ondansetron,mechanism,Blocks 5-HT3 receptors on vagal afferents in the gut and in the NTS and CTZ,716,true
+ritonavir,class,HIV protease inhibitor,865,true
+ritonavir,mechanism,Binds the active site of the HIV protease and blocks its cleaving function,865,true
+sertraline,class,SSRI antidepressant,489,true
+sertraline,interaction_note,Interactions from CYP inhibition are less likely than with other SSRIs,489,true
+itraconazole,metabolism,Largely metabolised in the liver by CYP3A4,846,true
+itraconazole,adverse_effect,"Dizziness, pruritus, headache and hypokalaemia; liver damage reported",846,true
+amiodarone,adverse_effect,"Thyroid dysfunction: goitre, hypothyroidism, rarely hyperthyroidism",578,true
+amiodarone,interaction_note,Raises digoxin and warfarin levels by reducing their renal clearance,578,true
+lithium,metabolism,Not protein bound and not metabolised,476,true
+lithium,adverse_effect,Can cause hypothyroidism; dermatitis and worsening acne,477,true
+phenytoin,mechanism,Prolongs the inactivated state of voltage-sensitive neuronal Na+ channels,440,true
+phenytoin,interaction_note,Induces microsomal enzymes; competitively inhibits warfarin metabolism,441,true
+carbamazepine,mechanism,"Prolongs the inactivated state of Na+ channels, similar to phenytoin",442,true
+clarithromycin,class,Macrolide antibiotic (erythromycin congener),803,true

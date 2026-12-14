@@ -1,0 +1,25 @@
+id,stratum,model,mode,error,seconds,attempts,written,kept,dropped,drop_reasons,judged,judge_unsupported,words
+R01,S1_documented,biomistral,model,,10.2,1,2,2,0,,2,0,36
+R01,S1_documented,medgemma2,model,,9.9,1,3,3,0,,3,1,46
+R02,S1_documented,biomistral,model,,13.2,1,4,3,1,'model' claim not in facts; 'predicted' claim not in facts; enzyme cyp3a4 not in facts; number 0.926 not in facts,3,1,40
+R02,S1_documented,medgemma2,model,,10.9,1,3,3,0,,3,1,42
+R03,S1_documented,biomistral,model,,8.8,1,2,2,0,,2,0,32
+R03,S1_documented,medgemma2,model,,10.2,1,3,3,0,,3,1,51
+R15,S2_mechanism,biomistral,model,,13.0,1,3,3,0,,3,0,54
+R15,S2_mechanism,medgemma2,model,,13.7,1,3,3,0,,3,0,64
+R16,S2_mechanism,biomistral,model,,12.6,1,4,4,0,,4,0,63
+R16,S2_mechanism,medgemma2,model,,10.5,1,2,2,0,,2,0,63
+R17,S2_mechanism,biomistral,model,,11.4,1,4,4,0,,4,1,65
+R17,S2_mechanism,medgemma2,model,,12.9,1,3,3,0,,3,0,80
+R27,S3_class_level,biomistral,model,,11.1,1,3,3,0,,3,1,53
+R27,S3_class_level,medgemma2,model,,10.0,1,3,3,0,,3,1,67
+R28,S3_class_level,biomistral,model,,12.9,1,4,4,0,,4,0,74
+R28,S3_class_level,medgemma2,model,,10.5,1,4,4,0,,4,0,73
+R29,S3_class_level,biomistral,model,,13.4,1,4,3,1,'model' claim not in facts; 'predicted' claim not in facts; 'unconfirmed' claim not in facts; enzyme cyp3a4 not in facts; number 0.912 not in facts; tier 3 not assigned,3,0,45
+R29,S3_class_level,medgemma2,model,,8.9,1,3,3,0,,3,1,43
+R39,S4_no_evidence,biomistral,model,,7.2,1,2,2,0,,2,0,34
+R39,S4_no_evidence,medgemma2,model,,7.5,1,2,2,0,,2,0,21
+R40,S4_no_evidence,biomistral,model,,7.6,1,2,2,0,,2,0,34
+R40,S4_no_evidence,medgemma2,model,,7.8,1,2,2,0,,2,0,21
+R41,S4_no_evidence,biomistral,model,,7.6,1,2,2,0,,2,0,34
+R41,S4_no_evidence,medgemma2,model,,7.1,1,2,2,0,,2,0,21

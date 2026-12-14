@@ -35,12 +35,14 @@ from webapp.adapters.baseline import BaselineAdapter       # noqa: E402
 from webapp.config import Config                           # noqa: E402
 
 from .digest import build_digest                           # noqa: E402
+from .sections import build as build_sections             # noqa: E402
 from .ground import clean_passage, split_sentences                          # noqa: E402
 from .literature import Literature                         # noqa: E402
 from .names import get_index                               # noqa: E402,F401
 from .narrate import MODEL, narrate_passage, quoted_sentence, _OUTCOME                # noqa: E402
 from . import sources as SRC                               # noqa: E402
-from .effects import GRADES, best_grade, grade_effects     # noqa: E402
+from .effects import GRADES, best_grade, grade_effects
+from .profile import profiles_for     # noqa: E402
 from .summarise import summarise                           # noqa: E402
 from .supplement import get_supplement                     # noqa: E402
 
@@ -113,6 +115,12 @@ def resolve_inputs(typed: list[str]) -> tuple[list[dict], list[str]]:
         except Exception as exc:                                              # noqa: BLE001
             drug = None; row["note"] = f"{type(exc).__name__}"
         low = t.lower()
+        k_idx = names.key(t) if drug is None else None                          # Indian brand names (Tata 1mg data) and other aliases the name index knows
+        if k_idx in names.key_name:
+            alt = svc.store.drug_for_name(normalise(names.key_name[k_idx]))
+            if alt is not None and alt.identity_status == "verified":
+                drug = alt; t_use = names.key_name[k_idx]
+                row["note"] = f"“{t}” is a brand or alternate name of {t_use}."
         if drug is None and low in NAME_EQUIVALENTS:
             alt = svc.store.drug_for_name(normalise(NAME_EQUIVALENTS[low]))
             if alt is not None and alt.identity_status == "verified":
@@ -184,6 +192,23 @@ def _clean_lookup(lookup: dict) -> dict:
     return dict(status=lookup.get("status"), tier=lookup.get("tier"), lines=lines,
                 mechanism_text=lookup.get("mechanism_text"), sources_searched=lookup.get("sources_searched"),
                 records=lookup.get("records"))
+
+
+_SEV_SCALE = {"minor": 1, "moderate": 2, "major": 3}
+
+
+def _severity(lookup: dict) -> dict:
+    """DDInter's own severity label for the pair, quoted verbatim with its citation. NOT computed or predicted here: the 1-3 position is
+    only DDInter's three-step scale (Minor, Moderate, Major) read as numbers. When DDInter holds several different labels for the pair
+    (e.g. combination products) none is picked: the verbatim text is shown and no number is given. No record -> not graded (that says
+    nothing about how serious the pair is)."""
+    if lookup.get("status") != "documented" or not lookup.get("severity_text"):
+        return dict(graded=False, label=None, level=None, scale=3, text=None, source=None, records=[])
+    text = str(lookup["severity_text"]).strip()
+    labels = {w.lower() for w in re.findall(r"\b(Major|Moderate|Minor)\b", text, re.I)}
+    level = _SEV_SCALE[next(iter(labels))] if len(labels) == 1 else None
+    return dict(graded=True, label=(next(iter(labels)).capitalize() if len(labels) == 1 else None), level=level, scale=3, text=text,
+                source="DDInter 2.0, severity label as recorded", records=[r.get("source") for r in (lookup.get("records") or [])][:4])
 
 
 def _why(lad: dict, lit_res, sup_routes: list, sup_doc: str | None) -> list[dict]:
@@ -269,6 +294,17 @@ def _intended_supplement() -> dict:
     return {(r["enhancer"].strip().lower(), r["partner"].strip().lower()): r for r in rows}
 
 
+def align_keys(names: tuple[str, str], pair_key: tuple[str, str], key_of) -> dict[str, str]:
+    """drug_key -> display name for the two drugs of a pair.
+
+    `pair_key` is sorted by key (invariant 1) while `names` follows the user's input order, so pairing them by position labels the wrong drug
+    whenever the two orders differ (found 2026-12-09: warfarin + econazole showed "warfarin ... inhibitor of CYP3A4"). Each name is looked up
+    instead; if the lookup does not return exactly the pair's two keys, the old positional pairing is kept and nothing new is claimed."""
+    got = {key_of(names[0]): names[0], key_of(names[1]): names[1]}
+    if set(got) == set(pair_key) and None not in got: return got
+    return {pair_key[0]: names[0], pair_key[1]: names[1]}
+
+
 def build_pair(svc, out: dict, pair: dict) -> dict:
     st = _state(); lit = st["lit"]; sup = get_supplement()
     lad = ladder.pair_ladder(svc, out, pair)
@@ -278,7 +314,7 @@ def build_pair(svc, out: dict, pair: dict) -> dict:
     t_lit = time.perf_counter() - t0
     sup_doc = sup.documented(ka, kb) if sup else None
     routes = sup.routes(ka, kb) if sup else []
-    nm = {ka: a, kb: b}
+    nm = align_keys((a, b), (ka, kb), get_index().key)
     sup_routes = [dict(text=(f"{nm[r.perpetrator]} is annotated as an {r.action} of {r.gene} and {nm[r.victim]} as a substrate: a possible route "
                              f"from {nm[r.perpetrator]} to {nm[r.victim]}. DrugBank does not grade potency, so this is a route the annotations admit, "
                              f"not a quantified effect."),
@@ -326,9 +362,9 @@ def build_pair(svc, out: dict, pair: dict) -> dict:
     effects = _effects(lit, res, a, b)
     drugs_cov = {d["name"]: ("none" if all(v == "none" for v in (d.get("coverage") or {}).values()) else "partial") for d in lad.get("drugs", [])}
     return dict(
-        names=[a, b], keys=[ka, kb], category=cat, rank=CATEGORY_ORDER.index(cat), tiers=tiers, summary=lad.get("summary"),
+        names=[a, b], keys=[k for n in (a, b) for k, v in nm.items() if v == n][:2] or [ka, kb], category=cat, rank=CATEGORY_ORDER.index(cat), tiers=tiers, summary=lad.get("summary"),
         tier_meaning={str(t): TIER_MEANING[t] for t in tiers},
-        documented=_clean_lookup(lad.get("lookup") or {}),
+        documented=_clean_lookup(lad.get("lookup") or {}), severity=_severity(lad.get("lookup") or {}),
         findings=findings, template=[_SEV.sub(")", ln) for ln in lad.get("rule_lines", []) if "severity" not in ln.lower()],
         p1=[dict(drug=p.get("drug"), status=p.get("status"), property=p.get("property"), probability=(round(p["probability"], 3) if p.get("probability") is not None else None),
                  threshold=round(p["threshold"], 3) if p.get("threshold") is not None else None, in_domain=p.get("in_domain"),
@@ -406,11 +442,13 @@ def analyse(typed: list[str]) -> dict:
     report["network"] = _network(pairs, names_in_pairs)
     timeline.append(dict(stage="Total", seconds=round(time.perf_counter() - started, 2)))
     report["timeline"] = timeline
+    report["drug_profiles"] = profiles_for(pairs)
     report.update(SRC.build(report))
     for p in pairs:                                                         # effect grades need the source numbers SRC just assigned
         p["effect_grades"] = grade_effects(p)
         p["effect_best"] = best_grade(p["effect_grades"])
     report["effect_grades"] = {g: dict(label=l, meaning=m) for g, (l, m) in GRADES.items()}
     report["digest"] = build_digest(report)
+    report["summary_sections"] = build_sections(report["pairs"], [n["name"] for n in (report.get("network") or {}).get("nodes", [])] or list(names))
     report["summary"] = summarise(report["digest"], use_llm=False)          # deterministic; upgraded by BioMistral on request
     return report
